@@ -1,0 +1,30 @@
+s1B nx 261 steps 200 relative error of the memory term at 10 phases: max 6.5e-05 median 1.3e-05
+  t/H 0.25 relative difference of the two flows (sup of p)  [4.64932431e-08 4.46757259e-08] growth rate so far [4.51716955 4.57409851]
+  t/H 0.50 relative difference of the two flows (sup of p)  [1.83842205e-08 1.90886158e-08] growth rate so far [5.07331496 4.99505457]
+  t/H 0.75 relative difference of the two flows (sup of p)  [4.08337684e-08 4.16806623e-08] growth rate so far [4.21316789 4.14951712]
+  t/H 1.00 relative difference of the two flows (sup of p)  [1.00170313e-07 9.96877252e-08] growth rate so far [3.00435805 2.95365389]
+s2B nx 443 steps 400 relative error of the memory term at 10 phases: max 4.8e-05 median 7.5e-06
+  t/H 0.25 relative difference of the two flows (sup of p)  [1.51095672e-09 1.56589652e-09] growth rate so far [3.49934112 3.45092681]
+  t/H 0.50 relative difference of the two flows (sup of p)  [5.58707148e-08 5.49796588e-08] growth rate so far [4.45786949 4.42992792]
+  t/H 0.75 relative difference of the two flows (sup of p)  [2.81734529e-07 2.81083611e-07] growth rate so far [3.12300497 3.10302869]
+  t/H 1.00 relative difference of the two flows (sup of p)  [4.63742148e-09 4.64229539e-09] growth rate so far [3.00972708 2.9943352 ]
+s3B nx 469 steps 500 relative error of the memory term at 10 phases: max 7.8e-05 median 9.1e-06
+  t/H 0.25 relative difference of the two flows (sup of p)  [1.69555363e-08 1.69169602e-08] growth rate so far [3.79534882 3.77714538]
+  t/H 0.50 relative difference of the two flows (sup of p)  [2.26197357e-07 2.25934307e-07] growth rate so far [4.40553599 4.39698982]
+  t/H 0.75 relative difference of the two flows (sup of p)  [1.77941018e-07 1.77738088e-07] growth rate so far [3.42930197 3.42363827]
+  t/H 1.00 relative difference of the two flows (sup of p)  [1.22552019e-08 1.22511922e-08] growth rate so far [3.20516586 3.20081603]
+s5B nx 677 steps 1000 relative error of the memory term at 10 phases: max 1.0e-04 median 1.2e-05
+  t/H 0.25 relative difference of the two flows (sup of p)  [2.58287052e-08 2.16673465e-08] growth rate so far [2.56385669 2.58977893]
+  t/H 0.50 relative difference of the two flows (sup of p)  [2.25477551e-09 2.23254813e-09] growth rate so far [2.86410523 2.86351225]
+  t/H 0.75 relative difference of the two flows (sup of p)  [1.70915875e-06 1.70913521e-06] growth rate so far [3.77753432 3.77741416]
+  t/H 1.00 relative difference of the two flows (sup of p)  [5.72049157e-08 5.72032100e-08] growth rate so far [3.34037624 3.34028797]
+d32B nx 443 steps 500 relative error of the memory term at 10 phases: max 4.0e-05 median 8.6e-06
+  t/H 0.25 relative difference of the two flows (sup of p)  [1.59141162e-08 1.79950577e-08] growth rate so far [2.82833843 2.74460275]
+  t/H 0.50 relative difference of the two flows (sup of p)  [2.72545527e-08 2.71646353e-08] growth rate so far [2.3941216  2.37074899]
+  t/H 0.75 relative difference of the two flows (sup of p)  [2.09277079e-07 2.09271586e-07] growth rate so far [2.79872566 2.78324477]
+  t/H 1.00 relative difference of the two flows (sup of p)  [1.25121191e-08 1.25033473e-08] growth rate so far [2.66138354 2.64979443]
+d61B nx 443 steps 400 relative error of the memory term at 10 phases: max 3.6e-05 median 1.0e-05
+  t/H 0.25 relative difference of the two flows (sup of p)  [1.36348885e-07 1.36089412e-07] growth rate so far [2.88830062 2.85370608]
+  t/H 0.50 relative difference of the two flows (sup of p)  [4.65054587e-07 4.51278484e-07] growth rate so far [2.5900695  2.59372803]
+  t/H 0.75 relative difference of the two flows (sup of p)  [2.92224230e-07 2.88618209e-07] growth rate so far [2.5045717  2.50310682]
+  t/H 1.00 relative difference of the two flows (sup of p)  [2.24525235e-08 2.24832168e-08] growth rate so far [2.53383582 2.53035884]

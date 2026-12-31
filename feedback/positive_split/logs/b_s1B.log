@@ -1,0 +1,14 @@
+==== s1B H 1.7227
+ sup mu 0.5328 | time with theta^2<mu somewhere 1.723, with a zero of theta 1.550 | region x in [7.26e-03,1.000], median length in log x 1.24, longest 4.93
+ minimal Q, weight 1                                  sup 21.058 | int over: zero of theta 17.841; theta^2<mu 18.945; rest 0.000; all 18.945
+ 2m/r term 3a w/x, weight 1                           sup 2.154 | int over: zero of theta 2.800; theta^2<mu 3.157; rest 0.000; all 3.157
+ negative part left after removal of the 2m/r term    sup 19.492 | int over: zero of theta 15.919; theta^2<mu 16.788; rest 0.000; all 16.788
+ minimal Q, weight min(1,rho_c/x)                     sup 21.058 | int over: zero of theta 18.951; theta^2<mu 20.418; rest 0.000; all 20.418
+ sup of Q attained at x=2.898e-01 = 0.78 rho_c, step 97 of 200
+ 2m/r term at C: int 0.998 = 1.5*int a_C 0.998 | min of sup Q over time 2.076
+ rates: P-Q 2.7060  P 2.4037  P+Q 3.4623  flow without the 2m/r term 3.3231 | (rate(P+Q)-rate(P-Q))H/2 = 0.651
+ p=1 at the start of the passage: loses positivity at time 0.172 (passage length 1.723)
+ ratio R=1e+02: a positive solution exists from the start of the passage up to time 1.981 (of 2H=3.445)
+   smallest log G with U_{P+Q}e<=G U e at the end of the passage: 3.29620361328125
+ ratio R=1e+04: a positive solution exists from the start of the passage up to time 3.402 (of 2H=3.445)
+   smallest log G with U_{P+Q}e<=G U e at the end of the passage: 1.046142578125

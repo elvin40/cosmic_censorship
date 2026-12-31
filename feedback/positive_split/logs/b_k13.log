@@ -1,0 +1,14 @@
+==== k13 H 2.0000
+ sup mu 0.2500 | time with theta^2<mu somewhere 0.000, with a zero of theta 0.000 | region x in [nan,nan], median length in log x nan, longest nan
+ minimal Q, weight 1                                  sup 0.000 | int over: zero of theta 0.000; theta^2<mu 0.000; rest 0.000; all 0.000
+ 2m/r term 3a w/x, weight 1                           sup 0.500 | int over: zero of theta 0.000; theta^2<mu 0.000; rest 1.000; all 1.000
+ negative part left after removal of the 2m/r term    sup 0.000 | int over: zero of theta 0.000; theta^2<mu 0.000; rest 0.000; all 0.000
+ minimal Q, weight min(1,rho_c/x)                     sup 0.000 | int over: zero of theta 0.000; theta^2<mu 0.000; rest 0.000; all 0.000
+ sup of Q attained at x=0.000e+00 = 0.00 rho_c, step 0 of 200
+ 2m/r term at C: int 1.000 = 1.5*int a_C 1.000 | min of sup Q over time 0.000
+ rates: P-Q 1.0062  P 1.0062  P+Q 1.0062  flow without the 2m/r term 1.0547 | (rate(P+Q)-rate(P-Q))H/2 = 0.000
+ p=1 at the start of the passage: loses positivity at time inf (passage length 2.000)
+ ratio R=1e+02: a positive solution exists from the start of the passage up to time 4.000 (of 2H=4.000)
+   smallest log G with U_{P+Q}e<=G U e at the end of the passage: 0.00030517578125
+ ratio R=1e+04: a positive solution exists from the start of the passage up to time 4.000 (of 2H=4.000)
+   smallest log G with U_{P+Q}e<=G U e at the end of the passage: 0.00030517578125

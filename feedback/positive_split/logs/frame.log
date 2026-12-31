@@ -1,0 +1,15 @@
+k13    int over the (half) period of sup_x of the negative part: p 0.00 | u, lam zero diagonal: 0.00, sup|lam| 16.2 | u, lam positive part: 0.00, sup|lam| 0.0 | identity check zero diagonal 1.2e-04 positive part 0.0e+00
+s1B    int over the (half) period of sup_x of the negative part: p 18.73 | u, lam zero diagonal: 187.20, sup|lam| 7.5 | u, lam positive part: 17.05, sup|lam| 2.1 | identity check zero diagonal 2.6e-04 positive part 5.2e-05
+       largest negative part 20.77 at step 95, x=0.79 rho_c. Row integral of the terms there: theta^2-2m/r term 1.67, c2 term -9.05, V_x term -13.28; the 2m/r term alone -1.90
+s2B    int over the (half) period of sup_x of the negative part: p 32.25 | u, lam zero diagonal: 2303688.47, sup|lam| 17.5 | u, lam positive part: 28.70, sup|lam| 1.8 | identity check zero diagonal 5.3e+00 positive part 7.8e-05
+       largest negative part 28.72 at step 180, x=0.82 rho_c. Row integral of the terms there: theta^2-2m/r term 3.05, c2 term -13.40, V_x term -18.14; the 2m/r term alone -2.62
+s3B    int over the (half) period of sup_x of the negative part: p 42.04 | u, lam zero diagonal: 3306762358011364.00, sup|lam| 27.4 | u, lam positive part: 36.62, sup|lam| 1.7 | identity check zero diagonal 1.5e+10 positive part 1.2e-04
+       largest negative part 33.60 at step 195, x=0.80 rho_c. Row integral of the terms there: theta^2-2m/r term 3.48, c2 term -16.21, V_x term -20.62; the 2m/r term alone -3.02
+s4C    int over the (half) period of sup_x of the negative part: p 49.15 | u, lam zero diagonal: 5518505762799939683029614592.00, sup|lam| 37.9 | u, lam positive part: 42.63, sup|lam| 1.7 | identity check zero diagonal 2.2e+22 positive part 1.7e-04
+       largest negative part 35.15 at step 405, x=0.82 rho_c. Row integral of the terms there: theta^2-2m/r term 5.11, c2 term -16.00, V_x term -23.79; the 2m/r term alone -3.33
+s5B    int over the (half) period of sup_x of the negative part: p 55.90 | u, lam zero diagonal: 60898487174622608725544156988562149075845120.00, sup|lam| 48.6 | u, lam positive part: 48.36, sup|lam| 1.7 | identity check zero diagonal 2.2e+38 positive part 2.2e-04
+       largest negative part 35.73 at step 660, x=0.83 rho_c. Row integral of the terms there: theta^2-2m/r term 5.02, c2 term -17.10, V_x term -23.21; the 2m/r term alone -3.41
+d32B   int over the (half) period of sup_x of the negative part: p 61.80 | u, lam zero diagonal: 3034158083.19, sup|lam| 22.7 | u, lam positive part: 57.68, sup|lam| 1.8 | identity check zero diagonal 5.7e+03 positive part 8.4e-05
+       largest negative part 30.07 at step 330, x=0.79 rho_c. Row integral of the terms there: theta^2-2m/r term 2.94, c2 term -14.11, V_x term -18.69; the 2m/r term alone -2.66
+d51B   int over the (half) period of sup_x of the negative part: p 49.07 | u, lam zero diagonal: 177679700.31, sup|lam| 22.8 | u, lam positive part: 47.35, sup|lam| 1.8 | identity check zero diagonal 5.6e+01 positive part 5.7e-05
+       largest negative part 26.62 at step 365, x=0.81 rho_c. Row integral of the terms there: theta^2-2m/r term 1.74, c2 term -10.48, V_x term -17.78; the 2m/r term alone -1.56
