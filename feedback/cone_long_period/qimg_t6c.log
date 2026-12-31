@@ -1,0 +1,4 @@
+case t6c H 11.12624 rates +3.3445(-) +2.7306(-) +2.3974(-)
+  delta 1.00 kap 1.70 x0 0.003256 (|Nhat S V|/|N V| 3e-06) | mode: min 0.989 max 1.441 lower core -0.188 (x/x0 0.028) upper core 3.044 (0.550)
+    cone (0.0, 2.2, -1.0, 4.0) INVARIANT gain 0.0030 rate>=2.823 image: min 0.987 max 1.442 lower -0.188 upper 3.044 at x/x0 [3.07125e+02 1.00100e+00 2.80000e-02 5.50000e-01] unsolved 0
+  delta 1.30 kap 1.70 x0 0.003883 (|Nhat S V|/|N V| 2e-06) | mode: min 1.033 max 1.522 lower core 0.000 (x/x0 0.000) upper core 3.010 (0.542)

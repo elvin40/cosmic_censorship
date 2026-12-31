@@ -1,0 +1,9 @@
+case s2B nx 183 H 3.84815 min rho_c 0.114906 at phase 0.5885 rates(sign) +2.8774(-) +1.7614(-) +1.1129(-) +0.3390(-)
+  delta 0.90 kap 1.70 x0 0.280409 p 1 | mode: min 0.384 max 1.771 lower core -0.230 (x/x0 0.037) upper core 3.188 (0.716)
+    cone (0.0, 2.2, -3.5, 5.0) INVARIANT gain 0.0848 rate>=2.236 image: min 0.372 max 1.893 lower -0.256 upper 3.258 at x/x0 [3.566 1.011 0.038 0.716] unsolved 0
+case s3B nx 209 H 5.66249 min rho_c 0.037209 at phase 0.4767 rates(sign) +3.0925(-) +2.1906(-) +1.6793(-) +1.1275(-)
+  delta 0.90 kap 1.70 x0 0.094040 p 1 | mode: min 0.999 max 1.731 lower core -0.779 (x/x0 0.040) upper core 3.243 (0.666)
+    cone (0.0, 2.2, -3.5, 5.0) INVARIANT gain 0.0528 rate>=2.573 image: min 0.990 max 1.763 lower -0.814 upper 3.269 at x/x0 [10.634  1.003  0.041  0.677] unsolved 0
+case s4B nx 222 H 7.50558 min rho_c 0.011676 at phase 0.6463 rates(sign) +3.2127(-) +2.4421(-) +2.0138(-) +1.5581(-)
+  delta 0.90 kap 1.70 x0 0.030053 p 1 | mode: min 1.020 max 1.632 lower core -1.664 (x/x0 0.041) upper core 3.511 (0.635)
+    cone (0.0, 2.2, -3.5, 5.0) INVARIANT gain 0.0165 rate>=2.666 image: min 1.019 max 1.649 lower -1.730 upper 3.546 at x/x0 [1.784 1.    0.041 0.635] unsolved 0

@@ -1,0 +1,18 @@
+case d21B H 3.94045 rates +2.5643(+) +0.7463(+) +0.4503(+)
+  delta 1.10 kap 1.70 x0 0.678441 (|Nhat S V|/|N V| 4e-10) | mode: outer min 0.335 max 1.593, core modulo shift lower 0.000 upper 3.238
+    mixed cone (0.0, 2.2, -1.0, 4.0) not invariant gain -0.8735 rate>=- image has JN<=0 [] unsolved 0
+case d31B H 4.58135 rates +2.4510(+) +1.0544(+) +0.5578(+)
+  delta 1.10 kap 1.70 x0 0.610384 (|Nhat S V|/|N V| 1e-09) | mode: outer min 0.818 max 1.620, core modulo shift lower 0.000 upper 2.920
+    mixed cone (0.0, 2.2, -1.0, 4.0) not invariant gain -0.7243 rate>=- image has JN<=0 [] unsolved 0
+case d41B H 5.15342 rates +2.3716(+) +1.2193(+) +0.7356(+)
+  delta 1.10 kap 1.70 x0 0.559070 (|Nhat S V|/|N V| 3e-09) | mode: outer min 0.940 max 1.563, core modulo shift lower 0.000 upper 2.890
+    mixed cone (0.0, 2.2, -1.0, 4.0) not invariant gain -0.9121 rate>=- image has JN<=0 [] unsolved 0
+case d51B H 5.65205 rates +2.3154(+) +1.3106(+) +0.8718(+)
+  delta 1.10 kap 1.70 x0 0.521423 (|Nhat S V|/|N V| 2e-09) | mode: outer min 0.979 max 1.630, core modulo shift lower 0.000 upper 2.878
+    mixed cone (0.0, 2.2, -1.0, 4.0) not invariant gain -1.0939 rate>=- image has JN<=0 [] unsolved 0
+case d61B H 6.08655 rates +2.2740(+) +1.3657(+) +0.9627(+)
+  delta 1.10 kap 1.70 x0 0.492694 (|Nhat S V|/|N V| 1e-09) | mode: outer min 0.995 max 1.629, core modulo shift lower 0.000 upper 2.864
+    mixed cone (0.0, 2.2, -1.0, 4.0) not invariant gain -1.4168 rate>=- image has JN<=0 [] unsolved 0
+case d32B H 9.22885 rates +2.5576(+) +1.4731(+) +1.1833(+)
+  delta 1.10 kap 1.70 x0 0.261910 (|Nhat S V|/|N V| 2e-09) | mode: outer min 1.091 max 1.832, core modulo shift lower 0.000 upper 2.795
+    mixed cone (0.0, 2.2, -1.0, 4.0) not invariant gain -4.3382 rate>=- image has JN<=0 [] unsolved 0

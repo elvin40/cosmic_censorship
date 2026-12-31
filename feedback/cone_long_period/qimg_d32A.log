@@ -1,0 +1,3 @@
+case d32A H 9.22947 rates +2.5575(+) +1.4729(+) +1.1833(+)
+  delta 1.00 kap 1.70 x0 0.249083 (|Nhat S V|/|N V| 1e-08) | mode: min 1.146 max 1.641 lower core -0.046 (x/x0 0.018) upper core 2.937 (0.673)
+    cone (0.0, 2.2, -1.0, 4.0) INVARIANT gain 0.1818 rate>=2.373 image: min 1.146 max 1.641 lower -0.046 upper 2.937 at x/x0 [1.631 1.004 0.018 0.673] unsolved 0

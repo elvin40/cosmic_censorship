@@ -1,0 +1,18 @@
+case d21B nx 170 H 3.94045 min rho_c 0.268703 at phase 0.1253 rates(sign) +2.5643(+) +0.7463(+) +0.4503(+) +0.0000(+)
+  delta 0.90 kap 1.70 x0 0.631329 p 1 | mode: min 0.437 max 1.515 lower core -0.043 (x/x0 0.020) upper core 3.589 (0.708)
+    cone (0.0, 2.2, -3.5, 5.0) not invariant gain -0.5475 rate>=- image has JN<=0 [] unsolved 0
+case d31B nx 170 H 4.58135 min rho_c 0.232925 at phase 0.1557 rates(sign) +2.4510(+) +1.0544(+) +0.5578(+) +0.3185(+)
+  delta 0.90 kap 1.70 x0 0.560187 p 1 | mode: min 0.772 max 1.437 lower core -0.099 (x/x0 0.025) upper core 3.021 (0.733)
+    cone (0.0, 2.2, -3.5, 5.0) INVARIANT gain 0.0309 rate>=1.692 image: min 0.768 max 1.534 lower -0.119 upper 3.060 at x/x0 [1.309 1.778 0.027 0.74 ] unsolved 0
+case d41B nx 170 H 5.15342 min rho_c 0.210365 at phase 0.1497 rates(sign) +2.3716(+) +1.2193(+) +0.7356(+) +0.4291(+)
+  delta 0.90 kap 1.70 x0 0.510901 p 1 | mode: min 0.852 max 1.508 lower core -0.121 (x/x0 0.025) upper core 2.880 (0.735)
+    cone (0.0, 2.2, -3.5, 5.0) INVARIANT gain 0.1135 rate>=1.949 image: min 0.849 max 1.527 lower -0.126 upper 2.888 at x/x0 [1.344 1.011 0.025 0.735] unsolved 0
+case d51B nx 170 H 5.65205 min rho_c 0.194689 at phase 0.1537 rates(sign) +2.3154(+) +1.3106(+) +0.8718(+) +0.5616(+)
+  delta 0.90 kap 1.70 x0 0.475540 p 1 | mode: min 0.878 max 1.534 lower core -0.130 (x/x0 0.024) upper core 2.824 (0.737)
+    cone (0.0, 2.2, -3.5, 5.0) INVARIANT gain 0.1323 rate>=1.958 image: min 0.876 max 1.552 lower -0.133 upper 2.831 at x/x0 [1.396 1.015 0.025 0.737] unsolved 0
+case d61B nx 170 H 6.08655 min rho_c 0.183036 at phase 0.1499 rates(sign) +2.2740(+) +1.3657(+) +0.9627(+) +0.6802(+)
+  delta 0.90 kap 1.70 x0 0.448803 p 1 | mode: min 0.891 max 1.581 lower core -0.134 (x/x0 0.023) upper core 2.796 (0.738)
+    cone (0.0, 2.2, -3.5, 5.0) INVARIANT gain 0.1418 rate>=1.953 image: min 0.887 max 1.598 lower -0.137 upper 2.803 at x/x0 [1.406 1.009 0.023 0.738] unsolved 0
+case d32B nx 170 H 9.22885 min rho_c 0.094691 at phase 0.7135 rates(sign) +2.5576(+) +1.4731(+) +1.1833(+) +0.5537(+)
+  delta 0.90 kap 1.70 x0 0.236405 p 1 | mode: min 1.043 max 1.719 lower core -0.411 (x/x0 0.038) upper core 2.991 (0.683)
+    cone (0.0, 2.2, -3.5, 5.0) INVARIANT gain 0.1101 rate>=2.319 image: min 1.043 max 1.719 lower -0.411 upper 2.991 at x/x0 [1.719 1.004 0.038 0.683] unsolved 0

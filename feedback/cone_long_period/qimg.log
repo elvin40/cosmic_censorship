@@ -1,0 +1,12 @@
+case s2B H 3.84815 rates +2.8774(-) +1.7614(-) +1.1129(-)
+  delta 1.30 kap 1.70 x0 0.332495 (|Nhat S V|/|N V| 3e-10) | mode: min -3.045 max 1.603 lower core 0.000 (x/x0 0.000) upper core 3.089 (0.657)
+    cone (0.0, 2.2, -3.5, 5.0) not invariant gain 0.0193 rate>=1.852 image: min -3.230 max 1.827 lower 0.000 upper 3.104 at x/x0 [3.008 1.007 0.    0.657] unsolved 0
+case s3B H 5.66249 rates +3.0925(-) +2.1906(-) +1.6793(-)
+  delta 1.30 kap 1.70 x0 0.115733 (|Nhat S V|/|N V| 3e-11) | mode: min 0.171 max 1.644 lower core 0.000 (x/x0 0.000) upper core 2.949 (0.622)
+    cone (0.0, 2.2, -3.5, 5.0) INVARIANT gain 0.0558 rate>=2.583 image: min 0.157 max 1.667 lower 0.000 upper 2.952 at x/x0 [8.641 1.003 0.    0.622] unsolved 0
+case s4B H 7.50558 rates +3.2127(-) +2.4421(-) +2.0138(-)
+  delta 1.30 kap 1.70 x0 0.037665 (|Nhat S V|/|N V| 4e-10) | mode: min 0.990 max 1.573 lower core 0.000 (x/x0 0.000) upper core 2.955 (0.577)
+    cone (0.0, 2.2, -3.5, 5.0) INVARIANT gain 0.0280 rate>=2.736 image: min 0.985 max 1.580 lower 0.000 upper 2.956 at x/x0 [26.55   1.005  0.     0.577] unsolved 0
+case s5s H 9.33416 rates +3.2878(-) +2.6080(-) +2.2348(-)
+  delta 1.30 kap 1.70 x0 0.012146 (|Nhat S V|/|N V| 3e-08) | mode: min 1.057 max 1.519 lower core 0.001 (x/x0 0.001) upper core 2.982 (0.547)
+    cone (0.0, 2.2, -3.5, 5.0) INVARIANT gain 0.0090 rate>=2.783 image: min 1.054 max 1.523 lower 0.001 upper 2.983 at x/x0 [8.233e+01 1.021e+00 1.000e-03 5.470e-01] unsolved 0

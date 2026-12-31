@@ -1,0 +1,3 @@
+case y7 nx 375 H 13.00300 min rho_c 0.000385 at phase 0.6899 rates(sign) +3.3713(-) +2.8105(-) +2.5139(-) +2.1883(-)
+  delta 0.90 kap 1.70 x0 0.000995 p 1 | mode: min 0.768 max 1.590 lower core -5.172 (x/x0 0.056) upper core 4.939 (0.619)
+    cone (0.0, 2.2, -3.5, 5.0) not invariant gain 0.0005 rate>=2.784 image: min 0.754 max 1.596 lower -5.299 upper 4.998 at x/x0 [1.74  1.012 0.056 0.623] unsolved 0

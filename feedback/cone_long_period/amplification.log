@@ -1,0 +1,4 @@
+s2B nx 183 N 80 | rms(d) for rms(r)=1: 5.3e+05 1.0e+06 ; dP: 1.5e+06 2.9e+06
+s3B nx 209 N 80 | rms(d) for rms(r)=1: 2.8e+07 4.9e+08 ; dP: 1.2e+08 6.0e+08
+s4C nx 256 N 70 | rms(d) for rms(r)=1: 9.8e+10 3.4e+10 ; dP: 2.1e+10 4.7e+10
+s5A nx 290 N 75 | rms(d) for rms(r)=1: 7.0e+13 3.8e+13 ; dP: 2.9e+14 1.6e+14

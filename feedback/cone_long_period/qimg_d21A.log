@@ -1,0 +1,3 @@
+case d21A H 3.94049 rates +2.5643(+) +0.7463(+) +0.4503(+)
+  delta 1.00 kap 1.70 x0 0.655829 (|Nhat S V|/|N V| 2e-08) | mode: min 0.249 max 5.259 lower core 0.000 (x/x0 0.000) upper core 4.263 (0.628)
+    cone (0.0, 2.2, -1.0, 4.0) not invariant gain -0.1731 rate>=- image has JN<=0 [] unsolved 0
