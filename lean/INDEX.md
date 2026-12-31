@@ -774,3 +774,36 @@ theorem Flrw.Gen.no_big_bang_point_U1_all (X : FRSBounds₂ Λ p q σ A N e ω k
 | `Gen.frsBounds₂_kasner` | `Flrw/U1All.lean` | the exact Kasner solutions satisfy `FRSBounds₂`, A = 0 | none |
 
 **Not verified (this replaces the list above).** The published theorem. That `frsMet` solves the vacuum equations. The step from the manifold to `TorusChart`. The direction t → ∞. The comparison of the new fields with the source has no second reader.
+
+#### 5.7.11 Update 2026-12-31 (tenth run): extensions as manifolds
+Namespace `Flrw.Gen`. Report: `feedback/LEAN_MANIFOLD.md`. This section replaces each remark "the step from the manifold to the chart" (also "to `TorusChart`") in the lists "Not verified" of 5.7.3 to 5.7.10: this step is proved.
+```lean
+theorem no_manifoldExtension_flrw (hn : 2 ≤ n) (h0 : 0 < p) (h1 : p < 1) : IsEmpty (ManifoldExtension (pos n) (flrw p) X)
+theorem no_manifoldExtension_kasner_vacuum (h1 : ∑ i, p i = 1) (h2 : ∑ i, p i ^ 2 = 1) (hflat : ∀ i, p ≠ Pi.single i 1) :
+    IsEmpty (ManifoldExtension (pos n) (kas p) X)
+theorem kasner_manifoldExtension_iff (h1 : ∑ i, p i = 1) (h2 : ∑ i, p i ^ 2 = 1) :
+    (∃ (X : Type) (_ : TopologicalSpace X) (_ : T2Space X) (_ : ConnectedSpace X) (_ : ChartedSpace (V n) X)
+      (_ : IsManifold 𝓘(ℝ, V n) 1 X), Nonempty (ManifoldExtension (pos n) (kas p) X)) ↔ ∃ i, p = Pi.single i 1
+```
+Here X is any connected Hausdorff C¹ manifold modelled on ℝ^(1+n) (`[TopologicalSpace X] [T2Space X] [ConnectedSpace X] [ChartedSpace (V n) X] [IsManifold 𝓘(ℝ, V n) 1 X]`), in any universe.
+
+| definition | content |
+|---|---|
+| `LorentzMetric n X` | a form on each tangent space, a continuous section of the Mathlib bundle of bilinear forms, Minkowski in a suitable basis at each point |
+| `ManifoldExtension M 𝔥 X` | a `LorentzMetric` on X and a map ι of class C¹ on M, injective, an immersion, isometric, ι(M) ≠ X |
+| `TorusExtension P I 𝔥 X` | the same for the quotient I × Tⁿ; ι is defined on ℝ × Tⁿ, the conditions are on ι ∘ `cov P` |
+| `NoBigBangPoint P I 𝔥` | the conclusion of the theorems on `TorusChart` (5.7.7 to 5.7.10) |
+| `TorusExtension.NoPointAtInfinity` | **hypothesis, not proved**: no boundary point at which t → ∞ |
+
+| theorem | file | statement | assumed |
+|---|---|---|---|
+| `LorentzMetric.continuousOn_inChart`, `LorentzMetric.lorentzAt_inChart` | `Flrw/Manifold.lean` | the components in a chart are continuous and Lorentzian | none |
+| `exists_chart_inverse`, `isOpen_image_of_immersion` | `Flrw/Manifold.lean` | inverse function theorem in a chart; ι(M) is open | none |
+| **`ManifoldExtension.exists_local`** | `Flrw/Manifold.lean` | an extension as a manifold gives a `LocalExtension` | M open and not empty |
+| **`no_manifoldExtension_flrw`**, `no_manifoldExtension_cmul`, `no_manifoldExtension_kas`, **`no_manifoldExtension_kasner_vacuum`** | `Flrw/ManifoldModel.lean` | no continuous Lorentzian extension | none, apart from the ranges of the parameters |
+| **`kasner_manifoldExtension_iff`** | `Flrw/ManifoldModel.lean` | vacuum Kasner: extension if and only if flat; Minkowski space is the extension | none |
+| `TorusExtension.away_from_zero`, `TorusExtension.time_large` | `Flrw/ManifoldTorus.lean` | near a point outside I × Tⁿ: t ≥ ε; for I = (0,∞) t → ∞ | `NoBigBangPoint` |
+| `TorusExtension.isEmpty_of_noPointAtInfinity` | `Flrw/ManifoldTorus.lean` | no extension of (0,∞) × Tⁿ | `NoBigBangPoint`, `NoPointAtInfinity` |
+| `kas_torus_time_large`, `polarized_gowdy_time_large`, `gowdy_time_large`, `U1_away_from_zero`, `gowdy_inextendible_of` | `Flrw/ManifoldGowdy.lean` | the manifold form for the metrics on T³ (Kasner: Tⁿ) | the hypotheses of 5.7.7 to 5.7.10; the last one also `NoPointAtInfinity` |
+
+**Not verified.** `NoPointAtInfinity` (on paper: future completeness and Galloway–Ling–Sbierski). The expansions and bounds of 5.7.8 to 5.7.10. No instance of `TorusExtension` is constructed. The converse direction, from a chart to a manifold, is proved only for charts with domain ℝ^(1+n) (`ExtChart.toManifold`).

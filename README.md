@@ -17,15 +17,14 @@ Read these two files first; they supersede Sections 2–4 below where they diffe
   statements in earlier files that later results corrected or withdrew.
 - `feedback/ESTABLISHED_2.md`: the ledger, second version, with three levels of support marked on every entry, a list of withdrawn statements, and standing rules. It supersedes `feedback/ESTABLISHED.md`, which is kept for the record.
 
-Smallest sets of assumed lemmas (vacuum, generic smooth data, no symmetry):
+Assumed statements (vacuum, generic smooth data, no symmetry), from `feedback/TOP_DOWN_4.md` and the reviews after it:
 
-| conjecture and formulation | assumed lemmas |
+| conjecture and formulation | assumed statements |
 |---|---|
-| weak, Christodoulou's 1999 definition of complete null infinity | M1 (null infinity), M2 (bounded normalized curvature energy), M3 (continuity of that energy under weak limits), M4 (no stable limit set of naked type) |
-| weak, per-direction definition | as above with M10, M11 in place of M1; density no longer suffices |
-| strong, continuous metric with L² connection | M2, M3, M4, M6 (settling), M7 (extremal holes thin), M8 (other null boundary pieces), M9 (spacelike contact) |
+| weak, Christodoulou's 1999 definition of complete null infinity | three: a null-infinity statement (M1′), one critical estimate along nested slices ((C_σ), σ ≥ 1), and a stability statement (M4′: every collapse whose tip is not enclosed by trapped surfaces is left by some nearby smooth data) |
+| strong, continuous metric with L² connection | five listed, seven by parts: (C_σ), M4′, settling of black holes, rarity of extremal final states, and the remaining boundary pieces |
 
-M4 is used in all three and has no method at present.
+The implication from the three statements to weak censorship is machine-checked in abstract form (`lean/Towers`). The three statements together imply more than the conjecture, so their number is not a measure of distance to a proof. The stability statement has no method; its form in the spherically symmetric scalar-field model is also open and is written up in `feedback/OPEN_PROBLEM.md`.
 
 Cases that can be stated as theorems today, with scope:
 
@@ -34,7 +33,9 @@ Cases that can be stated as theorems today, with scope:
 | generic vacuum T³ Gowdy data: no continuous extension, both directions | reviewed; new geometric core in Lean (`lean/Rigidity`) |
 | open set of Einstein–scalar data on S³ without symmetry: no continuous extension | reviewed; same Lean core |
 | extendible data given inside a rotating subextremal black hole, near timelike infinity, L² connection class: meagre | reviewed (`feedback/REVIEW_SLAB.md`) |
-| the same for Cauchy data near Kerr with tails beyond r⁻³ | not reviewed; conditional on Hintz arXiv:2606.28253; the space is meagre in the natural data space |
+| the same for Cauchy data near subextremal Kerr with tails faster than r^{−3/2}, up to and including the bifurcation sphere in the two-ended case | reviewed (`feedback/REVIEW_BIFURCATION.md`, `feedback/REVIEW_FRAME_TRANSLATION.md`); conditional on arXiv:2609.40068 with its companions and on one remark of that preprint that it does not prove; this data space is meagre in the natural one |
+| every Bianchi IX vacuum solution that is not locally rotationally symmetric, and every Bianchi VIII vacuum solution in Brehm's class Attract (arXiv:1606.08058): no extension with continuous metric, also for compact quotients | one derivation and one AI review (`feedback/MIXMASTER.md`, `feedback/REVIEW_MIXMASTER.md`); method of Li (hexagon:2612.05769, Theorem 10.3) with his horizon assumption replaced by homogeneity; inputs of Ringström, Brehm, and Galloway–Ling–Sbierski not re-proved |
+| seven further classes with both time directions covered (scalar field on closed hyperbolic manifolds and near Bianchi IX; vacuum with Λ > 0 in high dimension; generic polarized T³ Gowdy) | one report and one review (`feedback/SCC_CASES.md`, `feedback/REVIEW_SCC_CASES.md`); cited stability theorems not re-proved |
 | genericity equals density (Christodoulou's definition); an outer trapped surface hides what it encloses | reviewed |
 | extremal black holes: area criterion (one final hole) | reviewed |
 | compact Cauchy horizons: non-generic for smooth Ricci-flat extensions; absent for asymptotically flat data | not reviewed |
@@ -42,11 +43,11 @@ Cases that can be stated as theorems today, with scope:
 | Hölder-class weak censorship, spherical scalar field | reviewed |
 
 No new generic case of weak censorship in vacuum without symmetry is closed. Lean checks abstract and algebraic
-parts only (one command: `cd lean && lake build Censorship`; 5,852 declarations, standard axioms only).
+parts of the weak-censorship chain; the inextendibility theorems below are checked in full or up to named published inputs (`cd lean && lake build Flrw`; standard axioms only).
 
 ### Machine-checked theorems on inextendibility (added 31 December 2026)
 
-Library `lean/Flrw` (build: `cd lean && lake build Flrw`; axioms: propext, Classical.choice, Quot.sound; no sorry). All statements are in a local chart form of "continuous extension"; the step from a manifold extension to that form is three lines of point-set topology, written out in `feedback/REVIEW_LEAN_GOWDY.md`, and is not formalized.
+Library `lean/Flrw` (build: `cd lean && lake build Flrw`; axioms: propext, Classical.choice, Quot.sound; no sorry). The theorems are proved in a local chart form of "continuous extension". The step from an extension as a manifold (connected, Hausdorff, C¹ atlas, continuous Lorentzian metric) to that form is also formalized (`Flrw.Gen.ManifoldExtension.exists_local`, `feedback/LEAN_MANIFOLD.md`): for the exact models on ℝⁿ no step remains outside Lean (for example `Flrw.Gen.kasner_manifoldExtension_iff`); for the torus cases one hypothesis on points at infinity remains.
 
 | Lean theorem | statement | inputs outside Lean |
 |---|---|---|

@@ -7,7 +7,7 @@ import Flrw.Model
 `LocalExtension n p` is the local form of "a `C⁰` extension of `(M, -dt² + t^{2p}|dx|²)`,
 `M = (0,∞) × ℝⁿ`". No manifold library is used.
 
-**From a manifold to this structure (not formalized).** Let `ι : M → M̃` be an isometric embedding
+**From a manifold to this structure (proved in `Flrw/Manifold.lean`).** Let `ι : M → M̃` be an isometric embedding
 onto a proper open subset of a connected Hausdorff manifold `M̃` with a continuous Lorentzian metric.
 Since `M̃` is connected, `ι(M)` has a boundary point `q`. Take a chart of `M̃` at `q` with image
 `U ⊆ ℝ^(1+n)`. Put `W` = image of `ι(M)` in this chart, `ψ = ι⁻¹` in this chart. `closed` holds

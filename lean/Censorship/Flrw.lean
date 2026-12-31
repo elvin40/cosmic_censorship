@@ -179,3 +179,25 @@ headlines Flrw
   Flrw.Gen.no_big_bang_point_U1_all
   Flrw.Gen.no_big_bang_point_U1_all'
   Flrw.Gen.frsBounds₂_kasner
+
+/-! Extensions as manifolds (`INDEX.md` 5.7.11). -/
+
+headlines Flrw
+  Flrw.Gen.LorentzMetric.continuousOn_inChart
+  Flrw.Gen.LorentzMetric.lorentzAt_inChart
+  Flrw.Gen.exists_chart_inverse
+  Flrw.Gen.isOpen_image_of_immersion
+  Flrw.Gen.ManifoldExtension.exists_local
+  Flrw.Gen.no_manifoldExtension_flrw
+  Flrw.Gen.no_manifoldExtension_cmul
+  Flrw.Gen.no_manifoldExtension_kas
+  Flrw.Gen.no_manifoldExtension_kasner_vacuum
+  Flrw.Gen.kasner_manifoldExtension_iff
+  Flrw.Gen.TorusExtension.away_from_zero
+  Flrw.Gen.TorusExtension.time_large
+  Flrw.Gen.TorusExtension.isEmpty_of_noPointAtInfinity
+  Flrw.Gen.kas_torus_time_large
+  Flrw.Gen.polarized_gowdy_time_large
+  Flrw.Gen.gowdy_time_large
+  Flrw.Gen.gowdy_inextendible_of
+  Flrw.Gen.U1_away_from_zero
