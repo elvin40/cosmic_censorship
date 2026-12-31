@@ -370,3 +370,13 @@ Each line: statement asserted by an earlier version of this ledger, by a project
 - **Related work:** Smania arXiv:1508.07388; Niu-Wang arXiv:2405.11434. No novelty claim.
 - **Not applicable (same report):** Wazewski's principle, the Conley index, strict Lyapunov functions, nonexpanding distances, and order-preserving flow theory do not give the stability statement.
 - **Link to WCC/SCC:** stability statement in a symmetric model, general limit sets. No assumed statement of either chain is removed.
+
+## Addition 2027-01-01: cone-field criterion for a given limit set [B]
+
+- **Statement** (`DOMINATION.md`, Proposition 2 and Theorem 1, with the eight corrections of `REVIEW_DOMINATION.md`, Section 10): in the spherically symmetric Einstein-scalar model, the smooth data that approach a limit set S are meagre if (H1) a strictly invariant cone field over S exists, with uniform relative margin, the cones are not the whole space, and neither the change of singular time nor its negative lies in them; (H2) one length scale of the cone data decreases along the leading direction; (H3) that scale does not decrease at some arbitrarily late times along each solution in S. Growth above rate 1 is a conclusion.
+- **Review:** one AI referee; no counterexample among nine finite-dimensional test flows; no circularity; own numerical check of (H2), (H3) for the scale R_q on solutions 1 to 5 and (3,2).
+- **Limits:** (H1) is open and is the hard step. For attractors as in (R1) the hypotheses are equivalent to the open statement; for the restricted class whose members all have an untrapped exterior they are not. (H3) fails for every set that contains a self-similar solution.
+- **Withdrawn:** the conjecture of `DOMINATION.md` Section 6 as stated (a numerical orbit from solution 1 to K = 1/3 violates it); Proposition 1 (iii) as stated; Lemma 4 as stated. "No oriented line, no continuous splitting is needed" is misleading: (H1) implies both.
+- **Controls (numerical):** the exact linearized operator on backgrounds that satisfy the laws on the past cone but not the interior equation has no rate above 1.
+- **Related work:** Blumenthal-Morris arXiv:1512.07602; Lian-Wang arXiv:1507.00427; Smania arXiv:1508.07388. No novelty claim.
+- **Link to WCC/SCC:** stability statement in a symmetric model, general limit sets. No assumed statement of either chain is removed.

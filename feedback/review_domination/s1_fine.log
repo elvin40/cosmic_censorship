@@ -1,0 +1,20 @@
+s1_48x64 M 240 H 1.7228 background residual (relative, sup) 9.6e-04
+exact rate-1 solution E_tr over one half period: relative error 1.5e-03
+leading rate at fixed (u,r): 2.6700 sign -1 return error 5.4e-03
+q 0.03 y_q in [0.0865,0.149] | -DlogR(v)/|v|_0: min +0.1227 max +0.7219 (H2 yes) | max dlogR_phys/dt +8.507 (H3 yes) | sup|DlogR(E_tr)|/|E_tr|_0 1.09
+q 0.05 y_q in [0.1113,0.174] | -DlogR(v)/|v|_0: min +0.1327 max +0.8173 (H2 yes) | max dlogR_phys/dt +5.606 (H3 yes) | sup|DlogR(E_tr)|/|E_tr|_0 0.83
+q 0.10 y_q in [0.1543,0.220] | -DlogR(v)/|v|_0: min +0.1544 max +0.9015 (H2 yes) | max dlogR_phys/dt +2.571 (H3 yes) | sup|DlogR(E_tr)|/|E_tr|_0 0.64
+q 0.15 y_q in [0.1854,0.258] | -DlogR(v)/|v|_0: min +0.1748 max +0.8729 (H2 yes) | max dlogR_phys/dt +1.309 (H3 yes) | sup|DlogR(E_tr)|/|E_tr|_0 0.55
+q 0.20 y_q in [0.2114,0.294] | -DlogR(v)/|v|_0: min +0.1949 max +0.8624 (H2 yes) | max dlogR_phys/dt +0.684 (H3 yes) | sup|DlogR(E_tr)|/|E_tr|_0 0.50
+q 0.30 y_q in [0.2552,0.371] | -DlogR(v)/|v|_0: min +0.2362 max +0.9145 (H2 yes) | max dlogR_phys/dt +0.227 (H3 yes) | sup|DlogR(E_tr)|/|E_tr|_0 0.44
+q 0.45 y_q in [0.3108,0.512] | -DlogR(v)/|v|_0: min +0.3041 max +1.1463 (H2 yes) | max dlogR_phys/dt +0.305 (H3 yes) | sup|DlogR(E_tr)|/|E_tr|_0 0.40
+q 0.70 y_q in [0.3967,0.918] | -DlogR(v)/|v|_0: min +0.4431 max +1.9817 (H2 yes) | max dlogR_phys/dt +1.185 (H3 yes) | sup|DlogR(E_tr)|/|E_tr|_0 0.39
+orientation signs over q: [-1, -1, -1, -1, -1, -1, -1, -1]
+H2 for R_0.1 on the cone of width rho around v, tested 0.00 H later: holds at all 12 phases iff rho < 0.0509
+H2 for R_0.1 on the cone of width rho around v, tested 0.10 H later: holds at all 12 phases iff rho < 0.1101
+H2 for R_0.1 on the cone of width rho around v, tested 0.25 H later: holds at all 12 phases iff rho < 0.2284
+H2 for R_0.1 on the cone of width rho around v, tested 0.50 H later: holds at all 12 phases iff rho < 0.3189
+H2 for R_0.1 on the cone of width rho around v, tested 1.00 H later: holds at all 12 phases iff rho < 0.3780
+H2 for R_0.1 on the cone of width rho around v, tested 1.50 H later: holds at all 12 phases iff rho < 0.3418
+phases with sign theta_C = -1: 141; N[V] has one sign on [0.9,1]: 139; on [0.5,1]: 87
+phases with sign theta_C = +1: 19; N[V] has one sign on [0.9,1]: 15; on [0.5,1]: 5

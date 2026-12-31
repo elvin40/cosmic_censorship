@@ -1,0 +1,12 @@
+fixed point, x'=2.0x, y'=-y                    rate v 2.0     |sin(v,E)| >= 1.0    LP 1.00    | data near S: codim 1 (exact)       | (H1),(H2) hold; (H3) fails for each R (S stationary), its alternative E not in C holds; meagre, correct
+fixed point, x'=0.5x, y'=-y                    rate v 1       |sin(v,E)| >= 0.0    LP 1.00    | data near S: codim 1 (exact)       | E leads: case (a) of Prop. 2; (H3) fails; no conclusion, although {x=0} is meagre
+neutral x'=x^2, y'=2y                          rate v 2       |sin(v,E)| >= 1.0    LP 1.00    | data near S: {y=0,x<=0} (exact)    | (H1),(H2) hold with v=d_y; alternative of (H3); meagre, correct
+periodic orbit                                 rate v 2.0     |sin(v,E)| >= 1.0    LP 1.00    | data near S: codim 1 (exact)       | (H3) literally: max dlogR/dT = 2.0 > 0; meagre, correct
+horseshoe (x3), roof 0.5                       rate v 2.20    |sin(v,E)| >= 1.0    LP 1.02    | data near S: 0.0077 after 12 (2/3)^12=0.0077| (H1),(H2) hold; alternative of (H3); meagre, correct
+solenoid, roof 0.5                             rate v 1.39    |sin(v,E)| >= 1.00   LP -0.000  | data near S: 1 (attractor)         | (H1) holds, growth above 1; (H2) impossible; open basin, no contradiction
+solenoid, roof 0.5, c=1+0.5cos                 rate v 1.39    |sin(v,E)| >= 0.62   LP -0.281  | data near S: 1 (attractor)         | (H1) holds, growth above 1; (H2) impossible; open basin, no contradiction
+solenoid, roof 1 (rate log 2 < 1)              rate v 1.00    |sin(v,E)| >= 0.00   LP 1 (R=L) | data near S: 1 (attractor)         | leading direction = E: case (a), (H1),(H2) hold with R=L, (H3) fails; open basin, no contradiction
+  solenoid: image of the core circle after 5 steps: closed (gap 2e-15), total angle 32*2pi, so log R returns to its value while it should decrease
+May-Leonard cycle, speed 10: growth 2.0 at each equilibrium. d_T z on the connection: grows at rate 2.0 backward end, size 2.0e-06 -> max 1.1e+00 -> 4.9e-15, while E grows by 1.2e+06. fraction of 40 starts near the cycle: 1.00
+May-Leonard cycle, speed 2: growth 0.4 at each equilibrium. d_T z on the connection: grows at rate 0.4 backward end, size 4.0e-07 -> max 2.2e-01 -> 9.7e-16, while E grows by 2.5e+30. fraction of 40 starts near the cycle: 0.93
+  speed 10: the leading direction on the connection is d_T z, it decays at the forward end: by Lemma 1 of the review (H1) fails. speed 2: growth 0.4 < 1, E leads everywhere: case (a), (H3) fails. Open basin in both cases, no contradiction.

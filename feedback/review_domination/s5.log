@@ -1,0 +1,24 @@
+s5B M 420 H 9.3421 background residual (relative, sup) 2.9e-03
+exact rate-1 solution E_tr over one half period: relative error 2.1e+01
+leading rate at fixed (u,r): 3.2895 sign -1 return error 7.2e-07
+q 0.03 y_q in [0.0009,0.024] | -DlogR(v)/|v|_0: min +0.0010 max +0.2043 (H2 yes) | max dlogR_phys/dt +6.956 (H3 yes) | sup|DlogR(E_tr)|/|E_tr|_0 1.28
+q 0.05 y_q in [0.0011,0.029] | -DlogR(v)/|v|_0: min +0.0012 max +0.1746 (H2 yes) | max dlogR_phys/dt +4.441 (H3 yes) | sup|DlogR(E_tr)|/|E_tr|_0 1.05
+q 0.10 y_q in [0.0016,0.039] | -DlogR(v)/|v|_0: min +0.0016 max +0.2564 (H2 yes) | max dlogR_phys/dt +1.659 (H3 yes) | sup|DlogR(E_tr)|/|E_tr|_0 0.78
+q 0.15 y_q in [0.0019,0.045] | -DlogR(v)/|v|_0: min +0.0021 max +0.2799 (H2 yes) | max dlogR_phys/dt +0.424 (H3 yes) | sup|DlogR(E_tr)|/|E_tr|_0 0.65
+q 0.20 y_q in [0.0022,0.050] | -DlogR(v)/|v|_0: min +0.0026 max +0.3209 (H2 yes) | max dlogR_phys/dt -0.066 (H3 NO) | sup|DlogR(E_tr)|/|E_tr|_0 0.58
+q 0.30 y_q in [0.0026,0.058] | -DlogR(v)/|v|_0: min +0.0040 max +0.3978 (H2 yes) | max dlogR_phys/dt -0.093 (H3 NO) | sup|DlogR(E_tr)|/|E_tr|_0 0.55
+q 0.45 y_q in [0.0032,0.069] | -DlogR(v)/|v|_0: min +0.0068 max +0.6134 (H2 yes) | max dlogR_phys/dt -0.125 (H3 NO) | sup|DlogR(E_tr)|/|E_tr|_0 0.55
+q 0.70 y_q in [0.0041,0.087] | -DlogR(v)/|v|_0: min +0.0140 max +1.1239 (H2 yes) | max dlogR_phys/dt -0.155 (H3 NO) | sup|DlogR(E_tr)|/|E_tr|_0 0.58
+q 1.00 y_q in [0.0054,0.115] | -DlogR(v)/|v|_0: min +0.0285 max +1.7586 (H2 yes) | max dlogR_phys/dt -0.161 (H3 NO) | sup|DlogR(E_tr)|/|E_tr|_0 0.58
+q 1.40 y_q in [0.0076,0.170] | -DlogR(v)/|v|_0: min +0.0611 max +2.3379 (H2 yes) | max dlogR_phys/dt -0.003 (H3 NO) | sup|DlogR(E_tr)|/|E_tr|_0 0.55
+q 1.80 y_q in [0.0110,0.253] | -DlogR(v)/|v|_0: min +0.1117 max +2.6624 (H2 yes) | max dlogR_phys/dt +0.386 (H3 yes) | sup|DlogR(E_tr)|/|E_tr|_0 0.55
+q 2.26 y_q in [0.0173,0.628] | -DlogR(v)/|v|_0: min +0.1894 max +2.8952 (H2 yes) | max dlogR_phys/dt +0.596 (H3 yes) | sup|DlogR(E_tr)|/|E_tr|_0 0.54
+orientation signs over q: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+H2 for R_0.1 on the cone of width rho around v, tested 0.00 H later: holds at all 12 phases iff rho < 0.0008
+H2 for R_0.1 on the cone of width rho around v, tested 0.10 H later: holds at all 12 phases iff rho < 0.0109
+H2 for R_0.1 on the cone of width rho around v, tested 0.25 H later: holds at all 12 phases iff rho < 0.0411
+H2 for R_0.1 on the cone of width rho around v, tested 0.50 H later: holds at all 12 phases iff rho < 0.0419
+H2 for R_0.1 on the cone of width rho around v, tested 1.00 H later: holds at all 12 phases iff rho < 0.0422
+H2 for R_0.1 on the cone of width rho around v, tested 1.50 H later: holds at all 12 phases iff rho < 0.0423
+phases with sign theta_C = -1: 408; N[V] has one sign on [0.9,1]: 398; on [0.5,1]: 398
+phases with sign theta_C = +1: 592; N[V] has one sign on [0.9,1]: 579; on [0.5,1]: 330
