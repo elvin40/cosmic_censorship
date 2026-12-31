@@ -1,6 +1,8 @@
 # Open sets of oscillating vacuum data without symmetry: what follows for continuous extensions, and what does not (2026-12-31)
 
 One author (AI), one session, no second reader. [P] = hexagon:2612.10818v2, "Stability of BKL oscillations in vacuum without symmetry" (1798 pages, declared as primarily AI-generated, not refereed). The text was fetched and opened in this run. I read the statements named below, Sections 74, 81, 82, 84 closely, and Sections 24, 31, 61, 75, 83, 91, 118, 130, 289, 404, 408 in part. I did not check its long estimates.
+
+> **Correction (2027-01-01).** Proposition 6 is not correct as stated: an admissible block over O does not give a good label in O. See `OPEN_SET_GLUING.md`, result 4, for the counterexample and the extra condition. The heuristic count in Section 5 (factor e^{a/12}) is also replaced there. Theorems 1 and 2 are not affected.
 Levels: **PROVED HERE** (argument here, not refereed; where marked, conditional on [P]); **CITED**; **OUTLINE**; **HEURISTIC**; **OPEN**.
 Time orientation as in [P]: the singularity is in the future.
 
