@@ -1,0 +1,10 @@
+s3B n 400 rays 700 H 5.662485 x_i(t0) 0.1821 rho_c 0.0466 | multiplier -4.01895e+07 rate 3.0921, shift multiplier rate 0.6802 | label constant 0.001721 | min m*/m*(1) on x>=x_i 0.853
+s3B sup of true/majorant over t: 0.929 
+ t/H      0.03   0.12   0.23   0.33   0.42   0.53   0.62   0.72   0.82   0.93 
+ true    0.571  0.246  0.152  0.105  0.074  0.053  0.039  0.069  0.060  0.003 
+ major.  0.614  0.296  0.189  0.131  0.093  0.065  0.047  0.084  0.075  0.011
+s4B n 560 rays 700 H 7.505579 x_i(t0) 0.0600 rho_c 0.0148 | multiplier -2.97335e+10 rate 3.2130, shift multiplier rate 1.5062 | label constant 0.0007417 | min m*/m*(1) on x>=x_i 0.728
+s4B sup of true/majorant over t: 0.850 
+ t/H      0.03   0.12   0.23   0.33   0.42   0.53   0.62   0.72   0.82   0.93 
+ true    0.506  0.205  0.129  0.086  0.058  0.040  0.028  0.018  0.121  0.003 
+ major.  0.596  0.255  0.159  0.106  0.074  0.052  0.037  0.023  0.155  0.005

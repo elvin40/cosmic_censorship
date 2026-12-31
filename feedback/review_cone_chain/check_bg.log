@@ -1,0 +1,7 @@
+s2B H 3.848154 sg -1 residual theta max 3.2e-04 median 1.4e-05, log(1+a) max 6.6e-05 median 6.7e-07 periodicity 0.0e+00
+s3B H 5.662485 sg -1 residual theta max 1.2e-03 median 1.3e-05, log(1+a) max 2.2e-04 median 6.7e-07 periodicity 0.0e+00
+s4B H 7.505579 sg -1 residual theta max 2.5e-03 median 2.7e-05, log(1+a) max 4.7e-04 median 6.6e-07 periodicity 0.0e+00
+s5B H 9.342107 sg -1 residual theta max 4.7e-03 median 6.3e-05, log(1+a) max 7.6e-04 median 8.1e-07 periodicity 0.0e+00
+d32B H 9.228851 sg 1 residual theta max 2.1e-03 median 1.8e-05, log(1+a) max 4.3e-04 median 2.6e-06 periodicity 7.1e-15
+d51B H 5.652054 sg 1 residual theta max 7.6e-04 median 1.4e-05, log(1+a) max 1.7e-04 median 9.2e-07 periodicity 6.9e-15
+d61B H 6.086552 sg 1 residual theta max 1.0e-03 median 5.1e-06, log(1+a) max 2.0e-04 median 8.1e-07 periodicity 8.8e-15

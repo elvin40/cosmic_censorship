@@ -1,0 +1,13 @@
+L kappa from [L,K]phi=(1-a)(K+L)phi                          True
+[L,K]log(1+a)=(1-a)(K+L)log(1+a)                             True
+linearized commutator on log(1+a) with (2.1)-(2.5)           True
+(2.6)                                                        True
+(2.7)                                                        True
+(2.8)                                                        True
+(2.9)                                                        True
+deviation chi                                                True
+deviation eta                                                True
+deviation rho                                                True
+(1.2) of CORE_REFLECTION                                     True
+   remainder: 0
+2 theta tau = N + a m                                        True

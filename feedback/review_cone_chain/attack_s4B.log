@@ -1,0 +1,81 @@
+s4B n 800 rays 1000 H 7.505579 x_i(t0) 0.0600 rho_c 0.0148 | multiplier -2.96443e+10 rate 3.2126, shift multiplier rate 1.4120 | label constant 0.0007381 | min m*/m*(1) on x>=x_i 0.728
+data 274; largest image/bound: outer 0.0282 (random, width 1 in log x), core 0.1545 (random, width 1 in log x); growth rate of m(1): min 3.2090 (random, width 1 in log x) max 3.2155; sign preserved True; min over sampled times of m/m(1) on x>=x_i: 0.366; 44s
+   comparison function                      outer 0.0238 core 0.1491 rate >= 3.2124
+   random, width 1 in log x                 outer 0.0282 core 0.1545 rate >= 3.2090
+   random, width 0.3 in log x               outer 0.0269 core 0.1532 rate >= 3.2098
+   random, width 0.1 in log x               outer 0.0254 core 0.1510 rate >= 3.2104
+   random, width 0.03 in log x              outer 0.0248 core 0.1502 rate >= 3.2113
+   random, width 0.01 in log x              outer 0.0244 core 0.1496 rate >= 3.2118
+   random sign on each ray                  outer 0.0246 core 0.1497 rate >= 3.2116
+   bump at x=0.001, relative width 0.1      outer 0.0238 core 0.1491 rate >= 3.2124
+   bump at x=0.001, relative width 0.01     outer 0.0238 core 0.1491 rate >= 3.2124
+   bump at x=0.001, relative width 0.001    outer 0.0238 core 0.1491 rate >= 3.2124
+   jump at x=0.001                          outer 0.0268 core 0.1526 rate >= 3.2120
+   step at x=0.001                          outer 0.0268 core 0.1526 rate >= 3.2120
+   bump at x=0.01, relative width 0.1       outer 0.0240 core 0.1493 rate >= 3.2120
+   bump at x=0.01, relative width 0.01      outer 0.0239 core 0.1491 rate >= 3.2124
+   bump at x=0.01, relative width 0.001     outer 0.0239 core 0.1491 rate >= 3.2124
+   jump at x=0.01                           outer 0.0271 core 0.1529 rate >= 3.2122
+   step at x=0.01                           outer 0.0270 core 0.1529 rate >= 3.2123
+   bump at x=0.017986, relative width 0.1   outer 0.0240 core 0.1493 rate >= 3.2121
+   bump at x=0.017986, relative width 0.01  outer 0.0239 core 0.1491 rate >= 3.2124
+   bump at x=0.017986, relative width 0.001 outer 0.0238 core 0.1491 rate >= 3.2124
+   jump at x=0.017986                       outer 0.0278 core 0.1538 rate >= 3.2105
+   step at x=0.017986                       outer 0.0277 core 0.1537 rate >= 3.2108
+   bump at x=0.053957, relative width 0.1   outer 0.0242 core 0.1496 rate >= 3.2115
+   bump at x=0.053957, relative width 0.01  outer 0.0239 core 0.1492 rate >= 3.2123
+   bump at x=0.053957, relative width 0.001 outer 0.0238 core 0.1491 rate >= 3.2124
+   jump at x=0.053957                       outer 0.0271 core 0.1530 rate >= 3.2119
+   step at x=0.053957                       outer 0.0271 core 0.1529 rate >= 3.2121
+   bump at x=0.061151, relative width 0.1   outer 0.0244 core 0.1498 rate >= 3.2120
+   bump at x=0.061151, relative width 0.01  outer 0.0239 core 0.1492 rate >= 3.2124
+   bump at x=0.061151, relative width 0.001 outer 0.0238 core 0.1491 rate >= 3.2124
+   jump at x=0.061151                       outer 0.0267 core 0.1524 rate >= 3.2121
+   step at x=0.061151                       outer 0.0267 core 0.1525 rate >= 3.2121
+   bump at x=0.3, relative width 0.1        outer 0.0239 core 0.1491 rate >= 3.2124
+   bump at x=0.3, relative width 0.01       outer 0.0238 core 0.1491 rate >= 3.2124
+   bump at x=0.3, relative width 0.001      outer 0.0238 core 0.1491 rate >= 3.2124
+   jump at x=0.3                            outer 0.0268 core 0.1526 rate >= 3.2121
+   step at x=0.3                            outer 0.0239 core 0.1491 rate >= 3.2124
+   bump at x=0.373, relative width 0.1      outer 0.0238 core 0.1491 rate >= 3.2124
+   bump at x=0.373, relative width 0.01     outer 0.0238 core 0.1491 rate >= 3.2124
+   bump at x=0.373, relative width 0.001    outer 0.0238 core 0.1491 rate >= 3.2124
+   jump at x=0.373                          outer 0.0268 core 0.1526 rate >= 3.2121
+   step at x=0.373                          outer 0.0238 core 0.1491 rate >= 3.2124
+   bump at x=0.6, relative width 0.1        outer 0.0238 core 0.1491 rate >= 3.2124
+   bump at x=0.6, relative width 0.01       outer 0.0238 core 0.1491 rate >= 3.2124
+   bump at x=0.6, relative width 0.001      outer 0.0238 core 0.1491 rate >= 3.2124
+   jump at x=0.6                            outer 0.0268 core 0.1526 rate >= 3.2121
+   step at x=0.6                            outer 0.0238 core 0.1491 rate >= 3.2124
+   bump at x=0.9, relative width 0.1        outer 0.0238 core 0.1491 rate >= 3.2124
+   bump at x=0.9, relative width 0.01       outer 0.0238 core 0.1491 rate >= 3.2124
+   bump at x=0.9, relative width 0.001      outer 0.0238 core 0.1491 rate >= 3.2124
+   jump at x=0.9                            outer 0.0268 core 0.1526 rate >= 3.2121
+   step at x=0.9                            outer 0.0238 core 0.1491 rate >= 3.2124
+   bump at x=0.99, relative width 0.1       outer 0.0238 core 0.1491 rate >= 3.2124
+   bump at x=0.99, relative width 0.01      outer 0.0238 core 0.1491 rate >= 3.2124
+   bump at x=0.99, relative width 0.001     outer 0.0238 core 0.1491 rate >= 3.2124
+   jump at x=0.99                           outer 0.0268 core 0.1526 rate >= 3.2121
+   step at x=0.99                           outer 0.0238 core 0.1491 rate >= 3.2124
+   bump at x=0.999, relative width 0.1      outer 0.0238 core 0.1491 rate >= 3.2124
+   bump at x=0.999, relative width 0.01     outer 0.0238 core 0.1491 rate >= 3.2124
+   bump at x=0.999, relative width 0.001    outer 0.0238 core 0.1491 rate >= 3.2124
+   jump at x=0.999                          outer 0.0268 core 0.1526 rate >= 3.2121
+   step at x=0.999                          outer 0.0238 core 0.1491 rate >= 3.2124
+   bump at x=0.99999, relative width 0.1    outer 0.0238 core 0.1491 rate >= 3.2124
+   bump at x=0.99999, relative width 0.01   outer 0.0238 core 0.1491 rate >= 3.2124
+   bump at x=0.99999, relative width 0.001  outer 0.0238 core 0.1491 rate >= 3.2124
+   jump at x=0.99999                        outer 0.0268 core 0.1526 rate >= 3.2121
+   step at x=0.99999                        outer 0.0238 core 0.1491 rate >= 3.2124
+   extreme constant                         outer 0.0268 core 0.1526 rate >= 3.2121
+   core +, outer -                          outer 0.0268 core 0.1526 rate >= 3.2121
+   displaced toward the shift               outer 0.0247 core 0.1501 rate >= 3.2122
+   core tau constant down to x=0.01         outer 0.0239 core 0.1491 rate >= 3.2126
+   core tau constant down to x=0.001        outer 0.0239 core 0.1491 rate >= 3.2125
+   core tau constant down to x=0.0001       outer 0.0238 core 0.1491 rate >= 3.2124
+   shifted by 100 m_i V, same multiple removed: outer 0.0282 core 0.1489
+   shifted by 10000 m_i V, same multiple removed: outer 0.0282 core 0.1489
+linearized sup over all grid data: outer 0.0049 at x=1.000, core 0.0057 at x=0.0135; single ray max 4.39e-05
+growth: largest first-order decrease of log growth at w0=.05: 0.3108, i.e. rate >= 3.1712
+worst data (sign vectors) at w0=.05, exact ratios: outer [0.0284 0.0187 0.0188 0.0283 0.0284 0.0187] core [0.1442 0.1546 0.1545 0.1443 0.1442 0.1547] rate [3.2162 3.2085 3.2085 3.2163 3.2164 3.2084]
+135s
