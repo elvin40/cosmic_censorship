@@ -1,0 +1,34 @@
+s1:40x48 nx 48 n 64 H 1.7217 rates [2.677 0.617 0.337 0.337] sign(w1) -1 sign(h) -1 | max of a inside (0,1) at all t: True, x_max in [0.260,0.648], a_max in [0.423,1.139]
+        dF1(v)/|v|: min 0.0278 max 0.6181 | m at C: min 0.0251 max 0.3915 | m>0 at all t for x in [0.417,1] (27 of 47 nodes)
+        over one period: a_C 0.269..0.503 | TV(h) on [0,1] 3.019..3.963 | int theta^2 dx/x 1.018..1.817 | smallest step growth of v 0.9142
+s1:48x64 nx 64 n 64 H 1.7228 rates [2.674 0.614 0.323 0.323] sign(w1) -1 sign(h) -1 | max of a inside (0,1) at all t: True, x_max in [0.250,0.659], a_max in [0.424,1.138]
+        dF1(v)/|v|: min 0.0276 max 0.6112 | m at C: min 0.0253 max 0.3948 | m>0 at all t for x in [0.413,1] (36 of 63 nodes)
+        over one period: a_C 0.270..0.503 | TV(h) on [0,1] 3.020..3.970 | int theta^2 dx/x 1.016..1.817 | smallest step growth of v 0.9099
+s2A     nx 265 n 300 H 3.8482 rates [2.877 1.761 1.113 0.339] sign(w1) -1 sign(h) -1 | max of a inside (0,1) at all t: False, x_max in [0.148,1.000], a_max in [0.671,1.220]
+        dF1(v)/|v|: min 0.0220 max 0.4131 | m at C: min 0.0220 max 0.5457 | m>0 at all t for x in [0.329,1] (69 of 264 nodes)
+        over one period: a_C 0.334..0.913 | TV(h) on [0,1] 3.602..5.332 | int theta^2 dx/x 1.465..3.331 | smallest step growth of v 0.9677
+s2B     nx 443 n 400 H 3.8482 rates [2.877 1.761 1.113 0.339] sign(w1) -1 sign(h) -1 | max of a inside (0,1) at all t: False, x_max in [0.148,1.000], a_max in [0.674,1.220]
+        dF1(v)/|v|: min 0.0219 max 0.4109 | m at C: min 0.0219 max 0.5437 | m>0 at all t for x in [0.328,1] (109 of 442 nodes)
+        over one period: a_C 0.334..0.913 | TV(h) on [0,1] 3.603..5.333 | int theta^2 dx/x 1.465..3.331 | smallest step growth of v 0.9759
+s3A     nx 309 n 380 H 5.6625 rates [3.092 2.191 1.679 1.128] sign(w1) -1 sign(h) -1 | max of a inside (0,1) at all t: False, x_max in [0.060,1.000], a_max in [0.833,1.214]
+        dF1(v)/|v|: min 0.0128 max 0.2492 | m at C: min 0.0218 max 0.4514 | m>0 at all t for x in [0.260,1] (85 of 308 nodes)
+        over one period: a_C 0.334..0.992 | TV(h) on [0,1] 4.108..6.556 | int theta^2 dx/x 1.954..4.591 | smallest step growth of v 0.9686
+s3B     nx 469 n 500 H 5.6625 rates [3.092 2.191 1.679 1.128] sign(w1) -1 sign(h) -1 | max of a inside (0,1) at all t: False, x_max in [0.060,1.000], a_max in [0.831,1.214]
+        dF1(v)/|v|: min 0.0116 max 0.2537 | m at C: min 0.0218 max 0.4543 | m>0 at all t for x in [0.261,1] (121 of 468 nodes)
+        over one period: a_C 0.334..0.992 | TV(h) on [0,1] 4.109..6.558 | int theta^2 dx/x 1.954..4.591 | smallest step growth of v 0.9754
+s4A     nx 375 n 560 H 7.5080 rates [3.214 2.444 2.015 1.56 ] sign(w1) -1 sign(h) -1 | max of a inside (0,1) at all t: False, x_max in [0.018,1.000], a_max in [0.920,1.211]
+        dF1(v)/|v|: min -0.0090 max 0.1621 | m at C: min 0.0172 max 0.4052 | m>0 at all t for x in [0.183,1] (126 of 374 nodes)
+        over one period: a_C 0.333..0.999 | TV(h) on [0,1] 4.558..7.762 | int theta^2 dx/x 2.435..5.808 | smallest step growth of v 0.9746
+s4B     nx 521 n 700 H 7.5056 rates [3.213 2.442 2.014 1.558] sign(w1) -1 sign(h) -1 | max of a inside (0,1) at all t: False, x_max in [0.018,1.000], a_max in [0.921,1.210]
+        dF1(v)/|v|: min -0.0089 max 0.1629 | m at C: min 0.0172 max 0.4059 | m>0 at all t for x in [0.185,1] (161 of 520 nodes)
+        over one period: a_C 0.333..0.999 | TV(h) on [0,1] 4.557..7.759 | int theta^2 dx/x 2.432..5.805 | smallest step growth of v 0.9771
+d32A    nx 265 n 500 H 9.2295 rates [2.557 1.473 1.183 0.554] sign(w1) +1 sign(h) +1 | max of a inside (0,1) at all t: False, x_max in [0.134,1.000], a_max in [0.478,1.218]
+        dF1(v)/|v|: min 0.0127 max 0.4609 | m at C: min 0.0143 max 0.5055 | m>0 at all t for x in [0.609,1] (31 of 264 nodes)
+        over one period: a_C 0.284..0.989 | TV(h) on [0,1] 2.806..5.625 | int theta^2 dx/x 0.978..3.628 | smallest step growth of v 0.9558
+d51A    nx 265 n 300 H 5.6447 rates [2.316 1.309 0.87  0.559] sign(w1) +1 sign(h) +1 | max of a inside (0,1) at all t: False, x_max in [0.162,1.000], a_max in [0.315,1.237]
+        dF1(v)/|v|: min -0.5810 max 0.0235 | m at C: min -0.5844 max -0.0115 | m>0 at all t for x in no x
+        over one period: a_C 0.244..1.063 | TV(h) on [0,1] 3.307..5.186 | int theta^2 dx/x 0.716..2.875 | smallest step growth of v 0.9215
+d61A    nx 265 n 300 H 6.1875 rates [2.265 1.377 0.982 0.706] sign(w1) +1 sign(h) +1 | max of a inside (0,1) at all t: False, x_max in [0.150,1.000], a_max in [0.310,1.237]
+        dF1(v)/|v|: min -0.5539 max 0.0313 | m at C: min -0.5554 max -0.0158 | m>0 at all t for x in no x
+        over one period: a_C 0.272..1.057 | TV(h) on [0,1] 3.210..5.269 | int theta^2 dx/x 0.741..2.958 | smallest step growth of v 0.9107
+(2,1), (3,1), (4,1) were not run: state.py has no grid entry for them; three failed starts were removed from this log.

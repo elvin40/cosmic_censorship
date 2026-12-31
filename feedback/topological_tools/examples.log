@@ -1,0 +1,11 @@
+200 starts with x<0: largest |z(4000)| = 7.80e-04, largest x = -2.49e-04
+start (1e-3,+1e-03): end (3000.0,54.77)
+start (1e-3,-1e-03): end (3000.0,-54.77)
+step 1: arc length    2, net change of the scalar 0.00e+00, oscillation 2.15
+step 2: arc length    4, net change of the scalar 0.00e+00, oscillation 2.22
+step 3: arc length    8, net change of the scalar 0.00e+00, oscillation 2.23
+step 4: arc length   16, net change of the scalar 0.00e+00, oscillation 2.23
+step 5: arc length   32, net change of the scalar 0.00e+00, oscillation 2.23
+step 6: arc length   64, net change of the scalar 0.00e+00, oscillation 2.23
+step 7: arc length  128, net change of the scalar 0.00e+00, oscillation 2.23
+step 8: arc length  256, net change of the scalar 0.00e+00, oscillation 2.23

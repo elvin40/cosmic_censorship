@@ -1,0 +1,4 @@
+s2r  X1 1.08 nx 162 rates [2.877 1.761 1.113 0.339] | x_max in [0.150,1.0800], maximum before X1 at all phases: False (22 of 401 at X1) | dF1(v)/|v| min 0.0225 (x 1.080, phase 0.44) max 0.4166
+s3a  X1 1.08 nx 127 rates [3.092 2.191 1.679 1.128] | x_max in [0.059,1.0800], maximum before X1 at all phases: False (29 of 401 at X1) | dF1(v)/|v| min 0.0088 (x 0.063, phase 0.50) max 0.2454
+s3   X1 1.08 nx 185 rates [3.092 2.191 1.679 1.128] | x_max in [0.060,1.0800], maximum before X1 at all phases: False (29 of 401 at X1) | dF1(v)/|v| min 0.0108 (x 0.064, phase 0.50) max 0.2422
+s4r  X1 1.08 nx 211 rates [3.212 2.444 2.011 1.56 ] | x_max in [0.018,1.0800], maximum before X1 at all phases: False (34 of 401 at X1) | dF1(v)/|v| min -0.0097 (x 0.019, phase 0.67) max 0.1598
