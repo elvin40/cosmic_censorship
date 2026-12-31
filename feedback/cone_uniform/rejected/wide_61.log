@@ -1,0 +1,10 @@
+case s61_97 300 12 10 .04 H 6.119 argmin rc: phase 0.150 rc 0.1813 K (0.7, 2.2, -1.2, 2.4)
+  delta 0.50 kap 1.80 x0 0.3858 | mode: m 1.143 M 2.087 al -1.658 be 2.160 | gain -0.088 image leaves Jt>0
+  delta 0.50 kap 2.20 x0 0.4715 | mode: m 1.143 M 1.570 al -1.400 be 1.824 | gain -0.339 image leaves Jt>0
+  delta 0.50 kap 2.70 x0 0.5787 | mode: m 1.143 M 1.294 al -1.281 be 1.669 | gain -0.690 image leaves Jt>0
+  delta 0.90 kap 1.80 x0 0.4719 | mode: m 1.245 M 1.932 al -0.029 be 2.100 | gain -0.417 image leaves Jt>0
+  delta 0.90 kap 2.20 x0 0.5768 | mode: m 1.245 M 1.471 al -0.025 be 1.823 | gain -0.847 image leaves Jt>0
+  delta 0.90 kap 2.70 x0 0.7079 | mode: m 1.245 M 1.300 al -0.024 be 1.691 | gain -1.288 image leaves Jt>0
+  delta 1.30 kap 1.80 x0 0.5641 | mode: m 1.535 M 2.251 al -0.049 be 2.622 | gain -1.081 image leaves Jt>0
+  delta 1.30 kap 2.20 x0 0.6894 | mode: m 1.535 M 1.688 al -0.041 be 2.186 | gain -1.586 image leaves Jt>0
+  delta 1.30 kap 2.70 x0 0.8461 | mode: m 1.535 M 1.634 al -0.036 be 1.912 | gain -1.868 image leaves Jt>0

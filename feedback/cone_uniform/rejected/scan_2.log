@@ -1,0 +1,19 @@
+case 2 H 3.848 argmin rc: phase 0.590 rc 0.1149 K (1.07, 1.6, -0.4, 1.8)
+  delta 0.60 kap 2.20 x0 0.3125 | mode: m 0.982 M 1.742 al -0.773 be 1.931 | no        gain 0.103 rate>=2.29 image: m 0.973(x 1) M 1.870(0.32) al -0.841(0.0165) be 2.012(0.243)
+  delta 0.60 kap 2.50 x0 0.3551 | mode: m 0.982 M 1.562 al -0.709 be 1.771 | no        gain 0.025 rate>=1.92 image: m 0.972(x 1) M 2.452(0.359) al -1.110(0.0175) be 2.473(0.353)
+  delta 0.60 kap 2.70 x0 0.3835 | mode: m 0.982 M 1.461 al -0.681 be 1.701 | gain -0.048 image leaves Jt>0
+  delta 0.80 kap 2.20 x0 0.3480 | mode: m 0.944 M 1.690 al -0.126 be 1.881 | no        gain 0.058 rate>=2.14 image: m 0.935(x 1) M 1.938(0.349) al -0.152(0.0128) be 2.015(0.268)
+  delta 0.80 kap 2.50 x0 0.3954 | mode: m 0.944 M 1.491 al -0.116 be 1.742 | gain -0.062 image leaves Jt>0
+  delta 0.80 kap 2.70 x0 0.4271 | mode: m 0.944 M 1.437 al -0.112 be 1.680 | gain -0.159 image leaves Jt>0
+  delta 0.90 kap 2.20 x0 0.3646 | mode: m 0.929 M 1.673 al -0.042 be 1.918 | no        gain 0.023 rate>=1.90 image: m 0.919(x 1) M 2.787(0.373) al -0.688(0.124) be 2.871(0.364)
+  delta 0.90 kap 2.50 x0 0.4143 | mode: m 0.929 M 1.525 al -0.038 be 1.773 | gain -0.131 image leaves Jt>0
+  delta 0.90 kap 2.70 x0 0.4475 | mode: m 0.929 M 1.451 al -0.037 be 1.707 | gain -0.235 image leaves Jt>0
+  delta 1.00 kap 2.20 x0 0.3812 | mode: m 0.910 M 1.742 al -0.049 be 1.972 | gain -0.027 image leaves Jt>0
+  delta 1.00 kap 2.50 x0 0.4332 | mode: m 0.910 M 1.542 al -0.045 be 1.816 | gain -0.208 image leaves Jt>0
+  delta 1.00 kap 2.70 x0 0.4679 | mode: m 0.910 M 1.485 al -0.043 be 1.744 | gain -0.306 image leaves Jt>0
+  delta 1.20 kap 2.20 x0 0.4138 | mode: m 0.862 M 1.820 al -0.236 be 2.103 | gain -0.177 image leaves Jt>0
+  delta 1.20 kap 2.50 x0 0.4702 | mode: m 0.862 M 1.640 al -0.215 be 1.915 | gain -0.362 image leaves Jt>0
+  delta 1.20 kap 2.70 x0 0.5078 | mode: m 0.862 M 1.591 al -0.205 be 1.826 | gain -0.475 image leaves Jt>0
+  delta 1.50 kap 2.20 x0 0.4617 | mode: m 0.737 M 1.998 al -0.531 be 2.314 | gain -0.442 image leaves Jt>0
+  delta 1.50 kap 2.50 x0 0.5247 | mode: m 0.737 M 1.837 al -0.472 be 2.058 | gain -0.633 image leaves Jt>0
+  delta 1.50 kap 2.70 x0 0.5667 | mode: m 0.737 M 1.787 al -0.443 be 1.932 | gain -0.734 image leaves Jt>0

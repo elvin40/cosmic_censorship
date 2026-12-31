@@ -1,0 +1,9 @@
+case 4 H 7.506 K_N (0.0, 3.0, -7.0, 5.7)
+  delta 0.80 kap 1.50 x0 0.0249 | mode: 1.024 2.112 -4.459 3.399 | INVARIANT gain 0.002 rate>=2.38 image: m 1.019(x 1) M 2.180(0.0252) al -4.875(0.00158) be 3.492(0.0179)
+  delta 0.80 kap 1.60 x0 0.0266 | mode: 1.024 1.808 -4.455 3.396 | gain -0.060 image leaves Jt>0
+  delta 0.90 kap 1.50 x0 0.0264 | mode: 1.024 2.019 -2.050 3.455 | INVARIANT gain 0.002 rate>=2.39 image: m 1.023(x 0.0536) M 2.073(0.0271) al -2.246(0.00158) be 3.540(0.019)
+  delta 0.90 kap 1.60 x0 0.0281 | mode: 1.024 1.748 -2.050 3.456 | gain -1.358 image leaves Jt>0
+  delta 1.00 kap 1.50 x0 0.0279 | mode: 1.022 2.153 -1.416 3.600 | INVARIANT gain 0.002 rate>=2.40 image: m 1.022(x 0.056) M 2.212(0.028) al -1.659(0.00933) be 3.690(0.02)
+  delta 1.00 kap 1.60 x0 0.0297 | mode: 1.022 1.864 -1.414 3.595 | gain -1.497 image leaves Jt>0
+  delta 1.10 kap 1.50 x0 0.0297 | mode: 1.028 2.255 -1.983 3.839 | INVARIANT gain 0.003 rate>=2.42 image: m 1.028(x 0.0589) M 2.316(0.0298) al -2.248(0.0106) be 3.941(0.0214)
+  delta 1.10 kap 1.60 x0 0.0317 | mode: 1.028 1.891 -1.971 3.815 | gain -0.467 image leaves Jt>0

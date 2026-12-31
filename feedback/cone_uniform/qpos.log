@@ -1,0 +1,7 @@
+case 2 delta 0.9 kap 1.7 min over cone of q(t)/q_mode(t): 0.0944 at t0+1.00 H; mode q positive at all phases: True; at end 0.0944
+case 3 delta 0.9 kap 1.7 min over cone of q(t)/q_mode(t): 0.0515 at t0+1.00 H; mode q positive at all phases: True; at end 0.0515
+case 4 delta 0.9 kap 1.7 min over cone of q(t)/q_mode(t): 0.0172 at t0+1.00 H; mode q positive at all phases: True; at end 0.0172
+case 5 delta 0.9 kap 1.7 min over cone of q(t)/q_mode(t): 0.0088 at t0+1.00 H; mode q positive at all phases: True; at end 0.0088
+case D2_34_113 200 12 10 .03 delta 0.9 kap 1.7 min over cone of q(t)/q_mode(t): 0.0852 at t0+0.56 H; mode q positive at all phases: True; at end 0.1094
+case s51_81 300 12 10 .04 delta 0.9 kap 1.7 min over cone of q(t)/q_mode(t): 0.1438 at t0+1.00 H; mode q positive at all phases: True; at end 0.1438
+case s61_97 300 12 10 .04 delta 0.9 kap 1.7 min over cone of q(t)/q_mode(t): 0.1448 at t0+1.00 H; mode q positive at all phases: True; at end 0.1448

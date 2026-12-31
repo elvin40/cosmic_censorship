@@ -1,0 +1,5 @@
+case 5 H 9.366 K_N (0.5, 3.0, -1.0, 3.5)
+  delta 0.70 kap 1.50 x0 0.0113 | mode: 1.008 2.417 -1.300 3.325 | gain -6.659 image leaves Jt>0
+  delta 0.70 kap 1.80 x0 0.0136 | mode: 1.008 1.543 -1.077 2.753 | gain -8.980 image leaves Jt>0
+  delta 0.90 kap 1.50 x0 0.0128 | mode: 1.005 2.341 -0.896 3.090 | gain -6.442 image leaves Jt>0
+  delta 0.90 kap 1.80 x0 0.0153 | mode: 1.005 1.479 -0.764 2.635 | gain -8.338 image leaves Jt>0

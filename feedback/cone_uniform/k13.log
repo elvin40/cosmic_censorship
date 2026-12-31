@@ -1,0 +1,10 @@
+K13: rc=|u|/(2 r_C)=0.9429 (constant 6.7e-16) rates +0.6667(+) +0.0000(+) -0.9959(0.29pi) -0.9959(-0.29pi)
+ kap 0.60 x0 0.566 k=1 gain -0.612 image leaves Jt>0
+ kap 0.60 x0 0.566 k=2 gain -0.544 image leaves Jt>0
+ kap 0.60 x0 0.566 k=4 gain -0.545 image leaves Jt>0
+ kap 0.80 x0 0.754 k=1 gain -0.566 image leaves Jt>0
+ kap 0.80 x0 0.754 k=2 gain -0.492 image leaves Jt>0
+ kap 0.80 x0 0.754 k=4 gain -0.496 image leaves Jt>0
+ kap 1.00 x0 0.943 k=1 gain -0.816 image leaves Jt>0
+ kap 1.00 x0 0.943 k=2 gain -0.537 image leaves Jt>0
+ kap 1.00 x0 0.943 k=4 gain -0.553 image leaves Jt>0

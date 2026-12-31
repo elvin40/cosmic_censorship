@@ -1,0 +1,10 @@
+case 1 H 1.723 argmin rc: phase 0.820 rc 0.3204 K (0.7, 2.2, -1.2, 2.4)
+  delta 0.30 kap 1.40 x0 0.4728 | mode: m 0.613 M 3.694 al -2.508 be 3.756 | gain -0.411 image leaves Jt>0
+  delta 0.30 kap 1.80 x0 0.6079 | mode: m 0.613 M 1.727 al -1.670 be 2.501 | gain -0.776 image leaves Jt>0
+  delta 0.30 kap 2.20 x0 0.7430 | mode: m 0.613 M 1.022 al -1.544 be 2.313 | gain -1.019 image leaves Jt>0
+  delta 0.60 kap 1.40 x0 0.5186 | mode: m 0.356 M 2.028 al -0.074 be 2.752 | gain -1.049 image leaves Jt>0
+  delta 0.60 kap 1.80 x0 0.6668 | mode: m 0.356 M 0.848 al -0.068 be 2.524 | gain -1.510 image leaves Jt>0
+  delta 0.60 kap 2.20 x0 0.8150 | mode: m 0.356 M 0.473 al -0.073 be 2.705 | gain -1.591 image leaves Jt>0
+  delta 0.90 kap 1.40 x0 0.5396 | mode: m 0.177 M 0.920 al -0.127 be 3.403 | gain -1.631 image leaves Jt>0
+  delta 0.90 kap 1.80 x0 0.6937 | mode: m 0.177 M 0.353 al -0.142 be 3.787 | gain -1.767 image leaves Jt>0
+  delta 0.90 kap 2.20 x0 0.8479 | mode: m 0.177 M 0.212 al -0.164 be 4.377 | gain -1.790 image leaves Jt>0

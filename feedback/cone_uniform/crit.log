@@ -1,0 +1,8 @@
+kap 1.6 sol 2 mode al -0.20 be 3.20 M 2.06 | critical al (be=5) 40.00 ; critical be (al=-3.5) 7.83 ; critical M (al=-3.5,be=5) 6.21
+kap 1.6 sol 3 mode al -0.74 be 3.22 M 1.97 | critical al (be=5) 40.00 ; critical be (al=-3.5) 7.81 ; critical M (al=-3.5,be=5) 6.90
+kap 1.6 sol 4 mode al -2.05 be 3.46 M 1.75 | critical al (be=5) 16.86 ; critical be (al=-3.5) 7.11 ; critical M (al=-3.5,be=5) 7.01
+kap 1.6 sol 5 mode al -2.81 be 4.16 M 1.84 | critical al (be=5) 18.35 ; critical be (al=-3.5) 7.12 ; critical M (al=-3.5,be=5) 4.65
+kap 1.8 sol 2 mode al -0.21 be 3.26 M 1.56 | critical al (be=5) 6.62 ; critical be (al=-3.5) 5.71 ; critical M (al=-3.5,be=5) 4.71
+kap 1.8 sol 3 mode al -0.76 be 3.32 M 1.51 | critical al (be=5) 5.92 ; critical be (al=-3.5) 5.81 ; critical M (al=-3.5,be=5) 6.80
+kap 1.8 sol 4 mode al -2.14 be 3.60 M 1.46 | critical al (be=5) 4.44 ; critical be (al=-3.5) 5.44 ; critical M (al=-3.5,be=5) 7.00
+kap 1.8 sol 5 mode al -2.91 be 4.30 M 1.48 | critical al (be=5) 3.95 ; critical be (al=-3.5) 5.24 ; critical M (al=-3.5,be=5) 4.58

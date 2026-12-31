@@ -1,0 +1,10 @@
+case D2_34_113 200 12 10 .03 H 9.227 argmin rc: phase 0.715 rc 0.0947 K (0.7, 2.2, -1.2, 2.4)
+  delta 0.50 kap 1.80 x0 0.2030 | mode: m 1.154 M 2.719 al -2.581 be 2.806 | gain -0.136 image leaves Jt>0
+  delta 0.50 kap 2.20 x0 0.2481 | mode: m 1.154 M 2.038 al -1.958 be 2.129 | gain -0.496 image leaves Jt>0
+  delta 0.50 kap 2.70 x0 0.3044 | mode: m 1.154 M 1.615 al -1.655 be 1.799 | gain -0.890 image leaves Jt>0
+  delta 0.90 kap 1.80 x0 0.2542 | mode: m 1.229 M 2.155 al -0.107 be 2.206 | gain -0.361 image leaves Jt>0
+  delta 0.90 kap 2.20 x0 0.3107 | mode: m 1.229 M 1.712 al -0.089 be 1.833 | gain -0.768 image leaves Jt>0
+  delta 0.90 kap 2.70 x0 0.3813 | mode: m 1.229 M 1.460 al -0.079 be 1.630 | gain -1.228 image leaves Jt>0
+  delta 1.30 kap 1.80 x0 0.3047 | mode: m 1.357 M 2.405 al -0.307 be 2.550 | gain -0.714 image leaves Jt>0
+  delta 1.30 kap 2.20 x0 0.3724 | mode: m 1.357 M 1.872 al -0.244 be 2.027 | gain -1.194 image leaves Jt>0
+  delta 1.30 kap 2.70 x0 0.4571 | mode: m 1.357 M 1.567 al -0.211 be 1.753 | gain -1.669 image leaves Jt>0

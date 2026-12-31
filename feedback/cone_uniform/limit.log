@@ -1,0 +1,19 @@
+(1) Z, smallest entry, spectral radius -> exponent log(rho)/log L, nu from Bessel
+   3.00  0.0e+00  0.4066  0.4008
+   5.00  0.0e+00  1.9096  1.8934
+   7.74  0.0e+00  4.1661  4.1272
+   11.67  0.0e+00  7.6002  7.5114
+   15.57  0.0e+00  11.1405  10.9821
+(3) Z=cH, c=2.06: H, nu, rate, exponent of Y on C at delta after the core minimum (3U/(2(nu+1)))
+   H 5.66 nu 7.50 nu/Z 0.643 rate 2.746 limit rate 3.713
+   H 7.51 nu 10.89 nu/Z 0.704 rate 2.910 limit rate 3.713
+   H 9.37 nu 14.37 nu/Z 0.744 rate 3.019 limit rate 3.713
+   H 15.00 nu 25.11 nu/Z 0.813 rate 3.205 limit rate 3.713
+   H 30.00 nu 54.49 nu/Z 0.882 rate 3.392 limit rate 3.713
+   H 60.00 nu 114.38 nu/Z 0.925 rate 3.511 limit rate 3.713
+   H 200.00 nu 398.21 nu/Z 0.967 rate 3.622 limit rate 3.713
+(2) phase of the front = argmin a_C; U=2H/(L-1)+2(t-t_front); Z(t)=sqrt(6 U log(1/(1.35 rc))) from 0.05H to 0.95H after min rc
+   sol 2 H 3.848 front to min rc: 1.27 (0.330 H) min rc 0.1149 x0=1.7rc(t0) 0.2817 | Z/H: [2.09 2.09 2.08 2.07 2.08 2.13 2.26 2.54 2.92] mean Z 8.65, at t0 8.02
+   sol 3 H 5.662 front to min rc: 1.59 (0.280 H) min rc 0.0372 x0=1.7rc(t0) 0.0943 | Z/H: [2.1  2.1  2.1  2.1  2.09 2.1  2.17 2.4  2.92] mean Z 12.64, at t0 11.91
+   sol 4 H 7.506 front to min rc: 1.88 (0.250 H) min rc 0.0117 x0=1.7rc(t0) 0.0299 | Z/H: [2.09 2.11 2.11 2.11 2.09 2.08 2.11 2.29 2.87] mean Z 16.58, at t0 15.75
+   sol 5 H 9.366 front to min rc: 2.12 (0.226 H) min rc 0.0056 x0=1.7rc(t0) 0.0145 | Z/H: [1.98 2.   2.   1.99 1.97 1.95 1.96 2.09 2.7 ] mean Z 19.41, at t0 18.58

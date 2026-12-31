@@ -1,0 +1,10 @@
+case 1 H 1.723 K_N (0.0, 2.2, -3.5, 5.0)
+  delta 0.80 kap 1.60 x0 0.6141 | mode: -0.669 -0.474 -0.738 9.571 | gain -8.360 image leaves Jt>0
+  delta 0.80 kap 1.70 x0 0.6524 | mode: -0.666 -0.474 -0.868 11.251 | gain -7.208 image leaves Jt>0
+  delta 0.80 kap 1.80 x0 0.6908 | mode: -0.646 -0.474 -1.010 13.098 | gain -6.604 image leaves Jt>0
+  delta 0.90 kap 1.60 x0 0.6166 | mode: -0.751 -0.476 -1.168 13.387 | gain -2.838 image leaves Jt>0
+  delta 0.90 kap 1.70 x0 0.6552 | mode: -0.721 -0.476 -1.380 15.812 | gain -2.601 image leaves Jt>0
+  delta 0.90 kap 1.80 x0 0.6937 | mode: -0.682 -0.476 -1.610 18.456 | gain -2.371 image leaves Jt>0
+  delta 1.00 kap 1.60 x0 0.6129 | mode: -0.789 -0.444 -2.042 19.901 | gain -13.326 image leaves Jt>0
+  delta 1.00 kap 1.70 x0 0.6512 | mode: -0.718 -0.444 -2.414 23.523 | gain -12.871 image leaves Jt>0
+  delta 1.00 kap 1.80 x0 0.6895 | mode: -0.658 -0.444 -2.816 27.440 | gain -12.241 image leaves Jt>0

@@ -1,0 +1,19 @@
+case 3 H 5.662 argmin rc: phase 0.477 rc 0.0372 K (1.07, 1.6, -0.4, 1.8)
+  delta 0.60 kap 2.20 x0 0.1030 | mode: m 1.083 M 1.944 al -1.707 be 2.092 | no        gain 0.122 rate>=2.72 image: m 1.078(x 1) M 1.982(0.104) al -1.779(0.00527) be 2.124(0.0768)
+  delta 0.60 kap 2.50 x0 0.1170 | mode: m 1.083 M 1.716 al -1.534 be 1.880 | no        gain 0.080 rate>=2.65 image: m 1.078(x 1) M 1.767(0.117) al -1.635(0.00527) be 1.916(0.0768)
+  delta 0.60 kap 2.70 x0 0.1264 | mode: m 1.083 M 1.577 al -1.458 be 1.787 | no        gain 0.050 rate>=2.56 image: m 1.077(x 1) M 1.660(0.13) al -1.627(0.00527) be 1.839(0.0768)
+  delta 0.80 kap 2.20 x0 0.1146 | mode: m 1.105 M 1.718 al -0.385 be 1.859 | no        gain 0.134 rate>=2.74 image: m 1.100(x 1) M 1.739(0.115) al -0.399(0.00462) be 1.874(0.0818)
+  delta 0.80 kap 2.50 x0 0.1302 | mode: m 1.105 M 1.511 al -0.355 be 1.717 | INVARIANT gain 0.080 rate>=2.65 image: m 1.099(x 1) M 1.545(0.133) al -0.379(0.00462) be 1.737(0.0818)
+  delta 0.80 kap 2.70 x0 0.1407 | mode: m 1.105 M 1.440 al -0.342 be 1.653 | INVARIANT gain 0.043 rate>=2.54 image: m 1.099(x 1) M 1.512(0.143) al -0.390(0.00462) be 1.685(0.083)
+  delta 0.90 kap 2.20 x0 0.1221 | mode: m 1.121 M 1.693 al -0.134 be 1.859 | no        gain 0.129 rate>=2.73 image: m 1.115(x 1) M 1.714(0.123) al -0.139(0.00393) be 1.874(0.0848)
+  delta 0.90 kap 2.50 x0 0.1387 | mode: m 1.121 M 1.513 al -0.124 be 1.720 | INVARIANT gain 0.071 rate>=2.63 image: m 1.115(x 1) M 1.551(0.14) al -0.134(0.00393) be 1.741(0.0866)
+  delta 0.90 kap 2.70 x0 0.1498 | mode: m 1.121 M 1.445 al -0.119 be 1.657 | INVARIANT gain 0.029 rate>=2.47 image: m 1.115(x 1) M 1.568(0.15) al -0.186(0.0332) be 1.710(0.089)
+  delta 1.00 kap 2.20 x0 0.1285 | mode: m 1.135 M 1.710 al -0.150 be 1.894 | no        gain 0.124 rate>=2.72 image: m 1.129(x 1) M 1.732(0.13) al -0.176(0.0343) be 1.910(0.089)
+  delta 1.00 kap 2.50 x0 0.1460 | mode: m 1.135 M 1.539 al -0.138 be 1.748 | INVARIANT gain 0.060 rate>=2.60 image: m 1.129(x 1) M 1.587(0.146) al -0.198(0.0343) be 1.775(0.089)
+  delta 1.00 kap 2.70 x0 0.1577 | mode: m 1.135 M 1.445 al -0.133 be 1.682 | no        gain 0.015 rate>=2.35 image: m 1.128(x 1) M 1.862(0.161) al -0.711(0.0384) be 1.885(0.158)
+  delta 1.20 kap 2.20 x0 0.1431 | mode: m 1.164 M 1.824 al -0.411 be 2.024 | no        gain 0.104 rate>=2.69 image: m 1.158(x 1) M 1.857(0.143) al -0.458(0.0384) be 2.051(0.0993)
+  delta 1.20 kap 2.50 x0 0.1626 | mode: m 1.164 M 1.603 al -0.375 be 1.847 | no        gain 0.032 rate>=2.48 image: m 1.158(x 1) M 1.733(0.164) al -0.572(0.0397) be 1.931(0.0993)
+  delta 1.20 kap 2.70 x0 0.1757 | mode: m 1.164 M 1.516 al -0.359 be 1.768 | gain -0.052 image leaves Jt>0
+  delta 1.50 kap 2.20 x0 0.1638 | mode: m 1.195 M 2.008 al -0.799 be 2.252 | no        gain 0.070 rate>=2.62 image: m 1.189(x 1) M 2.083(0.164) al -0.919(0.0453) be 2.320(0.111)
+  delta 1.50 kap 2.50 x0 0.1861 | mode: m 1.195 M 1.740 al -0.715 be 2.014 | gain -0.066 image leaves Jt>0
+  delta 1.50 kap 2.70 x0 0.2010 | mode: m 1.195 M 1.634 al -0.677 be 1.908 | gain -0.198 image leaves Jt>0
