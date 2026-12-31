@@ -1,0 +1,75 @@
+d31B
+  time 0.125 H: images outside the cone (violation > 0.01): 18 of 56 bumps; largest 0.98 from a bump at y=0.88, start phase 0.75
+  time 0.250 H: images outside the cone (violation > 0.01): 25 of 56 bumps; largest 0.58 from a bump at y=0.79, start phase 0.50
+  time 0.500 H: images outside the cone (violation > 0.01): 25 of 56 bumps; largest 0.58 from a bump at y=0.79, start phase 0.25
+  time 1.000 H: images outside the cone (violation > 0.01): 27 of 56 bumps; largest 0.58 from a bump at y=0.36, start phase 0.75
+d41B
+  time 0.125 H: images outside the cone (violation > 0.01): 25 of 60 bumps; largest 0.68 from a bump at y=0.78, start phase 0.75
+  time 0.250 H: images outside the cone (violation > 0.01): 27 of 60 bumps; largest 0.47 from a bump at y=0.31, start phase 0.50
+  time 0.500 H: images outside the cone (violation > 0.01): 27 of 60 bumps; largest 0.47 from a bump at y=0.14, start phase 0.25
+  time 1.000 H: images outside the cone (violation > 0.01): 29 of 60 bumps; largest 0.47 from a bump at y=0.70, start phase 0.75
+d51B
+  time 0.125 H: images outside the cone (violation > 0.01): 21 of 59 bumps; largest 0.59 from a bump at y=0.35, start phase 0.00
+  time 0.250 H: images outside the cone (violation > 0.01): 25 of 59 bumps; largest 0.55 from a bump at y=0.78, start phase 0.75
+  time 0.500 H: images outside the cone (violation > 0.01): 26 of 59 bumps; largest 0.55 from a bump at y=0.78, start phase 0.50
+  time 1.000 H: images outside the cone (violation > 0.01): 27 of 59 bumps; largest 0.55 from a bump at y=0.78, start phase 0.00
+d61B
+  time 0.125 H: images outside the cone (violation > 0.01): 21 of 58 bumps; largest 0.58 from a bump at y=0.35, start phase 0.00
+  time 0.250 H: images outside the cone (violation > 0.01): 24 of 58 bumps; largest 0.75 from a bump at y=0.78, start phase 0.75
+  time 0.500 H: images outside the cone (violation > 0.01): 23 of 58 bumps; largest 0.75 from a bump at y=0.78, start phase 0.50
+  time 1.000 H: images outside the cone (violation > 0.01): 27 of 58 bumps; largest 0.75 from a bump at y=0.78, start phase 0.00
+half
+  time 0.125 H: images outside the cone (violation > 0.01): 32 of 53 bumps; largest 0.88 from a bump at y=0.15, start phase 0.00
+  time 0.250 H: images outside the cone (violation > 0.01): 41 of 53 bumps; largest 0.68 from a bump at y=0.46, start phase 0.50
+  time 0.500 H: images outside the cone (violation > 0.01): 43 of 53 bumps; largest 0.68 from a bump at y=0.87, start phase 0.25
+  time 1.000 H: images outside the cone (violation > 0.01): 42 of 53 bumps; largest 0.68 from a bump at y=0.72, start phase 0.75
+loop3
+  time 0.125 H: images outside the cone (violation > 0.01): 16 of 53 bumps; largest 0.23 from a bump at y=0.18, start phase 0.50
+  time 0.250 H: images outside the cone (violation > 0.01): 39 of 53 bumps; largest 0.82 from a bump at y=0.54, start phase 0.25
+  time 0.500 H: images outside the cone (violation > 0.01): 45 of 53 bumps; largest 0.82 from a bump at y=0.96, start phase 0.00
+  time 1.000 H: images outside the cone (violation > 0.01): 33 of 53 bumps; largest 0.82 from a bump at y=0.64, start phase 0.50
+loopb
+  time 0.125 H: images outside the cone (violation > 0.01): 21 of 52 bumps; largest 0.03 from a bump at y=0.21, start phase 0.50
+  time 0.250 H: images outside the cone (violation > 0.01): 13 of 52 bumps; largest 0.59 from a bump at y=0.96, start phase 0.75
+  time 0.500 H: images outside the cone (violation > 0.01): 10 of 52 bumps; largest 0.59 from a bump at y=0.96, start phase 0.50
+  time 1.000 H: images outside the cone (violation > 0.01): 11 of 52 bumps; largest 0.59 from a bump at y=0.54, start phase 0.00
+s1B
+  time 0.125 H: images outside the cone (violation > 0.01): 7 of 51 bumps; largest 0.19 from a bump at y=0.16, start phase 0.50
+  time 0.250 H: images outside the cone (violation > 0.01): 26 of 51 bumps; largest 0.96 from a bump at y=0.16, start phase 0.25
+  time 0.500 H: images outside the cone (violation > 0.01): 37 of 51 bumps; largest 0.96 from a bump at y=0.97, start phase 0.00
+  time 1.000 H: images outside the cone (violation > 0.01): 33 of 51 bumps; largest 0.96 from a bump at y=0.66, start phase 0.50
+s2B
+  time 0.125 H: images outside the cone (violation > 0.01): 7 of 59 bumps; largest 0.52 from a bump at y=0.13, start phase 0.25
+  time 0.250 H: images outside the cone (violation > 0.01): 28 of 59 bumps; largest 0.87 from a bump at y=0.49, start phase 0.25
+  time 0.500 H: images outside the cone (violation > 0.01): 49 of 59 bumps; largest 0.87 from a bump at y=0.97, start phase 0.00
+  time 1.000 H: images outside the cone (violation > 0.01): 38 of 59 bumps; largest 0.87 from a bump at y=0.49, start phase 0.50
+s3B
+  time 0.125 H: images outside the cone (violation > 0.01): 10 of 61 bumps; largest 0.55 from a bump at y=0.31, start phase 0.25
+  time 0.250 H: images outside the cone (violation > 0.01): 28 of 61 bumps; largest 0.83 from a bump at y=0.31, start phase 0.25
+  time 0.500 H: images outside the cone (violation > 0.01): 46 of 61 bumps; largest 0.83 from a bump at y=0.95, start phase 0.00
+  time 1.000 H: images outside the cone (violation > 0.01): 36 of 61 bumps; largest 0.83 from a bump at y=0.27, start phase 0.50
+k13
+  time 0.125 H: images outside the cone (violation > 0.01): 0 of 60 bumps; largest 0.00 from a bump at y=0.98, start phase 0.75
+  time 0.250 H: images outside the cone (violation > 0.01): 0 of 60 bumps; largest 0.00 from a bump at y=0.98, start phase 0.75
+  time 0.500 H: images outside the cone (violation > 0.01): 0 of 60 bumps; largest 0.00 from a bump at y=0.98, start phase 0.75
+  time 1.000 H: images outside the cone (violation > 0.01): 0 of 60 bumps; largest 0.00 from a bump at y=0.98, start phase 0.75
+s4C
+  time 0.125 H: images outside the cone (violation > 0.01): 10 of 61 bumps; largest 0.89 from a bump at y=0.09, start phase 0.50
+  time 0.250 H: images outside the cone (violation > 0.01): 28 of 61 bumps; largest 0.34 from a bump at y=0.94, start phase 0.25
+  time 0.500 H: images outside the cone (violation > 0.01): 42 of 61 bumps; largest 0.34 from a bump at y=0.94, start phase 0.00
+  time 1.000 H: images outside the cone (violation > 0.01): 37 of 61 bumps; largest 0.34 from a bump at y=0.53, start phase 0.50
+d32B
+  time 0.125 H: images outside the cone (violation > 0.01): 21 of 62 bumps; largest 0.56 from a bump at y=0.97, start phase 0.25
+  time 0.250 H: images outside the cone (violation > 0.01): 28 of 62 bumps; largest 0.46 from a bump at y=0.79, start phase 0.50
+  time 0.500 H: images outside the cone (violation > 0.01): 30 of 62 bumps; largest 0.46 from a bump at y=0.88, start phase 0.25
+  time 1.000 H: images outside the cone (violation > 0.01): 28 of 62 bumps; largest 0.46 from a bump at y=0.79, start phase 0.75
+d21B
+  time 0.125 H: images outside the cone (violation > 0.01): 14 of 52 bumps; largest 0.72 from a bump at y=0.15, start phase 0.00
+  time 0.250 H: images outside the cone (violation > 0.01): 22 of 52 bumps; largest 0.95 from a bump at y=0.88, start phase 0.50
+  time 0.500 H: images outside the cone (violation > 0.01): 27 of 52 bumps; largest 0.95 from a bump at y=0.98, start phase 0.25
+  time 1.000 H: images outside the cone (violation > 0.01): 24 of 52 bumps; largest 0.95 from a bump at y=0.65, start phase 0.75
+s5B
+  time 0.125 H: images outside the cone (violation > 0.01): 15 of 62 bumps; largest 0.36 from a bump at y=0.35, start phase 0.50
+  time 0.250 H: images outside the cone (violation > 0.01): 29 of 62 bumps; largest 0.53 from a bump at y=0.35, start phase 0.50
+  time 0.500 H: images outside the cone (violation > 0.01): 36 of 62 bumps; largest 0.53 from a bump at y=0.93, start phase 0.25
+  time 1.000 H: images outside the cone (violation > 0.01): 34 of 62 bumps; largest 0.53 from a bump at y=0.35, start phase 0.75

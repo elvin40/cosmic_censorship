@@ -1,0 +1,8 @@
+s4C O nx 521 n 720 H 7.5057 rates [3.213 2.442 2.014 1.558 1.204 1.   ] multipliers of the first two [-2.96774235e+10+0.j -9.13383414e+07+0.j] time 76s
+  counts over one half period (range at tolerances 1e-2,1e-3,1e-4); a solution that is periodic up to a factor and has a non-constant count violates monotonicity
+   mode1 p 0-3,0-3,0-3; tau 0-1,0-1,0-1; psi-psi(0) 0-1,0-1,0-1; m 0-1,0-2,0-2; N 0-2,0-2,0-2; dkappa 1-2,1-2,1-2; tau+dkappa 0-2,0-2,0-2; tau-dkappa 0-3,0-3,0-4; theta tau-kappa dkappa 0-2,0-2,0-3; tau-theta m 0-4,0-4,0-4; tau+theta m 0-1,0-1,0-1; tau-kappa m 1-2,1-2,1-2; tau+kappa m 0-1,0-1,0-1; p mod V(T) 0-5,0-5,0-5; tau mod V(T) 0-4,0-4,0-4; m mod V(T) 0-3,0-4,0-4; N mod V(T) 0-4,0-4,0-4; p mod V(N) 0-2,0-3,0-3; tau mod V(N) 0-1,0-1,0-1; m mod V(N) 0-2,0-2,0-2; N mod V(N) 0-2,0-2,0-2
+   V p 1-5,2-7,2-7; tau 0-5,0-5,1-5; psi-psi(0) 0-4,0-4,0-4; m 0-5,0-5,1-5; N 1-5,2-5,2-5; dkappa 0-4,0-4,0-4; tau+dkappa 0-5,0-5,1-5; tau-dkappa 0-4,0-4,0-4; theta tau-kappa dkappa 0-4,0-4,0-4; tau-theta m 1-5,1-5,1-5; tau+theta m 0-5,0-5,1-5; tau-kappa m 1-5,1-5,1-5; tau+kappa m 0-5,0-5,1-5
+  start phase 0.00 H done, 206s
+  start phase 0.25 H done, 280s
+  start phase 0.50 H done, 325s
+  start phase 0.75 H done, 386s

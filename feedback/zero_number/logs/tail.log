@@ -1,0 +1,15 @@
+s1B    theta_C in [-0.46,0.16]  p: c_C in [-1.23,-0.19], J in [-1.33,-1.01], J<0 at 100 % of the phases | tau: c_C in [-1.00,-0.40], J in [-1.23,-1.07], J<0 at 100 % of the phases
+s2B    theta_C in [-0.93,0.28]  p: c_C in [-1.58,2.21], J in [0.35,2.86], J<0 at 0 % of the phases | tau: c_C in [-1.00,2.21], J in [0.85,3.25], J<0 at 0 % of the phases
+s3B    theta_C in [-0.35,0.99]  p: c_C in [-1.59,2.88], J in [2.94,9.30], J<0 at 0 % of the phases | tau: c_C in [-1.00,2.89], J in [3.20,9.67], J<0 at 0 % of the phases
+s4C    theta_C in [-0.94,1.00]  p: c_C in [-1.60,2.99], J in [5.31,16.33], J<0 at 0 % of the phases | tau: c_C in [-1.00,2.99], J in [5.46,16.63], J<0 at 0 % of the phases
+s5B    theta_C in [-0.99,1.00]  p: c_C in [-1.60,3.00], J in [7.53,23.46], J<0 at 0 % of the phases | tau: c_C in [-1.00,3.00], J in [7.64,23.71], J<0 at 0 % of the phases
+d21B   theta_C in [0.41,1.08]  p: c_C in [-0.09,3.96], J in [2.69,7.36], J<0 at 0 % of the phases | tau: c_C in [-0.59,3.46], J in [1.61,5.71], J<0 at 0 % of the phases
+d31B   theta_C in [0.58,1.14]  p: c_C in [0.55,4.79], J in [5.59,13.76], J<0 at 0 % of the phases | tau: c_C in [-0.18,4.10], J in [4.07,11.44], J<0 at 0 % of the phases
+d41B   theta_C in [0.66,1.17]  p: c_C in [0.90,5.06], J in [8.20,19.03], J<0 at 0 % of the phases | tau: c_C in [0.09,4.26], J in [6.45,16.45], J<0 at 0 % of the phases
+d51B   theta_C in [0.72,1.18]  p: c_C in [1.14,5.17], J in [10.81,23.86], J<0 at 0 % of the phases | tau: c_C in [0.30,4.32], J in [8.89,21.14], J<0 at 0 % of the phases
+d61B   theta_C in [0.75,1.18]  p: c_C in [1.31,5.20], J in [13.44,28.40], J<0 at 0 % of the phases | tau: c_C in [0.46,4.33], J in [11.40,25.60], J<0 at 0 % of the phases
+d32B   theta_C in [-1.00,0.51]  p: c_C in [-1.56,3.03], J in [0.54,12.45], J<0 at 0 % of the phases | tau: c_C in [-1.00,2.99], J in [0.80,12.45], J<0 at 0 % of the phases
+k13    theta_C in [1.73,1.73]  p: c_C in [11.00,11.00], J in [16.50,16.50], J<0 at 0 % of the phases | tau: c_C in [7.00,7.00], J in [10.50,10.50], J<0 at 0 % of the phases
+half   theta_C in [-0.23,0.08]  p: c_C in [-0.37,-0.09], J in [-0.30,-0.22], J<0 at 100 % of the phases | tau: c_C in [-1.00,-0.88], J in [-1.07,-1.03], J<0 at 100 % of the phases
+loop3  theta_C in [-0.47,0.17]  p: c_C in [-1.38,-0.20], J in [-1.52,-1.14], J<0 at 100 % of the phases | tau: c_C in [-1.00,-0.36], J in [-1.26,-1.08], J<0 at 100 % of the phases
+loopb  theta_C in [-0.47,0.21]  p: c_C in [-1.38,-0.18], J in [-1.52,-1.12], J<0 at 100 % of the phases | tau: c_C in [-1.00,-0.38], J in [-1.26,-1.08], J<0 at 100 % of the phases

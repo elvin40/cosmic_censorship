@@ -1,0 +1,12 @@
+theta(C)=0 at t/H = [0.11528822]
+phase 0.0 width 0.0100 p -1.397 (formula -1.410); tau -0.847 (formula -0.817); N -0.943 (formula -0.803); m +6.240 (formula +6.837)
+phase 0.0 width 0.0050 p -1.427 (formula -1.429); tau -0.800 (formula -0.786); N -0.855 (formula -0.782); m +6.230 (formula +6.522)
+phase 0.0 width 0.0025 p -1.436 (formula -1.438); tau -0.771 (formula -0.768); N -0.801 (formula -0.769); m -3.240 (formula +6.362)
+phase 0.3 width 0.0100 p -0.726 (formula -0.766); tau -0.880 (formula -0.841); N -1.002 (formula -0.819); m +5.850 (formula +4.639)
+phase 0.3 width 0.0050 p -0.777 (formula -0.800); tau -0.862 (formula -0.843); N -0.908 (formula -0.810); m +5.830 (formula +5.160)
+phase 0.3 width 0.0025 p -0.806 (formula -0.819); tau -0.851 (formula -0.845); N -0.850 (formula -0.806); m -2.763 (formula +5.487)
+phase 0.6 width 0.0100 p -0.141 (formula -0.030); tau -0.208 (formula -0.172); N -1.054 (formula -1.012); m +0.425 (formula +0.406)
+phase 0.6 width 0.0050 p -0.040 (formula +0.021); tau -0.145 (formula -0.128); N -1.003 (formula -0.981); m +0.439 (formula +0.427)
+phase 0.6 width 0.0025 p +0.022 (formula +0.050); tau -0.109 (formula -0.104); N -0.970 (formula -0.963); m -8.464 (formula +0.439)
+theta(C)=0, bump p>0 at .95, after time .05: ['p -1.127 (formula -1.177)', 'tau -1.047 (formula -1.000)'] largest value of p outside the bump -3.70e-04 (<0: one new sign change)
+J: largest increase of the count over 20000 vectors -3 | exp(.05 J): 12 ; example (+,-): 1 -> 2
