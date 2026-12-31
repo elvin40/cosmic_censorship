@@ -1,0 +1,10 @@
+background sign -1.0
+10 0.8 M -1.3979 s 3.176 min eig at M-1e-3: 8.0e-04; best min eig at M+0.05 over s: -4.0e-02
+10 0.3 M 1.2479 s 2.595 min eig at M-1e-3: 3.0e-04; best min eig at M+0.05 over s: -1.5e-02
+10 0.05 M 2.5479 s 3.031 min eig at M-1e-3: 5.0e-05; best min eig at M+0.05 over s: -2.5e-03
+60 0.8 M -1.0818 s 3.073 min eig at M-1e-3: 8.0e-04; best min eig at M+0.05 over s: -4.0e-02
+60 0.3 M -2.3519 s 1.773 min eig at M-1e-3: 3.0e-04; best min eig at M+0.05 over s: -1.5e-02
+60 0.05 M -22.9562 s -3.794 min eig at M-1e-3: 5.0e-05; best min eig at M+0.05 over s: -2.5e-03
+100 0.8 M -1.4848 s 2.206 min eig at M-1e-3: 8.0e-04; best min eig at M+0.05 over s: -4.0e-02
+100 0.3 M -1.7763 s 0.839 min eig at M-1e-3: 3.0e-04; best min eig at M+0.05 over s: -1.5e-02
+100 0.05 M -15.2537 s -3.698 min eig at M-1e-3: 5.0e-05; best min eig at M+0.05 over s: -2.5e-03

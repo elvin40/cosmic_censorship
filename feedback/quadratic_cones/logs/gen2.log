@@ -1,0 +1,6 @@
+1f law: max relative defect 3.7e-06 | second variation of -log(1-2m/r) at C: negative directions [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1] smallest relative eigenvalue -1.085..0.025
+2 law: max relative defect 1.9e-05 | second variation of -log(1-2m/r) at C: negative directions [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 1, 1, 1, 1, 1] smallest relative eigenvalue -1.896..-0.448
+3 law: max relative defect 9.6e-06 | second variation of -log(1-2m/r) at C: negative directions [1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1] smallest relative eigenvalue -2.265..-0.902
+5 law: max relative defect 1.3e-05 | second variation of -log(1-2m/r) at C: negative directions [3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 2, 2, 3, 3, 4, 4, 3, 3, 3, 3] smallest relative eigenvalue -2.592..-1.543
+32 law: max relative defect 2.0e-04 | second variation of -log(1-2m/r) at C: negative directions [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 1, 1, 1, 1] smallest relative eigenvalue -1.969..-0.087
+k13 law: max relative defect 2.6e-06 | second variation of -log(1-2m/r) at C: negative directions [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] smallest relative eigenvalue 0.926..0.926

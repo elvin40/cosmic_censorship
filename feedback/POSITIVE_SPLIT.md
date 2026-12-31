@@ -1,5 +1,7 @@
 # The linearized flow as a difference of two positive operators, and the size of the 2m/r term (2027-01-01)
 
+> **Disputed (2027-01-01).** `QUADRATIC_CONES.md` states that Proposition 1 is wrong: it uses sigma = 0 on the plateau, but theta = +-1 constant forces sigma = theta, and the kernel there is 3 > 0, not 8w/x - 5. A review is pending. Proposition 4 is not affected.
+
 **Link to WCC/SCC.** Both conjectures need a stability statement; in the spherically symmetric Einstein-scalar model two reviewed criteria reduce it, for a given limit set, to (H1): a strictly invariant cone field for the linearized flow, with uniform margin. (H1) is open whenever a zero of θ passes through the past cone. This run tests a route in which the hypothesis "not enclosed by trapped surfaces" (2m/r < 1) bounds the term that breaks positivity.
 
 **Result: the route fails.** (H1) is not proved for any background with a passage.

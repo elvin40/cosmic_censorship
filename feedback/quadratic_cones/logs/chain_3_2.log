@@ -1,0 +1,5 @@
+3 (2.0, -2.0, 1.0, 1.0, 0.0) K 1 step 5.66: largest delta*H = 2.05 (per unit time 0.36), log gamma at phase 0 -3.06, mean s 2.644
+3 (2.0, -2.0, 1.0, 1.0, 0.0) K 2 step 2.83: largest delta*H = 1.81 (per unit time 0.32), log gamma at phase 0 -2.43, mean s 2.853
+3 (2.0, -2.0, 1.0, 1.0, 0.0) K 4 step 1.42: largest delta*H = 1.11 (per unit time 0.20), log gamma at phase 0 -3.23, mean s 2.729
+3 (2.0, -2.0, 1.0, 1.0, 0.0) K 8 step 0.71: largest delta*H = -0.77 (per unit time -0.14), log gamma at phase 0 -1.14, mean s 2.851
+3 (2.0, -2.0, 1.0, 1.0, 0.0) K 16 step 0.35: largest delta*H = -0.30 (per unit time -0.05), log gamma at phase 0 -1.64, mean s 2.758

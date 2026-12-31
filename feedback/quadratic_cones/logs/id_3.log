@@ -1,0 +1,14 @@
+3 (2.4, -0.95, 0.52, 3.5, 0.0) defect of d_u=A_uu: 4.5e-04; of |d_perp|: 6.0e-04
+  delta 0.0 closed False c2 in [0.003,0.480] mean s 2.681
+   phase 0.00 rho_c 0.1263 zeros x/rho_c [] x [] | top of A 2.54 | log gamma -1.70, M -0.07, s 2.08
+   phase 0.05 rho_c 0.1350 zeros x/rho_c [] x [] | top of A 2.71 | log gamma -1.73, M -0.15, s 2.18
+   phase 0.10 rho_c 0.1416 zeros x/rho_c [6.5] x [0.927] | top of A 3.01 | log gamma -1.79, M -0.29, s 2.35
+   phase 0.15 rho_c 0.1441 zeros x/rho_c [5.3] x [0.766] | top of A 3.53 | log gamma -1.90, M -0.48, s 2.66
+   phase 0.20 rho_c 0.1399 zeros x/rho_c [4.3] x [0.596] | top of A 4.42 | log gamma -2.06, M -0.60, s 3.23
+   phase 0.25 rho_c 0.1255 zeros x/rho_c [3.4] x [0.422] | top of A 5.89 | log gamma -2.20, M -0.25, s 4.30
+   phase 0.30 rho_c 0.0993 zeros x/rho_c [2.5] x [0.246] | top of A 7.89 | log gamma -2.08, M 1.63, s 5.91
+   phase 0.35 rho_c 0.0685 zeros x/rho_c [1.6] x [0.11] | top of A 10.01 | log gamma -1.38, M 2.93, s 6.38
+   phase 0.40 rho_c 0.0469 zeros x/rho_c [0.9] x [0.043] | top of A 8.79 | log gamma -0.76, M 0.67, s 4.36
+   phase 0.45 rho_c 0.0382 zeros x/rho_c [0.5] x [0.02] | top of A 2.38 | log gamma -0.97, M -1.42, s 1.73
+   phase 0.50 rho_c 0.0378 zeros x/rho_c [0.3] x [0.01] | top of A 2.44 | log gamma -1.96, M -5.41, s -0.38
+   phase 0.55 rho_c 0.0422 zeros x/rho_c [0.1] x [0.002] | top of A 2.53 | log gamma -3.70, M -6.06, s -0.69

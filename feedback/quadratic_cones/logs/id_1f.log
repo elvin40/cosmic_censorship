@@ -1,0 +1,22 @@
+1f (1.5, 1.5, 1.0, 2.0, 0.0) defect of d_u=A_uu: 3.9e-06; of |d_perp|: 7.8e-03
+  delta 0.2 closed True c2 in [0.165,0.536] mean s 2.035
+   phase 0.00 rho_c 0.3386 zeros x/rho_c [0.] x [0.014] | top of A 4.18 | log gamma -1.59, M 1.77, s 2.64
+   phase 0.05 rho_c 0.3480 zeros x/rho_c [] x [] | top of A 4.43 | log gamma -1.44, M 1.93, s 2.82
+   phase 0.10 rho_c 0.3578 zeros x/rho_c [] x [] | top of A 4.68 | log gamma -1.29, M 1.91, s 2.90
+   phase 0.15 rho_c 0.3671 zeros x/rho_c [2.3] x [0.849] | top of A 4.92 | log gamma -1.15, M 1.79, s 2.91
+   phase 0.20 rho_c 0.3750 zeros x/rho_c [1.9] x [0.696] | top of A 5.16 | log gamma -1.02, M 1.60, s 2.88
+   phase 0.25 rho_c 0.3810 zeros x/rho_c [1.6] x [0.605] | top of A 5.39 | log gamma -0.91, M 1.39, s 2.82
+   phase 0.30 rho_c 0.3846 zeros x/rho_c [1.4] x [0.535] | top of A 5.59 | log gamma -0.81, M 1.17, s 2.73
+   phase 0.35 rho_c 0.3853 zeros x/rho_c [1.2] x [0.48] | top of A 5.76 | log gamma -0.74, M 0.95, s 2.62
+   phase 0.40 rho_c 0.3831 zeros x/rho_c [1.1] x [0.424] | top of A 5.83 | log gamma -0.68, M 0.73, s 2.48
+   phase 0.45 rho_c 0.3779 zeros x/rho_c [1.] x [0.381] | top of A 5.74 | log gamma -0.65, M 0.53, s 2.34
+   phase 0.50 rho_c 0.3701 zeros x/rho_c [0.9] x [0.336] | top of A 5.42 | log gamma -0.63, M 0.32, s 2.18
+   phase 0.55 rho_c 0.3603 zeros x/rho_c [0.8] x [0.293] | top of A 4.78 | log gamma -0.63, M -0.26, s 2.05
+   phase 0.60 rho_c 0.3496 zeros x/rho_c [0.7] x [0.253] | top of A 3.79 | log gamma -0.70, M -0.97, s 1.77
+   phase 0.65 rho_c 0.3391 zeros x/rho_c [0.6] x [0.217] | top of A 2.51 | log gamma -0.82, M -1.28, s 1.35
+   phase 0.70 rho_c 0.3302 zeros x/rho_c [0.6] x [0.183] | top of A 1.62 | log gamma -0.95, M -1.64, s 0.92
+   phase 0.75 rho_c 0.3238 zeros x/rho_c [0.5] x [0.148] | top of A 2.01 | log gamma -1.15, M -2.61, s 0.47
+   phase 0.80 rho_c 0.3207 zeros x/rho_c [0.4] x [0.121] | top of A 2.53 | log gamma -1.42, M -3.14, s 0.19
+   phase 0.85 rho_c 0.3209 zeros x/rho_c [0.3] x [0.094] | top of A 3.09 | log gamma -1.68, M -2.23, s 0.55
+   phase 0.90 rho_c 0.3243 zeros x/rho_c [0.2] x [0.068] | top of A 3.57 | log gamma -1.80, M 0.14, s 1.66
+   phase 0.95 rho_c 0.3304 zeros x/rho_c [0.1] x [0.042] | top of A 3.91 | log gamma -1.74, M 1.50, s 2.37

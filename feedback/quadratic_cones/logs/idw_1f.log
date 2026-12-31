@@ -1,0 +1,20 @@
+1f (1.95, -1.4, 0.7408, 3.15, 0.0) defect of d_u=A_uu: 4.3e-05; of |d_perp|: 1.2e-04
+  delta 0.0 closed False c2 in [0.001,0.241] mean s 1.483
+   phase 0.00 rho_c 0.3386 zeros x/rho_c [0.] x [0.014] | top of A 3.03 | log gamma -1.84, M -2.05, s 1.03
+   phase 0.05 rho_c 0.3480 zeros x/rho_c [] x [] | top of A 3.20 | log gamma -1.99, M -1.42, s 1.40
+   phase 0.10 rho_c 0.3578 zeros x/rho_c [] x [] | top of A 3.40 | log gamma -2.09, M -1.07, s 1.63
+   phase 0.15 rho_c 0.3671 zeros x/rho_c [2.3] x [0.849] | top of A 3.64 | log gamma -2.19, M -1.05, s 1.69
+   phase 0.20 rho_c 0.3750 zeros x/rho_c [1.9] x [0.696] | top of A 3.90 | log gamma -2.27, M -0.81, s 1.84
+   phase 0.25 rho_c 0.3810 zeros x/rho_c [1.6] x [0.605] | top of A 4.19 | log gamma -2.31, M -0.04, s 2.25
+   phase 0.30 rho_c 0.3846 zeros x/rho_c [1.4] x [0.535] | top of A 4.50 | log gamma -2.27, M 1.17, s 2.89
+   phase 0.35 rho_c 0.3853 zeros x/rho_c [1.2] x [0.48] | top of A 4.80 | log gamma -2.12, M 2.24, s 3.47
+   phase 0.40 rho_c 0.3831 zeros x/rho_c [1.1] x [0.424] | top of A 5.05 | log gamma -1.91, M 2.71, s 3.72
+   phase 0.45 rho_c 0.3779 zeros x/rho_c [1.] x [0.381] | top of A 5.21 | log gamma -1.68, M 2.33, s 3.63
+   phase 0.50 rho_c 0.3701 zeros x/rho_c [0.9] x [0.336] | top of A 5.17 | log gamma -1.52, M 1.45, s 3.39
+   phase 0.55 rho_c 0.3603 zeros x/rho_c [0.8] x [0.293] | top of A 4.84 | log gamma -1.43, M 0.43, s 3.06
+   phase 0.60 rho_c 0.3496 zeros x/rho_c [0.7] x [0.253] | top of A 4.12 | log gamma -1.43, M -0.38, s 2.63
+   phase 0.65 rho_c 0.3391 zeros x/rho_c [0.6] x [0.217] | top of A 3.02 | log gamma -1.47, M -0.38, s 2.20
+   phase 0.70 rho_c 0.3302 zeros x/rho_c [0.6] x [0.183] | top of A 2.09 | log gamma -1.55, M -2.14, s 1.36
+   phase 0.75 rho_c 0.3238 zeros x/rho_c [0.5] x [0.148] | top of A 2.19 | log gamma -1.85, M -5.38, s 0.02
+   phase 0.80 rho_c 0.3207 zeros x/rho_c [0.4] x [0.121] | top of A 2.32 | log gamma -2.51, M -11.10, s -2.18
+   phase 0.85 rho_c 0.3209 zeros x/rho_c [0.3] x [0.094] | top of A 2.48 | log gamma -4.08, M -32.06, s -8.91

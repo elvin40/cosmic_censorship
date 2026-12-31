@@ -1,0 +1,30 @@
+model4_ex1_1.npz multipliers [-10.2732+0.j  -1.    +0.j   1.    +0.j   0.0142+0.j] two of largest modulus form a complex pair: False
+model4_ex1_2.npz multipliers [-1.74  +0.j -1.    +0.j  1.    +0.j  0.7867+0.j] two of largest modulus form a complex pair: False
+model4_ex1_3.npz multipliers [-6.1559+0.j  1.    +0.j -1.    +0.j  0.0645+0.j] two of largest modulus form a complex pair: False
+model4_ex1_4.npz multipliers [-2.4233+0.j -1.    +0.j  1.    +0.j  0.0097+0.j] two of largest modulus form a complex pair: False
+model4_ex1_5.npz multipliers [-3.1019e+00+0.j -1.0000e+00+0.j  1.0000e+00+0.j  2.1000e-03+0.j] two of largest modulus form a complex pair: False
+model4_ex1_6.npz multipliers [-10.8708+0.j   1.    +0.j  -1.    +0.j   0.4595+0.j] two of largest modulus form a complex pair: False
+model4_ex2_1.npz multipliers [-8.9413+0.j  1.    +0.j -1.    +0.j  0.0108+0.j] two of largest modulus form a complex pair: False
+model4_ex2_2.npz multipliers [-13.831 +0.j   1.    +0.j  -1.    +0.j   0.0367+0.j] two of largest modulus form a complex pair: False
+model4_ex2_3.npz multipliers [-16.9765+0.j  -1.    +0.j   1.    +0.j   0.1823+0.j] two of largest modulus form a complex pair: False
+model4_ex2_4.npz multipliers [-5.4559+0.j  1.    +0.j -1.    +0.j  0.4694+0.j] two of largest modulus form a complex pair: False
+model4_ex2_5.npz multipliers [-1.28843e+01+0.j  1.00000e+00+0.j -1.00000e+00+0.j  3.40000e-03+0.j] two of largest modulus form a complex pair: False
+model4_ex2_6.npz multipliers [-3.1348+0.j -1.    +0.j  1.    +0.j  0.011 +0.j] two of largest modulus form a complex pair: False
+model4b_ex1_1.npz multipliers [-18.2716+0.j   1.    +0.j  -1.    +0.j   0.1084+0.j] two of largest modulus form a complex pair: False
+model4b_ex1_2.npz multipliers [-1.06237e+01+0.j  1.00000e+00+0.j -1.00000e+00+0.j  5.00000e-04+0.j] two of largest modulus form a complex pair: False
+model4b_ex1_3.npz multipliers [-1.46821e+01+0.j  1.00000e+00+0.j -1.00000e+00+0.j  5.20000e-03+0.j] two of largest modulus form a complex pair: False
+model4b_ex1_4.npz multipliers [-14.697+0.j   1.   +0.j  -1.   +0.j   0.   +0.j] two of largest modulus form a complex pair: False
+model4b_ex1_5.npz multipliers [-8.7905+0.j  1.    +0.j -1.    +0.j  0.    +0.j] two of largest modulus form a complex pair: False
+model4b_ex2_1.npz multipliers [-18.2405+0.j  -1.    +0.j   1.    +0.j   0.8377+0.j] two of largest modulus form a complex pair: False
+model4b_ex2_2.npz multipliers [-1.80236e+01+0.j  1.00000e+00+0.j -9.99900e-01+0.j  5.00000e-04+0.j] two of largest modulus form a complex pair: False
+model4b_ex2_3.npz multipliers [-1.26641e+01+0.j -1.00000e+00+0.j  1.00000e+00+0.j  8.00000e-04+0.j] two of largest modulus form a complex pair: False
+model4b_ex2_4.npz multipliers [-15.1962+0.j  -1.    +0.j   1.    +0.j   0.025 +0.j] two of largest modulus form a complex pair: False
+model4b_ex2_5.npz multipliers [-18.5168+0.j  -1.    +0.j   1.    +0.j   0.    +0.j] two of largest modulus form a complex pair: False
+systems 22 with a solution at some phase over 1,2,3,6 half periods: [0 0 0 0]
+q1_best_1.npz multipliers [-15.352 +0.j  -1.    +0.j   1.    +0.j   0.8552+0.j] two of largest modulus form a complex pair: False
+q1_best_full_13.npz multipliers [-3.3197+0.j -1.0005+0.j  1.    +0.j  0.    +0.j] two of largest modulus form a complex pair: False
+q1_best_max_11.npz multipliers [-6.5059+0.j  1.123 +0.j  1.    +0.j -0.9197+0.j] two of largest modulus form a complex pair: False
+q1_best_max_21.npz multipliers [-7.0962+0.j -1.0064+0.j  1.    +0.j  0.8493+0.j] two of largest modulus form a complex pair: False
+q1_best_plus_12.npz multipliers [-2.6495+0.j  1.0167+0.j  1.    +0.j -0.9865+0.j] two of largest modulus form a complex pair: False
+q1_best_plus_22.npz multipliers [-2.7168+0.j  1.0008+0.j  1.    +0.j -0.9702+0.j] two of largest modulus form a complex pair: False
+systems 6 with a solution at some phase over 1,2,3,6 half periods: [0 0 0 0]

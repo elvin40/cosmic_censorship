@@ -1,0 +1,5 @@
+"""Self-check of Theorems 1 and 3: with the instant solution for solution 3 (three-parameter weight of Section 3.2), the half-period map must satisfy (1.1) with mu=exp(2 int s), and the sign of the multiplier must be sigma_b."""
+from fixed import *; import cone
+nm,m,q=sys.argv[1],int(sys.argv[2]),tuple(float(v) for v in sys.argv[3:7])+(0.,); b=Bg(nm); P,dt=cone.prep(b,'amp',q); ok,Y,s=cone.solve(P,dt,0.); S=segs(b,1)[0]; r,Q0,S1,Sg,ax=setup(b,S,splines(b,m),b.f(0.),q); u=ax(b.f(0.)['hx']); g=np.exp(Y[0]); mu=np.exp(2*s*b.H); a=S1.T@u; c=Q0.T@u
+e=lambda M:np.linalg.eigvalsh(np.outer(a,a)-g*Sg-M*(np.outer(c,c)-g*np.eye(len(c))))[0]/(M*g)
+lead=np.linalg.eigvals(Q0.T@S1); lead=lead[abs(lead).argmax()].real; print(nm,'closed',ok,'gamma(0) %.3f mean s %.3f'%(g,s),'| smallest eigenvalue of Q(S)-mu Q in units of mu*gamma, mu=exp(2sH): %.2e'%e(mu),'| W at this gamma: %.2f'%width(None,Sg,a,c,[g],np.linspace(0,2*3.4*b.H,200))[0],'| sign of the multiplier %+d, sigma_b %+d'%(np.sign(lead),b.sg),flush=True)

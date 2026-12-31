@@ -1,0 +1,21 @@
+7 phase 0.000 theta_C -1.00 zeros 0 | W 6.26 rate>= 3.31 best c2 0.092 c2 in [0.0558,0.410] | cos2(h_t) 0.004 cos2(V) nan
+7 phase 0.050 theta_C -1.00 zeros 0 | W 6.51 rate>= 3.33 best c2 0.104 c2 in [0.0492,0.410] | cos2(h_t) 0.011 cos2(V) nan
+7 phase 0.100 theta_C -1.00 zeros 0 | W 6.26 rate>= 3.33 best c2 0.133 c2 in [0.0558,0.362] | cos2(h_t) 0.018 cos2(V) nan
+7 phase 0.150 theta_C -0.99 zeros 0 | W 6.01 rate>= 3.31 best c2 0.104 c2 in [0.0632,0.282] | cos2(h_t) 0.017 cos2(V) nan
+7 phase 0.200 theta_C -0.98 zeros 0 | W 5.76 rate>= 3.31 best c2 0.133 c2 in [0.0715,0.249] | cos2(h_t) 0.009 cos2(V) nan
+7 phase 0.250 theta_C -0.94 zeros 0 | W 5.51 rate>= 3.29 best c2 0.092 c2 in [0.0715,0.220] | cos2(h_t) 0.025 cos2(V) nan
+7 phase 0.300 theta_C -0.84 zeros 0 | W 5.51 rate>= 3.31 best c2 0.092 c2 in [0.0558,0.220] | cos2(h_t) 0.001 cos2(V) nan
+7 phase 0.350 theta_C -0.63 zeros 0 | W 5.51 rate>= 3.31 best c2 0.072 c2 in [0.0558,0.194] | cos2(h_t) 0.017 cos2(V) nan
+7 phase 0.400 theta_C -0.23 zeros 0 | W 5.26 rate>= 3.31 best c2 0.081 c2 in [0.0632,0.171] | cos2(h_t) 0.024 cos2(V) nan
+7 phase 0.450 theta_C +0.33 zeros 1 | W 4.76 rate>= 3.29 best c2 0.081 c2 in [0.0632,0.151] | cos2(h_t) 0.033 cos2(V) nan
+7 phase 0.500 theta_C +0.81 zeros 1 | W 4.51 rate>= 3.29 best c2 0.081 c2 in [0.0715,0.118] | cos2(h_t) 0.020 cos2(V) nan
+7 phase 0.550 theta_C +0.99 zeros 1 | W 4.00 rate>= 3.26 best c2 0.081 c2 in [0.0810,0.104] | cos2(h_t) 0.003 cos2(V) nan
+7 phase 0.600 theta_C +1.00 zeros 1 | W 5.01 rate>= 3.27 best c2 0.104 c2 in [0.0918,0.133] | cos2(h_t) 0.004 cos2(V) nan
+7 phase 0.650 theta_C +1.00 zeros 1 | W 5.51 rate>= 3.35 best c2 0.362 c2 in [0.2197,0.764] | cos2(h_t) 0.058 cos2(V) nan
+7 phase 0.700 theta_C +1.00 zeros 1 | W 6.01 rate>= 3.35 best c2 0.282 c2 in [0.1511,0.764] | cos2(h_t) 0.067 cos2(V) nan
+7 phase 0.750 theta_C +1.00 zeros 0 | W 6.76 rate>= 3.35 best c2 0.194 c2 in [0.0632,0.764] | cos2(h_t) 0.006 cos2(V) nan
+7 phase 0.800 theta_C +1.00 zeros 0 | W 6.51 rate>= 3.33 best c2 0.118 c2 in [0.0632,0.674] | cos2(h_t) 0.024 cos2(V) nan
+7 phase 0.850 theta_C +1.00 zeros 0 | W 6.51 rate>= 3.33 best c2 0.171 c2 in [0.0715,0.526] | cos2(h_t) 0.013 cos2(V) nan
+7 phase 0.900 theta_C +1.00 zeros 0 | W 6.26 rate>= 3.31 best c2 0.104 c2 in [0.0715,0.464] | cos2(h_t) 0.002 cos2(V) nan
+7 phase 0.950 theta_C +1.00 zeros 0 | W 6.26 rate>= 3.31 best c2 0.104 c2 in [0.0632,0.410] | cos2(h_t) 0.003 cos2(V) nan
+SUMMARY 7 H 13.00 (2.0, -2.0, 1.0, 1.0, 0.0) phases 20 splines 100 leading multipliers [1.09208647e+19-0.j 7.43705720e+15-0.j 1.57099984e+14-0.j] rates [3.371 2.811 2.514] | W min 4.00 max 6.76, phases with W>0: 20, smallest upper end of c2 0.104, largest lower end 0.2197

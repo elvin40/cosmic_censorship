@@ -1,0 +1,21 @@
+solution 5: phases with a plateau of log-length > 1.5: 20
+  phase 0.00 log-length 2.35  k~ at its outer end, w on the plateau: min -1.25 max 2.94 | 8w/x-5 at the inner end: -4.24
+  phase 0.07 log-length 1.91  k~ at its outer end, w on the plateau: min 0.34 max 2.93 | 8w/x-5 at the inner end: -3.82
+  phase 0.15 log-length 1.50  k~ at its outer end, w on the plateau: min 1.55 max 2.94 | 8w/x-5 at the inner end: -3.22
+  phase 0.72 log-length 3.40  k~ at its outer end, w on the plateau: min 2.62 max 3.00 | 8w/x-5 at the inner end: -4.73
+  phase 0.80 log-length 3.26  k~ at its outer end, w on the plateau: min 2.08 max 3.00 | 8w/x-5 at the inner end: -4.69
+  phase 0.88 log-length 2.91  k~ at its outer end, w on the plateau: min 1.24 max 2.99 | 8w/x-5 at the inner end: -4.56
+  phase 0.95 log-length 2.57  k~ at its outer end, w on the plateau: min -0.37 max 2.96 | 8w/x-5 at the inner end: -4.39
+1f mean over time of sup_x j: 1.47, max 1.80
+2 mean over time of sup_x j: 1.67, max 3.43
+3 mean over time of sup_x j: 1.80, max 5.13
+4 mean over time of sup_x j: 1.88, max 6.33
+5 mean over time of sup_x j: 1.93, max 7.01
+32 mean over time of sup_x j: 1.47, max 3.77
+6 mean over time of sup_x j: 1.96, max 7.36
+7 mean over time of sup_x j: 1.98, max 7.54
+a1 1.0 top of A over the 5 phases before the front (phase 0..0.2): 3.77..3.94 plateau value 4.00 max over the half period 17.99
+a1 0.0 top of A over the 5 phases before the front (phase 0..0.2): 3.11..3.12 plateau value 3.00 max over the half period 15.55
+a1 -1.0 top of A over the 5 phases before the front (phase 0..0.2): 2.64..2.67 plateau value 2.50 max over the half period 14.09
+a1 -2.0 top of A over the 5 phases before the front (phase 0..0.2): 2.28..2.34 plateau value 2.20 max over the half period 13.38
+a1 -3.0 top of A over the 5 phases before the front (phase 0..0.2): 2.00..2.08 plateau value 2.00 max over the half period 13.23

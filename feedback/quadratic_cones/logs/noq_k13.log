@@ -1,0 +1,2 @@
+k13 phase 0.000 theta_C +1.73 zeros 0 | W 1.49 rate>= 0.97 best c2 0.151 c2 in [0.0492,0.674] | cos2(h_t) 0.003 cos2(V) 0.746
+SUMMARY k13 H 2.00 (2.0, -2.0, 1.0, 1.0, 0.0) phases 1 splines 20 leading multipliers [7.389 +0.j    0.0793+0.135j 0.0793-0.135j] rates [ 1.    -0.927 -0.927] | W min 1.49 max 1.49, phases with W>0: 1, smallest upper end of c2 0.674, largest lower end 0.0492

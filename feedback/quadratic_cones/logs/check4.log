@@ -1,0 +1,4 @@
+1f closed True gamma(0) 0.242 mean s 2.166 | smallest eigenvalue of Q(S)-mu Q in units of mu*gamma, mu=exp(2sH): 7.58e-01 | W at this gamma: 2.06 | sign of the multiplier -1, sigma_b -1
+2 closed True gamma(0) 0.231 mean s 2.452 | smallest eigenvalue of Q(S)-mu Q in units of mu*gamma, mu=exp(2sH): 8.26e-01 | W at this gamma: 3.68 | sign of the multiplier -1, sigma_b -1
+3 closed True gamma(0) 0.196 mean s 2.743 | smallest eigenvalue of Q(S)-mu Q in units of mu*gamma, mu=exp(2sH): 7.97e-01 | W at this gamma: 4.35 | sign of the multiplier -1, sigma_b -1
+21 closed True gamma(0) 0.484 mean s 2.064 | smallest eigenvalue of Q(S)-mu Q in units of mu*gamma, mu=exp(2sH): 7.08e-01 | W at this gamma: 4.85 | sign of the multiplier +1, sigma_b +1
