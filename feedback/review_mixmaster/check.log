@@ -1,0 +1,12 @@
+1. Taub-NUT near the horizon: sum p, exponents, n_i/theta, a_i*theta
+   h=1e-02 exponents [ 1.01596 -0.00798 -0.00798]  N [0.05303 0.3178  0.3178 ]  a*theta [3.1467 7.7028 7.7028]
+   h=1e-04 exponents [ 1.00016e+00 -8.00000e-05 -8.00000e-05]  N [0.00052 0.31525 0.31525]  a*theta [ 3.1721 78.1123 78.1123]
+   h=1e-06 exponents [ 1. -0. -0.]  N [1.0000e-05 3.1522e-01 3.1522e-01]  a*theta [  3.1724 781.2337 781.2337]
+2. type II orbits with both ends in {T,Q}: [(1, 'T1', 'Q1'), (2, 'T2', 'Q2'), (3, 'T3', 'Q3')]
+3. PND of Kasner found by the formula; after transport from s=1 to s=2 the relative defect is at least 0.012
+4. constraint/L^2 6.0e-09; ln t-scale: -1.0 -> -465.7
+   ln theta      1.0  sup later max a_i 0.947   ln(min a_k theta) 0.4
+   ln theta      8.9  sup later max a_i 0.341   ln(min a_k theta) 4.5
+   ln theta     39.0  sup later max a_i 0.25   ln(min a_k theta) 12.7
+   ln theta    130.9  sup later max a_i 0.0874   ln(min a_k theta) 40.6
+   ln theta    366.2  sup later max a_i 0.0874   ln(min a_k theta) 48.7
