@@ -1,0 +1,537 @@
+s2_0_0 stage 0 bracket 2.7e-10 dt 3.27 sep-time 3.85 y_C(0) 0.748 | scale -log r_out 4.321
+s2_0_1 stage 0 bracket 1.2e-11 dt 3.46 sep-time 3.98 y_C(0) 0.771 | scale -log r_out 4.497
+s2_0_2 stage 0 bracket 1.2e-11 dt 3.83 sep-time 4.28 y_C(0) 0.778 | scale -log r_out 5.024
+s2_0_5 stage 0 bracket 6.2e-09 dt 0.93 sep-time 4.19 y_C(0) 1.000 | scale -log r_out 0.930
+s2_0_3 stage 0 bracket 2.7e-10 dt 1.10 sep-time 4.86 y_C(0) 1.000 | scale -log r_out 1.098
+s2_0_4 stage 0 bracket 2.7e-10 dt 1.67 sep-time 6.06 y_C(0) 1.000 | scale -log r_out 1.674
+s2_0_1 stage 1 bracket 2.7e-10 dt 2.27 sep-time 2.70 y_C(0) 0.826 | scale -log r_out 7.967
+s2_0_2 stage 1 bracket 1.2e-11 dt 2.86 sep-time 3.02 y_C(0) 0.861 | scale -log r_out 9.955
+s2_0_0 stage 1 bracket 1.2e-11 dt 3.52 sep-time 3.77 y_C(0) 0.901 | scale -log r_out 9.557
+s2_0_4 stage 1 bracket 3.3e-06 dt 0.01 sep-time 2.42 y_C(0) 0.865 | scale -log r_out 1.730
+s2_0_5 stage 1 bracket 1.4e-07 dt 0.07 sep-time 3.19 y_C(0) 0.993 | scale -log r_out 0.996
+s2_0_1 stage 2 bracket 2.7e-10 dt 2.50 sep-time 3.10 y_C(0) 0.868 | scale -log r_out 11.402
+s2_0_2 stage 2 bracket 2.7e-10 dt 2.50 sep-time 3.07 y_C(0) 0.866 | scale -log r_out 13.407
+s2_0_3 stage 1 bracket 6.2e-09 dt 0.01 sep-time 3.82 y_C(0) 1.000 | scale -log r_out 1.104
+s2_0_0 stage 2 bracket 1.2e-11 dt 3.37 sep-time 3.65 y_C(0) 0.903 | scale -log r_out 14.510
+s2_0_5 stage 2 bracket 1.4e-07 dt 0.01 sep-time 3.18 y_C(0) 1.000 | scale -log r_out 1.002
+s2_0_1 stage 3 bracket 1.2e-11 dt 3.22 sep-time 3.45 y_C(0) 0.890 | scale -log r_out 16.374
+s2_0_4 stage 2 bracket 1.4e-07 dt 0.01 sep-time 4.37 y_C(0) 1.000 | scale -log r_out 1.742
+s2_0_2 stage 3 bracket 1.2e-11 dt 3.19 sep-time 3.41 y_C(0) 0.887 | scale -log r_out 18.404
+s2_0_0 stage 3 bracket 1.2e-11 dt 2.92 sep-time 3.55 y_C(0) 0.906 | scale -log r_out 18.271
+s2_0_3 stage 2 bracket 6.2e-09 dt 0.35 sep-time 4.52 y_C(0) 1.000 | scale -log r_out 1.452
+s2_0_5 stage 3 bracket 1.4e-07 dt 0.01 sep-time 3.18 y_C(0) 1.000 | scale -log r_out 1.008
+s2_0_1 stage 4 bracket 1.2e-11 dt 2.98 sep-time 3.55 y_C(0) 0.904 | scale -log r_out 20.259
+s2_0_2 stage 4 bracket 1.2e-11 dt 2.99 sep-time 3.55 y_C(0) 0.903 | scale -log r_out 22.331
+s2_0_4 stage 3 bracket 1.4e-07 dt 0.02 sep-time 4.39 y_C(0) 1.000 | scale -log r_out 1.760
+s2_0_0 stage 4 bracket 2.7e-10 dt 2.23 sep-time 2.69 y_C(0) 0.828 | scale -log r_out 21.644
+s2_0_1 stage 5 bracket 2.7e-10 dt 2.21 sep-time 2.75 y_C(0) 0.841 | scale -log r_out 23.474
+s2_0_5 stage 4 bracket 1.4e-07 dt 0.01 sep-time 3.18 y_C(0) 1.000 | scale -log r_out 1.014
+s2_0_3 stage 3 bracket 6.2e-09 dt 0.32 sep-time 4.88 y_C(0) 1.000 | scale -log r_out 1.770
+s2_0_2 stage 5 bracket 2.7e-10 dt 2.20 sep-time 2.77 y_C(0) 0.844 | scale -log r_out 25.478
+s2_0_0 stage 5 bracket 1.2e-11 dt 3.30 sep-time 3.52 y_C(0) 0.894 | scale -log r_out 26.752
+s2_0_1 stage 6 bracket 1.2e-11 dt 3.08 sep-time 3.26 y_C(0) 0.876 | scale -log r_out 28.556
+EDGE s2_0_1 swings [7.024 4.209 4.381 4.374 4.373 4.373 4.373 4.373 4.374 4.374 4.373 4.373
+ 4.373 4.366]
+s2_0_4 stage 4 bracket 1.4e-07 dt 0.02 sep-time 4.39 y_C(0) 1.000 | scale -log r_out 1.778
+s2_0_3 stage 4 bracket 1.4e-07 dt 0.01 sep-time 3.07 y_C(0) 1.000 | scale -log r_out 1.776
+s2_0_2 stage 6 bracket 1.2e-11 dt 3.13 sep-time 3.33 y_C(0) 0.881 | scale -log r_out 30.522
+EDGE s2_0_2 swings [7.404 4.246 4.352 4.379 4.372 4.374 4.373 4.374 4.373 4.374 4.373 4.373
+ 4.374 4.374 4.371]
+s2_0_5 stage 5 bracket 6.2e-09 dt 0.97 sep-time 5.35 y_C(0) 1.000 | scale -log r_out 1.986
+s2_0_0 stage 6 bracket 1.2e-11 dt 3.34 sep-time 3.62 y_C(0) 0.902 | scale -log r_out 31.669
+EDGE s2_0_0 swings [6.903 4.208 4.385 4.372 4.374 4.373 4.374 4.374 4.373 4.373 4.374 4.373
+ 4.373 4.373 4.373 4.37 ]
+s2_0_4 stage 5 bracket 1.4e-07 dt 0.02 sep-time 4.40 y_C(0) 1.000 | scale -log r_out 1.796
+s2_0_6 stage 0 bracket 6.2e-09 dt 0.90 sep-time 4.19 y_C(0) 1.000 | scale -log r_out 0.900
+s2_0_3 stage 5 bracket 1.4e-07 dt 0.01 sep-time 3.06 y_C(0) 1.000 | scale -log r_out 1.782
+s2_0_7 stage 0 bracket 6.2e-09 dt 1.07 sep-time 4.19 y_C(0) 0.989 | scale -log r_out 1.074
+s2_0_5 stage 6 bracket 1.4e-07 dt 0.26 sep-time 4.53 y_C(0) 1.000 | scale -log r_out 2.244
+EDGE s2_0_5 swings [6.485]
+s2_0_4 stage 6 bracket 1.4e-07 dt 0.02 sep-time 4.41 y_C(0) 1.000 | scale -log r_out 1.814
+EDGE s2_0_4 swings [6.503]
+s2_0_8 stage 0 bracket 2.7e-10 dt 1.43 sep-time 5.67 y_C(0) 1.000 | scale -log r_out 1.428
+s2_0_6 stage 1 bracket 6.2e-09 dt 0.84 sep-time 5.20 y_C(0) 1.000 | scale -log r_out 1.740
+s2_0_3 stage 6 bracket 6.2e-09 dt 1.06 sep-time 5.27 y_C(0) 1.000 | scale -log r_out 2.838
+EDGE s2_0_3 swings [6.801 0.234 0.02 ]
+s2_0_7 stage 1 bracket 6.2e-09 dt 0.73 sep-time 5.15 y_C(0) 1.000 | scale -log r_out 1.806
+s2_0_9 stage 0 bracket 1.2e-11 dt 3.98 sep-time 4.58 y_C(0) 0.807 | scale -log r_out 5.070
+s2_0_6 stage 2 bracket 3.3e-06 dt 0.01 sep-time 2.38 y_C(0) 1.000 | scale -log r_out 1.746
+s2_0_10 stage 0 bracket 1.2e-11 dt 3.56 sep-time 4.06 y_C(0) 0.780 | scale -log r_out 4.615
+s2_0_11 stage 0 bracket 1.2e-11 dt 3.37 sep-time 3.90 y_C(0) 0.771 | scale -log r_out 4.376
+s2_0_8 stage 1 bracket 6.2e-09 dt 0.58 sep-time 5.13 y_C(0) 1.000 | scale -log r_out 2.004
+s2_0_7 stage 2 bracket 1.4e-07 dt 0.01 sep-time 4.22 y_C(0) 1.000 | scale -log r_out 1.812
+s2_0_9 stage 1 bracket 1.2e-11 dt 3.16 sep-time 3.36 y_C(0) 0.876 | scale -log r_out 10.117
+s2_0_10 stage 1 bracket 2.7e-10 dt 2.29 sep-time 2.75 y_C(0) 0.834 | scale -log r_out 8.040
+s2_0_11 stage 1 bracket 2.7e-10 dt 2.26 sep-time 2.66 y_C(0) 0.817 | scale -log r_out 7.902
+s2_0_6 stage 3 bracket 1.4e-07 dt 0.07 sep-time 4.45 y_C(0) 1.000 | scale -log r_out 1.818
+s2_0_8 stage 2 bracket 1.4e-07 dt 0.01 sep-time 3.78 y_C(0) 1.000 | scale -log r_out 2.010
+s2_0_9 stage 2 bracket 1.2e-11 dt 3.23 sep-time 3.56 y_C(0) 0.899 | scale -log r_out 14.737
+s2_0_10 stage 2 bracket 1.2e-11 dt 3.11 sep-time 3.31 y_C(0) 0.880 | scale -log r_out 13.095
+s2_0_7 stage 3 bracket 1.4e-07 dt 0.01 sep-time 4.22 y_C(0) 1.000 | scale -log r_out 1.818
+s2_0_11 stage 2 bracket 1.2e-11 dt 3.25 sep-time 3.47 y_C(0) 0.891 | scale -log r_out 12.987
+s2_0_6 stage 4 bracket 1.4e-07 dt 0.09 sep-time 4.47 y_C(0) 1.000 | scale -log r_out 1.908
+s2_0_9 stage 3 bracket 1.2e-11 dt 2.74 sep-time 3.10 y_C(0) 0.873 | scale -log r_out 18.808
+s2_0_8 stage 3 bracket 1.4e-07 dt 0.01 sep-time 3.77 y_C(0) 1.000 | scale -log r_out 2.016
+s2_0_10 stage 3 bracket 1.2e-11 dt 3.29 sep-time 3.55 y_C(0) 0.897 | scale -log r_out 18.036
+s2_0_7 stage 4 bracket 1.4e-07 dt 0.01 sep-time 4.22 y_C(0) 1.000 | scale -log r_out 1.824
+s2_0_11 stage 3 bracket 1.2e-11 dt 3.34 sep-time 3.61 y_C(0) 0.901 | scale -log r_out 17.946
+s2_0_9 stage 4 bracket 2.7e-10 dt 2.38 sep-time 2.87 y_C(0) 0.847 | scale -log r_out 22.283
+s2_0_10 stage 4 bracket 2.7e-10 dt 2.79 sep-time 3.40 y_C(0) 0.891 | scale -log r_out 21.752
+s2_0_6 stage 5 bracket 1.4e-07 dt 0.16 sep-time 4.51 y_C(0) 1.000 | scale -log r_out 2.070
+s2_0_8 stage 4 bracket 1.4e-07 dt 0.01 sep-time 3.78 y_C(0) 1.000 | scale -log r_out 2.022
+s2_0_11 stage 4 bracket 1.2e-11 dt 2.93 sep-time 3.51 y_C(0) 0.902 | scale -log r_out 21.791
+s2_0_9 stage 5 bracket 1.2e-11 dt 3.29 sep-time 3.51 y_C(0) 0.894 | scale -log r_out 27.378
+s2_0_7 stage 5 bracket 1.4e-07 dt 0.01 sep-time 4.22 y_C(0) 1.000 | scale -log r_out 1.830
+s2_0_10 stage 5 bracket 1.2e-11 dt 3.41 sep-time 3.68 y_C(0) 0.905 | scale -log r_out 26.794
+s2_0_11 stage 5 bracket 2.7e-10 dt 2.22 sep-time 2.71 y_C(0) 0.832 | scale -log r_out 25.114
+s2_0_6 stage 6 bracket 1.4e-07 dt 0.68 sep-time 4.59 y_C(0) 1.000 | scale -log r_out 2.754
+EDGE s2_0_6 swings [6.481]
+s2_0_8 stage 5 bracket 1.4e-07 dt 0.01 sep-time 3.77 y_C(0) 1.000 | scale -log r_out 2.028
+s2_0_9 stage 6 bracket 1.2e-11 dt 3.35 sep-time 3.62 y_C(0) 0.901 | scale -log r_out 32.342
+EDGE s2_0_9 swings [7.759 4.597 4.275 4.394 4.369 4.374 4.373 4.374 4.374 4.374 4.374 4.374
+ 4.373 4.373 4.373 4.371]
+s2_0_7 stage 6 bracket 1.4e-07 dt 0.01 sep-time 4.22 y_C(0) 1.000 | scale -log r_out 1.836
+EDGE s2_0_7 swings [6.474]
+s2_0_10 stage 6 bracket 1.2e-11 dt 3.01 sep-time 3.62 y_C(0) 0.909 | scale -log r_out 30.653
+EDGE s2_0_10 swings [7.155 4.257 4.364 4.377 4.372 4.374 4.373 4.373 4.374 4.374 4.374 4.374
+ 4.373 4.374 4.373 4.372]
+s2_0_11 stage 6 bracket 1.2e-11 dt 3.30 sep-time 3.52 y_C(0) 0.894 | scale -log r_out 30.222
+EDGE s2_0_11 swings [6.941 4.219 4.381 4.373 4.373 4.373 4.374 4.374 4.374 4.374 4.374 4.374
+ 4.374 4.374 4.373]
+s2_0_8 stage 6 bracket 1.4e-07 dt 0.01 sep-time 3.77 y_C(0) 1.000 | scale -log r_out 2.034
+EDGE s2_0_8 swings [6.525]
+s2_0.4_0 stage 0 bracket 1.2e-11 dt 3.97 sep-time 4.41 y_C(0) 0.706 | scale -log r_out 5.510
+s2_0.4_1 stage 0 bracket 1.2e-11 dt 3.66 sep-time 4.50 y_C(0) 0.733 | scale -log r_out 4.771
+s2_0.4_5 stage 0 bracket 6.2e-09 dt 0.60 sep-time 4.10 y_C(0) 0.935 | scale -log r_out 0.600
+s2_0.4_2 stage 0 bracket 5.1e-13 dt 4.58 sep-time 4.89 y_C(0) 0.737 | scale -log r_out 6.196
+s2_0.4_4 stage 0 bracket 6.2e-09 dt 0.68 sep-time 4.06 y_C(0) 0.905 | scale -log r_out 0.698
+s2_0.4_3 stage 0 bracket 2.7e-10 dt 2.60 sep-time 5.24 y_C(0) 0.878 | scale -log r_out 2.750
+s2_0.4_0 stage 1 bracket 5.1e-13 dt 3.64 sep-time 3.87 y_C(0) 0.903 | scale -log r_out 10.856
+s2_0.4_1 stage 1 bracket 1.2e-11 dt 2.84 sep-time 3.13 y_C(0) 0.824 | scale -log r_out 9.109
+s2_0.4_2 stage 1 bracket 1.2e-11 dt 3.32 sep-time 3.56 y_C(0) 0.894 | scale -log r_out 11.229
+s2_0.4_5 stage 1 bracket 6.2e-09 dt 0.19 sep-time 4.80 y_C(0) 1.000 | scale -log r_out 0.786
+s2_0.4_0 stage 2 bracket 2.7e-10 dt 2.34 sep-time 2.78 y_C(0) 0.835 | scale -log r_out 14.394
+s2_0.4_1 stage 2 bracket 2.7e-10 dt 2.28 sep-time 2.65 y_C(0) 0.819 | scale -log r_out 12.745
+s2_0.4_4 stage 1 bracket 6.2e-09 dt 0.07 sep-time 4.16 y_C(0) 1.000 | scale -log r_out 0.770
+s2_0.4_3 stage 1 bracket 1.4e-07 dt 0.01 sep-time 3.79 y_C(0) 1.000 | scale -log r_out 2.756
+s2_0.4_2 stage 2 bracket 1.2e-11 dt 3.41 sep-time 3.65 y_C(0) 0.902 | scale -log r_out 16.375
+s2_0.4_0 stage 3 bracket 1.2e-11 dt 3.39 sep-time 3.64 y_C(0) 0.902 | scale -log r_out 19.477
+s2_0.4_1 stage 3 bracket 1.2e-11 dt 3.35 sep-time 3.64 y_C(0) 0.903 | scale -log r_out 17.659
+s2_0.4_5 stage 2 bracket 6.2e-09 dt 0.41 sep-time 4.85 y_C(0) 1.000 | scale -log r_out 1.200
+s2_0.4_3 stage 2 bracket 1.4e-07 dt 0.01 sep-time 3.79 y_C(0) 1.000 | scale -log r_out 2.762
+s2_0.4_4 stage 2 bracket 6.2e-09 dt 0.13 sep-time 4.72 y_C(0) 1.000 | scale -log r_out 0.902
+s2_0.4_2 stage 3 bracket 1.2e-11 dt 3.37 sep-time 3.64 y_C(0) 0.903 | scale -log r_out 21.338
+s2_0.4_0 stage 4 bracket 1.2e-11 dt 3.19 sep-time 3.65 y_C(0) 0.907 | scale -log r_out 23.763
+s2_0.4_1 stage 4 bracket 1.2e-11 dt 2.91 sep-time 3.53 y_C(0) 0.905 | scale -log r_out 21.422
+s2_0.4_5 stage 3 bracket 1.4e-07 dt 0.01 sep-time 2.94 y_C(0) 0.910 | scale -log r_out 1.206
+s2_0.4_3 stage 3 bracket 1.4e-07 dt 0.01 sep-time 3.80 y_C(0) 1.000 | scale -log r_out 2.768
+s2_0.4_2 stage 4 bracket 1.2e-11 dt 2.90 sep-time 3.51 y_C(0) 0.903 | scale -log r_out 25.097
+s2_0.4_0 stage 5 bracket 1.2e-11 dt 2.71 sep-time 2.94 y_C(0) 0.856 | scale -log r_out 28.227
+s2_0.4_1 stage 5 bracket 2.7e-10 dt 2.22 sep-time 2.67 y_C(0) 0.826 | scale -log r_out 24.814
+s2_0.4_4 stage 3 bracket 6.2e-09 dt 0.35 sep-time 4.78 y_C(0) 1.000 | scale -log r_out 1.250
+s2_0.4_2 stage 5 bracket 2.7e-10 dt 2.23 sep-time 2.67 y_C(0) 0.826 | scale -log r_out 28.519
+s2_0.4_0 stage 6 bracket 1.2e-11 dt 3.32 sep-time 3.59 y_C(0) 0.899 | scale -log r_out 33.171
+EDGE s2_0.4_0 swings [8.111 5.124 4.203 4.406 4.367 4.375 4.373 4.374 4.373 4.374 4.374 4.374
+ 4.373 4.373 4.373 4.374 4.373]
+s2_0.4_5 stage 4 bracket 6.2e-09 dt 1.71 sep-time 5.37 y_C(0) 1.000 | scale -log r_out 2.916
+s2_0.4_1 stage 6 bracket 1.2e-11 dt 3.32 sep-time 3.58 y_C(0) 0.898 | scale -log r_out 29.828
+EDGE s2_0.4_1 swings [8.138 5.237 4.195 4.408 4.367 4.375 4.373 4.374 4.373 4.373 4.373 4.373
+ 4.374 4.373 4.372]
+s2_0.4_3 stage 4 bracket 1.4e-07 dt 0.01 sep-time 3.80 y_C(0) 1.000 | scale -log r_out 2.774
+s2_0.4_2 stage 6 bracket 1.2e-11 dt 3.23 sep-time 3.47 y_C(0) 0.891 | scale -log r_out 33.478
+EDGE s2_0.4_2 swings [8.187 5.675 4.178 4.41  4.366 4.375 4.373 4.374 4.373 4.373 4.373 4.374
+ 4.374 4.374 4.374 4.374 4.373]
+s2_0.4_5 stage 5 bracket 3.3e-06 dt 0.01 sep-time 2.77 y_C(0) 1.000 | scale -log r_out 2.922
+s2_0.4_4 stage 4 bracket 6.2e-09 dt 1.32 sep-time 5.12 y_C(0) 1.000 | scale -log r_out 2.570
+s2_0.4_3 stage 5 bracket 1.4e-07 dt 0.01 sep-time 3.80 y_C(0) 1.000 | scale -log r_out 2.780
+s2_0.4_7 stage 0 bracket 6.2e-09 dt 0.66 sep-time 4.08 y_C(0) 0.914 | scale -log r_out 0.668
+s2_0.4_6 stage 0 bracket 6.2e-09 dt 0.59 sep-time 4.10 y_C(0) 0.939 | scale -log r_out 0.594
+s2_0.4_4 stage 5 bracket 3.3e-06 dt 0.01 sep-time 2.17 y_C(0) 0.745 | scale -log r_out 2.775
+s2_0.4_5 stage 6 bracket 3.3e-06 dt 0.01 sep-time 2.77 y_C(0) 1.000 | scale -log r_out 2.928
+EDGE s2_0.4_5 swings [7.993]
+s2_0.4_7 stage 1 bracket 1.4e-07 dt 0.01 sep-time 3.10 y_C(0) 0.937 | scale -log r_out 0.674
+s2_0.4_8 stage 0 bracket 2.7e-10 dt 1.34 sep-time 5.75 y_C(0) 1.000 | scale -log r_out 1.338
+s2_0.4_3 stage 6 bracket 1.4e-07 dt 0.01 sep-time 3.81 y_C(0) 1.000 | scale -log r_out 2.786
+EDGE s2_0.4_3 swings [8.213]
+s2_0.4_4 stage 6 bracket 3.3e-06 dt 0.01 sep-time 2.42 y_C(0) 0.888 | scale -log r_out 2.805
+EDGE s2_0.4_4 swings [8.125]
+s2_0.4_6 stage 1 bracket 6.2e-09 dt 0.20 sep-time 4.81 y_C(0) 1.000 | scale -log r_out 0.792
+s2_0.4_9 stage 0 bracket 5.1e-13 dt 4.99 sep-time 5.43 y_C(0) 0.790 | scale -log r_out 6.290
+s2_0.4_7 stage 2 bracket 6.2e-09 dt 0.09 sep-time 4.72 y_C(0) 1.000 | scale -log r_out 0.764
+s2_0.4_8 stage 1 bracket 6.2e-09 dt 0.73 sep-time 4.78 y_C(0) 1.000 | scale -log r_out 2.070
+s2_0.4_6 stage 2 bracket 1.4e-07 dt 0.01 sep-time 3.02 y_C(0) 0.957 | scale -log r_out 0.798
+s2_0.4_10 stage 0 bracket 5.1e-13 dt 4.12 sep-time 4.64 y_C(0) 0.742 | scale -log r_out 5.443
+s2_0.4_11 stage 0 bracket 1.2e-11 dt 3.93 sep-time 4.43 y_C(0) 0.711 | scale -log r_out 5.390
+s2_0.4_10 stage 1 bracket 2.7e-10 dt 2.50 sep-time 2.90 y_C(0) 0.813 | scale -log r_out 9.243
+s2_0.4_9 stage 1 bracket 1.2e-11 dt 3.53 sep-time 3.82 y_C(0) 0.903 | scale -log r_out 11.362
+s2_0.4_8 stage 2 bracket 1.4e-07 dt 0.01 sep-time 2.96 y_C(0) 1.000 | scale -log r_out 2.076
+s2_0.4_7 stage 3 bracket 6.2e-09 dt 0.14 sep-time 4.73 y_C(0) 1.000 | scale -log r_out 0.908
+s2_0.4_11 stage 1 bracket 5.1e-13 dt 3.67 sep-time 3.85 y_C(0) 0.895 | scale -log r_out 11.022
+s2_0.4_6 stage 3 bracket 6.2e-09 dt 0.48 sep-time 4.87 y_C(0) 1.000 | scale -log r_out 1.278
+s2_0.4_9 stage 2 bracket 1.2e-11 dt 2.99 sep-time 3.57 y_C(0) 0.906 | scale -log r_out 15.251
+s2_0.4_10 stage 2 bracket 1.2e-11 dt 3.13 sep-time 3.74 y_C(0) 0.914 | scale -log r_out 13.230
+s2_0.4_8 stage 3 bracket 1.4e-07 dt 0.01 sep-time 2.96 y_C(0) 1.000 | scale -log r_out 2.082
+s2_0.4_9 stage 3 bracket 2.7e-10 dt 2.22 sep-time 2.74 y_C(0) 0.837 | scale -log r_out 18.516
+s2_0.4_7 stage 4 bracket 1.4e-07 dt 0.01 sep-time 2.98 y_C(0) 0.945 | scale -log r_out 0.914
+s2_0.4_11 stage 2 bracket 1.2e-11 dt 3.27 sep-time 3.53 y_C(0) 0.896 | scale -log r_out 15.959
+s2_0.4_10 stage 3 bracket 1.2e-11 dt 2.68 sep-time 2.86 y_C(0) 0.846 | scale -log r_out 17.906
+s2_0.4_6 stage 4 bracket 1.4e-07 dt 0.01 sep-time 2.98 y_C(0) 0.882 | scale -log r_out 1.315
+s2_0.4_8 stage 4 bracket 1.4e-07 dt 0.01 sep-time 2.96 y_C(0) 1.000 | scale -log r_out 2.088
+s2_0.4_9 stage 4 bracket 1.2e-11 dt 3.13 sep-time 3.37 y_C(0) 0.885 | scale -log r_out 23.370
+s2_0.4_11 stage 3 bracket 1.2e-11 dt 3.16 sep-time 3.59 y_C(0) 0.904 | scale -log r_out 20.241
+s2_0.4_10 stage 4 bracket 1.2e-11 dt 3.25 sep-time 3.47 y_C(0) 0.891 | scale -log r_out 22.962
+s2_0.4_6 stage 5 bracket 1.4e-07 dt 0.01 sep-time 3.07 y_C(0) 0.901 | scale -log r_out 1.330
+s2_0.4_7 stage 5 bracket 6.2e-09 dt 0.47 sep-time 4.82 y_C(0) 1.000 | scale -log r_out 1.388
+s2_0.4_9 stage 5 bracket 2.7e-10 dt 2.80 sep-time 3.41 y_C(0) 0.891 | scale -log r_out 27.082
+s2_0.4_8 stage 5 bracket 1.4e-07 dt 0.01 sep-time 2.95 y_C(0) 1.000 | scale -log r_out 2.094
+s2_0.4_11 stage 4 bracket 1.2e-11 dt 2.69 sep-time 2.90 y_C(0) 0.853 | scale -log r_out 24.763
+s2_0.4_10 stage 5 bracket 1.2e-11 dt 3.07 sep-time 3.54 y_C(0) 0.901 | scale -log r_out 27.108
+s2_0.4_6 stage 6 bracket 6.2e-09 dt 1.97 sep-time 5.49 y_C(0) 1.000 | scale -log r_out 3.304
+EDGE s2_0.4_6 swings [7.978]
+s2_0.4_9 stage 6 bracket 1.2e-11 dt 3.40 sep-time 3.64 y_C(0) 0.902 | scale -log r_out 32.194
+EDGE s2_0.4_9 swings [8.185 6.574 4.248 4.384 4.372 4.374 4.373 4.374 4.374 4.373 4.373 4.373
+ 4.374 4.374 4.373 4.372]
+s2_0.4_11 stage 5 bracket 1.2e-11 dt 3.33 sep-time 3.60 y_C(0) 0.900 | scale -log r_out 29.717
+s2_0.4_8 stage 6 bracket 1.4e-07 dt 0.01 sep-time 2.95 y_C(0) 1.000 | scale -log r_out 2.100
+EDGE s2_0.4_8 swings [8.15]
+s2_0.4_10 stage 6 bracket 1.2e-11 dt 2.66 sep-time 2.87 y_C(0) 0.849 | scale -log r_out 31.631
+EDGE s2_0.4_10 swings [8.14  5.421 4.199 4.406 4.367 4.375 4.373 4.373 4.373 4.373 4.373 4.373
+ 4.374 4.374 4.374 4.372]
+s2_0.4_7 stage 6 bracket 6.2e-09 dt 1.99 sep-time 5.59 y_C(0) 1.000 | scale -log r_out 3.374
+EDGE s2_0.4_7 swings [8.042]
+s3_0 stage 0 bracket 2.7e-10 dt 1.77 sep-time 2.89 y_C(0) 0.564 | scale -log r_out 3.295
+s2_0.4_11 stage 6 bracket 1.2e-11 dt 3.05 sep-time 3.59 y_C(0) 0.905 | scale -log r_out 33.724
+EDGE s2_0.4_11 swings [8.112 5.171 4.203 4.406 4.367 4.375 4.373 4.373 4.373 4.373 4.374 4.373
+ 4.373 4.374 4.373 4.374 4.373 4.372]
+s3_0 stage 1 bracket 2.7e-10 dt 2.80 sep-time 3.29 y_C(0) 0.763 | scale -log r_out 7.189
+s3_3 stage 0 bracket 2.7e-10 dt 1.06 sep-time 5.41 y_C(0) 1.000 | scale -log r_out 1.062
+s3_0 stage 2 bracket 1.2e-11 dt 3.34 sep-time 3.61 y_C(0) 0.902 | scale -log r_out 12.151
+s3_3 stage 1 bracket 6.2e-09 dt 0.15 sep-time 4.51 y_C(0) 1.000 | scale -log r_out 1.212
+s3_2 stage 0 bracket 6.2e-09 dt 0.04 sep-time 3.75 y_C(0) 0.829 | scale -log r_out 0.134
+s3_4 stage 0 bracket 1.2e-11 dt 3.70 sep-time 3.96 y_C(0) 0.414 | scale -log r_out 5.298
+s3_0 stage 3 bracket 1.2e-11 dt 3.14 sep-time 3.60 y_C(0) 0.905 | scale -log r_out 16.388
+s3_1 stage 0 bracket 2.7e-10 dt 4.60 sep-time 7.31 y_C(0) 1.000 | scale -log r_out 4.602
+s3_5 stage 0 bracket 2.7e-10 dt 3.04 sep-time 3.95 y_C(0) 0.565 | scale -log r_out 4.284
+s3_2 stage 1 bracket 6.2e-09 dt 0.01 sep-time 3.97 y_C(0) 0.918 | scale -log r_out 0.140
+s3_4 stage 1 bracket 1.2e-11 dt 2.92 sep-time 3.10 y_C(0) 0.865 | scale -log r_out 10.184
+s3_0 stage 4 bracket 1.2e-11 dt 2.69 sep-time 2.89 y_C(0) 0.851 | scale -log r_out 20.988
+s3_3 stage 2 bracket 6.2e-09 dt 0.39 sep-time 4.85 y_C(0) 1.000 | scale -log r_out 1.602
+s3_1 stage 1 bracket 7.6e-05 dt 1.22 sep-time 3.89 y_C(0) 1.000 | scale -log r_out 5.826
+s3_4 stage 2 bracket 1.2e-11 dt 3.30 sep-time 3.54 y_C(0) 0.896 | scale -log r_out 15.214
+s3_5 stage 1 bracket 6.2e-09 dt 1.87 sep-time 5.69 y_C(0) 1.000 | scale -log r_out 6.150
+s3_3 stage 3 bracket 1.4e-07 dt 0.01 sep-time 3.59 y_C(0) 1.000 | scale -log r_out 1.608
+s3_0 stage 5 bracket 1.2e-11 dt 3.34 sep-time 3.59 y_C(0) 0.899 | scale -log r_out 26.017
+s3_1 stage 2 bracket 7.6e-05 dt 1.01 sep-time 3.71 y_C(0) 1.000 | scale -log r_out 6.834
+s3_2 stage 2 bracket 6.2e-09 dt 0.01 sep-time 3.97 y_C(0) 0.919 | scale -log r_out 0.146
+s3_4 stage 3 bracket 1.2e-11 dt 2.95 sep-time 3.54 y_C(0) 0.904 | scale -log r_out 19.058
+s3_2 stage 3 bracket 1.4e-07 dt 0.01 sep-time 3.31 y_C(0) 0.756 | scale -log r_out 0.336
+s3_3 stage 4 bracket 1.4e-07 dt 0.01 sep-time 3.60 y_C(0) 1.000 | scale -log r_out 1.614
+s3_0 stage 6 bracket 1.2e-11 dt 3.19 sep-time 3.64 y_C(0) 0.907 | scale -log r_out 30.297
+EDGE s3_0 swings [6.264 4.252 4.396 4.369 4.374 4.373 4.374 4.374 4.374 4.373 4.374 4.373
+ 4.373 4.374 4.37 ]
+s3_1 stage 3 bracket 7.6e-05 dt 1.16 sep-time 3.79 y_C(0) 1.000 | scale -log r_out 7.998
+s3_4 stage 4 bracket 2.7e-10 dt 2.21 sep-time 2.73 y_C(0) 0.836 | scale -log r_out 22.321
+s3_5 stage 2 bracket 1.4e-07 dt 2.09 sep-time 5.03 y_C(0) 1.000 | scale -log r_out 8.244
+s3_1 stage 4 bracket 1.7e-03 dt 0.01 sep-time 1.36 y_C(0) 1.000 | scale -log r_out 8.004
+s3_5 stage 3 bracket 7.6e-05 dt 0.01 sep-time 2.56 y_C(0) 1.000 | scale -log r_out 8.250
+s3_3 stage 5 bracket 1.4e-07 dt 0.01 sep-time 3.62 y_C(0) 1.000 | scale -log r_out 1.620
+s3_2 stage 4 bracket 6.2e-09 dt 0.16 sep-time 4.47 y_C(0) 1.000 | scale -log r_out 0.492
+s3_4 stage 5 bracket 1.2e-11 dt 3.24 sep-time 3.46 y_C(0) 0.891 | scale -log r_out 27.370
+s3_6 stage 0 bracket 6.2e-09 dt 1.50 sep-time 3.55 y_C(0) 0.545 | scale -log r_out 2.776
+s3_5 stage 4 bracket 7.6e-05 dt 0.01 sep-time 2.56 y_C(0) 1.000 | scale -log r_out 8.256
+s3_1 stage 5 bracket 7.6e-05 dt 2.35 sep-time 4.91 y_C(0) 1.000 | scale -log r_out 10.350
+s3_3 stage 6 bracket 1.4e-07 dt 0.01 sep-time 3.64 y_C(0) 1.000 | scale -log r_out 1.626
+EDGE s3_3 swings []
+s3_4 stage 6 bracket 1.2e-11 dt 3.26 sep-time 3.61 y_C(0) 0.903 | scale -log r_out 31.973
+EDGE s3_4 swings [9.52  4.333 4.372 4.374 4.373 4.373 4.373 4.374 4.374 4.373 4.374 4.374
+ 4.373 4.373 4.374 4.373]
+s3_6 stage 1 bracket 1.4e-07 dt 0.43 sep-time 3.78 y_C(0) 1.000 | scale -log r_out 3.208
+s3_5 stage 5 bracket 7.6e-05 dt 0.01 sep-time 2.56 y_C(0) 1.000 | scale -log r_out 8.262
+s3_2 stage 5 bracket 6.2e-09 dt 0.04 sep-time 4.41 y_C(0) 1.000 | scale -log r_out 0.528
+s3_1 stage 6 bracket 5.2e-03 dt 0.01 sep-time 0.56 y_C(0) 1.000 | scale -log r_out 10.356
+EDGE s3_1 swings [6.923 0.022 2.836]
+s3_8 stage 0 bracket 2.7e-10 dt 2.91 sep-time 3.22 y_C(0) 0.464 | scale -log r_out 4.574
+s3_5 stage 6 bracket 7.6e-05 dt 0.01 sep-time 2.56 y_C(0) 1.000 | scale -log r_out 8.268
+EDGE s3_5 swings [6.024]
+s3_7 stage 0 bracket 6.2e-09 dt 0.01 sep-time 4.02 y_C(0) 1.000 | scale -log r_out 0.006
+s3_2 stage 6 bracket 1.4e-07 dt 0.01 sep-time 3.65 y_C(0) 0.906 | scale -log r_out 0.538
+EDGE s3_2 swings []
+s3_9 stage 0 bracket 1.4e-07 dt 0.44 sep-time 2.39 y_C(0) 0.583 | scale -log r_out 0.957
+s3_6 stage 2 bracket 1.4e-07 dt 0.07 sep-time 3.78 y_C(0) 1.000 | scale -log r_out 3.274
+s3_8 stage 1 bracket 1.2e-11 dt 2.83 sep-time 3.01 y_C(0) 0.855 | scale -log r_out 9.436
+s3_10 stage 0 bracket 6.2e-09 dt 0.37 sep-time 4.39 y_C(0) 0.582 | scale -log r_out 0.845
+s3_11 stage 0 bracket 2.7e-10 dt 3.33 sep-time 4.40 y_C(0) 0.509 | scale -log r_out 4.981
+s3_7 stage 1 bracket 6.2e-09 dt 0.01 sep-time 4.01 y_C(0) 1.000 | scale -log r_out 0.012
+s3_9 stage 1 bracket 1.4e-07 dt 1.54 sep-time 3.64 y_C(0) 0.779 | scale -log r_out 2.804
+s3_8 stage 2 bracket 1.2e-11 dt 3.25 sep-time 3.46 y_C(0) 0.890 | scale -log r_out 14.571
+s3_6 stage 3 bracket 1.4e-07 dt 0.06 sep-time 3.80 y_C(0) 1.000 | scale -log r_out 3.334
+s3_9 stage 2 bracket 3.3e-06 dt 0.14 sep-time 2.77 y_C(0) 1.000 | scale -log r_out 2.942
+s3_6 stage 4 bracket 3.3e-06 dt 0.01 sep-time 2.67 y_C(0) 1.000 | scale -log r_out 3.340
+s3_8 stage 3 bracket 1.2e-11 dt 3.35 sep-time 3.56 y_C(0) 0.897 | scale -log r_out 19.753
+s3_7 stage 2 bracket 6.2e-09 dt 0.01 sep-time 4.01 y_C(0) 1.000 | scale -log r_out 0.018
+s3_10 stage 1 bracket 5.1e-13 dt 4.84 sep-time 5.11 y_C(0) 0.601 | scale -log r_out 7.286
+s3_11 stage 1 bracket 5.1e-13 dt 4.80 sep-time 5.32 y_C(0) 0.941 | scale -log r_out 10.832
+s3_6 stage 5 bracket 3.3e-06 dt 0.01 sep-time 2.67 y_C(0) 1.000 | scale -log r_out 3.346
+s3_9 stage 3 bracket 3.3e-06 dt 0.01 sep-time 2.72 y_C(0) 1.000 | scale -log r_out 2.948
+s3_8 stage 4 bracket 1.2e-11 dt 3.34 sep-time 3.60 y_C(0) 0.900 | scale -log r_out 24.753
+s3_10 stage 2 bracket 1.2e-11 dt 3.20 sep-time 3.44 y_C(0) 0.892 | scale -log r_out 12.228
+s3_11 stage 2 bracket 1.2e-11 dt 3.17 sep-time 3.41 y_C(0) 0.887 | scale -log r_out 15.757
+s3_7 stage 3 bracket 6.2e-09 dt 0.01 sep-time 4.01 y_C(0) 1.000 | scale -log r_out 0.024
+s3_9 stage 4 bracket 3.3e-06 dt 0.01 sep-time 2.72 y_C(0) 1.000 | scale -log r_out 2.954
+s3_8 stage 5 bracket 1.2e-11 dt 2.92 sep-time 3.50 y_C(0) 0.902 | scale -log r_out 28.586
+s3_6 stage 6 bracket 1.4e-07 dt 0.06 sep-time 3.83 y_C(0) 1.000 | scale -log r_out 3.406
+EDGE s3_6 swings []
+s3_10 stage 3 bracket 1.2e-11 dt 3.19 sep-time 3.62 y_C(0) 0.905 | scale -log r_out 16.554
+s3_11 stage 3 bracket 1.2e-11 dt 2.98 sep-time 3.50 y_C(0) 0.901 | scale -log r_out 19.712
+s3_8 stage 6 bracket 2.7e-10 dt 2.22 sep-time 2.71 y_C(0) 0.832 | scale -log r_out 31.907
+EDGE s3_8 swings [4.51  4.316 4.385 4.371 4.374 4.373 4.374 4.373 4.373 4.373 4.374 4.373
+ 4.374 4.374 4.373 4.368]
+s3_9 stage 5 bracket 3.3e-06 dt 0.01 sep-time 2.72 y_C(0) 1.000 | scale -log r_out 2.960
+s3_7 stage 4 bracket 6.2e-09 dt 0.01 sep-time 4.01 y_C(0) 1.000 | scale -log r_out 0.030
+s3_11 stage 4 bracket 2.7e-10 dt 2.20 sep-time 2.75 y_C(0) 0.841 | scale -log r_out 22.903
+s3_10 stage 4 bracket 1.2e-11 dt 2.73 sep-time 2.95 y_C(0) 0.858 | scale -log r_out 21.077
+s3_12 stage 0 bracket 1.2e-11 dt 3.20 sep-time 3.83 y_C(0) 0.557 | scale -log r_out 5.071
+s3_9 stage 6 bracket 3.3e-06 dt 0.01 sep-time 2.72 y_C(0) 1.000 | scale -log r_out 2.966
+EDGE s3_9 swings []
+s3_13 stage 0 bracket 1.2e-11 dt 3.60 sep-time 3.93 y_C(0) 0.401 | scale -log r_out 5.031
+rand_1 stage 0 bracket 1.3e-06 dt 0.41 sep-time 0.63 y_C(0) 0.396 | scale -log r_out 2.162
+s3_11 stage 5 bracket 1.2e-11 dt 3.16 sep-time 3.37 y_C(0) 0.884 | scale -log r_out 27.921
+s3_10 stage 5 bracket 1.2e-11 dt 3.17 sep-time 3.40 y_C(0) 0.887 | scale -log r_out 26.059
+s3_12 stage 1 bracket 1.2e-11 dt 3.20 sep-time 3.73 y_C(0) 0.869 | scale -log r_out 9.295
+s3_7 stage 5 bracket 6.2e-09 dt 0.01 sep-time 4.01 y_C(0) 1.000 | scale -log r_out 0.036
+s3_13 stage 1 bracket 2.7e-10 dt 2.29 sep-time 2.71 y_C(0) 0.825 | scale -log r_out 8.534
+rand_1 stage 1 bracket 1.2e-11 dt 3.19 sep-time 3.42 y_C(0) 0.892 | scale -log r_out 7.135
+s3_11 stage 6 bracket 1.2e-11 dt 3.11 sep-time 3.55 y_C(0) 0.901 | scale -log r_out 32.162
+EDGE s3_11 swings [5.851 4.206 4.405 4.367 4.375 4.373 4.374 4.374 4.374 4.374 4.373 4.373
+ 4.373 4.374 4.373]
+s3_12 stage 2 bracket 2.7e-10 dt 2.44 sep-time 2.98 y_C(0) 0.856 | scale -log r_out 12.763
+rand_2 stage 0 bracket 1.3e-06 dt 0.18 sep-time 0.41 y_C(0) 0.278 | scale -log r_out 1.848
+s3_10 stage 6 bracket 1.2e-11 dt 3.37 sep-time 3.62 y_C(0) 0.901 | scale -log r_out 31.119
+EDGE s3_10 swings [9.905 4.209 4.39  4.371 4.374 4.373 4.373 4.374 4.373 4.373 4.374 4.374
+ 4.373 4.374 4.373]
+s3_13 stage 2 bracket 1.2e-11 dt 3.07 sep-time 3.27 y_C(0) 0.877 | scale -log r_out 13.480
+rand_3 stage 0 bracket 1.7e-07 dt 0.70 sep-time 0.90 y_C(0) 0.464 | scale -log r_out 2.569
+s3_7 stage 6 bracket 6.2e-09 dt 0.01 sep-time 4.01 y_C(0) 1.000 | scale -log r_out 0.042
+EDGE s3_7 swings []
+rand_4 stage 0 bracket 4.0e-07 dt 0.47 sep-time 0.78 y_C(0) 0.476 | scale -log r_out 1.895
+s3_12 stage 3 bracket 1.2e-11 dt 3.31 sep-time 3.53 y_C(0) 0.895 | scale -log r_out 17.883
+rand_1 stage 2 bracket 1.2e-11 dt 3.33 sep-time 3.61 y_C(0) 0.900 | scale -log r_out 12.071
+rand_2 stage 1 bracket 1.2e-11 dt 3.05 sep-time 3.29 y_C(0) 0.895 | scale -log r_out 6.604
+rand_3 stage 1 bracket 1.2e-11 dt 3.35 sep-time 3.60 y_C(0) 0.900 | scale -log r_out 7.610
+s3_13 stage 3 bracket 1.2e-11 dt 3.13 sep-time 3.49 y_C(0) 0.896 | scale -log r_out 17.903
+rand_4 stage 1 bracket 1.2e-11 dt 3.24 sep-time 3.51 y_C(0) 0.904 | scale -log r_out 6.765
+rand_1 stage 3 bracket 1.2e-11 dt 3.05 sep-time 3.61 y_C(0) 0.907 | scale -log r_out 16.051
+s3_12 stage 4 bracket 1.2e-11 dt 3.39 sep-time 3.63 y_C(0) 0.901 | scale -log r_out 23.010
+rand_2 stage 2 bracket 1.2e-11 dt 3.32 sep-time 3.60 y_C(0) 0.900 | scale -log r_out 11.530
+s3_13 stage 4 bracket 1.2e-11 dt 2.68 sep-time 2.93 y_C(0) 0.856 | scale -log r_out 22.278
+rand_3 stage 2 bracket 1.2e-11 dt 3.19 sep-time 3.65 y_C(0) 0.907 | scale -log r_out 11.878
+rand_1 stage 4 bracket 2.7e-10 dt 2.20 sep-time 2.78 y_C(0) 0.847 | scale -log r_out 19.173
+rand_4 stage 2 bracket 1.2e-11 dt 3.20 sep-time 3.67 y_C(0) 0.908 | scale -log r_out 11.035
+s3_12 stage 5 bracket 1.2e-11 dt 3.28 sep-time 3.63 y_C(0) 0.904 | scale -log r_out 27.615
+rand_2 stage 3 bracket 1.2e-11 dt 2.98 sep-time 3.58 y_C(0) 0.906 | scale -log r_out 15.396
+rand_3 stage 3 bracket 1.2e-11 dt 2.72 sep-time 2.93 y_C(0) 0.856 | scale -log r_out 16.419
+rand_1 stage 5 bracket 2.7e-10 dt 2.51 sep-time 3.13 y_C(0) 0.871 | scale -log r_out 22.599
+s3_13 stage 5 bracket 1.2e-11 dt 3.37 sep-time 3.64 y_C(0) 0.902 | scale -log r_out 27.270
+rand_4 stage 3 bracket 1.2e-11 dt 2.71 sep-time 2.93 y_C(0) 0.856 | scale -log r_out 15.549
+rand_2 stage 4 bracket 2.7e-10 dt 2.22 sep-time 2.74 y_C(0) 0.838 | scale -log r_out 18.657
+s3_12 stage 6 bracket 1.2e-11 dt 2.76 sep-time 3.10 y_C(0) 0.871 | scale -log r_out 31.761
+EDGE s3_12 swings [6.957 4.201 4.407 4.367 4.375 4.373 4.373 4.373 4.373 4.373 4.373 4.374
+ 4.374 4.374 4.374 4.353]
+rand_5 stage 0 bracket 1.7e-07 dt 0.34 sep-time 0.57 y_C(0) 0.368 | scale -log r_out 2.014
+rand_3 stage 4 bracket 1.2e-11 dt 3.26 sep-time 3.51 y_C(0) 0.894 | scale -log r_out 21.397
+rand_1 stage 6 bracket 1.2e-11 dt 3.28 sep-time 3.53 y_C(0) 0.895 | scale -log r_out 27.559
+EDGE rand_1 swings [0.726 0.601 1.806 3.888 4.375 4.373 4.374 4.374 4.374 4.374 4.374 4.374
+ 4.374 4.373 4.374 4.374 4.374 4.372]
+s3_13 stage 6 bracket 1.2e-11 dt 3.11 sep-time 3.61 y_C(0) 0.906 | scale -log r_out 31.391
+EDGE s3_13 swings [9.354 4.245 4.388 4.371 4.374 4.373 4.373 4.373 4.373 4.373 4.373 4.374
+ 4.373 4.373 4.374 4.373]
+rand_6 stage 0 bracket 3.9e-06 dt 0.13 sep-time 0.35 y_C(0) 0.220 | scale -log r_out 1.995
+rand_7 stage 0 bracket 3.9e-06 dt 0.45 sep-time 0.80 y_C(0) 0.461 | scale -log r_out 1.758
+rand_4 stage 4 bracket 1.2e-11 dt 3.28 sep-time 3.56 y_C(0) 0.898 | scale -log r_out 20.414
+rand_2 stage 5 bracket 1.2e-11 dt 3.10 sep-time 3.30 y_C(0) 0.879 | scale -log r_out 23.632
+rand_5 stage 1 bracket 1.2e-11 dt 3.29 sep-time 3.55 y_C(0) 0.905 | scale -log r_out 6.973
+rand_6 stage 1 bracket 2.7e-10 dt 2.54 sep-time 2.93 y_C(0) 0.838 | scale -log r_out 5.836
+rand_3 stage 5 bracket 1.2e-11 dt 3.26 sep-time 3.64 y_C(0) 0.905 | scale -log r_out 25.906
+rand_4 stage 5 bracket 1.2e-11 dt 2.98 sep-time 3.57 y_C(0) 0.906 | scale -log r_out 24.289
+rand_7 stage 1 bracket 1.2e-11 dt 3.22 sep-time 3.47 y_C(0) 0.898 | scale -log r_out 6.673
+rand_2 stage 6 bracket 1.2e-11 dt 3.14 sep-time 3.50 y_C(0) 0.897 | scale -log r_out 28.075
+EDGE rand_2 swings [2.767 3.601 4.049 4.51  4.35  4.378 4.372 4.374 4.374 4.374 4.373 4.374
+ 4.373 4.373 4.373 4.374 4.369]
+rand_8 stage 0 bracket 4.0e-07 dt 0.22 sep-time 0.47 y_C(0) 0.303 | scale -log r_out 1.860
+rand_3 stage 6 bracket 1.2e-11 dt 2.75 sep-time 3.05 y_C(0) 0.866 | scale -log r_out 30.170
+EDGE rand_3 swings [3.551 4.209 4.365 4.374 4.373 4.374 4.373 4.374 4.373 4.373 4.374 4.373
+ 4.373 4.374 4.374 4.374 4.373 4.32 ]
+rand_6 stage 2 bracket 1.2e-11 dt 3.19 sep-time 3.43 y_C(0) 0.889 | scale -log r_out 10.785
+rand_5 stage 2 bracket 1.2e-11 dt 3.41 sep-time 3.67 y_C(0) 0.904 | scale -log r_out 12.055
+rand_9 stage 0 bracket 3.9e-06 dt 0.40 sep-time 0.64 y_C(0) 0.414 | scale -log r_out 2.060
+rand_4 stage 6 bracket 2.7e-10 dt 2.22 sep-time 2.73 y_C(0) 0.836 | scale -log r_out 27.564
+EDGE rand_4 swings [0.013 0.078 1.056 2.495 3.733 4.32  4.389 4.371 4.374 4.373 4.374 4.373
+ 4.373 4.374 4.373 4.373 4.373 4.374 4.373 4.365]
+rand_10 stage 0 bracket 4.3e-07 dt 0.49 sep-time 0.80 y_C(0) 0.475 | scale -log r_out 1.888
+rand_7 stage 2 bracket 1.2e-11 dt 3.39 sep-time 3.67 y_C(0) 0.904 | scale -log r_out 11.666
+rand_8 stage 1 bracket 1.2e-11 dt 3.14 sep-time 3.35 y_C(0) 0.887 | scale -log r_out 6.859
+rand_6 stage 3 bracket 1.2e-11 dt 3.07 sep-time 3.56 y_C(0) 0.903 | scale -log r_out 14.883
+rand_5 stage 3 bracket 1.2e-11 dt 3.21 sep-time 3.62 y_C(0) 0.905 | scale -log r_out 16.442
+rand_9 stage 1 bracket 1.2e-11 dt 3.29 sep-time 3.55 y_C(0) 0.903 | scale -log r_out 7.019
+rand_10 stage 1 bracket 1.2e-11 dt 3.05 sep-time 3.26 y_C(0) 0.884 | scale -log r_out 6.795
+rand_7 stage 3 bracket 1.2e-11 dt 3.04 sep-time 3.58 y_C(0) 0.905 | scale -log r_out 15.668
+rand_8 stage 2 bracket 1.2e-11 dt 3.31 sep-time 3.58 y_C(0) 0.899 | scale -log r_out 11.792
+rand_5 stage 4 bracket 1.2e-11 dt 2.72 sep-time 2.96 y_C(0) 0.858 | scale -log r_out 20.915
+rand_6 stage 4 bracket 1.2e-11 dt 2.66 sep-time 2.86 y_C(0) 0.847 | scale -log r_out 19.487
+rand_9 stage 2 bracket 1.2e-11 dt 3.38 sep-time 3.64 y_C(0) 0.902 | scale -log r_out 12.097
+rand_7 stage 4 bracket 2.7e-10 dt 2.19 sep-time 2.78 y_C(0) 0.845 | scale -log r_out 18.793
+rand_10 stage 2 bracket 1.2e-11 dt 3.36 sep-time 3.61 y_C(0) 0.900 | scale -log r_out 11.867
+rand_8 stage 3 bracket 1.2e-11 dt 3.03 sep-time 3.61 y_C(0) 0.907 | scale -log r_out 15.721
+rand_5 stage 5 bracket 1.2e-11 dt 3.24 sep-time 3.47 y_C(0) 0.892 | scale -log r_out 25.914
+rand_6 stage 5 bracket 1.2e-11 dt 3.32 sep-time 3.54 y_C(0) 0.896 | scale -log r_out 24.644
+rand_7 stage 5 bracket 1.2e-11 dt 3.17 sep-time 3.37 y_C(0) 0.884 | scale -log r_out 23.873
+rand_9 stage 3 bracket 1.2e-11 dt 3.17 sep-time 3.65 y_C(0) 0.907 | scale -log r_out 16.332
+rand_10 stage 3 bracket 1.2e-11 dt 3.09 sep-time 3.62 y_C(0) 0.907 | scale -log r_out 15.931
+rand_8 stage 4 bracket 2.7e-10 dt 2.20 sep-time 2.77 y_C(0) 0.843 | scale -log r_out 18.891
+rand_9 stage 4 bracket 1.2e-11 dt 2.72 sep-time 2.93 y_C(0) 0.855 | scale -log r_out 20.901
+rand_6 stage 6 bracket 1.2e-11 dt 3.10 sep-time 3.58 y_C(0) 0.904 | scale -log r_out 28.781
+EDGE rand_6 swings [1.718 4.177 4.046 4.313 4.397 4.368 4.375 4.373 4.374 4.374 4.373 4.373
+ 4.373 4.373 4.373 4.374 4.371]
+rand_7 stage 6 bracket 1.2e-11 dt 3.32 sep-time 3.56 y_C(0) 0.897 | scale -log r_out 28.897
+EDGE rand_7 swings [0.822 2.856 3.62  4.269 4.373 4.373 4.373 4.373 4.374 4.374 4.374 4.374
+ 4.374 4.373 4.373 4.373 4.373 4.372]
+rand_5 stage 6 bracket 1.2e-11 dt 3.37 sep-time 3.64 y_C(0) 0.902 | scale -log r_out 30.929
+EDGE rand_5 swings [2.033 2.987 3.9   4.374 4.384 4.371 4.374 4.373 4.374 4.373 4.373 4.374
+ 4.373 4.373 4.374 4.373 4.373 4.374 4.373]
+rand_11 stage 0 bracket 3.3e-06 dt 0.27 sep-time 0.52 y_C(0) 0.333 | scale -log r_out 1.934
+rand_10 stage 4 bracket 1.2e-11 dt 2.69 sep-time 2.87 y_C(0) 0.848 | scale -log r_out 20.612
+rand_12 stage 0 bracket 9.9e-06 dt 0.27 sep-time 0.64 y_C(0) 0.424 | scale -log r_out 1.428
+rand_13 stage 0 bracket 1.7e-08 dt 0.80 sep-time 1.06 y_C(0) 0.555 | scale -log r_out 2.434
+rand_8 stage 5 bracket 1.2e-11 dt 3.13 sep-time 3.32 y_C(0) 0.881 | scale -log r_out 23.931
+rand_12 stage 1 bracket 2.7e-10 dt 2.36 sep-time 2.57 y_C(0) 0.831 | scale -log r_out 5.605
+rand_9 stage 5 bracket 1.2e-11 dt 3.26 sep-time 3.50 y_C(0) 0.894 | scale -log r_out 25.895
+rand_10 stage 5 bracket 1.2e-11 dt 3.19 sep-time 3.40 y_C(0) 0.886 | scale -log r_out 25.664
+rand_11 stage 1 bracket 1.2e-11 dt 3.34 sep-time 3.62 y_C(0) 0.905 | scale -log r_out 6.842
+rand_13 stage 1 bracket 1.2e-11 dt 3.25 sep-time 3.49 y_C(0) 0.895 | scale -log r_out 7.396
+rand_8 stage 6 bracket 1.2e-11 dt 3.30 sep-time 3.55 y_C(0) 0.897 | scale -log r_out 28.907
+EDGE rand_8 swings [2.448 3.91  4.354 4.373 4.373 4.374 4.374 4.373 4.374 4.374 4.374 4.374
+ 4.374 4.373 4.373 4.373 4.373]
+rand_14 stage 0 bracket 5.6e-08 dt 0.69 sep-time 0.94 y_C(0) 0.515 | scale -log r_out 2.328
+rand_12 stage 2 bracket 1.2e-11 dt 3.19 sep-time 3.42 y_C(0) 0.888 | scale -log r_out 10.581
+rand_9 stage 6 bracket 1.2e-11 dt 3.37 sep-time 3.64 y_C(0) 0.903 | scale -log r_out 30.858
+EDGE rand_9 swings [0.259 1.745 3.709 4.336 4.379 4.372 4.374 4.373 4.374 4.374 4.373 4.373
+ 4.373 4.373 4.374 4.373 4.374 4.373 4.371]
+rand_10 stage 6 bracket 1.2e-11 dt 3.16 sep-time 3.56 y_C(0) 0.901 | scale -log r_out 30.010
+EDGE rand_10 swings [0.01  0.22  2.433 3.842 4.332 4.38  4.372 4.374 4.373 4.373 4.374 4.374
+ 4.374 4.373 4.373 4.374 4.373 4.373 4.373 4.37 ]
+rand_11 stage 2 bracket 1.2e-11 dt 3.11 sep-time 3.67 y_C(0) 0.910 | scale -log r_out 10.886
+rand_15 stage 0 bracket 4.0e-07 dt 1.08 sep-time 1.46 y_C(0) 0.625 | scale -log r_out 2.394
+rand_13 stage 2 bracket 1.2e-11 dt 3.38 sep-time 3.65 y_C(0) 0.903 | scale -log r_out 12.391
+rand_14 stage 1 bracket 1.2e-11 dt 3.01 sep-time 3.23 y_C(0) 0.878 | scale -log r_out 7.137
+rand_16 stage 0 bracket 7.3e-09 dt 1.34 sep-time 1.87 y_C(0) 0.739 | scale -log r_out 2.334
+rand_12 stage 3 bracket 1.2e-11 dt 3.36 sep-time 3.62 y_C(0) 0.901 | scale -log r_out 15.582
+rand_11 stage 3 bracket 1.2e-11 dt 2.67 sep-time 2.86 y_C(0) 0.847 | scale -log r_out 15.495
+rand_15 stage 1 bracket 1.2e-11 dt 3.44 sep-time 3.70 y_C(0) 0.905 | scale -log r_out 7.506
+rand_13 stage 3 bracket 1.2e-11 dt 2.92 sep-time 3.51 y_C(0) 0.903 | scale -log r_out 16.193
+rand_16 stage 1 bracket 2.7e-10 dt 2.45 sep-time 2.99 y_C(0) 0.858 | scale -log r_out 5.788
+rand_14 stage 2 bracket 1.2e-11 dt 3.02 sep-time 3.54 y_C(0) 0.902 | scale -log r_out 11.141
+rand_12 stage 4 bracket 1.2e-11 dt 2.96 sep-time 3.53 y_C(0) 0.903 | scale -log r_out 19.472
+rand_11 stage 4 bracket 1.2e-11 dt 3.28 sep-time 3.53 y_C(0) 0.896 | scale -log r_out 20.420
+rand_13 stage 4 bracket 2.7e-10 dt 2.23 sep-time 2.69 y_C(0) 0.830 | scale -log r_out 19.554
+rand_15 stage 2 bracket 1.2e-11 dt 3.41 sep-time 3.67 y_C(0) 0.904 | scale -log r_out 12.588
+rand_14 stage 3 bracket 2.7e-10 dt 2.18 sep-time 2.79 y_C(0) 0.849 | scale -log r_out 14.209
+rand_12 stage 5 bracket 2.7e-10 dt 2.21 sep-time 2.72 y_C(0) 0.835 | scale -log r_out 22.731
+rand_16 stage 2 bracket 1.2e-11 dt 3.30 sep-time 3.54 y_C(0) 0.896 | scale -log r_out 10.822
+rand_11 stage 5 bracket 2.7e-10 dt 2.79 sep-time 3.37 y_C(0) 0.888 | scale -log r_out 24.176
+rand_13 stage 5 bracket 1.2e-11 dt 3.25 sep-time 3.51 y_C(0) 0.894 | scale -log r_out 24.466
+rand_14 stage 4 bracket 2.7e-10 dt 2.50 sep-time 3.08 y_C(0) 0.867 | scale -log r_out 17.648
+rand_15 stage 3 bracket 1.2e-11 dt 3.05 sep-time 3.61 y_C(0) 0.907 | scale -log r_out 16.573
+rand_12 stage 6 bracket 1.2e-11 dt 3.23 sep-time 3.48 y_C(0) 0.892 | scale -log r_out 27.673
+EDGE rand_12 swings [2.478 3.665 4.302 4.373 4.374 4.373 4.373 4.373 4.373 4.373 4.374 4.374
+ 4.374 4.374 4.374 4.372]
+rand_16 stage 3 bracket 1.2e-11 dt 3.07 sep-time 3.60 y_C(0) 0.906 | scale -log r_out 14.853
+rand_17 stage 0 bracket 9.9e-06 dt 0.34 sep-time 0.78 y_C(0) 0.430 | scale -log r_out 1.505
+rand_11 stage 6 bracket 1.2e-11 dt 3.40 sep-time 3.65 y_C(0) 0.902 | scale -log r_out 29.264
+EDGE rand_11 swings [3.901 4.375 4.373 4.374 4.374 4.374 4.374 4.373 4.373 4.374 4.373 4.373
+ 4.374 4.374 4.374 4.373]
+rand_18 stage 0 bracket 3.9e-06 dt 0.08 sep-time 0.46 y_C(0) 0.332 | scale -log r_out 1.218
+rand_13 stage 6 bracket 1.2e-11 dt 2.91 sep-time 3.52 y_C(0) 0.903 | scale -log r_out 28.245
+EDGE rand_13 swings [0.091 0.376 2.053 3.418 4.164 4.379 4.373 4.373 4.373 4.373 4.373 4.373
+ 4.373 4.374 4.374 4.374 4.374 4.374 4.373 4.369]
+rand_14 stage 5 bracket 1.2e-11 dt 3.29 sep-time 3.52 y_C(0) 0.894 | scale -log r_out 22.752
+rand_15 stage 4 bracket 2.7e-10 dt 2.18 sep-time 2.79 y_C(0) 0.847 | scale -log r_out 19.662
+rand_19 stage 0 bracket 9.9e-06 dt 0.09 sep-time 0.56 y_C(0) 0.293 | scale -log r_out 1.395
+rand_16 stage 4 bracket 1.2e-11 dt 2.66 sep-time 2.85 y_C(0) 0.846 | scale -log r_out 19.485
+rand_19 stage 1 bracket 6.2e-09 dt 2.44 sep-time 2.98 y_C(0) 0.826 | scale -log r_out 4.848
+rand_17 stage 1 bracket 1.2e-11 dt 3.63 sep-time 3.98 y_C(0) 0.923 | scale -log r_out 6.524
+rand_18 stage 1 bracket 1.2e-11 dt 3.26 sep-time 3.61 y_C(0) 0.921 | scale -log r_out 5.862
+rand_15 stage 5 bracket 1.2e-11 dt 3.04 sep-time 3.26 y_C(0) 0.877 | scale -log r_out 24.488
+rand_14 stage 6 bracket 1.2e-11 dt 3.36 sep-time 3.62 y_C(0) 0.901 | scale -log r_out 27.753
+EDGE rand_14 swings [1.505 3.203 4.07  4.364 4.375 4.373 4.374 4.374 4.374 4.374 4.374 4.374
+ 4.374 4.373 4.373 4.373 4.372]
+rand_20 stage 0 bracket 7.3e-09 dt 0.96 sep-time 1.12 y_C(0) 0.564 | scale -log r_out 3.075
+rand_16 stage 5 bracket 1.2e-11 dt 3.27 sep-time 3.53 y_C(0) 0.896 | scale -log r_out 24.404
+rand_19 stage 2 bracket 1.2e-11 dt 3.35 sep-time 3.61 y_C(0) 0.905 | scale -log r_out 9.869
+rand_15 stage 6 bracket 2.7e-10 dt 2.76 sep-time 3.34 y_C(0) 0.886 | scale -log r_out 28.208
+EDGE rand_15 swings [1.631 1.164 1.157 0.097 2.61  4.32  4.367 4.374 4.373 4.374 4.373 4.373
+ 4.374 4.374 4.373 4.374 4.374 4.373 4.373 4.374 4.37 ]
+rand_17 stage 2 bracket 1.2e-11 dt 3.45 sep-time 3.71 y_C(0) 0.906 | scale -log r_out 11.625
+rand_18 stage 2 bracket 1.2e-11 dt 3.46 sep-time 3.73 y_C(0) 0.907 | scale -log r_out 10.975
+rand_21 stage 0 bracket 1.7e-07 dt 0.43 sep-time 0.61 y_C(0) 0.385 | scale -log r_out 2.377
+rand_20 stage 1 bracket 2.7e-10 dt 2.52 sep-time 3.14 y_C(0) 0.873 | scale -log r_out 6.488
+rand_16 stage 6 bracket 2.7e-10 dt 2.79 sep-time 3.37 y_C(0) 0.888 | scale -log r_out 28.160
+EDGE rand_16 swings [1.421 2.093 4.008 4.357 4.374 4.373 4.373 4.373 4.373 4.374 4.374 4.373
+ 4.373 4.373 4.374 4.374 4.373 4.373 4.363]
+rand_22 stage 0 bracket 3.9e-06 dt 0.26 sep-time 0.66 y_C(0) 0.419 | scale -log r_out 1.379
+rand_19 stage 3 bracket 1.2e-11 dt 3.43 sep-time 3.67 y_C(0) 0.904 | scale -log r_out 15.008
+rand_22 stage 1 bracket 6.2e-09 dt 2.10 sep-time 2.57 y_C(0) 0.800 | scale -log r_out 4.712
+rand_21 stage 1 bracket 1.2e-11 dt 3.15 sep-time 3.42 y_C(0) 0.893 | scale -log r_out 7.156
+rand_18 stage 3 bracket 1.2e-11 dt 3.24 sep-time 3.66 y_C(0) 0.907 | scale -log r_out 15.383
+rand_17 stage 3 bracket 1.2e-11 dt 3.10 sep-time 3.65 y_C(0) 0.909 | scale -log r_out 15.673
+rand_20 stage 2 bracket 1.2e-11 dt 3.27 sep-time 3.49 y_C(0) 0.893 | scale -log r_out 11.565
+rand_18 stage 4 bracket 1.2e-11 dt 2.73 sep-time 2.99 y_C(0) 0.861 | scale -log r_out 19.753
+rand_17 stage 4 bracket 1.2e-11 dt 2.67 sep-time 2.86 y_C(0) 0.847 | scale -log r_out 20.285
+rand_19 stage 4 bracket 1.2e-11 dt 3.13 sep-time 3.63 y_C(0) 0.907 | scale -log r_out 19.160
+rand_21 stage 2 bracket 1.2e-11 dt 3.26 sep-time 3.65 y_C(0) 0.906 | scale -log r_out 11.633
+rand_22 stage 2 bracket 1.2e-11 dt 3.22 sep-time 3.79 y_C(0) 0.912 | scale -log r_out 8.829
+rand_20 stage 3 bracket 1.2e-11 dt 3.37 sep-time 3.61 y_C(0) 0.900 | scale -log r_out 16.640
+rand_19 stage 5 bracket 1.2e-11 dt 2.68 sep-time 2.89 y_C(0) 0.851 | scale -log r_out 23.670
+rand_21 stage 3 bracket 1.2e-11 dt 2.72 sep-time 3.00 y_C(0) 0.862 | scale -log r_out 15.935
+rand_18 stage 5 bracket 1.2e-11 dt 3.22 sep-time 3.47 y_C(0) 0.892 | scale -log r_out 24.633
+rand_17 stage 5 bracket 1.2e-11 dt 3.32 sep-time 3.56 y_C(0) 0.897 | scale -log r_out 25.335
+rand_22 stage 3 bracket 1.2e-11 dt 2.70 sep-time 2.88 y_C(0) 0.850 | scale -log r_out 13.518
+rand_20 stage 4 bracket 1.2e-11 dt 3.05 sep-time 3.58 y_C(0) 0.904 | scale -log r_out 20.679
+rand_19 stage 6 bracket 1.2e-11 dt 3.34 sep-time 3.61 y_C(0) 0.901 | scale -log r_out 28.630
+EDGE rand_19 swings [3.432 4.212 3.932 4.51  4.344 4.38  4.372 4.374 4.373 4.374 4.374 4.373
+ 4.373 4.373 4.374 4.37 ]
+rand_21 stage 4 bracket 1.2e-11 dt 3.31 sep-time 3.55 y_C(0) 0.897 | scale -log r_out 20.986
+rand_23 stage 0 no bracket
+Traceback (most recent call last):
+  File "quasi_periodic/edge.py", line 97, in <module>
+    for i in np.unique(ser[:,0]): k=ser[:,0]==i; u[k]=o0+ser[k,1]; o0=u[k][-1]+0*o0
+                       ~~~^^^^^
+IndexError: too many indices for array: array is 1-dimensional, but 2 were indexed
+rand_22 stage 4 bracket 1.2e-11 dt 3.18 sep-time 3.38 y_C(0) 0.885 | scale -log r_out 18.583
+rand_17 stage 6 bracket 1.2e-11 dt 3.01 sep-time 3.56 y_C(0) 0.904 | scale -log r_out 29.297
+EDGE rand_17 swings [0.383 0.897 4.061 4.555 4.37  4.374 4.373 4.373 4.373 4.374 4.374 4.374
+ 4.373 4.373 4.373 4.373 4.373 4.374 4.373]
+rand_20 stage 5 bracket 2.7e-10 dt 2.17 sep-time 2.80 y_C(0) 0.851 | scale -log r_out 23.716
+rand_18 stage 6 bracket 1.2e-11 dt 3.10 sep-time 3.55 y_C(0) 0.902 | scale -log r_out 28.841
+EDGE rand_18 swings [2.54  3.231 4.214 4.487 4.362 4.375 4.373 4.374 4.373 4.373 4.374 4.374
+ 4.374 4.374 4.373 4.373 4.373 4.372]
+rand_24 stage 0 bracket 1.3e-06 dt 0.38 sep-time 0.73 y_C(0) 0.443 | scale -log r_out 1.704
+rand_20 stage 6 bracket 2.7e-10 dt 2.49 sep-time 3.06 y_C(0) 0.865 | scale -log r_out 27.171
+EDGE rand_20 swings [1.007 0.089 0.229 2.106 3.907 4.363 4.374 4.374 4.374 4.373 4.373 4.373
+ 4.373 4.373 4.374 4.373 4.373 4.373 4.374 4.371]
+rand_21 stage 5 bracket 1.2e-11 dt 3.38 sep-time 3.64 y_C(0) 0.902 | scale -log r_out 26.033
+rand_22 stage 5 bracket 1.2e-11 dt 3.32 sep-time 3.58 y_C(0) 0.899 | scale -log r_out 23.538
+rand_24 stage 1 bracket 1.2e-11 dt 3.27 sep-time 3.52 y_C(0) 0.903 | scale -log r_out 6.667
+rand_22 stage 6 bracket 1.2e-11 dt 3.01 sep-time 3.50 y_C(0) 0.900 | scale -log r_out 27.597
+EDGE rand_22 swings [2.169e+00 3.000e-03 4.400e-02 2.143e+00 4.709e+00 4.682e+00 4.301e+00
+ 4.388e+00 4.371e+00 4.374e+00 4.373e+00 4.374e+00 4.373e+00 4.373e+00
+ 4.374e+00 4.374e+00 4.374e+00 4.374e+00 4.365e+00]
+rand_21 stage 6 bracket 1.2e-11 dt 3.11 sep-time 3.56 y_C(0) 0.903 | scale -log r_out 30.235
+EDGE rand_21 swings [0.805 2.68  3.927 4.34  4.375 4.373 4.374 4.373 4.374 4.373 4.373 4.373
+ 4.373 4.373 4.373 4.373 4.373 4.373 4.371]
+rand_24 stage 2 bracket 1.2e-11 dt 3.40 sep-time 3.67 y_C(0) 0.904 | scale -log r_out 11.688
+rand_24 stage 3 bracket 1.2e-11 dt 3.13 sep-time 3.60 y_C(0) 0.905 | scale -log r_out 15.893
+rand_24 stage 4 bracket 1.2e-11 dt 2.68 sep-time 2.89 y_C(0) 0.851 | scale -log r_out 20.427
+rand_24 stage 5 bracket 1.2e-11 dt 3.37 sep-time 3.60 y_C(0) 0.899 | scale -log r_out 25.584
+rand_24 stage 6 bracket 1.2e-11 dt 3.38 sep-time 3.63 y_C(0) 0.901 | scale -log r_out 30.681
+EDGE rand_24 swings [1.093 2.686 3.803 4.312 4.382 4.372 4.374 4.373 4.373 4.374 4.374 4.374
+ 4.373 4.373 4.374 4.373 4.373 4.374 4.373]

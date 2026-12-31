@@ -1,0 +1,11 @@
+t2 stage 0 bracket 2.7e-10 dt 3.25 sep-time 3.84 y_C(0) 0.748 | scale -log r_out 4.293
+t2 stage 1 bracket 1.2e-11 dt 3.50 sep-time 3.77 y_C(0) 0.901 | scale -log r_out 9.424
+t2 stage 2 bracket 1.2e-11 dt 3.12 sep-time 3.63 y_C(0) 0.907 | scale -log r_out 13.544
+t2 stage 3 bracket 1.2e-11 dt 2.68 sep-time 2.87 y_C(0) 0.848 | scale -log r_out 18.196
+t2 stage 4 bracket 1.2e-11 dt 3.26 sep-time 3.53 y_C(0) 0.896 | scale -log r_out 23.069
+t2 stage 5 bracket 1.2e-11 dt 2.86 sep-time 3.48 y_C(0) 0.902 | scale -log r_out 26.771
+t2 stage 6 bracket 2.7e-10 dt 2.23 sep-time 2.65 y_C(0) 0.822 | scale -log r_out 30.248
+t2 stage 7 bracket 1.2e-11 dt 3.34 sep-time 3.58 y_C(0) 0.898 | scale -log r_out 35.349
+EDGE t2 swings [6.899 4.209 4.385 4.372 4.374 4.374 4.373 4.373 4.373 4.373 4.373 4.373
+ 4.373 4.374 4.374 4.374 4.373 4.369]
+../.venv/bin/python edge.py mode:s2B:0:1,0:.001 t2 8  136.92s user 1.63s system 103% cpu 2:14.02 total

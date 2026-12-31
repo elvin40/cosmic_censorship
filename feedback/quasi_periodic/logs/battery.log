@@ -1,0 +1,40 @@
+RESULT laps_d21B_d31B iterations res 4.3e-02 q [4.18043 3.6314 ] theta-size 3.199e-01 non-shift 0.023
+RESULT laps_d21B_d51B no descent res 1.5e-01 q [3.93743 5.73757] theta-size 5.072e-01 non-shift 0.027
+RESULT laps_d21B_d41B iterations res 9.0e-02 q [3.19036 5.70453] theta-size 4.399e-01 non-shift 0.021
+RESULT laps_d21B_d32B flow failed  q [3.94045 9.22885] theta-size 9.518e-01 non-shift 0.026
+RESULT laps_d21B_d21B_d32B flow failed  q [3.94045 3.94045 9.22885] theta-size 9.459e-01 non-shift 0.589
+RESULT laps_d21B_d21B_d41B no descent res 9.6e-02 q [4.34609 3.73759 5.25835] theta-size 4.138e-01 non-shift 0.797
+RESULT laps_d21B_d21B_d31B iterations res 2.2e-02 q [4.10545 3.80009 3.89075] theta-size 2.286e-01 non-shift 0.524
+RESULT laps_d21B_s2B no descent res 1.7e+00 q [4.47766 7.58517] theta-size 8.808e-01 non-shift 0.038
+RESULT laps_d21B_s1B iterations res 1.2e-01 q [3.74287 4.27223] theta-size 3.918e-01 non-shift 0.021
+RESULT laps_d21B_d21B_s2B no descent res 1.5e+00 q [3.83473 3.99789 7.7404 ] theta-size 9.505e-01 non-shift 0.673
+RESULT laps_d21B_d21B_s1B converged res 3.4e-13 q [3.20877 4.40399 4.20901] theta-size 3.872e-01 non-shift 0.542
+RESULT laps_d21B_d21B_d51B no descent res 1.3e-01 q [4.25648 3.8231  5.73656] theta-size 4.718e-01 non-shift 0.864
+RESULT laps_d31B_d31B_d41B converged res 1.7e-15 q [4.89216 4.43678 4.40849] theta-size 2.207e-01 non-shift 0.359
+RESULT laps_d31B_d41B iterations res 2.3e-02 q [4.74748 4.34405] theta-size 2.571e-01 non-shift 0.025
+RESULT laps_d31B_d32B flow failed  q [4.58135 9.22885] theta-size 9.731e-01 non-shift 0.027
+RESULT laps_d31B_d31B_d32B flow failed  q [4.58135 4.58135 9.22885] theta-size 9.858e-01 non-shift 0.557
+RESULT laps_d31B_d31B_d21B iterations res 5.1e-02 q [4.59827 3.99124 3.61966] theta-size 2.827e-01 non-shift 0.584
+RESULT laps_d31B_d51B iterations res 6.5e-02 q [3.91283 5.87743] theta-size 3.286e-01 non-shift 0.027
+RESULT laps_d31B_d31B_s1B no descent res 1.9e-01 q [4.59067 4.55387 3.44695] theta-size 5.737e-01 non-shift 0.784
+RESULT laps_d31B_s2B no descent res 1.8e+00 q [4.63679 7.66122] theta-size 8.951e-01 non-shift 0.040
+RESULT laps_d31B_d31B_s2B no descent res 1.5e+00 q [4.55695 4.64887 7.89016] theta-size 9.373e-01 non-shift 0.698
+RESULT laps_d41B_d41B_d21B no descent res 9.7e-02 q [5.16152 5.08982 3.98506] theta-size 4.289e-01 non-shift 0.742
+RESULT laps_d31B_s1B iterations res 2.3e-01 q [4.67956 3.39765] theta-size 6.406e-01 non-shift 0.027
+RESULT laps_d41B_d51B iterations res 2.1e-02 q [5.11938 5.15032] theta-size 1.429e-01 non-shift 0.026
+RESULT laps_d41B_d41B_d32B flow failed  q [5.15342 5.15342 9.22885] theta-size 9.896e-01 non-shift 0.552
+RESULT laps_d31B_d31B_d51B iterations res 6.8e-02 q [5.3037  4.27614 5.72208] theta-size 3.383e-01 non-shift 0.593
+RESULT laps_d41B_d41B_d31B iterations res 3.3e-02 q [5.15107 4.63943 4.22746] theta-size 2.393e-01 non-shift 0.551
+RESULT laps_d41B_s2B no descent res 2.0e+00 q [5.19388 7.87745] theta-size 8.827e-01 non-shift 0.037
+RESULT laps_d41B_d41B_s2B no descent res 1.6e+00 q [5.12649 5.17108 7.57988] theta-size 9.306e-01 non-shift 0.640
+RESULT laps_d51B_d51B_d21B no descent res 1.3e-01 q [5.65236 5.7071  3.96351] theta-size 4.956e-01 non-shift 0.843
+RESULT torus_d21B_d32B_0.618034_1 flow failed  q [6.58465 0.61803] theta-size 9.099e-01 non-shift 0.809
+RESULT torus_d21B_d41B_0.618034_1 no descent res 5.0e-01 q [4.54501 0.6058 ] theta-size 3.367e-01 non-shift 0.727
+RESULT torus_d21B_d32B_0.618034_0.2 iterations res 8.1e-01 q [4.5009  0.63926] theta-size 4.549e-01 non-shift 0.737
+RESULT torus_d21B_d41B_0.618034_0.2 iterations res 3.1e-01 q [4.17709 0.54898] theta-size 2.559e-01 non-shift 0.586
+RESULT torus_d31B_d51B_0.618034_0.2 iterations res 4.0e-01 q [5.22789 0.59507] theta-size 2.906e-01 non-shift 0.595
+RESULT torus_d32B_d41B_0.618034_0.2 flow failed  q [8.82131 0.61803] theta-size 1.690e-01 non-shift 0.725
+RESULT torus_d32B_d51B_0.618034_0.2 flow failed  q [8.87117 0.61803] theta-size 1.713e-01 non-shift 0.724
+RESULT torus_d21B_d31B_0.618034_0.2 iterations res 4.0e-06 q [3.94059 0.75   ] theta-size 4.411e-02 non-shift 0.101
+RESULT torus_d31B_d41B_0.618034_0.2 iterations res 3.9e-01 q [4.69151 0.61123] theta-size 2.005e-01 non-shift 0.499
+RESULT torus_d21B_d41B_0.618034_1 no descent res 5.0e-01 q [4.54501 0.6058 ] theta-size 3.367e-01 non-shift 0.727

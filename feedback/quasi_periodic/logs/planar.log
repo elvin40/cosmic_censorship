@@ -1,0 +1,35 @@
+plane (theta_C,zeta): self-crossings {'s1B': 0, 's2B': 0, 's3B': 0, 's4C': 0, 's5B': 0, 'd21B': 0, 'd31B': 1, 'd41B': 1, 'd51B': 1, 'd32B': 0}
+   pairs of different orbits that cross: 70 of 105; zero-drift pairs: {'s2B,s1B': 0, 's3B,s1B': 0, 's3B,s2B': 0, 's4C,s1B': 0, 's4C,s2B': 0, 's4C,s3B': 4, 's5B,s1B': 0, 's5B,s2B': 0, 's5B,s3B': 4, 's5B,s4C': 4}
+plane (theta_C,a_C): self-crossings {'s1B': 1, 's2B': 1, 's3B': 1, 's4C': 1, 's5B': 1, 'd21B': 2, 'd31B': 0, 'd41B': 0, 'd51B': 0, 'd32B': 1}
+   pairs of different orbits that cross: 51 of 105; zero-drift pairs: {'s2B,s1B': 4, 's3B,s1B': 4, 's3B,s2B': 4, 's4C,s1B': 4, 's4C,s2B': 4, 's4C,s3B': 4, 's5B,s1B': 4, 's5B,s2B': 4, 's5B,s3B': 8, 's5B,s4C': 36}
+plane (zeta,a_C): self-crossings {'s1B': 1, 's2B': 1, 's3B': 1, 's4C': 1, 's5B': 1, 'd21B': 0, 'd31B': 0, 'd41B': 0, 'd51B': 0, 'd32B': 1}
+   pairs of different orbits that cross: 105 of 105; zero-drift pairs: {'s2B,s1B': 4, 's3B,s1B': 4, 's3B,s2B': 8, 's4C,s1B': 4, 's4C,s2B': 12, 's4C,s3B': 8, 's5B,s1B': 4, 's5B,s2B': 8, 's5B,s3B': 8, 's5B,s4C': 20}
+plane (dphi_c,ddphi_c): self-crossings {'s1B': 2, 's2B': 2, 's3B': 2, 's4C': 2, 's5B': 2, 'd21B': 2, 'd31B': 2, 'd41B': 2, 'd51B': 2, 'd32B': 2}
+   pairs of different orbits that cross: 105 of 105; zero-drift pairs: {'s2B,s1B': 4, 's3B,s1B': 8, 's3B,s2B': 8, 's4C,s1B': 8, 's4C,s2B': 8, 's4C,s3B': 12, 's5B,s1B': 8, 's5B,s2B': 8, 's5B,s3B': 8, 's5B,s4C': 12}
+plane (dphi_c,log_L): self-crossings {'s1B': 5, 's2B': 5, 's3B': 5, 's4C': 5, 's5B': 5, 'd21B': 3, 'd31B': 3, 'd41B': 3, 'd51B': 3, 'd32B': 2}
+   pairs of different orbits that cross: 67 of 105; zero-drift pairs: {'s2B,s1B': 0, 's3B,s1B': 0, 's3B,s2B': 12, 's4C,s1B': 0, 's4C,s2B': 0, 's4C,s3B': 12, 's5B,s1B': 0, 's5B,s2B': 0, 's5B,s3B': 12, 's5B,s4C': 12}
+plane (theta_C,max_a): self-crossings {'s1B': 1, 's2B': 1, 's3B': 1, 's4C': 1, 's5B': 1, 'd21B': 1, 'd31B': 2, 'd41B': 2, 'd51B': 0, 'd32B': 1}
+   pairs of different orbits that cross: 69 of 105; zero-drift pairs: {'s2B,s1B': 8, 's3B,s1B': 8, 's3B,s2B': 8, 's4C,s1B': 8, 's4C,s2B': 8, 's4C,s3B': 8, 's5B,s1B': 8, 's5B,s2B': 8, 's5B,s3B': 8, 's5B,s4C': 8}
+
+d21A  growing physical 2 | Lyapunov dimension: all physical rates 5.58, without the leading rate 2.68, without all growing rates 1.00
+d21B  growing physical 2 | Lyapunov dimension: all physical rates 5.55, without the leading rate 2.66, without all growing rates 1.00
+d31A  growing physical 3 | Lyapunov dimension: all physical rates 8.06, without the leading rate 5.09, without all growing rates 1.00
+d31B  growing physical 3 | Lyapunov dimension: all physical rates 7.73, without the leading rate 4.93, without all growing rates 1.00
+d32A  growing physical 4 | Lyapunov dimension: all physical rates 12.05, without the leading rate 8.83, without all growing rates 1.00
+d32B  growing physical 4 | Lyapunov dimension: all physical rates 11.40, without the leading rate 7.70, without all growing rates 1.00
+d41A  growing physical 4 | Lyapunov dimension: all physical rates 10.88, without the leading rate 7.67, without all growing rates 1.00
+d41B  growing physical 4 | Lyapunov dimension: all physical rates 10.56, without the leading rate 7.39, without all growing rates 1.00
+d51A  growing physical 5 | Lyapunov dimension: all physical rates 13.11, without the leading rate 10.21, without all growing rates 1.00
+d51B  growing physical 5 | Lyapunov dimension: all physical rates 13.13, without the leading rate 10.07, without all growing rates 1.00
+d61A  growing physical 6 | Lyapunov dimension: all physical rates nan, without the leading rate 12.60, without all growing rates 0.00
+d61B  growing physical 6 | Lyapunov dimension: all physical rates nan, without the leading rate 12.54, without all growing rates 1.00
+s1A   growing physical 1 | Lyapunov dimension: all physical rates 4.02, without the leading rate 1.00, without all growing rates 1.00
+s1B   growing physical 1 | Lyapunov dimension: all physical rates 4.02, without the leading rate 1.00, without all growing rates 1.00
+s2A   growing physical 3 | Lyapunov dimension: all physical rates 9.76, without the leading rate 6.55, without all growing rates 1.00
+s2B   growing physical 3 | Lyapunov dimension: all physical rates 9.06, without the leading rate 6.04, without all growing rates 1.00
+s3A   growing physical 5 | Lyapunov dimension: all physical rates nan, without the leading rate nan, without all growing rates 1.00
+s3B   growing physical 5 | Lyapunov dimension: all physical rates nan, without the leading rate nan, without all growing rates 1.00
+s4A   growing physical 7 | Lyapunov dimension: all physical rates nan, without the leading rate nan, without all growing rates 3.00
+s4C   growing physical 7 | Lyapunov dimension: all physical rates nan, without the leading rate nan, without all growing rates 2.00
+s5A growing physical rates above 0.4: 9
+s5B growing physical rates above 0.4: 9

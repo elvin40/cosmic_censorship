@@ -1,0 +1,6 @@
+laps_d21B_d21B_s1B | nx 111 | total period 11.82178 drift per period +6.07170 per unit 0.51360 kappa 0.549726 <zeta^2> 0.549725 (must agree) a_C in [0.193,0.912] | extrema of phi_c per period 6 swings [-3.6574  5.681  -3.6567  5.6809 -3.6572  5.6812]
+   rates [ 2.5642  0.7463  0.4503 -0.     -0.     -1.0757 -1.0758 -1.6212 -1.6185
+ -1.7047 -1.9833 -1.9828 -2.312  -2.8935] shift 1-kappa 0.4503
+laps_d31B_d31B_d41B | nx 111 | total period 13.73744 drift per period +9.54491 per unit 0.69481 kappa 0.681236 <zeta^2> 0.681234 (must agree) a_C in [0.200,1.028] | extrema of phi_c per period 6 swings [ 6.6254 -3.444   6.6252 -3.4434  6.6255 -3.4438]
+   rates [ 2.4512  1.0538  0.5571  0.3178 -0.     -0.     -0.4786 -1.145  -1.1727
+ -1.1689 -1.2858 -1.2982 -1.7849 -2.201 ] shift 1-kappa 0.3188
