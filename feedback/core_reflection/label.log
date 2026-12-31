@@ -1,0 +1,8 @@
+sol 2 H 3.848 d 0.90 x0 0.2817 | shift rate 0.3236 (1-kap 0.3390) res 4.4e-02 | b(x0)/e -2.93 m_max/e 1.22 mC/e 1.14 | core N/(e x/x0): -0.202 3.203 | mod shift: -0.008 2.852 | shift m(x0)/max|m_core| 0.399, c*max 0.71
+sol 2 H 3.848 d 1.30 x0 0.3342 | shift rate 0.2947 (1-kap 0.3390) res 1.1e-01 | b(x0)/e -2.60 m_max/e 1.30 mC/e 1.14 | core N/(e x/x0): -1.192 4.008 | mod shift: 0.000 3.012 | shift m(x0)/max|m_core| 0.326, c*max 1.36
+sol 3 H 5.662 d 0.90 x0 0.0943 | shift rate 0.5968 (1-kap 0.2323) res 8.5e-01 | b(x0)/e -6.01 m_max/e 1.51 mC/e 1.51 | core N/(e x/x0): -0.743 3.250 | mod shift: -0.042 2.788 | shift m(x0)/max|m_core| -0.368, c*max -0.75
+sol 3 H 5.662 d 1.30 x0 0.1159 | shift rate 0.5377 (1-kap 0.2323) res 1.0e+00 | b(x0)/e -5.97 m_max/e 1.74 mC/e 1.74 | core N/(e x/x0): -2.043 3.962 | mod shift: 0.001 2.804 | shift m(x0)/max|m_core| -0.284, c*max -1.35
+sol 4 H 7.506 d 0.90 x0 0.0299 | shift rate 1.4992 (1-kap 0.1755) res 9.8e-01 | b(x0)/e -9.63 m_max/e 1.71 mC/e 1.71 | core N/(e x/x0): -2.082 3.510 | mod shift: -0.402 2.825 | shift m(x0)/max|m_core| -0.364, c*max -0.90
+sol 4 H 7.506 d 1.30 x0 0.0374 | shift rate 1.5073 (1-kap 0.1755) res 9.5e-01 | b(x0)/e -9.80 m_max/e 2.03 mC/e 2.03 | core N/(e x/x0): -3.178 4.266 | mod shift: -0.000 2.796 | shift m(x0)/max|m_core| -0.308, c*max -1.52
+sol 5 H 9.366 d 0.90 x0 0.0145 | shift rate 2.1980 (1-kap 0.1406) res 9.9e-01 | b(x0)/e -12.69 m_max/e 1.96 mC/e 1.96 | core N/(e x/x0): -2.842 4.205 | mod shift: -0.884 3.044 | shift m(x0)/max|m_core| -0.333, c*max -1.49
+sol 5 H 9.366 d 1.30 x0 0.0181 | shift rate 1.8928 (1-kap 0.1406) res 9.9e-01 | b(x0)/e -13.12 m_max/e 2.35 mC/e 2.35 | core N/(e x/x0): -5.285 5.078 | mod shift: -0.018 2.772 | shift m(x0)/max|m_core| -0.270, c*max -2.10

@@ -1,0 +1,10 @@
+sol 2 H 3.85 rc 0.1463 | pointwise (J1,J2,Ch>=0) up to X=0.22 | C=12.58 | (H1),(H2) inside a ray: time 1.15, x_b from 0.240 to 0.246 (X 1.08)
+sol 2b H 3.85 rc 0.1463 | pointwise (J1,J2,Ch>=0) up to X=0.22 | C=12.58 | (H1),(H2) inside a ray: time 1.15, x_b from 0.240 to 0.246 (X 1.08)
+sol 3 H 5.66 rc 0.0478 | pointwise (J1,J2,Ch>=0) up to X=0.20 | C=17.26 | (H1),(H2) inside a ray: time 2.64, x_b from 0.152 to 0.153 (X 1.12)
+sol 32 H 9.23 rc 0.1215 | pointwise (J1,J2,Ch>=0) up to X=0.22 | C=14.91 | (H1),(H2) inside a ray: time 1.66, x_b from 0.271 to 0.299 (X 1.21)
+sol 3b H 5.66 rc 0.0482 | pointwise (J1,J2,Ch>=0) up to X=0.20 | C=17.35 | (H1),(H2) inside a ray: time 2.58, x_b from 0.156 to 0.156 (X 1.16)
+sol 4 H 7.51 rc 0.0152 | pointwise (J1,J2,Ch>=0) up to X=0.20 | C=21.38 | (H1),(H2) inside a ray: time 4.13, x_b from 0.093 to 0.093 (X 1.10)
+sol 4b H 7.51 rc 0.0152 | pointwise (J1,J2,Ch>=0) up to X=0.20 | C=21.33 | (H1),(H2) inside a ray: time 4.10, x_b from 0.093 to 0.093 (X 1.11)
+sol 5 H 9.37 rc 0.0074 | pointwise (J1,J2,Ch>=0) up to X=0.22 | C=20.15 | (H1),(H2) inside a ray: time 5.06, x_b from 0.065 to 0.068 (X 1.10)
+sol 51 no ray found from phase .65
+sol 61 no ray found from phase .65

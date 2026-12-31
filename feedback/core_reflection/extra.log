@@ -1,0 +1,17 @@
+test function sol 2 d 0.6 | step 0 in K False, max rate 2.68 ; step 1 in K True, max rate 2.86 ; step 2 in K True, max rate 2.86
+test function sol 2 d 0.7 | step 0 in K False, max rate 2.56 ; step 1 in K True, max rate 2.86 ; step 2 in K True, max rate 2.86
+   cooperative inside a ray from d=.7 for a time 1.23(end x 0.253, start x 0.252)
+test function sol 3 d 0.6 | step 0 in K False, max rate 2.98 ; step 1 in K True, max rate 3.08 ; step 2 in K True, max rate 3.08
+test function sol 3 d 0.7 | step 0 in K False, max rate 2.96 ; step 1 in K True, max rate 3.08 ; step 2 in K True, max rate 3.08
+   cooperative inside a ray from d=.7 for a time 1.70(end x 0.581, start x 0.596) 2.26(end x 0.496, start x 0.527) 2.83(end x 0.146, start x 0.149)
+test function sol 4 d 0.6 | step 0 in K False, max rate 3.12 ; step 1 in K True, max rate 3.18 ; step 2 in K True, max rate 3.18
+test function sol 4 d 0.7 | step 0 in K False, max rate 3.14 ; step 1 in K True, max rate 3.18 ; step 2 in K True, max rate 3.18
+   cooperative inside a ray from d=.7 for a time 3.15(end x 0.578, start x 0.590) 3.68(end x 0.503, start x 0.527) 4.20(end x 0.087, start x 0.088)
+test function sol 5 d 0.6 | step 0 in K False, max rate 3.08 ; step 1 in K True, max rate 3.14 ; step 2 in K True, max rate 3.14
+test function sol 5 d 0.7 | step 0 in K False, max rate 3.08 ; step 1 in K True, max rate 3.14 ; step 2 in K True, max rate 3.14
+   cooperative inside a ray from d=.7 for a time 3.90(end x 0.717, start x 0.721) 4.38(end x 0.640, start x 0.647) 4.87(end x 0.573, start x 0.587)
+K13 rc 0.9428456355660424 multipliers [ 6.66699713e-01 -4.21481313e-14 -9.58904662e-01 -9.58904662e-01
+ -1.81872786e+00]
+ min J1/th^2 0.670, J2/th 1.041, Ch/th 0.062 max x with all >=0: []
+ cooperative up to x=1.000
+ a(1),th(1) 0.33332678884976685 1.7320515323942642

@@ -1,0 +1,2 @@
+cd "$(dirname "$0")"
+for k in 2 3 4 5; do for w in "WD=.07 NG=90" "WD=.05 NG=130"; do for kx in 1.2 1.45 1.7; do for M in 1.8 1.9 2.0; do echo "$w|$k|$kx|$M"; done; done; done; done | xargs -P 14 -I{} sh -c 'a="{}"; IFS="|"; set -- $a; unset IFS; env $1 OMP_NUM_THREADS=1 timeout 1500 ../.venv/bin/python halfmap.py "$2" .7,.8 $4 $3 " -1,1.5,12" 2>&1 | grep -E "^sol" | sed "s/^/$1 kx $3 | /"' > narrow.log

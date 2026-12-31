@@ -1,0 +1,12 @@
+sol 2 time before front 1.6 rc 0.172 1-a_C 0.199 | x>=.2: N/m 0.32..5.40 (window sqrt3=1.73 to 6.46) | E/Y min -0.111 at C -0.111 | E<0 for x in 0.086..1.000
+sol 2 time before front 1.2 rc 0.202 1-a_C 0.309 | x>=.2: N/m -825.20..3109.31 (window sqrt3=1.73 to 6.46) | E/Y min -0.985 at C -0.071 | E<0 for x in 0.214..1.000
+sol 2 time before front 0.8 rc 0.226 1-a_C 0.445 | x>=.2: N/m -2931.06..899.59 (window sqrt3=1.73 to 6.46) | E/Y min -0.983 at C -0.077 | E<0 for x in 0.257..1.000
+sol 3 time before front 1.6 rc 0.109 1-a_C 0.195 | x>=.2: N/m 0.43..2.22 (window sqrt3=1.73 to 6.46) | E/Y min -0.021 at C -0.021 | E<0 for x in 0.135..1.000
+sol 3 time before front 1.2 rc 0.123 1-a_C 0.307 | x>=.2: N/m 0.01..3.69 (window sqrt3=1.73 to 6.46) | E/Y min -0.012 at C -0.012 | E<0 for x in 0.157..1.000
+sol 3 time before front 0.8 rc 0.136 1-a_C 0.455 | x>=.2: N/m -0.41..7.29 (window sqrt3=1.73 to 6.46) | E/Y min -0.229 at C -0.060 | E<0 for x in 0.176..1.000
+sol 4 time before front 1.6 rc 0.070 1-a_C 0.197 | x>=.2: N/m 0.48..1.83 (window sqrt3=1.73 to 6.46) | E/Y min -0.005 at C 0.013 | E<0 for x in 0.095..0.425
+sol 4 time before front 1.2 rc 0.078 1-a_C 0.310 | x>=.2: N/m 0.02..1.92 (window sqrt3=1.73 to 6.46) | E/Y min 0.012 at C 0.014 | E<0 for x in 0.107..0.129
+sol 4 time before front 0.8 rc 0.085 1-a_C 0.452 | x>=.2: N/m -0.40..2.03 (window sqrt3=1.73 to 6.46) | E/Y min -0.039 at C -0.039 | E<0 for x in 0.118..1.000
+sol 5 time before front 1.6 rc 0.061 1-a_C 0.196 | x>=.2: N/m 0.56..2.04 (window sqrt3=1.73 to 6.46) | E/Y min 0.012 at C 0.047 | E<0 for x in 0.088..0.106
+sol 5 time before front 1.2 rc 0.067 1-a_C 0.309 | x>=.2: N/m 0.07..2.11 (window sqrt3=1.73 to 6.46) | E/Y min 0.027 at C 0.049 | E<0 for x in 0.097..0.116
+sol 5 time before front 0.8 rc 0.072 1-a_C 0.450 | x>=.2: N/m -0.39..2.21 (window sqrt3=1.73 to 6.46) | E/Y min -0.002 at C -0.002 | E<0 for x in 0.104..1.000
