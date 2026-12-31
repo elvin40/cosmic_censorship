@@ -1,0 +1,5 @@
+rates per unit time (constant removed): [2.674 0.614 0.323 0.323] leading multiplier over a half period -100.15, over a full period positive: True
+nonlinear central difference of max log(1+a) along v: min 0.0276 max 0.6434 ; largest difference from the pointwise formula 2.9e-05
+response at other local maxima within 0.1 of the highest one: 6 cases, min 0.0379
+smallest gap between the highest and the second local maximum over the phases: 0.0116
+max of a over the interior nodes minus a at C: smallest value 0.0552, so the maximum stays inside C on a slightly larger interval

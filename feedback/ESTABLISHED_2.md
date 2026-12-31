@@ -361,3 +361,12 @@ Each line: statement asserted by an earlier version of this ledger, by a project
 - **Withdrawn:** CORE_RESPONSE (K1), Theorem 1 as printed, and "background hypotheses only"; FRONT_PASSAGE Theorem C and (C2); CORE_REFLECTION Theorem 3 for zero drift. Full list: `CONE_THEOREM.md`, Section 10.
 - **Related work:** Gonçalves, Zenodo 25547669 (computer-assisted count of unstable modes for the first solution; preprint).
 - **Link to WCC/SCC:** candidate method for the stability statement in a symmetric model. No assumed statement of either chain is removed.
+
+## Addition 2027-01-01: criterion for limit sets that need not repeat [B]
+
+- **Statement** (`TOPOLOGICAL_TOOLS.md`, Theorem A, with the seven corrections of `REVIEW_TOPOLOGICAL_TOOLS.md`, Section 9): in the spherically symmetric Einstein-scalar model, let S be a smooth compact limit set with the conditions of `GROWTH_B.md` 3.1. If (D1) one growing direction dominates the linearized flow over S (absolute domination, oriented leading line, continuous splitting) and (F) one bounded dilation-invariant scalar of the cone data increases along it at every state of S, then the smooth data with limit set in S are meagre in the data space Y of `ROUND_SMOOTH.md`. S may be chaotic. No entropy condition is needed.
+- **Review:** one AI referee; lemmas of `GROWTH_B.md` checked; finite-dimensional test flows (horseshoe, product, solenoid, cat map, heteroclinic cycle) agree; no counterexample.
+- **Limits:** a criterion for a given limit set. (D1) and (F) are open for an unknown limit set; (D1) is open even for one unknown periodic orbit. Proposition 8 of the report restates (R1) and is not progress. "Positivity at one maximum point is sufficient" is false; it is needed at all maximum points.
+- **Related work:** Smania arXiv:1508.07388; Niu-Wang arXiv:2405.11434. No novelty claim.
+- **Not applicable (same report):** Wazewski's principle, the Conley index, strict Lyapunov functions, nonexpanding distances, and order-preserving flow theory do not give the stability statement.
+- **Link to WCC/SCC:** stability statement in a symmetric model, general limit sets. No assumed statement of either chain is removed.

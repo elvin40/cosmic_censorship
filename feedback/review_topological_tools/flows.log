@@ -1,0 +1,8 @@
+solenoid (open basin):    c* = -0.0e+00 (500 samples), -0.0e+00 (1500 samples), -0.0e+00 (4500 samples)
+cat map (S = whole space): c* = -0.0e+00 (500 samples), -0.0e+00 (2000 samples), -0.0e+00 (8000 samples)
+horseshoe (S chaotic):     c* = 1.02
+   fraction of starts that stay near S for n steps: 0.667 0.198 0.059 0.017  ((2/3)^n: 0.667 0.198 0.059 0.017)
+product of two cat maps (entropy 1.925) with s -> 4s (rate 1.386): entropy > rate, F = s, stable set {s=0} is closed and nowhere dense
+heteroclinic cycle: 40 random starts: largest later value of the smallest coordinate for t>300 = 1.5e-16 ; eigenvalues at (1,0,0): [-1.  -0.5  0.2]
+F = max(a,b), v=(1,-1), z=(0,0): F(z+4e-03 v)-F(z)=+4.0e-03 ; at G=(-1e-02,0): F(G+4e-03 v)-F(G)=-4.0e-03
+planar example: linearization at 0 is the zero matrix, so no direction grows and (D1) fails; basin contains {x<0}
