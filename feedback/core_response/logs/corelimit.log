@@ -1,0 +1,7 @@
+s2B x_i/rho_c at t_f 3.78 | int|K_kappa|ds at t-t_f=-1,-.75,..: 0.160 0.264 0.395 0.582 0.736 0.687 0.641 0.779 1.023 | int|K_m|ds: 0.085 0.047 0.206 0.539 0.989 1.529 2.279 3.405 4.718
+s3B x_i/rho_c at t_f 4.02 | int|K_kappa|ds at t-t_f=-1,-.75,..: 0.178 0.348 0.714 1.422 1.980 1.309 1.034 1.846 2.592 | int|K_m|ds: 0.286 0.328 0.222 0.738 1.837 3.138 5.173 8.664 12.895
+s4B x_i/rho_c at t_f 4.19 | int|K_kappa|ds at t-t_f=-1,-.75,..: 0.196 0.436 1.306 3.500 5.165 2.845 2.687 6.352 9.941 | int|K_m|ds: 0.459 0.821 0.843 1.033 2.873 4.989 9.419 17.894 30.034
+s5B x_i/rho_c at t_f 4.34 | int|K_kappa|ds at t-t_f=-1,-.75,..: 0.253 0.669 2.733 8.421 13.281 6.510 7.019 20.453 33.620 | int|K_m|ds: 0.737 1.802 2.563 1.924 4.060 7.154 14.500 33.908 62.631
+s2B s3B distance of the kernels, sup_t int|.|ds: kappa 2.019, m 16.109; smeared over 0.1 in s:  1.365 16.109
+s3B s4B distance of the kernels, sup_t int|.|ds: kappa 6.922, m 15.854; smeared over 0.1 in s:  6.357 15.854
+s4B s5B distance of the kernels, sup_t int|.|ds: kappa 19.800, m 30.309; smeared over 0.1 in s:  19.462 30.275

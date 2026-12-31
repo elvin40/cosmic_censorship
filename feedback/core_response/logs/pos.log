@@ -1,0 +1,8 @@
+s2B gamma 0.00: largest x/rho_c with m<=0: 1.07 at t=2.52 (x_f/rho_c 2.78, rho_c 0.2385) | times with m<=0 beyond rho_c: 0.68
+s2B gamma 6.00: largest x/rho_c with m<=0: 1.15 at t=2.08 (x_f/rho_c 3.86, rho_c 0.2380) | times with m<=0 beyond rho_c: 1.59
+s3B gamma 0.00: largest x/rho_c with m<=0: 1.24 at t=4.13 (x_f/rho_c 4.27, rho_c 0.1388) | times with m<=0 beyond rho_c: 1.40
+s3B gamma 6.00: largest x/rho_c with m<=0: 1.28 at t=3.76 (x_f/rho_c 5.67, rho_c 0.1440) | times with m<=0 beyond rho_c: 3.18
+s4B gamma 0.00: largest x/rho_c with m<=0: 1.35 at t=5.73 (x_f/rho_c 6.65, rho_c 0.0837) | times with m<=0 beyond rho_c: 1.80
+s4B gamma 6.00: largest x/rho_c with m<=0: 1.37 at t=5.61 (x_f/rho_c 7.31, rho_c 0.0865) | times with m<=0 beyond rho_c: 4.50
+s5B gamma 0.00: largest x/rho_c with m<=0: 1.43 at t=7.30 (x_f/rho_c 10.26, rho_c 0.0513) | times with m<=0 beyond rho_c: 2.32
+s5B gamma 6.00: largest x/rho_c with m<=0: 1.43 at t=7.26 (x_f/rho_c 10.59, rho_c 0.0520) | times with m<=0 beyond rho_c: 5.90

@@ -1,0 +1,6 @@
+s2B:3:1 LAB 6 beta 0.5 n 400 rays 602
+  difference of the comparison trajectory between this solver and the element representation: |drho| 5.3e-04
+  (1) linearized sup of |drho|/w0 at t0+H, full flow: 0.0338 at x=1.000; majorant of the theorem: 0.1027 (w0->0), 0.1141 (w0=0.05)
+      core at t0+H relative to its bound: 0.0314; majorant 0.0462
+  (2) exact ratios at w0=0.05: worst data of (1) 0.0347 | (3) one ray (at x=0.838, neighbor distance 2.7e-04) 0.0003, one jump (x=0.527, both signs) 0.0052 0.0052 | m>0 on x>=x_i at all times: True
+  (4) factor of a jump of rho on one ray: max 3.01e-04 at final x=0.527, min 1.99e-04

@@ -1,0 +1,5 @@
+LAB 4 ValueError: could not convert string to float: '1.5 2 2.5'
+LAB 6 ValueError: could not convert string to float: '1.5 2 2.5'
+LAB 8 ValueError: could not convert string to float: '1.5 2 2.5'
+LAB 12 ValueError: could not convert string to float: '1.5 2 2.5'
+LAB 100 ValueError: could not convert string to float: '1.5 2 2.5'

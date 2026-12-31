@@ -1,0 +1,2 @@
+g 3.00 label gamma 6 beta 0.50 w0 0.050, core weight 1.0
+d51B:.5 n 200 rays in the core 100 | min m*/m*_C 0.745 | x1: outer 0.130 core 0.193 (return defect 0.119, 0.180; largest width 1.0; rate 2.30) x2: outer 0.145 core 0.202 x3: outer 0.168 core 0.213 | closes up to w0=0.50 | V: 0 sign changes of m, max distance 2.66

@@ -1,0 +1,6 @@
+g 3.00 label gamma 6 beta 0.50 w0 0.020, core weight 1.0
+s5B:.5 n 500 rays in the core 270 | min m*/m*_C 0.211 | x1: outer 0.077 core 0.063 (return defect 0.033, 0.051; largest width 7.0; rate 3.26) x2: outer 0.761 core 0.148 x3: unbounded | closes up to w0=0.10 | V: 3 sign changes of m, max distance 157
+s4B:.5 n 350 rays in the core 223 | min m*/m*_C 0.387 | x1: outer 0.095 core 0.102 (return defect 0.060, 0.085; largest width 1.1; rate 3.19) x2: outer 0.356 core 0.149 x3: outer 11.622 core 0.498 | closes up to w0=0.15 | V: 1 sign changes of m, max distance 434
+g 3.00 label gamma 8 beta 0.50 w0 0.020, core weight 1.0
+s5B:.5 n 500 rays in the core 270 | min m*/m*_C 0.214 | x1: outer 0.090 core 0.058 (return defect 0.033, 0.042; largest width 2.2; rate 3.26) x2: outer 1.305 core 0.188 x3: unbounded | closes up to w0=0.10 | V: 3 sign changes of m, max distance 157
+s4B:.5 n 350 rays in the core 223 | min m*/m*_C 0.387 | x1: outer 0.104 core 0.105 (return defect 0.060, 0.084; largest width 1.0; rate 3.19) x2: outer 0.475 core 0.171 x3: unbounded | closes up to w0=0.15 | V: 1 sign changes of m, max distance 434

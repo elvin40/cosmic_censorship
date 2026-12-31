@@ -1,0 +1,2 @@
+g 3.00 label gamma 6 beta 0.50 w0 0.050, core weight 1.0
+s4B:1  n 700 rays in the core 445 | min m*/m*_C 0.388 | x1: outer 0.066 core 0.052 (return defect 0.024, 0.033; largest width 1.4; rate 3.14) x2: outer 0.641 core 0.129 x3: unbounded | closes up to w0=0.15 | V: 1 sign changes of m, max distance 439

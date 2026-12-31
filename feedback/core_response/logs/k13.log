@@ -1,0 +1,5 @@
+fit error of the profile 3.4e-07 | h_t constant in x: spread 7.8e-03, value 0.5774
+rho_c 0.9428 kappa 0.3333 rates [ 0.6667 -0.     -0.9889 -0.9889 -1.486  -1.486 ] (shift 1-kappa = 0.6667)
+x_i 0.950 label coefficient at start 0 min m* on x>=x_i, relative: nan | growth rate of m*(1) over H: 0.6603 (needed > 1) | sign of m*(1) at the ends 1.0 1.0
+m[V]=theta^2-kappa^2 (up to a positive factor): sign changes of m[V] on (0,1]: 0
+widths:  outer 14.479 core 30.653 rate bound 0.617 return defect (np.float64(3.08877673522419), np.float64(5.62463062678745))
