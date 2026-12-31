@@ -1,0 +1,6 @@
+== s5B nx 443 n 400 H 9.3421 kappa 0.8590 T1 17.8169 min((1+a)theta^2-a) -0.541
+  rates label C      3.287- 2.620- 2.222- 1.851- 1.527- 1.211- 0.938- 0.732c 0.732c 0.721c 0.721c 0.680c
+  rates label center 3.289- 2.610- 2.237- 1.841- 1.532- 1.208- 1.000- 0.940- 0.738c 0.738c 0.732- 0.707+
+  d_quot on negative axis at rates [1.0001 1.05   1.25   1.5    2.     2.5    3.     3.5   ] : 6.43e+26 5.3e+25 -5.71e+20 -3.6e+15 -2.81e+08 2.97e+03 -13.2 0.863 | identity d_0/(1-z_E/z)=d_C/(1-z_sh/z): max rel. error 1.7e-01
+  d_quot on positive axis at rates [1.0001 1.05   1.25   1.5    2.     2.5    3.     3.5   ] : 3.36e+27 1.88e+26 4.14e+21 3.6e+16 6.21e+08 6.83e+03 16 1.14 | identity d_0/(1-z_E/z)=d_C/(1-z_sh/z): max rel. error 3.6e-02
+  E_tr: multiplier error 4.7e-04, |cos(E_tr mode, V)| 1.000000; adjoint density in p: sign changes 56, min/max -0.913; l(leading)/(|l||v|) 1.1e-13

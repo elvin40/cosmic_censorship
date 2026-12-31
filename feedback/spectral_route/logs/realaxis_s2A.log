@@ -1,0 +1,6 @@
+== s2A nx 265 n 300 H 3.8482 kappa 0.6610 T1 9.1917 min((1+a)theta^2-a) -0.568
+  rates label C      2.877- 1.761- 1.113- 0.339- -0.000- -0.785c -0.785c -0.816c -0.816c -0.881c -0.881c -0.926c
+  rates label center 2.877- 1.761- 1.113- 1.000- -0.000- -0.718- -0.763+ -0.881c -0.881c -0.995+ -0.998- -1.014c
+  d_quot on negative axis at rates [1.0001 1.05   1.25   1.5    2.     2.5    3.     3.5   ] : -1.29e+04 -4.4e+03 1.31e+03 267 -16.4 -3.07 0.373 0.908 | identity d_0/(1-z_E/z)=d_C/(1-z_sh/z): max rel. error 4.9e-04
+  d_quot on positive axis at rates [1.0001 1.05   1.25   1.5    2.     2.5    3.     3.5   ] : 7.04e+04 4.32e+04 6.87e+03 925 43.8 5.61 1.64 1.09 | identity d_0/(1-z_E/z)=d_C/(1-z_sh/z): max rel. error 1.1e-04
+  E_tr: multiplier error 1.6e-05, |cos(E_tr mode, V)| 1.000000; adjoint density in p: sign changes 6, min/max -0.840; l(leading)/(|l||v|) 1.4e-15

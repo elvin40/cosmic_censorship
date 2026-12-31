@@ -1,0 +1,19 @@
+== K13 nx 40 n 20 H 1.0000 kappa 0.3333 T1 1.2498 min((1+a)theta^2-a) 0.000
+  rates label C      0.667+ -1.099+ -1.425c -1.425c -2.352c -2.352c -3.603c -3.603c -5.221c -5.221c -7.153c -7.153c
+  rates label center 0.999+ -0.542+ -0.953c -0.953c -1.929c -1.929c -3.324c -3.324c -5.151c -5.151c -7.250c -7.250c
+  d_quot on negative axis at rates [1.0001 1.05   1.25   1.5    2.     2.5    3.     3.5   ] : 1.21 1.2 1.16 1.12 1.07 1.04 1.03 1.02 | identity d_0/(1-z_E/z)=d_C/(1-z_sh/z): max rel. error 2.9e-04
+  d_quot on positive axis at rates [1.0001 1.05   1.25   1.5    2.     2.5    3.     3.5   ] : 0.815 0.824 0.854 0.885 0.929 0.957 0.974 0.984 | identity d_0/(1-z_E/z)=d_C/(1-z_sh/z): max rel. error 2.4e-02
+  E_tr: multiplier error 1.5e-03, |cos(E_tr mode, V)| 0.999967; adjoint density in p: sign changes 0, min/max -0.000; l(leading)/(|l||v|) 6.1e-01
+== s1 nx 46 n 100 H 1.7228 kappa 0.3862 T1 6.3259 min((1+a)theta^2-a) -0.653
+  rates label C      2.674- 0.614- -0.000- -0.897+ -1.344+ -1.499c -1.499c -1.802c -1.802c -1.828c -1.828c -2.223c
+  rates label center 2.674- 1.000- 0.005- -0.757c -0.757c -0.897c -0.897c -1.240c -1.240c -1.278- -1.407c -1.407c
+  d_quot on negative axis at rates [1.0001 1.05   1.25   1.5    2.     2.5    3.     3.5   ] : -14.5 -13.4 -9.65 -6.17 -2.14 -0.346 0.428 0.758 | identity d_0/(1-z_E/z)=d_C/(1-z_sh/z): max rel. error 2.4e-04
+  d_quot on positive axis at rates [1.0001 1.05   1.25   1.5    2.     2.5    3.     3.5   ] : 21.3 19.5 13.7 9.04 4.29 2.37 1.58 1.24 | identity d_0/(1-z_E/z)=d_C/(1-z_sh/z): max rel. error 2.8e-05
+  E_tr: multiplier error 1.9e-05, |cos(E_tr mode, V)| 1.000000; adjoint density in p: sign changes 6, min/max -0.605; l(leading)/(|l||v|) 2.0e-17
+== s1 nx 69 n 200 H 1.7228 kappa 0.3862 T1 6.3259 min((1+a)theta^2-a) -0.653
+  rates label C      2.674- 0.614- 0.000- -0.876+ -1.256c -1.256c -1.468c -1.468c -1.852c -1.852c -1.891c -1.891c
+  rates label center 2.674- 1.000- -0.002- -0.739+ -0.869c -0.869c -0.932c -0.932c -0.942+ -1.023c -1.023c -1.355c
+  d_quot on negative axis at rates [1.0001 1.05   1.25   1.5    2.     2.5    3.     3.5   ] : -14.6 -13.5 -9.73 -6.2 -2.14 -0.346 0.428 0.758 | identity d_0/(1-z_E/z)=d_C/(1-z_sh/z): max rel. error 1.8e-05
+  d_quot on positive axis at rates [1.0001 1.05   1.25   1.5    2.     2.5    3.     3.5   ] : 21.1 19.3 13.6 8.99 4.29 2.37 1.58 1.24 | identity d_0/(1-z_E/z)=d_C/(1-z_sh/z): max rel. error 7.3e-06
+  E_tr: multiplier error 1.8e-06, |cos(E_tr mode, V)| 1.000000; adjoint density in p: sign changes 6, min/max -0.599; l(leading)/(|l||v|) 4.5e-17
+timeout 110 .venv/bin/python spectral_route/realaxis.py K13 s1  0.40s user 0.05s system 99% cpu 0.446 total

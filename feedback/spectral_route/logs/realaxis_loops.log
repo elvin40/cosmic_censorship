@@ -1,0 +1,51 @@
+== half sol1 nx 46 n 100 H 1.7228 kappa 0.1057 T1 2.3341 min((1+a)theta^2-a) -0.163
+  rates label C      -0.616- -0.867+ -1.527+ -2.261+ -3.174c -3.174c -3.893- -4.212- -5.065+ -5.676c -5.676c -6.946+
+  rates label center -0.941+ -1.804+ -2.035c -2.035c -2.255- -2.560- -2.792c -2.792c -4.619- -4.780- -5.999c -5.999c
+  d_quot on negative axis at rates [1.0001 1.05   1.25   1.5    2.     2.5    3.     3.5   ] : 5.96 4.22 2.17 1.54 1.17 1.07 1.03 1.01 | identity d_0/(1-z_E/z)=d_C/(1-z_sh/z): max rel. error 2.0e+00
+  d_quot on positive axis at rates [1.0001 1.05   1.25   1.5    2.     2.5    3.     3.5   ] : 0.546 0.568 0.65 0.74 0.871 0.941 0.974 0.989 | identity d_0/(1-z_E/z)=d_C/(1-z_sh/z): max rel. error 1.2e-01
+== 0.8 sol1 nx 46 n 100 H 1.7228 kappa 0.2590 T1 4.8709 min((1+a)theta^2-a) -0.419
+  rates label C      3.318- -0.980c -0.980c -1.122+ -2.056c -2.056c -2.513- -2.797c -2.797c -3.087+ -4.045c -4.045c
+  rates label center 0.324c 0.324c -0.551- -0.851+ -1.147c -1.147c -1.493- -2.134- -2.481+ -2.764c -2.764c -3.756c
+  d_quot on negative axis at rates [1.0001 1.05   1.25   1.5    2.     2.5    3.     3.5   ] : -154 -123 -60.2 -30.6 -9.87 -3.26 -0.745 0.272 | identity d_0/(1-z_E/z)=d_C/(1-z_sh/z): max rel. error 2.7e+00
+  d_quot on positive axis at rates [1.0001 1.05   1.25   1.5    2.     2.5    3.     3.5   ] : 32.4 30.8 24.9 18.5 9.52 4.84 2.67 1.71 | identity d_0/(1-z_E/z)=d_C/(1-z_sh/z): max rel. error 9.8e-01
+== loop2 nx 46 n 100 H 1.7228 kappa 0.4165 T1 6.5727 min((1+a)theta^2-a) -0.666
+  rates label C      0.737+ 0.694c 0.694c 0.373- 0.099c 0.099c 0.053+ 0.046- -0.253c -0.253c -0.935c -0.935c
+  rates label center 2.577- 1.258- 0.949c 0.949c 0.765c 0.765c 0.532c 0.532c 0.393+ 0.190- -0.886c -0.886c
+  d_quot on negative axis at rates [1.0001 1.05   1.25   1.5    2.     2.5    3.     3.5   ] : 2.51 2.3 1.75 1.42 1.15 1.06 1.02 1.01 | identity d_0/(1-z_E/z)=d_C/(1-z_sh/z): max rel. error 2.4e+01
+  d_quot on positive axis at rates [1.0001 1.05   1.25   1.5    2.     2.5    3.     3.5   ] : 0.448 0.493 0.627 0.739 0.877 0.945 0.976 0.99 | identity d_0/(1-z_E/z)=d_C/(1-z_sh/z): max rel. error 1.1e+02
+== loop3 nx 46 n 100 H 1.7228 kappa 0.4165 T1 6.5696 min((1+a)theta^2-a) -0.665
+  rates label C      0.738+ 0.691c 0.691c 0.384- 0.096c 0.096c 0.053+ 0.045- -0.253c -0.253c -0.935c -0.935c
+  rates label center 2.576- 1.258- 0.949c 0.949c 0.764c 0.764c 0.532c 0.532c 0.394+ 0.191- -0.885c -0.885c
+  d_quot on negative axis at rates [1.0001 1.05   1.25   1.5    2.     2.5    3.     3.5   ] : 2.49 2.28 1.74 1.41 1.15 1.06 1.02 1.01 | identity d_0/(1-z_E/z)=d_C/(1-z_sh/z): max rel. error 2.4e+01
+  d_quot on positive axis at rates [1.0001 1.05   1.25   1.5    2.     2.5    3.     3.5   ] : 0.446 0.492 0.627 0.739 0.877 0.945 0.976 0.99 | identity d_0/(1-z_E/z)=d_C/(1-z_sh/z): max rel. error 1.1e+02
+== loopb_-1 nx 46 n 100 H 1.7228 kappa 0.4153 T1 7.4641 min((1+a)theta^2-a) -0.714
+  rates label C      0.624c 0.624c 0.593c 0.593c -0.036+ -0.445- -0.481c -0.481c -0.757- -1.236+ -1.897+ -2.154-
+  rates label center 0.931c 0.931c 0.910c 0.910c 0.803c 0.803c 0.265+ -0.763c -0.763c -0.958- -1.696+ -2.081c
+  d_quot on negative axis at rates [1.0001 1.05   1.25   1.5    2.     2.5    3.     3.5   ] : 1.52 1.44 1.26 1.15 1.06 1.02 1.01 1 | identity d_0/(1-z_E/z)=d_C/(1-z_sh/z): max rel. error 5.2e+00
+  d_quot on positive axis at rates [1.0001 1.05   1.25   1.5    2.     2.5    3.     3.5   ] : 0.9 0.891 0.884 0.906 0.952 0.979 0.991 0.996 | identity d_0/(1-z_E/z)=d_C/(1-z_sh/z): max rel. error 3.3e-01
+== half sol1 nx 69 n 200 H 1.7228 kappa 0.1057 T1 2.3341 min((1+a)theta^2-a) -0.163
+  rates label C      -0.616- -0.867+ -1.525+ -2.271+ -3.080c -3.080c -3.433- -3.682c -3.682c -4.236+ -4.818- -5.109c
+  rates label center -0.943+ -1.591+ -1.787c -1.787c -1.984- -2.301c -2.301c -2.772+ -3.137c -3.137c -3.962- -4.332+
+  d_quot on negative axis at rates [1.0001 1.05   1.25   1.5    2.     2.5    3.     3.5   ] : 5.96 4.22 2.17 1.54 1.17 1.07 1.03 1.01 | identity d_0/(1-z_E/z)=d_C/(1-z_sh/z): max rel. error 2.0e+00
+  d_quot on positive axis at rates [1.0001 1.05   1.25   1.5    2.     2.5    3.     3.5   ] : 0.546 0.568 0.65 0.74 0.871 0.941 0.974 0.989 | identity d_0/(1-z_E/z)=d_C/(1-z_sh/z): max rel. error 1.2e-01
+== 0.8 sol1 nx 69 n 200 H 1.7228 kappa 0.2590 T1 4.8709 min((1+a)theta^2-a) -0.420
+  rates label C      3.318- -0.981c -0.981c -1.118+ -1.804c -1.804c -2.308c -2.308c -2.960c -2.960c -3.194+ -3.406c
+  rates label center 0.324c 0.324c -0.551- -0.795+ -1.018c -1.018c -1.267- -1.820- -1.978c -1.978c -2.355- -2.418+
+  d_quot on negative axis at rates [1.0001 1.05   1.25   1.5    2.     2.5    3.     3.5   ] : -154 -123 -60.2 -30.6 -9.87 -3.26 -0.745 0.272 | identity d_0/(1-z_E/z)=d_C/(1-z_sh/z): max rel. error 2.7e+00
+  d_quot on positive axis at rates [1.0001 1.05   1.25   1.5    2.     2.5    3.     3.5   ] : 32.4 30.8 24.9 18.5 9.52 4.84 2.67 1.71 | identity d_0/(1-z_E/z)=d_C/(1-z_sh/z): max rel. error 9.8e-01
+== loop2 nx 69 n 200 H 1.7228 kappa 0.4165 T1 6.5738 min((1+a)theta^2-a) -0.666
+  rates label C      0.737+ 0.694c 0.694c 0.374- 0.102c 0.102c 0.053+ 0.043- -0.249c -0.249c -0.934c -0.934c
+  rates label center 2.576- 1.257- 0.949c 0.949c 0.765c 0.765c 0.533c 0.533c 0.394+ 0.194- -0.981c -0.981c
+  d_quot on negative axis at rates [1.0001 1.05   1.25   1.5    2.     2.5    3.     3.5   ] : 2.38 2.19 1.69 1.39 1.14 1.06 1.02 1.01 | identity d_0/(1-z_E/z)=d_C/(1-z_sh/z): max rel. error 2.4e+01
+  d_quot on positive axis at rates [1.0001 1.05   1.25   1.5    2.     2.5    3.     3.5   ] : 0.472 0.517 0.648 0.755 0.885 0.949 0.978 0.991 | identity d_0/(1-z_E/z)=d_C/(1-z_sh/z): max rel. error 1.1e+02
+== loop3 nx 69 n 200 H 1.7228 kappa 0.4165 T1 6.5707 min((1+a)theta^2-a) -0.666
+  rates label C      0.739+ 0.691c 0.691c 0.385- 0.099c 0.099c 0.053+ 0.042- -0.248c -0.248c -0.934c -0.934c
+  rates label center 2.576- 1.257- 0.949c 0.949c 0.765c 0.765c 0.533c 0.533c 0.394+ 0.196- -0.980c -0.980c
+  d_quot on negative axis at rates [1.0001 1.05   1.25   1.5    2.     2.5    3.     3.5   ] : 2.36 2.17 1.68 1.38 1.14 1.06 1.02 1.01 | identity d_0/(1-z_E/z)=d_C/(1-z_sh/z): max rel. error 2.4e+01
+  d_quot on positive axis at rates [1.0001 1.05   1.25   1.5    2.     2.5    3.     3.5   ] : 0.47 0.516 0.648 0.756 0.885 0.949 0.978 0.991 | identity d_0/(1-z_E/z)=d_C/(1-z_sh/z): max rel. error 1.1e+02
+== loopb_-1 nx 69 n 200 H 1.7228 kappa 0.4153 T1 7.4679 min((1+a)theta^2-a) -0.715
+  rates label C      0.624c 0.624c 0.593c 0.593c -0.036+ -0.444- -0.481c -0.481c -0.753- -1.267+ -1.827+ -2.215-
+  rates label center 0.931c 0.931c 0.910c 0.910c 0.803c 0.803c 0.265+ -0.732c -0.732c -0.938- -1.396- -1.438+
+  d_quot on negative axis at rates [1.0001 1.05   1.25   1.5    2.     2.5    3.     3.5   ] : 1.53 1.45 1.27 1.15 1.06 1.02 1.01 1 | identity d_0/(1-z_E/z)=d_C/(1-z_sh/z): max rel. error 5.2e+00
+  d_quot on positive axis at rates [1.0001 1.05   1.25   1.5    2.     2.5    3.     3.5   ] : 0.896 0.887 0.881 0.904 0.952 0.978 0.991 0.996 | identity d_0/(1-z_E/z)=d_C/(1-z_sh/z): max rel. error 3.3e-01
+timeout 115 .venv/bin/python spectral_route/realaxis.py loops  1.14s user 0.05s system 99% cpu 1.195 total

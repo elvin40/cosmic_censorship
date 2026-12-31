@@ -1,0 +1,5 @@
+no fit, Z from the background (solutions 2,3,4): [np.float64(2.412), np.float64(2.747), np.float64(2.927)]
+fit on solutions [2, 3, 4, 5] c 2.190 delta 0.920 rates 2..7 [np.float64(2.88), np.float64(3.087), np.float64(3.211), np.float64(3.294), np.float64(3.354), np.float64(3.402)] three-term [np.float64(2.907), np.float64(3.1), np.float64(3.218), np.float64(3.299), np.float64(3.357), np.float64(3.404)] limit 1+c log(2+sqrt3) = 3.885
+fit on solutions [3, 4, 5] c 2.173 delta 1.052 rates 2..7 [np.float64(2.9), np.float64(3.094), np.float64(3.211), np.float64(3.29), np.float64(3.347), np.float64(3.393)] three-term [np.float64(2.933), np.float64(3.11), np.float64(3.221), np.float64(3.296), np.float64(3.352), np.float64(3.396)] limit 1+c log(2+sqrt3) = 3.862
+fit on solutions [4, 5] c 2.161 delta 1.152 rates 2..7 [np.float64(2.916), np.float64(3.101), np.float64(3.213), np.float64(3.289), np.float64(3.344), np.float64(3.388)] three-term [np.float64(2.954), np.float64(3.12), np.float64(3.224), np.float64(3.296), np.float64(3.349), np.float64(3.392)] limit 1+c log(2+sqrt3) = 3.846
+computed [2.877 3.093 3.213 3.289 3.34  3.37 ]

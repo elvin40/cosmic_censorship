@@ -1,0 +1,6 @@
+== s3A nx 309 n 380 H 5.6625 kappa 0.7677 T1 12.2187 min((1+a)theta^2-a) -0.553
+  rates label C      3.092- 2.191- 1.679- 1.128- 0.712- 0.232- 0.029c 0.029c -0.025c -0.025c -0.052+ -0.226c
+  rates label center 3.093- 2.191- 1.679- 1.128- 1.000- 0.713- 0.003- -0.192c -0.192c -0.259c -0.259c -0.272+
+  d_quot on negative axis at rates [1.0001 1.05   1.25   1.5    2.     2.5    3.     3.5   ] : 4.6e+09 1.08e+09 -3.43e+07 -6.16e+05 785 -22.6 -0.68 0.9 | identity d_0/(1-z_E/z)=d_C/(1-z_sh/z): max rel. error 2.9e-03
+  d_quot on positive axis at rates [1.0001 1.05   1.25   1.5    2.     2.5    3.     3.5   ] : 2.08e+10 7.19e+09 1.37e+08 1.79e+06 2.25e+03 35.1 2.72 1.1 | identity d_0/(1-z_E/z)=d_C/(1-z_sh/z): max rel. error 7.3e-04
+  E_tr: multiplier error 2.5e-05, |cos(E_tr mode, V)| 1.000000; adjoint density in p: sign changes 8, min/max -0.997; l(leading)/(|l||v|) 7.1e-17
