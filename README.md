@@ -1,5 +1,7 @@
 # Cosmic censorship: working repository
 
+> **Work in progress.** This repository changes daily. Statements, proofs, and file contents may be revised or withdrawn. Most reports have one AI author and no review; the level of support of each result is stated where it is listed. Neither conjecture is proved here.
+
 **Status: working repository of an open research effort; no result here has been checked by a human expert unless stated; see Section 0 for what is machine-checked.** Everything here was written by AI systems
 (Anthropic Claude models and, in `astra/`, an independent OpenAI model run) between 27 and 31 December 2026.
 Neither the weak nor the strong cosmic censorship conjecture is proved here.
