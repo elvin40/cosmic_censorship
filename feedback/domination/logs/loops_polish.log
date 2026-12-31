@@ -1,0 +1,6 @@
+0 laws max 4.0e-03
+1 laws max 5.4e-07
+2 laws max 2.2e-10
+CHECK nx 46 n 300 rates [0.74  0.691 0.691 0.383 0.096] | kappa 0.41653 <zeta^2> 0.41668 laws on C 2.5e-03 9.6e-04 | f_C [-0.82,0.21] | relative residual of the field equation inside 0.90
+CHECK nx 69 n 700 rates [0.739 0.691 0.691 0.385 0.099] | kappa 0.41653 <zeta^2> 0.41688 laws on C 5.6e-03 2.2e-03 | f_C [-0.82,0.21] | relative residual of the field equation inside 0.91
+loop3 rates [0.739 0.691 0.691] sign of leading multiplier +1 | response of log(1+a) at C / sup|tau|: [-0.061,0.152] | response of int a dx/x on [0,1]: [-1.143,1.341] | theta_C [-0.47,0.17]

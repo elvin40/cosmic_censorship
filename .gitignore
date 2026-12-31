@@ -18,3 +18,4 @@ lean/Nontrap/Data.lean
 *.dylib
 *.nbc
 *.nbi
+feedback/domination/data/

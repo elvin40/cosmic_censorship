@@ -1,0 +1,8 @@
+amplitude 0.50 rates [-0.616 -0.867 -1.525] sign of leading multiplier -1 | response of log(1+a) at C / sup|tau|: [0.241,0.430] | response of int a dx/x on [0,1]: [0.450,1.156] | theta_C [-0.23,0.08]
+amplitude 0.54 rates [ 0.053 -0.842 -1.458] sign of leading multiplier -1 | response of log(1+a) at C / sup|tau|: [0.236,0.454] | response of int a dx/x on [0,1]: [0.753,1.230] | theta_C [-0.25,0.08]
+amplitude 0.56 rates [ 0.404 -0.851 -1.443] sign of leading multiplier -1 | response of log(1+a) at C / sup|tau|: [0.224,0.467] | response of int a dx/x on [0,1]: [0.708,1.262] | theta_C [-0.26,0.09]
+amplitude 0.58 rates [ 0.751 -0.87  -1.435] sign of leading multiplier -1 | response of log(1+a) at C / sup|tau|: [0.207,0.467] | response of int a dx/x on [0,1]: [0.668,1.293] | theta_C [-0.27,0.09]
+amplitude 0.60 rates [ 1.088 -0.896 -1.436] sign of leading multiplier -1 | response of log(1+a) at C / sup|tau|: [0.188,0.467] | response of int a dx/x on [0,1]: [0.637,1.320] | theta_C [-0.28,0.09]
+amplitude 0.80 rates [ 3.318 -0.981 -0.981] sign of leading multiplier -1 | response of log(1+a) at C / sup|tau|: [0.085,0.481] | response of int a dx/x on [0,1]: [0.440,1.712] | theta_C [-0.37,0.12]
+amplitude 1.00 rates [ 2.674e+00  6.150e-01 -1.000e-03] sign of leading multiplier -1 | response of log(1+a) at C / sup|tau|: [0.028,0.398] | response of int a dx/x on [0,1]: [0.115,1.003] | theta_C [-0.46,0.15]
+loop2 rates [0.738 0.693 0.693] sign of leading multiplier +1 | response of log(1+a) at C / sup|tau|: [-0.060,0.152] | response of int a dx/x on [0,1]: [-1.141,1.341] | theta_C [-0.47,0.16]
