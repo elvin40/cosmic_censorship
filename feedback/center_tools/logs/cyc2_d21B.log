@@ -1,0 +1,9 @@
+d21B shift 0.60 om 0.05 (distance psi_2,psi_1 0.0000): k=1 ratio 0.0085 at x=0.998 INVARIANT gain 0.842 rate>=2.52 Delta<=0.686 | k=2 ratio 0.0000 at x=0.998 INVARIANT gain 0.841 rate>=2.54 Delta<=0.000
+d21B shift 0.60 om 0.10 (distance psi_2,psi_1 0.0000): k=1 ratio 0.0093 at x=0.998 INVARIANT gain 0.686 rate>=2.47 Delta<=0.365 | k=2 ratio 0.0000 at x=0.998 INVARIANT gain 0.685 rate>=2.52 Delta<=0.000
+d21B shift 0.60 om 0.20 (distance psi_2,psi_1 0.0000): k=1 ratio 0.0127 at x=0.998 INVARIANT gain 0.374 rate>=2.31 Delta<=0.232 | k=2 ratio 0.0000 at x=0.998 INVARIANT gain 0.373 rate>=2.44 Delta<=0.000
+d21B shift 1.00 om 0.05 (distance psi_2,psi_1 0.0000): k=1 ratio 0.0038 at x=0.998 INVARIANT gain 0.767 rate>=2.50 Delta<=0.298 | k=2 ratio 0.0000 at x=0.998 INVARIANT gain 0.766 rate>=2.53 Delta<=0.001
+d21B shift 1.00 om 0.10 (distance psi_2,psi_1 0.0000): k=1 ratio 0.0050 at x=0.998 INVARIANT gain 0.557 rate>=2.42 Delta<=0.185 | k=2 ratio 0.0000 at x=0.998 INVARIANT gain 0.555 rate>=2.49 Delta<=0.000
+d21B shift 1.00 om 0.20 (distance psi_2,psi_1 0.0000): k=1 ratio 0.0158 at x=0.998 INVARIANT gain 0.136 rate>=2.06 Delta<=0.238 | k=2 ratio 0.0000 at x=0.998 INVARIANT gain 0.134 rate>=2.31 Delta<=0.000
+d21B shift 1.40 om 0.05 (distance psi_2,psi_1 0.0000): k=1 ratio 0.0015 at x=0.998 INVARIANT gain 0.704 rate>=2.48 Delta<=0.118 | k=2 ratio 0.0000 at x=0.998 INVARIANT gain 0.704 rate>=2.52 Delta<=0.000
+d21B shift 1.40 om 0.10 (distance psi_2,psi_1 0.0000): k=1 ratio 0.0024 at x=0.998 INVARIANT gain 0.434 rate>=2.35 Delta<=0.086 | k=2 ratio 0.0000 at x=0.998 INVARIANT gain 0.433 rate>=2.46 Delta<=0.000
+d21B shift 1.40 om 0.20 (distance psi_2,psi_1 0.0000): k=1 l<=0 in the image | k=2 l<=0 in the image

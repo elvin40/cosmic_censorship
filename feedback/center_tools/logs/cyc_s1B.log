@@ -1,0 +1,18 @@
+s1B shift 0.60 x0 0.630 cone modulo shift (0.0, 2.2, -1.0, 4.0): mode -0.73 -0.28 -1.07 7.75 (NOT in cone) | k=1 image has JN<=0 | k=2 image has JN<=0 | k=3 image has JN<=0
+s1B shift 0.60 x0 0.630 cone fixed label (0.0, 2.2, -3.5, 5.0): mode -0.47 -0.35 -0.35 6.08 (NOT in cone) | k=1 image has JN<=0 | k=2 image has JN<=0 | k=3 image has JN<=0
+s1B shift 0.60 om 0.25 (distance psi_2,psi_1 3.9300): k=1 l<=0 in the image | k=2 l<=0 in the image
+s1B shift 0.60 om 0.50 (distance psi_2,psi_1 3.9300): k=1 l<=0 in the image | k=2 l<=0 in the image
+s1B shift 0.60 om 1.00 (distance psi_2,psi_1 3.9300): k=1 l<=0 in the image | k=2 l<=0 in the image
+s1B shift 0.60 narrow perturbations: k=1 jump of tau: max A/|z|^k 4.72e-02; in units of the N bounds 1.67e+01 | k=2 jump of tau: max A/|z|^k 1.42e-03; in units of the N bounds 3.66e+00 | zeros of theta(t0,.) in (0,1): 1, min|theta|/min(x,rho_c)*rho_c 0.001
+s1B shift 1.00 x0 0.651 cone modulo shift (0.0, 2.2, -1.0, 4.0): mode -0.01 0.40 -3.25 15.12 (NOT in cone) | k=1 image has JN<=0 | k=2 image has JN<=0 | k=3 image has JN<=0
+s1B shift 1.00 x0 0.651 cone fixed label (0.0, 2.2, -3.5, 5.0): mode -0.71 -0.44 -2.47 23.95 (NOT in cone) | k=1 image has JN<=0 | k=2 image has JN<=0 | k=3 image has JN<=0
+s1B shift 1.00 om 0.25 (distance psi_2,psi_1 0.4888): k=1 ratio 0.5529 at x=0.094 no gain 0.687 rate>=2.46 | k=2 ratio 0.4842 at x=0.094 no gain 0.690 rate>=2.57
+s1B shift 1.00 om 0.50 (distance psi_2,psi_1 0.4888): k=1 ratio 0.5895 at x=0.094 no gain 0.433 rate>=2.19 | k=2 ratio 0.4887 at x=0.094 INVARIANT gain 0.420 rate>=2.42 Delta<=0.114
+s1B shift 1.00 om 1.00 (distance psi_2,psi_1 0.4888): k=1 l<=0 in the image | k=2 l<=0 in the image
+s1B shift 1.00 narrow perturbations: k=1 jump of tau: max A/|z|^k 6.43e-02; in units of the N bounds 3.76e-01 | k=2 jump of tau: max A/|z|^k 1.94e-03; in units of the N bounds 1.56e-02 | zeros of theta(t0,.) in (0,1): 1, min|theta|/min(x,rho_c)*rho_c 0.002
+s1B shift 1.40 x0 0.582 cone modulo shift (0.0, 2.2, -1.0, 4.0): mode -0.81 -0.01 -0.97 9.10 (NOT in cone) | k=1 no -3.07 2.01 -3.65 13.01 | k=2 no -0.85 0.04 -1.09 9.49 | k=3 no -0.81 -0.01 -0.97 9.12
+s1B shift 1.40 x0 0.582 cone fixed label (0.0, 2.2, -3.5, 5.0): mode 0.44 1.76 -33.11 103.16 (NOT in cone) | k=1 image has JN<=0 | k=2 image has JN<=0 | k=3 image has JN<=0
+s1B shift 1.40 om 0.25 (distance psi_2,psi_1 0.0112): k=1 ratio 0.1618 at x=0.266 INVARIANT gain 0.829 rate>=2.57 Delta<=2.384 | k=2 ratio 0.0116 at x=0.998 INVARIANT gain 0.825 rate>=2.62 Delta<=0.058
+s1B shift 1.40 om 0.50 (distance psi_2,psi_1 0.0112): k=1 ratio 0.2215 at x=0.266 INVARIANT gain 0.659 rate>=2.43 Delta<=1.754 | k=2 ratio 0.0123 at x=0.907 INVARIANT gain 0.651 rate>=2.55 Delta<=0.053
+s1B shift 1.40 om 1.00 (distance psi_2,psi_1 0.0112): k=1 ratio 0.6351 at x=0.220 INVARIANT gain 0.319 rate>=2.01 Delta<=2.811 | k=2 ratio 0.0241 at x=0.218 INVARIANT gain 0.304 rate>=2.33 Delta<=0.087
+s1B shift 1.40 narrow perturbations: k=1 jump of tau: max A/|z|^k 7.76e-02; in units of the N bounds 1.95e-01 | k=2 jump of tau: max A/|z|^k 2.55e-03; in units of the N bounds 1.49e-02 | zeros of theta(t0,.) in (0,1): 1, min|theta|/min(x,rho_c)*rho_c 0.046

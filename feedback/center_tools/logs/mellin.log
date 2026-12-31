@@ -1,0 +1,17 @@
+old label solutions 2..5: linear a L+b: a 0.527 b -0.862 rel. rms 0.087 | power L^p: p 1.964 rel. rms 0.041 | exp(qL): q 0.535 rel. rms 0.134 | c L^2: c 0.0698 rel. rms 0.049
+old label solutions 2..7: linear a L+b: a 0.684 b -1.414 rel. rms 0.340 | power L^p: p 1.952 rel. rms 0.036 | exp(qL): q 0.430 rel. rms 0.183 | c L^2: c 0.0691 rel. rms 0.045
+quotient  solutions 2..5: linear a L+b: a -0.026 b 0.876 rel. rms 0.057 | power L^p: p -0.101 rel. rms 0.063 | exp(qL): q -0.034 rel. rms 0.058 | c L^2: c 0.0331 rel. rms 0.555
+quotient  solutions 2..7: linear a L+b: a -0.036 b 0.912 rel. rms 0.050 | power L^p: p -0.205 rel. rms 0.066 | exp(qL): q -0.051 rel. rms 0.052 | c L^2: c 0.0160 rel. rms 0.614
+local slopes dK/dL [0.449 0.49  0.651 0.8   1.116] local exponents [2.222 1.72  1.859 1.906 2.227] K/L^2 [0.0703 0.0771 0.0708 0.0686 0.0674 0.0698]
+s2B:1  K_0(t0): exponent p -0.012, limit of k 0.123, B(t0,0)/B_i 0.126; int|k|y^d dy/y at d=1,1/2,1/4,1/8: [0.61 0.86 1.17 1.51], times d: [0.607 0.429 0.292 0.189] | K_rho at its maximum: exponent p 0.25 (pole at z=-0.25), density part 0.329 (atom and last ray 0.000), with weight (y/x_i)^d d=0,1/4,1/2,1: [0.329 0.301 0.276 0.236]
+        time weight (x_i(s)/x_i(t))^d, d=0,.25,.5,.75,1: max over t of int|K_rho|: 0.329 0.335 0.341 0.347 0.354
+s3B:1  K_0(t0): exponent p -0.016, limit of k 0.106, B(t0,0)/B_i 0.109; int|k|y^d dy/y at d=1,1/2,1/4,1/8: [0.6  0.85 1.14 1.46], times d: [0.602 0.423 0.285 0.183] | K_rho at its maximum: exponent p 2.44 (pole at z=-2.44), density part 0.833 (atom and last ray 0.000), with weight (y/x_i)^d d=0,1/4,1/2,1: [0.833 0.721 0.631 0.5  ]
+        time weight (x_i(s)/x_i(t))^d, d=0,.25,.5,.75,1: max over t of int|K_rho|: 0.833 0.950 1.086 1.244 1.429
+s4B:1  K_0(t0): exponent p -0.025, limit of k 0.095, B(t0,0)/B_i 0.098; int|k|y^d dy/y at d=1,1/2,1/4,1/8: [0.6  0.84 1.12 1.43], times d: [0.596 0.418 0.281 0.179] | K_rho at its maximum: exponent p 1.25 (pole at z=-1.25), density part 1.356 (atom and last ray 0.044), with weight (y/x_i)^d d=0,1/4,1/2,1: [1.356 1.165 1.017 0.806]
+        time weight (x_i(s)/x_i(t))^d, d=0,.25,.5,.75,1: max over t of int|K_rho|: 1.400 1.818 2.372 3.105 4.081
+s5B:1  K_0(t0): exponent p -0.030, limit of k 0.088, B(t0,0)/B_i 0.092; int|k|y^d dy/y at d=1,1/2,1/4,1/8: [0.59 0.83 1.11 1.42], times d: [0.589 0.413 0.277 0.177] | K_rho at its maximum: exponent p 1.26 (pole at z=-1.26), density part 2.057 (atom and last ray 0.098), with weight (y/x_i)^d d=0,1/4,1/2,1: [2.057 1.767 1.543 1.224]
+        time weight (x_i(s)/x_i(t))^d, d=0,.25,.5,.75,1: max over t of int|K_rho|: 2.155 3.120 4.564 6.735 10.015
+t6c:.5 K_0(t0): exponent p -0.031, limit of k 0.083, B(t0,0)/B_i 0.086; int|k|y^d dy/y at d=1,1/2,1/4,1/8: [0.58 0.81 1.08 1.37], times d: [0.579 0.406 0.271 0.171] | K_rho at its maximum: exponent p 1.45 (pole at z=-1.45), density part 2.895 (atom and last ray 0.168), with weight (y/x_i)^d d=0,1/4,1/2,1: [2.895 2.487 2.172 1.726]
+        time weight (x_i(s)/x_i(t))^d, d=0,.25,.5,.75,1: max over t of int|K_rho|: 3.063 4.851 7.858 12.957 21.713
+y7:.5  K_0(t0): exponent p -0.039, limit of k 0.077, B(t0,0)/B_i 0.081; int|k|y^d dy/y at d=1,1/2,1/4,1/8: [0.57 0.8  1.07 1.35], times d: [0.571 0.401 0.268 0.169] | K_rho at its maximum: exponent p 1.38 (pole at z=-1.38), density part 4.016 (atom and last ray 0.299), with weight (y/x_i)^d d=0,1/4,1/2,1: [4.016 3.435 2.99  2.364]
+        time weight (x_i(s)/x_i(t))^d, d=0,.25,.5,.75,1: max over t of int|K_rho|: 4.316 7.467 13.356 24.632 46.676

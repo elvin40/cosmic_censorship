@@ -1,0 +1,9 @@
+d21A shift 0.60 om 0.05 (distance psi_2,psi_1 0.0000): k=1 ratio 0.1162 at x=0.962 no gain 0.457 rate>=2.37 | k=2 ratio 0.0002 at x=0.994 INVARIANT gain 0.436 rate>=2.46 Delta<=0.005
+d21A shift 0.60 om 0.10 (distance psi_2,psi_1 0.0000): k=1 ratio 0.1170 at x=0.962 no gain 0.301 rate>=2.26 | k=2 ratio 0.0002 at x=0.994 INVARIANT gain 0.280 rate>=2.40 Delta<=0.002
+d21A shift 0.60 om 0.20 (distance psi_2,psi_1 0.0000): k=1 l<=0 in the image | k=2 l<=0 in the image
+d21A shift 1.00 om 0.05 (distance psi_2,psi_1 0.0000): k=1 l<=0 in the image | k=2 l<=0 in the image
+d21A shift 1.00 om 0.10 (distance psi_2,psi_1 0.0000): k=1 l<=0 in the image | k=2 l<=0 in the image
+d21A shift 1.00 om 0.20 (distance psi_2,psi_1 0.0000): k=1 l<=0 in the image | k=2 l<=0 in the image
+d21A shift 1.40 om 0.05 (distance psi_2,psi_1 0.0000): k=1 l<=0 in the image | k=2 l<=0 in the image
+d21A shift 1.40 om 0.10 (distance psi_2,psi_1 0.0000): k=1 l<=0 in the image | k=2 l<=0 in the image
+d21A shift 1.40 om 0.20 (distance psi_2,psi_1 0.0000): k=1 l<=0 in the image | k=2 l<=0 in the image

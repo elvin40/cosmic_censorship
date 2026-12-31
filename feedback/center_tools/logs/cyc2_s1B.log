@@ -1,0 +1,9 @@
+s1B shift 0.60 om 0.05 (distance psi_2,psi_1 0.8556): k=1 ratio 0.8809 at x=0.315 no gain 0.483 rate>=2.25 | k=2 ratio 0.8634 at x=0.315 no gain 0.485 rate>=2.46
+s1B shift 0.60 om 0.10 (distance psi_2,psi_1 0.8556): k=1 ratio 0.9071 at x=0.315 no gain 0.428 rate>=2.18 | k=2 ratio 0.8644 at x=0.315 no gain 0.432 rate>=2.43
+s1B shift 0.60 om 0.20 (distance psi_2,psi_1 0.8556): k=1 ratio 0.9817 at x=0.315 no gain 0.320 rate>=2.01 | k=2 ratio 0.8670 at x=0.315 no gain 0.327 rate>=2.35
+s1B shift 1.00 om 0.05 (distance psi_2,psi_1 0.0003): k=1 ratio 0.0937 at x=0.047 no gain 0.942 rate>=2.64 | k=2 ratio 0.0030 at x=0.047 INVARIANT gain 0.943 rate>=2.66 Delta<=0.234
+s1B shift 1.00 om 0.10 (distance psi_2,psi_1 0.0003): k=1 ratio 0.0964 at x=0.047 INVARIANT gain 0.886 rate>=2.60 Delta<=7.142 | k=2 ratio 0.0031 at x=0.047 INVARIANT gain 0.886 rate>=2.64 Delta<=0.121
+s1B shift 1.00 om 0.20 (distance psi_2,psi_1 0.0003): k=1 ratio 0.1110 at x=0.398 INVARIANT gain 0.775 rate>=2.53 Delta<=2.208 | k=2 ratio 0.0033 at x=0.398 INVARIANT gain 0.772 rate>=2.60 Delta<=0.050
+s1B shift 1.40 om 0.05 (distance psi_2,psi_1 0.0001): k=1 ratio 0.1212 at x=0.266 no gain 0.965 rate>=2.65 | k=2 ratio 0.0037 at x=0.266 INVARIANT gain 0.964 rate>=2.66 Delta<=0.210
+s1B shift 1.40 om 0.10 (distance psi_2,psi_1 0.0001): k=1 ratio 0.1300 at x=0.266 no gain 0.932 rate>=2.63 | k=2 ratio 0.0039 at x=0.266 INVARIANT gain 0.930 rate>=2.65 Delta<=0.112
+s1B shift 1.40 om 0.20 (distance psi_2,psi_1 0.0001): k=1 ratio 0.1491 at x=0.266 INVARIANT gain 0.864 rate>=2.59 Delta<=2.837 | k=2 ratio 0.0045 at x=0.266 INVARIANT gain 0.860 rate>=2.63 Delta<=0.065

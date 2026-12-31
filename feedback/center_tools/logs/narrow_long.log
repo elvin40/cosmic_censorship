@@ -1,0 +1,40 @@
+s3B shift 1.00 om 0.25 (distance psi_2,psi_1 0.0034): k=1 ratio 0.0121 at x=0.081 INVARIANT gain 0.425 rate>=2.94 | k=2 ratio 0.0034 at x=0.081 INVARIANT gain 0.421 rate>=3.02
+s3B shift 1.00 om 0.50 (distance psi_2,psi_1 0.0034): k=1 l<=0 in the image | k=2 l<=0 in the image
+s3B shift 1.00 om 1.00 (distance psi_2,psi_1 0.0034): k=1 l<=0 in the image | k=2 l<=0 in the image
+s3B shift 1.00 narrow perturbations: k=1 jump of tau: max A/|z|^k 1.84e-05; in units of the N bounds 2.17e-04 | k=2 jump of tau: max A/|z|^k 7.10e-11; in units of the N bounds 1.80e-09 | zeros of theta(t0,.) in (0,1): 0, min|theta|/min(x,rho_c)*rho_c 0.952
+s4C shift 1.00 om 0.25 (distance psi_2,psi_1 0.0019): k=1 ratio nan at x=0.161 no gain 0.156 rate>=2.97 | k=2 ratio 0.0020 at x=0.028 INVARIANT gain 0.152 rate>=3.09
+s4C shift 1.00 om 0.50 (distance psi_2,psi_1 0.0019): k=1 l<=0 in the image | k=2 l<=0 in the image
+s4C shift 1.00 om 1.00 (distance psi_2,psi_1 0.0019): k=1 l<=0 in the image | k=2 l<=0 in the image
+s4C shift 1.00 narrow perturbations: k=1 jump of tau: max A/|z|^k 3.76e-07; in units of the N bounds 1.08e-05 | k=2 jump of tau: max A/|z|^k 1.55e-14; in units of the N bounds 1.09e-12 | zeros of theta(t0,.) in (0,1): 0, min|theta|/min(x,rho_c)*rho_c 0.965
+s5B shift 1.00 om 0.25 (distance psi_2,psi_1 0.0012): k=1 ratio 0.0125 at x=0.010 INVARIANT gain 0.184 rate>=3.11 | k=2 ratio 0.0012 at x=0.010 INVARIANT gain 0.181 rate>=3.20
+s5B shift 1.00 om 0.50 (distance psi_2,psi_1 0.0012): k=1 l<=0 in the image | k=2 l<=0 in the image
+s5B shift 1.00 om 1.00 (distance psi_2,psi_1 0.0012): k=1 l<=0 in the image | k=2 l<=0 in the image
+s5B shift 1.00 narrow perturbations: k=1 jump of tau: max A/|z|^k 4.79e-09; in units of the N bounds 1.60e-07 | k=2 jump of tau: max A/|z|^k 3.13e-18; in units of the N bounds 5.90e-16 | zeros of theta(t0,.) in (0,1): 0, min|theta|/min(x,rho_c)*rho_c 0.966
+t6s shift 1.00 om 0.25 (distance psi_2,psi_1 0.0008): k=1 l<=0 in the image | k=2 l<=0 in the image
+t6s shift 1.00 om 0.50 (distance psi_2,psi_1 0.0008): k=1 l<=0 in the image | k=2 l<=0 in the image
+t6s shift 1.00 om 1.00 (distance psi_2,psi_1 0.0008): k=1 l<=0 in the image | k=2 l<=0 in the image
+t6s shift 1.00 narrow perturbations: k=1 jump of tau: max A/|z|^k 1.49e-10; in units of the N bounds 2.30e-08 | k=2 jump of tau: max A/|z|^k 6.58e-22; in units of the N bounds 3.76e-19 | zeros of theta(t0,.) in (0,1): 0, min|theta|/min(x,rho_c)*rho_c 0.967
+y7 shift 1.00 om 0.25 (distance psi_2,psi_1 0.0006): k=1 l<=0 in the image | k=2 l<=0 in the image
+y7 shift 1.00 om 0.50 (distance psi_2,psi_1 0.0006): k=1 l<=0 in the image | k=2 l<=0 in the image
+y7 shift 1.00 om 1.00 (distance psi_2,psi_1 0.0006): k=1 l<=0 in the image | k=2 l<=0 in the image
+y7 shift 1.00 narrow perturbations: k=1 jump of tau: max A/|z|^k 1.67e-12; in units of the N bounds 2.47e-10 | k=2 jump of tau: max A/|z|^k 1.54e-25; in units of the N bounds 2.98e-22 | zeros of theta(t0,.) in (0,1): 0, min|theta|/min(x,rho_c)*rho_c 0.966
+d31B shift 1.00 om 0.25 (distance psi_2,psi_1 0.0006): k=1 ratio 0.0223 at x=0.998 INVARIANT gain 0.266 rate>=2.16 | k=2 ratio 0.0006 at x=0.998 INVARIANT gain 0.262 rate>=2.30
+d31B shift 1.00 om 0.50 (distance psi_2,psi_1 0.0006): k=1 l<=0 in the image | k=2 l<=0 in the image
+d31B shift 1.00 om 1.00 (distance psi_2,psi_1 0.0006): k=1 l<=0 in the image | k=2 l<=0 in the image
+d31B shift 1.00 narrow perturbations: k=1 jump of tau: max A/|z|^k 3.97e-04; in units of the N bounds 1.59e-03 | k=2 jump of tau: max A/|z|^k 1.12e-07; in units of the N bounds 4.47e-07 | zeros of theta(t0,.) in (0,1): 0, min|theta|/min(x,rho_c)*rho_c 0.897
+d41B shift 1.00 om 0.25 (distance psi_2,psi_1 0.0017): k=1 ratio 0.0444 at x=0.998 INVARIANT gain 0.021 rate>=1.62 | k=2 ratio 0.0017 at x=0.998 INVARIANT gain 0.016 rate>=1.97
+d41B shift 1.00 om 0.50 (distance psi_2,psi_1 0.0017): k=1 l<=0 in the image | k=2 l<=0 in the image
+d41B shift 1.00 om 1.00 (distance psi_2,psi_1 0.0017): k=1 l<=0 in the image | k=2 l<=0 in the image
+d41B shift 1.00 narrow perturbations: k=1 jump of tau: max A/|z|^k 2.82e-04; in units of the N bounds 1.22e-03 | k=2 jump of tau: max A/|z|^k 6.03e-08; in units of the N bounds 2.69e-07 | zeros of theta(t0,.) in (0,1): 0, min|theta|/min(x,rho_c)*rho_c 0.944
+d51B shift 1.00 om 0.25 (distance psi_2,psi_1 0.0027): k=1 ratio 0.0196 at x=0.984 INVARIANT gain 0.171 rate>=2.00 | k=2 ratio 0.0027 at x=0.998 INVARIANT gain 0.166 rate>=2.16
+d51B shift 1.00 om 0.50 (distance psi_2,psi_1 0.0027): k=1 l<=0 in the image | k=2 l<=0 in the image
+d51B shift 1.00 om 1.00 (distance psi_2,psi_1 0.0027): k=1 l<=0 in the image | k=2 l<=0 in the image
+d51B shift 1.00 narrow perturbations: k=1 jump of tau: max A/|z|^k 1.97e-04; in units of the N bounds 7.84e-04 | k=2 jump of tau: max A/|z|^k 3.87e-08; in units of the N bounds 1.48e-07 | zeros of theta(t0,.) in (0,1): 0, min|theta|/min(x,rho_c)*rho_c 0.958
+d61B shift 1.00 om 0.25 (distance psi_2,psi_1 0.0036): k=1 ratio 0.0116 at x=0.475 INVARIANT gain 0.362 rate>=2.11 | k=2 ratio 0.0036 at x=0.998 INVARIANT gain 0.355 rate>=2.19
+d61B shift 1.00 om 0.50 (distance psi_2,psi_1 0.0036): k=1 l<=0 in the image | k=2 l<=0 in the image
+d61B shift 1.00 om 1.00 (distance psi_2,psi_1 0.0036): k=1 l<=0 in the image | k=2 l<=0 in the image
+d61B shift 1.00 narrow perturbations: k=1 jump of tau: max A/|z|^k 1.60e-04; in units of the N bounds 5.51e-04 | k=2 jump of tau: max A/|z|^k 2.55e-08; in units of the N bounds 9.07e-08 | zeros of theta(t0,.) in (0,1): 0, min|theta|/min(x,rho_c)*rho_c 0.963
+d32B shift 1.00 om 0.25 (distance psi_2,psi_1 0.0000): k=1 l<=0 in the image | k=2 l<=0 in the image
+d32B shift 1.00 om 0.50 (distance psi_2,psi_1 0.0000): k=1 l<=0 in the image | k=2 l<=0 in the image
+d32B shift 1.00 om 1.00 (distance psi_2,psi_1 0.0000): k=1 l<=0 in the image | k=2 l<=0 in the image
+d32B shift 1.00 narrow perturbations: k=1 jump of tau: max A/|z|^k 3.50e-07; in units of the N bounds 3.63e-06 | k=2 jump of tau: max A/|z|^k 2.09e-14; in units of the N bounds 2.77e-13 | zeros of theta(t0,.) in (0,1): 0, min|theta|/min(x,rho_c)*rho_c 0.961

@@ -1,0 +1,9 @@
+s1A shift 0.60 om 0.05 (distance psi_2,psi_1 0.6338): k=1 l<=0 in the image | k=2 ratio nan at x=0.097 no gain 0.006 rate>=1.20
+s1A shift 0.60 om 0.10 (distance psi_2,psi_1 0.6338): k=1 l<=0 in the image | k=2 l<=0 in the image
+s1A shift 0.60 om 0.20 (distance psi_2,psi_1 0.6338): k=1 l<=0 in the image | k=2 l<=0 in the image
+s1A shift 1.00 om 0.05 (distance psi_2,psi_1 0.0063): k=1 l<=0 in the image | k=2 l<=0 in the image
+s1A shift 1.00 om 0.10 (distance psi_2,psi_1 0.0063): k=1 l<=0 in the image | k=2 l<=0 in the image
+s1A shift 1.00 om 0.20 (distance psi_2,psi_1 0.0063): k=1 l<=0 in the image | k=2 l<=0 in the image
+s1A shift 1.40 om 0.05 (distance psi_2,psi_1 0.0001): k=1 ratio 5.1748 at x=0.247 no gain 0.617 rate>=2.39 | k=2 ratio 0.1620 at x=0.247 no gain 0.690 rate>=2.57
+s1A shift 1.40 om 0.10 (distance psi_2,psi_1 0.0001): k=1 ratio 5.1925 at x=0.247 no gain 0.583 rate>=2.36 | k=2 ratio 0.1625 at x=0.247 no gain 0.656 rate>=2.55
+s1A shift 1.40 om 0.20 (distance psi_2,psi_1 0.0001): k=1 ratio 5.2304 at x=0.247 no gain 0.515 rate>=2.29 | k=2 ratio 0.1637 at x=0.247 INVARIANT gain 0.587 rate>=2.52 Delta<=4.599

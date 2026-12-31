@@ -1,0 +1,4 @@
+s4B  shift 1.00 factor 1.70 steps 1 H 7.506 x0 0.03186 | Delta 0.0883 (upper bound over the sample 0.1266) tanh(Delta/4) 0.0221 at (type,x;type,x) [1.     0.0322 0.     1.    ] | |z2/z1| 0.00308, rates +3.2127(-) +2.4421(-) +2.0138(-)
+s4C  shift 1.00 factor 1.70 steps 1 H 7.506 x0 0.03186 | Delta 0.0875 (upper bound over the sample 0.1257) tanh(Delta/4) 0.0219 at (type,x;type,x) [1.     0.0321 0.     1.    ] | |z2/z1| 0.00308, rates +3.2127(-) +2.4422(-) +2.0138(-)
+d41A shift 1.00 factor 1.70 steps 1 H 5.148 x0 0.53571 | Delta 0.0539 (upper bound over the sample 0.0658) tanh(Delta/4) 0.0135 at (type,x;type,x) [1.     0.8387 0.     1.    ] | |z2/z1| 0.00263, rates +2.3721(+) +1.2181(+) +0.7338(+)
+d41B shift 1.00 factor 1.70 steps 1 H 5.153 x0 0.53520 | Delta 0.0550 (upper bound over the sample 0.0677) tanh(Delta/4) 0.0138 at (type,x;type,x) [1.     0.8388 0.     1.    ] | |z2/z1| 0.00264, rates +2.3716(+) +1.2193(+) +0.7356(+)

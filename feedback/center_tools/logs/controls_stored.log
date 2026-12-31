@@ -1,0 +1,23 @@
+model4_ex1_1.npz kappa 0.258 shift rate 0.742 | rates modulo constant and shift [ 0.    -1.354] | largest rate of a response of constant sign over 1,2,3,6 half periods (-inf: none exists): inf -inf -inf -inf
+model4_ex1_2.npz kappa 0.824 shift rate 0.176 | rates modulo constant and shift [-0.076  0.   ] | largest rate of a response of constant sign over 1,2,3,6 half periods (-inf: none exists): inf -inf -inf -inf
+model4_ex1_3.npz kappa 0.422 shift rate 0.579 | rates modulo constant and shift [-0.872 -0.   ] | largest rate of a response of constant sign over 1,2,3,6 half periods (-inf: none exists): inf -inf -inf -inf
+model4_ex1_4.npz kappa 0.718 shift rate 0.282 | rates modulo constant and shift [-1.477  0.   ] | largest rate of a response of constant sign over 1,2,3,6 half periods (-inf: none exists): inf -inf -inf -inf
+model4_ex1_5.npz kappa 0.640 shift rate 0.360 | rates modulo constant and shift [-1.969  0.   ] | largest rate of a response of constant sign over 1,2,3,6 half periods (-inf: none exists): 0.66 -inf -inf -inf
+model4_ex1_6.npz kappa 0.240 shift rate 0.760 | rates modulo constant and shift [-0.248 -0.   ] | largest rate of a response of constant sign over 1,2,3,6 half periods (-inf: none exists): inf -inf -inf -inf
+model4_ex2_1.npz kappa 0.303 shift rate 0.697 | rates modulo constant and shift [-1.442 -0.   ] | largest rate of a response of constant sign over 1,2,3,6 half periods (-inf: none exists): inf -inf -inf -inf
+model4_ex2_2.npz kappa 0.164 shift rate 0.836 | rates modulo constant and shift [-1.052 -0.   ] | largest rate of a response of constant sign over 1,2,3,6 half periods (-inf: none exists): inf -inf -inf -inf
+model4_ex2_3.npz kappa 0.099 shift rate 0.901 | rates modulo constant and shift [-0.542  0.   ] | largest rate of a response of constant sign over 1,2,3,6 half periods (-inf: none exists): inf -inf -inf -inf
+model4_ex2_4.npz kappa 0.460 shift rate 0.540 | rates modulo constant and shift [-0.241 -0.   ] | largest rate of a response of constant sign over 1,2,3,6 half periods (-inf: none exists): inf -inf -inf -inf
+model4_ex2_5.npz kappa 0.186 shift rate 0.814 | rates modulo constant and shift [-1.811 -0.   ] | largest rate of a response of constant sign over 1,2,3,6 half periods (-inf: none exists): -2.04 -inf -inf -inf
+model4_ex2_6.npz kappa 0.636 shift rate 0.364 | rates modulo constant and shift [-1.434  0.   ] | largest rate of a response of constant sign over 1,2,3,6 half periods (-inf: none exists): -0.75 -inf -inf -inf
+model4b_ex1_1.npz kappa 0.075 shift rate 0.925 | rates modulo constant and shift [-0.707 -0.   ] | largest rate of a response of constant sign over 1,2,3,6 half periods (-inf: none exists): inf inf -inf -inf
+model4b_ex1_2.npz kappa 0.248 shift rate 0.752 | rates modulo constant and shift [-0.    -2.419] | largest rate of a response of constant sign over 1,2,3,6 half periods (-inf: none exists): inf -0.67 -inf -inf
+model4b_ex1_3.npz kappa 0.145 shift rate 0.855 | rates modulo constant and shift [-0.    -1.675] | largest rate of a response of constant sign over 1,2,3,6 half periods (-inf: none exists): inf -inf -inf -inf
+model4b_ex1_4.npz kappa 0.144 shift rate 0.856 | rates modulo constant and shift [-0.    -4.554] | largest rate of a response of constant sign over 1,2,3,6 half periods (-inf: none exists): inf -inf -inf -inf
+model4b_ex1_5.npz kappa 0.308 shift rate 0.692 | rates modulo constant and shift [ -0.    -10.363] | largest rate of a response of constant sign over 1,2,3,6 half periods (-inf: none exists): inf -inf -inf -inf
+model4b_ex2_1.npz kappa 0.076 shift rate 0.924 | rates modulo constant and shift [ 0.    -0.056] | largest rate of a response of constant sign over 1,2,3,6 half periods (-inf: none exists): inf inf -inf -inf
+model4b_ex2_2.npz kappa 0.080 shift rate 0.920 | rates modulo constant and shift [-0.   -2.39] | largest rate of a response of constant sign over 1,2,3,6 half periods (-inf: none exists): inf -0.95 -inf -inf
+model4b_ex2_3.npz kappa 0.192 shift rate 0.808 | rates modulo constant and shift [ 0.    -2.252] | largest rate of a response of constant sign over 1,2,3,6 half periods (-inf: none exists): inf -inf -inf -inf
+model4b_ex2_4.npz kappa 0.134 shift rate 0.866 | rates modulo constant and shift [ 0.    -1.174] | largest rate of a response of constant sign over 1,2,3,6 half periods (-inf: none exists): inf -inf -inf -inf
+model4b_ex2_5.npz kappa 0.071 shift rate 0.929 | rates modulo constant and shift [-8.683  0.   ] | largest rate of a response of constant sign over 1,2,3,6 half periods (-inf: none exists): inf -inf -inf -0.87
+22 systems | max of the rates modulo the shift: 0.000 (needed: > 1) | systems with a response of constant sign over 1,2,3,6 half periods: [22  4  0  1]

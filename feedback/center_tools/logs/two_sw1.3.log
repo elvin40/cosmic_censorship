@@ -1,0 +1,12 @@
+s3B:.5  lam 1.3 t_s-t_f -0.91 | m^*>0 True, min 0.365 | maxima K_chi,rho 1.232 at -0.68, K_chi,eta 0.209, K_eta,rho 1.829, K_0 (t>t0+.5) 0.634 | change of representative: |b| 0.047
+    delta 0.50 w0 0.1    (K3) 0.4647 [defect 0.0353] (K2) 0.1833 [0.1018] growth of the width 5.11 (factor at t_s 18.91) rate 2.903 int|theta|w 3.1e-02 closes
+    delta 0.50 w0 1e-06  (K3) 3525.9218 [defect 3525.7092] (K2) 10178.5272 [10178.4599] growth of the width 4.18 (factor at t_s 18.61) rate 3.090 int|theta|w 1.9e-07 FAILS
+s5B:.5  lam 1.3 t_s-t_f -0.75 | m^*>0 True, min 0.212 | maxima K_chi,rho 0.931 at -0.56, K_chi,eta 0.122, K_eta,rho 1.209, K_0 (t>t0+.5) 0.720 | change of representative: |b| 0.014
+    delta 0.50 w0 0.1    (K3) 0.1382 [defect 0.0198] (K2) 0.1286 [0.0942] growth of the width 1.87 (factor at t_s 8.20) rate 3.228 int|theta|w 1.2e-02 closes
+    delta 0.50 w0 1e-06  (K3) 1984.8507 [defect 1984.7485] (K2) 9418.1595 [9418.1286] growth of the width 1.67 (factor at t_s 8.24) rate 3.288 int|theta|w 1.0e-07 FAILS
+t6c:.5  lam 1.3 t_s-t_f -0.74 | m^*>0 True, min 0.112 | maxima K_chi,rho 0.878 at -0.56, K_chi,eta 0.109, K_eta,rho 1.073, K_0 (t>t0+.5) 0.743 | change of representative: |b| 0.013
+    delta 0.50 w0 0.1    (K3) 0.1818 [defect 0.0185] (K2) 0.1710 [0.1145] growth of the width 2.39 (factor at t_s 6.54) rate 3.293 int|theta|w 1.3e-02 closes
+    delta 0.50 w0 1e-06  (K3) 1851.1549 [defect 1851.0093] (K2) 11449.2554 [11449.2037] growth of the width 2.19 (factor at t_s 6.54) rate 3.343 int|theta|w 1.1e-07 FAILS
+y7:.5   lam 1.3 t_s-t_f -0.76 | m^*>0 True, min 0.055 | maxima K_chi,rho 0.817 at -0.58, K_chi,eta 0.091, K_eta,rho 0.939, K_0 (t>t0+.5) 0.771 | change of representative: |b| 0.012
+    delta 0.50 w0 0.1    (K3) 0.3552 [defect 0.0175] (K2) 0.3674 [0.2392] growth of the width 4.79 (factor at t_s 5.65) rate 3.324 int|theta|w 2.1e-02 closes
+    delta 0.50 w0 1e-06  (K3) 1746.6754 [defect 1746.3725] (K2) 23919.9168 [23919.7981] growth of the width 4.44 (factor at t_s 5.65) rate 3.369 int|theta|w 1.8e-07 FAILS

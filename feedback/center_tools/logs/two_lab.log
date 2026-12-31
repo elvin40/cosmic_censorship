@@ -1,0 +1,40 @@
+s4B:.5  lam 1 t_s-t_f -0.58 | m^*>0 True, min 0.387 | maxima K_chi,rho 1.157 at -0.58, K_chi,eta 0.276, K_eta,rho 1.205, K_0 (t>t0+.5) 0.681 | change of representative: |b| 0.015
+    delta 0.00 w0 0.1    (K3) 0.1573 [defect 0.0124] (K2) 0.0903 [0.0164] growth of the width 1.58 (factor at t_s 3.95) rate 2.990 int|theta|w 3.0e-02 closes
+    delta 0.00 w0 1e-06  (K3) 1238.5321 [defect 1238.4710] (K2) 1639.1439 [1639.1039] growth of the width 1.00 (factor at t_s 4.11) rate 3.211 int|theta|w 1.4e-07 FAILS
+    delta 0.50 w0 0.1    (K3) 0.0705 [defect 0.0245] (K2) 0.1232 [0.0669] growth of the width 1.00 (factor at t_s 4.01) rate 3.147 int|theta|w 4.9e-03 closes
+    delta 0.50 w0 1e-06  (K3) 2453.9848 [defect 2453.9457] (K2) 6692.4570 [6692.4083] growth of the width 1.00 (factor at t_s 4.05) rate 3.211 int|theta|w 4.2e-08 FAILS
+s5B:.5  lam 1 t_s-t_f -0.56 | m^*>0 True, min 0.214 | maxima K_chi,rho 1.014 at -0.56, K_chi,eta 0.285, K_eta,rho 0.989, K_0 (t>t0+.5) 0.717 | change of representative: |b| 0.013
+    delta 0.00 w0 0.1    (K3) 0.3002 [defect 0.0067] (K2) 0.0655 [0.0132] growth of the width 3.27 (factor at t_s 2.94) rate 2.885 int|theta|w 7.6e-02 closes
+    delta 0.00 w0 1e-06  (K3) 669.5867 [defect 669.5219] (K2) 1324.5838 [1324.5633] growth of the width 1.00 (factor at t_s 3.05) rate 3.288 int|theta|w 2.2e-07 FAILS
+    delta 0.50 w0 0.1    (K3) 0.0676 [defect 0.0198] (K2) 0.1237 [0.0942] growth of the width 1.00 (factor at t_s 3.02) rate 3.233 int|theta|w 4.5e-03 closes
+    delta 0.50 w0 1e-06  (K3) 1984.7907 [defect 1984.7485] (K2) 9418.1549 [9418.1286] growth of the width 1.00 (factor at t_s 3.04) rate 3.288 int|theta|w 3.9e-08 FAILS
+t6c:.5  lam 1 t_s-t_f -0.57 | m^*>0 True, min 0.114 | maxima K_chi,rho 0.928 at -0.57, K_chi,eta 0.259, K_eta,rho 0.925, K_0 (t>t0+.5) 0.741 | change of representative: |b| 0.012
+    delta 0.00 w0 0.1    unbounded at t-t_f=-7.84 [defects 0.0043 0.0094]
+    delta 0.00 w0 1e-06  (K3) 432.9298 [defect 432.8038] (K2) 941.4342 [941.3990] growth of the width 1.47 (factor at t_s 2.71) rate 3.343 int|theta|w 5.4e-07 FAILS
+    delta 0.50 w0 0.1    (K3) 0.1092 [defect 0.0185] (K2) 0.1668 [0.1145] growth of the width 1.49 (factor at t_s 2.70) rate 3.294 int|theta|w 6.8e-03 closes
+    delta 0.50 w0 1e-06  (K3) 1851.0909 [defect 1851.0093] (K2) 11449.2511 [11449.2037] growth of the width 1.35 (factor at t_s 2.70) rate 3.343 int|theta|w 6.0e-08 FAILS
+y7:.5   lam 1 t_s-t_f -0.59 | m^*>0 True, min 0.056 | maxima K_chi,rho 0.848 at -0.58, K_chi,eta 0.246, K_eta,rho 0.829, K_0 (t>t0+.5) 0.769 | change of representative: |b| 0.012
+    delta 0.00 w0 0.1    unbounded at t-t_f=-10.61 [defects 0.0028 0.0117]
+    delta 0.00 w0 1e-06  (K3) 279.7992 [defect 279.4393] (K2) 1170.9609 [1170.8743] growth of the width 3.38 (factor at t_s 2.37) rate 3.369 int|theta|w 1.9e-06 FAILS
+    delta 0.50 w0 0.1    (K3) 0.2569 [defect 0.0175] (K2) 0.3702 [0.2392] growth of the width 3.74 (factor at t_s 2.36) rate 3.323 int|theta|w 1.5e-02 closes
+    delta 0.50 w0 1e-06  (K3) 1746.5877 [defect 1746.3725] (K2) 23919.9174 [23919.7981] growth of the width 3.42 (factor at t_s 2.37) rate 3.369 int|theta|w 1.3e-07 FAILS
+s4B:.5  lam 1 t_s-t_f -0.58 | m^*>0 True, min 0.386 | maxima K_chi,rho 1.163 at -0.58, K_chi,eta 0.276, K_eta,rho 1.213, K_0 (t>t0+.5) 0.676 | change of representative: |b| 0.015
+    delta 0.00 w0 0.1    (K3) 0.3850 [defect 0.0124] (K2) 0.1595 [0.0164] growth of the width 2.99 (factor at t_s 3.93) rate 2.928 int|theta|w 6.8e-02 closes
+    delta 0.00 w0 1e-06  (K3) 1238.5611 [defect 1238.4710] (K2) 1639.1630 [1639.1039] growth of the width 1.28 (factor at t_s 4.10) rate 3.211 int|theta|w 2.1e-07 FAILS
+    delta 0.50 w0 0.1    (K3) 0.0984 [defect 0.0245] (K2) 0.1566 [0.0669] growth of the width 1.46 (factor at t_s 4.03) rate 3.142 int|theta|w 8.0e-03 closes
+    delta 0.50 w0 1e-06  (K3) 2454.0052 [defect 2453.9457] (K2) 6692.4821 [6692.4083] growth of the width 1.20 (factor at t_s 4.07) rate 3.211 int|theta|w 6.3e-08 FAILS
+s5B:.5  lam 1 t_s-t_f -0.56 | m^*>0 True, min 0.218 | maxima K_chi,rho 1.017 at -0.56, K_chi,eta 0.285, K_eta,rho 0.995, K_0 (t>t0+.5) 0.712 | change of representative: |b| 0.013
+    delta 0.00 w0 0.1    unbounded at t-t_f=0.04 [defects 0.0067 0.0132]
+    delta 0.00 w0 1e-06  (K3) 669.6256 [defect 669.5219] (K2) 1324.5971 [1324.5633] growth of the width 1.28 (factor at t_s 3.08) rate 3.288 int|theta|w 3.5e-07 FAILS
+    delta 0.50 w0 0.1    (K3) 0.1010 [defect 0.0198] (K2) 0.1453 [0.0942] growth of the width 1.46 (factor at t_s 3.06) rate 3.230 int|theta|w 7.7e-03 closes
+    delta 0.50 w0 1e-06  (K3) 1984.8175 [defect 1984.7485] (K2) 9418.1726 [9418.1286] growth of the width 1.26 (factor at t_s 3.07) rate 3.288 int|theta|w 6.4e-08 FAILS
+t6c:.5  lam 1 t_s-t_f -0.57 | m^*>0 True, min 0.117 | maxima K_chi,rho 0.931 at -0.57, K_chi,eta 0.259, K_eta,rho 0.929, K_0 (t>t0+.5) 0.736 | change of representative: |b| 0.012
+    delta 0.00 w0 0.1    unbounded at t-t_f=-7.88 [defects 0.0043 0.0094]
+    delta 0.00 w0 1e-06  (K3) 433.0133 [defect 432.8038] (K2) 941.4583 [941.3990] growth of the width 2.26 (factor at t_s 2.72) rate 3.343 int|theta|w 9.1e-07 FAILS
+    delta 0.50 w0 0.1    (K3) 0.1741 [defect 0.0185] (K2) 0.2043 [0.1145] growth of the width 2.54 (factor at t_s 2.71) rate 3.290 int|theta|w 1.2e-02 closes
+    delta 0.50 w0 1e-06  (K3) 1851.1449 [defect 1851.0093] (K2) 11449.2831 [11449.2037] growth of the width 2.25 (factor at t_s 2.72) rate 3.343 int|theta|w 1.0e-07 FAILS
+y7:.5   lam 1 t_s-t_f -0.59 | m^*>0 True, min 0.058 | maxima K_chi,rho 0.851 at -0.58, K_chi,eta 0.247, K_eta,rho 0.833, K_0 (t>t0+.5) 0.765 | change of representative: |b| 0.012
+    delta 0.00 w0 0.1    unbounded at t-t_f=-10.61 [defects 0.0028 0.0117]
+    delta 0.00 w0 1e-06  (K3) 280.0608 [defect 279.4393] (K2) 1171.0243 [1170.8743] growth of the width 5.84 (factor at t_s 2.37) rate 3.369 int|theta|w 3.2e-06 FAILS
+    delta 0.50 w0 0.1    (K3) 0.4410 [defect 0.0175] (K2) 0.4690 [0.2392] growth of the width 6.54 (factor at t_s 2.36) rate 3.315 int|theta|w 2.7e-02 closes
+    delta 0.50 w0 1e-06  (K3) 1746.7369 [defect 1746.3725] (K2) 23920.0005 [23919.7981] growth of the width 5.79 (factor at t_s 2.37) rate 3.369 int|theta|w 2.1e-07 FAILS

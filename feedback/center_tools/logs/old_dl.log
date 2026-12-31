@@ -1,0 +1,36 @@
+s2B:.5  label old | kernel maxima chi 0.803 at -0.25, eta 0.410 at -0.13
+    delta 0.00 w0 0.05   (K3) 0.3239 [defect 0.2125] (K2) 0.3134 [0.2626] growth of the width 1.00 rate 2.839 closes
+    delta 0.00 w0 1e-06  (K3) 10627.5351 [defect 10627.4349] (K2) 13131.7924 [13131.7462] growth of the width 1.00 rate 2.874 FAILS
+    delta 0.25 w0 0.05   (K3) 0.3075 [defect 0.2125] (K2) 0.3588 [0.3082] growth of the width 1.00 rate 2.843 closes
+    delta 0.25 w0 1e-06  (K3) 10627.5216 [defect 10627.4349] (K2) 15411.6293 [15411.5826] growth of the width 1.00 rate 2.874 FAILS
+    delta 0.50 w0 0.05   (K3) 0.2937 [defect 0.2125] (K2) 0.4123 [0.3617] growth of the width 1.00 rate 2.847 closes
+    delta 0.50 w0 1e-06  (K3) 10627.5100 [defect 10627.4349] (K2) 18087.2744 [18087.2273] growth of the width 1.00 rate 2.874 FAILS
+    delta 0.75 w0 0.05   (K3) 0.2822 [defect 0.2125] (K2) 0.4751 [0.4245] growth of the width 1.00 rate 2.850 closes
+    delta 0.75 w0 1e-06  (K3) 10627.5000 [defect 10627.4349] (K2) 21227.4452 [21227.3976] growth of the width 1.00 rate 2.874 FAILS
+s3B:.5  label old | kernel maxima chi 1.859 at -0.18, eta 0.838 at -0.14
+    delta 0.00 w0 0.05   (K3) 0.1081 [defect 0.0607] (K2) 0.1176 [0.0862] growth of the width 1.00 rate 3.036 closes
+    delta 0.00 w0 1e-06  (K3) 3036.9011 [defect 3036.8618] (K2) 4310.7425 [4310.7155] growth of the width 1.00 rate 3.090 FAILS
+    delta 0.25 w0 0.05   (K3) 0.0916 [defect 0.0607] (K2) 0.1632 [0.1320] growth of the width 1.00 rate 3.050 closes
+    delta 0.25 w0 1e-06  (K3) 3036.8890 [defect 3036.8618] (K2) 6598.7046 [6598.6764] growth of the width 1.00 rate 3.090 FAILS
+    delta 0.50 w0 0.05   (K3) 0.0927 [defect 0.0718] (K2) 0.2338 [0.2020] growth of the width 1.00 rate 3.059 closes
+    delta 0.50 w0 1e-06  (K3) 3589.5212 [defect 3589.5019] (K2) 10101.0279 [10100.9983] growth of the width 1.00 rate 3.090 FAILS
+    delta 0.75 w0 0.05   (K3) 0.1291 [defect 0.1099] (K2) 0.3421 [0.3092] growth of the width 1.00 rate 3.066 closes
+    delta 0.75 w0 1e-06  (K3) 5494.6887 [defect 5494.6705] (K2) 15462.2483 [15462.2169] growth of the width 1.00 rate 3.090 FAILS
+s4B:.5  label old | kernel maxima chi 3.151 at -0.17, eta 1.439 at -0.15
+    delta 0.00 w0 0.05   (K3) 0.0752 [defect 0.0240] (K2) 0.0555 [0.0340] growth of the width 1.02 rate 3.140 closes
+    delta 0.00 w0 1e-06  (K3) 1199.1441 [defect 1199.1053] (K2) 1698.9967 [1698.9794] growth of the width 1.00 rate 3.211 FAILS
+    delta 0.25 w0 0.05   (K3) 0.0563 [defect 0.0281] (K2) 0.0896 [0.0687] growth of the width 1.00 rate 3.168 closes
+    delta 0.25 w0 1e-06  (K3) 1404.1642 [defect 1404.1394] (K2) 3433.0368 [3433.0181] growth of the width 1.00 rate 3.211 FAILS
+    delta 0.50 w0 0.05   (K3) 0.0743 [defect 0.0517] (K2) 0.1605 [0.1387] growth of the width 1.00 rate 3.182 closes
+    delta 0.50 w0 1e-06  (K3) 2583.2472 [defect 2583.2260] (K2) 6936.8986 [6936.8780] growth of the width 1.00 rate 3.211 FAILS
+    delta 0.75 w0 0.05   (K3) 0.1252 [defect 0.1044] (K2) 0.3039 [0.2803] growth of the width 1.00 rate 3.190 closes
+    delta 0.75 w0 1e-06  (K3) 5219.7781 [defect 5219.7581] (K2) 14016.9245 [14016.9017] growth of the width 1.00 rate 3.211 FAILS
+s5B:.5  label old | kernel maxima chi 4.970 at -0.17, eta 2.266 at -0.15
+    delta 0.00 w0 0.05   (K3) 0.1006 [defect 0.0133] (K2) 0.0428 [0.0202] growth of the width 1.99 rate 3.200 closes
+    delta 0.00 w0 1e-06  (K3) 665.3486 [defect 665.2912] (K2) 1011.4247 [1011.4083] growth of the width 1.27 rate 3.288 FAILS
+    delta 0.25 w0 0.05   (K3) 0.0604 [defect 0.0175] (K2) 0.0747 [0.0539] growth of the width 1.00 rate 3.247 closes
+    delta 0.25 w0 1e-06  (K3) 876.5297 [defect 876.4924] (K2) 2696.9657 [2696.9473] growth of the width 1.00 rate 3.288 FAILS
+    delta 0.50 w0 0.05   (K3) 0.0760 [defect 0.0420] (K2) 0.1660 [0.1438] growth of the width 1.00 rate 3.264 closes
+    delta 0.50 w0 1e-06  (K3) 2101.4570 [defect 2101.4249] (K2) 7191.5032 [7191.4822] growth of the width 1.00 rate 3.288 FAILS
+    delta 0.75 w0 0.05   (K3) 0.1441 [defect 0.1121] (K2) 0.4088 [0.3835] growth of the width 1.00 rate 3.272 closes
+    delta 0.75 w0 1e-06  (K3) 5603.5371 [defect 5603.5059] (K2) 19176.3046 [19176.2800] growth of the width 1.00 rate 3.288 FAILS

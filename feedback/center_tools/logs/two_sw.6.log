@@ -1,0 +1,12 @@
+s3B:.5  lam .6 t_s-t_f -0.29 | m^*>0 True, min 0.690 | maxima K_chi,rho 0.636 at -0.32, K_chi,eta 0.730, K_eta,rho 0.285, K_0 (t>t0+.5) 0.634 | change of representative: |b| 0.050
+    delta 0.50 w0 0.1    (K3) 0.0564 [defect 0.0353] (K2) 0.1376 [0.1018] growth of the width 1.00 (factor at t_s 1.15) rate 3.023 int|theta|w 2.1e-03 closes
+    delta 0.50 w0 1e-06  (K3) 3525.7267 [defect 3525.7092] (K2) 10178.4909 [10178.4599] growth of the width 1.00 (factor at t_s 1.16) rate 3.090 int|theta|w 1.8e-08 FAILS
+s5B:.5  lam .6 t_s-t_f -0.30 | m^*>0 True, min 0.212 | maxima K_chi,rho 1.159 at -0.32, K_chi,eta 1.441, K_eta,rho 0.328, K_0 (t>t0+.5) 0.720 | change of representative: |b| 0.062
+    delta 0.50 w0 0.1    (K3) 0.0422 [defect 0.0198] (K2) 0.1176 [0.0942] growth of the width 1.00 (factor at t_s 0.92) rate 3.234 int|theta|w 2.7e-03 closes
+    delta 0.50 w0 1e-06  (K3) 1984.7684 [defect 1984.7485] (K2) 9418.1497 [9418.1286] growth of the width 1.00 (factor at t_s 0.93) rate 3.288 int|theta|w 2.4e-08 FAILS
+t6c:.5  lam .6 t_s-t_f -0.32 | m^*>0 True, min 0.112 | maxima K_chi,rho 1.282 at -0.33, K_chi,eta 1.571, K_eta,rho 0.342, K_0 (t>t0+.5) 0.743 | change of representative: |b| 0.061
+    delta 0.50 w0 0.1    (K3) 0.0605 [defect 0.0185] (K2) 0.1516 [0.1145] growth of the width 1.00 (factor at t_s 0.92) rate 3.295 int|theta|w 4.3e-03 closes
+    delta 0.50 w0 1e-06  (K3) 1851.0474 [defect 1851.0093] (K2) 11449.2378 [11449.2037] growth of the width 1.00 (factor at t_s 0.92) rate 3.343 int|theta|w 3.8e-08 FAILS
+y7:.5   lam .6 t_s-t_f -0.32 | m^*>0 True, min 0.055 | maxima K_chi,rho 1.732 at -0.33, K_chi,eta 2.173, K_eta,rho 0.437, K_0 (t>t0+.5) 0.771 | change of representative: |b| 0.071
+    delta 0.50 w0 0.1    (K3) 0.1358 [defect 0.0175] (K2) 0.3196 [0.2392] growth of the width 1.09 (factor at t_s 0.76) rate 3.325 int|theta|w 9.6e-03 closes
+    delta 0.50 w0 1e-06  (K3) 1746.4803 [defect 1746.3725] (K2) 23919.8729 [23919.7981] growth of the width 1.02 (factor at t_s 0.76) rate 3.369 int|theta|w 8.4e-08 FAILS

@@ -1,0 +1,8 @@
+s2B:.5 d 0.50: exact flow, w0->0: outer 0.0232 (x=0.996), core 0.0298; one ray 0.0004, one jump outer 0.0040 core 0.0045 | exact ratio of the worst data at w0=0.1: 0.0244, m>0 at the end: True
+s3B:.5 d 0.50: exact flow, w0->0: outer 0.0046 (x=0.991), core 0.0127; one ray 0.0001, one jump outer 0.0027 core 0.0062 | exact ratio of the worst data at w0=0.1: 0.0049, m>0 at the end: True
+s4B:.5 d 0.50: exact flow, w0->0: outer 0.0025 (x=0.071), core 0.0066; one ray 0.0000, one jump outer 0.0017 core 0.0043 | exact ratio of the worst data at w0=0.1: 0.0026, m>0 at the end: True
+s5B:.5 d 0.50: exact flow, w0->0: outer 0.0016 (x=0.030), core 0.0037; one ray 0.0000, one jump outer 0.0011 core 0.0027 | exact ratio of the worst data at w0=0.1: 0.0016, m>0 at the end: True
+t6c:.5 d 0.50: exact flow, w0->0: outer 0.0010 (x=0.012), core 0.0023; one ray 0.0000, one jump outer 0.0008 core 0.0017 | exact ratio of the worst data at w0=0.1: 0.0010, m>0 at the end: True
+d32B:.5 d 0.50: exact flow, w0->0: outer 0.0001 (x=0.783), core 0.0002; one ray 0.0000, one jump outer 0.0000 core 0.0000 | exact ratio of the worst data at w0=0.1: 0.0001, m>0 at the end: True
+d51B:.5 d 0.50: exact flow, w0->0: outer 0.0049 (x=0.999), core 0.0079; one ray 0.0002, one jump outer 0.0006 core 0.0008 | exact ratio of the worst data at w0=0.1: 0.0053, m>0 at the end: True
+d61B:.5 d 0.50: exact flow, w0->0: outer 0.0064 (x=0.998), core 0.0103; one ray 0.0002, one jump outer 0.0005 core 0.0006 | exact ratio of the worst data at w0=0.1: 0.0068, m>0 at the end: True

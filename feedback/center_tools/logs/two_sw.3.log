@@ -1,0 +1,12 @@
+s3B:.5  lam .3 t_s-t_f -0.05 | m^*>0 True, min 0.690 | maxima K_chi,rho 0.862 at -0.18, K_chi,eta 0.995, K_eta,rho 0.438, K_0 (t>t0+.5) 0.634 | change of representative: |b| 0.061
+    delta 0.50 w0 0.1    (K3) 0.0615 [defect 0.0353] (K2) 0.1378 [0.1018] growth of the width 1.00 (factor at t_s 0.70) rate 3.021 int|theta|w 2.6e-03 closes
+    delta 0.50 w0 1e-06  (K3) 3525.7307 [defect 3525.7092] (K2) 10178.4909 [10178.4599] growth of the width 1.00 (factor at t_s 0.66) rate 3.090 int|theta|w 2.1e-08 FAILS
+s5B:.5  lam .3 t_s-t_f -0.07 | m^*>0 True, min 0.212 | maxima K_chi,rho 2.201 at -0.17, K_chi,eta 2.760, K_eta,rho 1.053, K_0 (t>t0+.5) 0.720 | change of representative: |b| 0.092
+    delta 0.50 w0 0.1    (K3) 0.0547 [defect 0.0198] (K2) 0.1176 [0.0942] growth of the width 1.00 (factor at t_s 0.71) rate 3.233 int|theta|w 3.7e-03 closes
+    delta 0.50 w0 1e-06  (K3) 1984.7795 [defect 1984.7485] (K2) 9418.1497 [9418.1286] growth of the width 1.00 (factor at t_s 0.70) rate 3.288 int|theta|w 3.3e-08 FAILS
+t6c:.5  lam .3 t_s-t_f -0.07 | m^*>0 True, min 0.112 | maxima K_chi,rho 3.113 at -0.19, K_chi,eta 3.846, K_eta,rho 1.446, K_0 (t>t0+.5) 0.743 | change of representative: |b| 0.099
+    delta 0.50 w0 0.1    (K3) 0.0912 [defect 0.0185] (K2) 0.1516 [0.1145] growth of the width 1.00 (factor at t_s 0.72) rate 3.295 int|theta|w 6.1e-03 closes
+    delta 0.50 w0 1e-06  (K3) 1851.0749 [defect 1851.0093] (K2) 11449.2378 [11449.2037] growth of the width 1.00 (factor at t_s 0.71) rate 3.343 int|theta|w 5.4e-08 FAILS
+y7:.5   lam .3 t_s-t_f -0.09 | m^*>0 True, min 0.055 | maxima K_chi,rho 4.394 at -0.19, K_chi,eta 5.558, K_eta,rho 1.972, K_0 (t>t0+.5) 0.771 | change of representative: |b| 0.110
+    delta 0.50 w0 0.1    (K3) 0.2296 [defect 0.0175] (K2) 0.3198 [0.2392] growth of the width 1.79 (factor at t_s 0.72) rate 3.324 int|theta|w 1.4e-02 closes
+    delta 0.50 w0 1e-06  (K3) 1746.5637 [defect 1746.3725] (K2) 23919.8727 [23919.7981] growth of the width 1.66 (factor at t_s 0.70) rate 3.369 int|theta|w 1.2e-07 FAILS

@@ -1,0 +1,7 @@
+q1_best_1.npz kappa 0.131 shift rate 0.869 | rates modulo constant and shift [ 0.   -0.05] | largest rate of a response of constant sign over 1,2,3,6 half periods (-inf: none exists): inf -inf -inf -inf
+q1_best_full_13.npz kappa 0.618 shift rate 0.382 | rates modulo constant and shift [-3.687  0.   ] | largest rate of a response of constant sign over 1,2,3,6 half periods (-inf: none exists): inf -inf -inf -inf
+q1_best_max_11.npz kappa 0.396 shift rate 0.596 | rates modulo constant and shift [-0.027  0.037] | largest rate of a response of constant sign over 1,2,3,6 half periods (-inf: none exists): inf -inf -inf -inf
+q1_best_max_21.npz kappa 0.376 shift rate 0.624 | rates modulo constant and shift [ 0.002 -0.052] | largest rate of a response of constant sign over 1,2,3,6 half periods (-inf: none exists): inf -inf -inf -inf
+q1_best_plus_12.npz kappa 0.688 shift rate 0.310 | rates modulo constant and shift [ 0.005 -0.004] | largest rate of a response of constant sign over 1,2,3,6 half periods (-inf: none exists): inf -inf -inf -inf
+q1_best_plus_22.npz kappa 0.672 shift rate 0.318 | rates modulo constant and shift [ 0.   -0.01] | largest rate of a response of constant sign over 1,2,3,6 half periods (-inf: none exists): inf -inf -inf -inf
+6 systems | max of the rates modulo the shift: 0.037 (needed: > 1) | systems with a response of constant sign over 1,2,3,6 half periods: [6 0 0 0]

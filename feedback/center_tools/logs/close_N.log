@@ -1,0 +1,16 @@
+s2B:.5  label N | residual of (1.5) for psi^*: median 6e-04 max 2e-03, m^*>0: True, min m^*/m*_C 0.593 | kernel maxima chi 0.769 at -0.96, eta 1.237 at -1.02
+    delta 0.00 w0 0.05   unbounded at t-t_f=-1.98 [defects 0.5080 0.2805]
+    delta 0.00 w0 0.02   unbounded at t-t_f=-1.62 [defects 1.2701 0.7013]
+    delta 0.00 w0 1e-05  (K3) 2561.6293 [defect 2540.1717] (K2) 1403.0980 [1402.5863] growth of the width 1208.43 rate 2.872 FAILS
+s3B:.5  label N | residual of (1.5) for psi^*: median 6e-04 max 9e-02, m^*>0: True, min m^*/m*_C 0.365 | kernel maxima chi 0.864 at -0.66, eta 1.300 at -0.70
+    delta 0.00 w0 0.05   unbounded at t-t_f=-2.08 [defects 0.0701 0.0869]
+    delta 0.00 w0 0.02   unbounded at t-t_f=-1.86 [defects 0.1753 0.2172]
+    delta 0.00 w0 1e-05  (K3) 357.5083 [defect 350.5692] (K2) 434.4560 [434.3773] growth of the width 1932.53 rate 3.089 FAILS
+s4B:.5  label N | residual of (1.5) for psi^*: median 2e-04 max 8e-03, m^*>0: True, min m^*/m*_C 0.316 | kernel maxima chi 0.767 at -0.58, eta 1.080 at -0.62
+    delta 0.00 w0 0.05   unbounded at t-t_f=-2.36 [defects 0.0248 0.0328]
+    delta 0.00 w0 0.02   unbounded at t-t_f=-2.17 [defects 0.0619 0.0820]
+    delta 0.00 w0 1e-05  (K3) 127.3642 [defect 123.8471] (K2) 163.9407 [163.9104] growth of the width 2202.61 rate 3.209 FAILS
+s5B:.5  label N | residual of (1.5) for psi^*: median 6e-05 max 8e-03, m^*>0: True, min m^*/m*_C 0.203 | kernel maxima chi 0.703 at -0.56, eta 0.932 at -0.60
+    delta 0.00 w0 0.05   unbounded at t-t_f=-2.63 [defects 0.0134 0.0265]
+    delta 0.00 w0 0.02   unbounded at t-t_f=-2.45 [defects 0.0335 0.0662]
+    delta 0.00 w0 1e-05  (K3) 69.0479 [defect 66.9522] (K2) 132.4715 [132.4563] growth of the width 2246.59 rate 3.287 FAILS
