@@ -1,0 +1,12 @@
+s51_81 ['400', '14', '12', '.04'] H 5.6452 1-kappa 0.1951 rates +2.3159(+) +1.3095(+) +0.8700(+) sg 1.0
+ phase 0.320 a_C 1.03 theta_C +1.00
+   x0 0.1 c 2.43 m 1.19 M 4.31 (R: 2.21 1.29 3.31): k=1 INVARIANT gain/|z1|^k 0.0874 worst margin 0.0177 (c at x=0.098) violated 0 % | k=2 INVARIANT gain/|z1|^k 0.0844 worst margin 0.0186 (c at x=0.098) violated 0 %
+
+s61_113 ['400', '14', '10', '.04'] H 6.0859 1-kappa 0.1602 rates +2.2763(+) +1.3701(+) +0.9690(+) sg 1.0
+ phase 0.300 a_C 1.02 theta_C +0.99
+   x0 0.1 c 2.47 m 1.15 M 4.17 (R: 2.24 1.25 3.17): k=1 INVARIANT gain/|z1|^k 0.0856 worst margin 0.0199 (c at x=0.0997) violated 0 % | k=2 INVARIANT gain/|z1|^k 0.0821 worst margin 0.021 (c at x=0.0997) violated 0 %
+
+D2_34_113 ['300', '14', '10', '.03'] H 9.2274 1-kappa 0.2696 rates +2.5561(+) +1.4806(+) +1.1764(+) sg 1.0
+ phase 0.820 a_C 0.99 theta_C -1.00
+   x0 0.1 c 2.53 m 1.12 M 5.94 (R: 2.30 1.22 4.94): k=1 INVARIANT gain/|z1|^k 0.00267 worst margin 0.00948 (c at x=0.0955) violated 0 % | k=2 INVARIANT gain/|z1|^k 0.00269 worst margin 0.00942 (c at x=0.0955) violated 0 %
+

@@ -1,0 +1,16 @@
+(2,1) nt 96
+   check zeta^2 (two formulas) 4.9e-10; f in [-0.2603, 0.9112]; theta in [0.409,1.081] zeta in [-1.010,0.496] a in [0.193,0.912]; fraction of t with f<0 0.281; max |zeta/theta| 1.284
+(2,1) nt 128
+   check zeta^2 (two formulas) 3.5e-12; f in [-0.2605, 0.9117]; theta in [0.409,1.081] zeta in [-1.010,0.496] a in [0.193,0.912]; fraction of t with f<0 0.281; max |zeta/theta| 1.284
+(3,1) nt 72
+   check zeta^2 (two formulas) 7.8e-07; f in [-0.0665, 0.8320]; theta in [0.581,1.144] zeta in [-1.043,0.320] a in [0.201,1.028]; fraction of t with f<0 0.125; max |zeta/theta| 1.051
+(3,1) nt 96
+   check zeta^2 (two formulas) 2.5e-08; f in [-0.0665, 0.8319]; theta in [0.580,1.144] zeta in [-1.043,0.322] a in [0.201,1.028]; fraction of t with f<0 0.125; max |zeta/theta| 1.051
+(4,1) nt 72
+   check zeta^2 (two formulas) 3.2e-07; f in [0.0150, 0.7976]; theta in [0.663,1.167] zeta in [-1.045,0.209] a in [0.222,1.059]; fraction of t with f<0 0.000; max |zeta/theta| 0.990
+(4,1) nt 96
+   check zeta^2 (two formulas) 7.8e-08; f in [0.0155, 0.7979]; theta in [0.663,1.166] zeta in [-1.045,0.208] a in [0.222,1.059]; fraction of t with f<0 0.000; max |zeta/theta| 0.990
+(3,2) nt 96
+   check zeta^2 (two formulas) 8.7e-06; f in [-0.7287, 0.7967]; theta in [-1.003,0.508] zeta in [-0.860,0.998] a in [0.284,0.990]; fraction of t with f<0 0.562; max |zeta/theta| 44.549
+(3,2) nt 128
+   check zeta^2 (two formulas) 2.7e-08; f in [-0.7280, 0.7961]; theta in [-1.003,0.508] zeta in [-0.860,0.998] a in [0.284,0.990]; fraction of t with f<0 0.555; max |zeta/theta| 50.479

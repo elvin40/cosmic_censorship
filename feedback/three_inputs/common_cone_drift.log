@@ -1,0 +1,26 @@
+constants 1.15:5.5:-2.5:2.5
+D2_34_113 ['200', '12', '10', '.03'] H 9.2274 1-kappa 0.2696 rates +2.5446(+) +1.5166(+) +1.1419(+) sg 1.0
+  phase 0.810 a_C 0.988 x0 0.1: k=1 gain 0.00391 rate>=1.944 no (violated 3 of 216, unsolved 0)
+  phase 0.820 a_C 0.988 x0 0.1: k=1 gain 0.00468 rate>=1.963 no (violated 2 of 216, unsolved 0)
+  phase 0.830 a_C 0.988 x0 0.1: k=1 gain 0.00556 rate>=1.982 no (violated 26 of 216, unsolved 0)
+s51_81 ['300', '12', '10', '.04'] H 5.6452 1-kappa 0.1951 rates +2.3156(+) +1.3096(+) +0.8700(+) sg 1.0
+  phase 0.300 a_C 1.023 x0 0.1: k=1 gain 0.029 rate>=1.689 no (violated 9 of 216, unsolved 0)
+  phase 0.320 a_C 1.032 x0 0.1: k=1 gain 0.0334 rate>=1.713 INVARIANT (violated 0 of 216, unsolved 0)
+  phase 0.340 a_C 1.040 x0 0.1: k=1 gain 0.0362 rate>=1.728 INVARIANT (violated 0 of 216, unsolved 0)
+s61_97 ['300', '12', '10', '.04'] H 6.1192 1-kappa 0.1580 rates +2.2714(+) +1.3735(+) +0.9750(+) sg 1.0
+  phase 0.280 a_C 1.009 x0 0.1: k=1 gain 0.026 rate>=1.675 no (violated 10 of 216, unsolved 0)
+  phase 0.300 a_C 1.018 x0 0.1: k=1 gain 0.0302 rate>=1.700 INVARIANT (violated 0 of 216, unsolved 0)
+  phase 0.320 a_C 1.026 x0 0.1: k=1 gain 0.0346 rate>=1.721 INVARIANT (violated 0 of 216, unsolved 0)
+constants 1.2:4.5:-2.4:2.4
+D2_34_113 ['200', '12', '10', '.03'] H 9.2274 1-kappa 0.2696 rates +2.5446(+) +1.5166(+) +1.1419(+) sg 1.0
+  phase 0.810 a_C 0.988 x0 0.1: k=1 gain 0.0136 rate>=2.079 no (violated 12 of 216, unsolved 0)
+  phase 0.820 a_C 0.988 x0 0.1: k=1 gain 0.0159 rate>=2.096 no (violated 14 of 216, unsolved 0)
+  phase 0.830 a_C 0.988 x0 0.1: k=1 gain 0.0186 rate>=2.113 no (violated 32 of 216, unsolved 0)
+s51_81 ['300', '12', '10', '.04'] H 5.6452 1-kappa 0.1951 rates +2.3156(+) +1.3096(+) +0.8700(+) sg 1.0
+  phase 0.300 a_C 1.023 x0 0.1: k=1 gain 0.0667 rate>=1.836 no (violated 9 of 216, unsolved 0)
+  phase 0.320 a_C 1.032 x0 0.1: k=1 gain 0.0758 rate>=1.859 INVARIANT (violated 0 of 216, unsolved 0)
+  phase 0.340 a_C 1.040 x0 0.1: k=1 gain 0.0824 rate>=1.873 INVARIANT (violated 0 of 216, unsolved 0)
+s61_97 ['300', '12', '10', '.04'] H 6.1192 1-kappa 0.1580 rates +2.2714(+) +1.3735(+) +0.9750(+) sg 1.0
+  phase 0.280 a_C 1.009 x0 0.1: k=1 gain 0.0592 rate>=1.809 no (violated 13 of 216, unsolved 0)
+  phase 0.300 a_C 1.018 x0 0.1: k=1 gain 0.0684 rate>=1.833 INVARIANT (violated 0 of 216, unsolved 0)
+  phase 0.320 a_C 1.026 x0 0.1: k=1 gain 0.077 rate>=1.852 INVARIANT (violated 0 of 216, unsolved 0)

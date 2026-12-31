@@ -1,0 +1,48 @@
+s1el ['200', '7', '12', '.05'] H 1.7228 1-kappa 0.6138 rates +2.6740(-) +0.6138(-) +0.0000(+) sg -1.0
+  cones that contain R: 127; with positive gain: 0
+  best: phase 0.220 a_C 0.31 x0 0.2 c_R 2.00 m_R 0.30 M_R 6.57 gain -0.5542
+  best: phase 0.240 a_C 0.30 x0 0.2 c_R 1.60 m_R 0.28 M_R 7.38 gain -0.5756
+  best: phase 0.200 a_C 0.32 x0 0.2 c_R 2.47 m_R 0.33 M_R 5.99 gain -0.6097
+  best: phase 0.240 a_C 0.30 x0 0.1 c_R 2.82 m_R 0.28 M_R 7.38 gain -0.6177
+s2r ['200', '12', '10', '.03'] H 3.8482 1-kappa 0.3390 rates +2.8771(-) +1.7618(-) +1.1127(-) sg -1.0
+  cones that contain R: 153; with positive gain: 1
+  best: phase 0.820 a_C 0.82 x0 0.1 c_R 2.32 m_R 0.93 M_R 5.69 gain 0.0008696 | loosened (1.05, 0.05, 0.3) k=1 gain -0.000346 no margin nan | loosened (1.05, 0.05, 0.3) k=2 gain 0.00017 no margin -1.6 | loosened (1.1, 0.1, 1.0) k=1 gain -0.00246 no margin nan | loosened (1.1, 0.1, 1.0) k=2 gain -0.00708 no margin nan
+  best: phase 0.800 a_C 0.84 x0 0.1 c_R 3.94 m_R 0.94 M_R 5.19 gain -0.1078
+  best: phase 0.760 a_C 0.86 x0 0.3 c_R 2.00 m_R 0.97 M_R 1.87 gain -0.1846
+  best: phase 0.740 a_C 0.87 x0 0.3 c_R 2.00 m_R 0.99 M_R 1.87 gain -0.204
+s3a ['300', '14', '10', '.025'] H 5.6625 1-kappa 0.2323 rates +3.0918(-) +2.1923(-) +1.6780(-) sg -1.0
+  cones that contain R: 205; with positive gain: 0
+  best: phase 0.620 a_C 0.98 x0 0.1 c_R 2.10 m_R 1.11 M_R 1.98 gain -0.02465
+  best: phase 0.600 a_C 0.98 x0 0.1 c_R 2.06 m_R 1.09 M_R 1.93 gain -0.04588
+  best: phase 0.640 a_C 0.98 x0 0.1 c_R 2.27 m_R 1.12 M_R 2.15 gain -0.1225
+  best: phase 0.620 a_C 0.98 x0 0.2 c_R 1.47 m_R 1.11 M_R 1.27 gain -0.2593
+s4r ['400', '12', '12', '.025'] H 7.5057 1-kappa 0.1755 rates +3.2117(-) +2.4456(-) +2.0095(-) sg -1.0
+  cones that contain R: 256; with positive gain: 0
+  best: phase 0.760 a_C 1.00 x0 0.05 c_R 1.64 m_R 1.08 M_R 1.38 gain -0.1376
+  best: phase 0.780 a_C 1.00 x0 0.05 c_R 1.71 m_R 1.10 M_R 1.43 gain -0.1523
+  best: phase 0.800 a_C 1.00 x0 0.05 c_R 1.85 m_R 1.13 M_R 1.56 gain -0.262
+  best: phase 0.740 a_C 1.00 x0 0.05 c_R 1.66 m_R 1.05 M_R 1.42 gain -0.3412
+K13 ['32', '10', '10', '.05'] H 1.7227 1-kappa 0.6667 rates +0.6667(+) +0.0000(+) -0.9959(0.29pi) sg 1.0
+  cones that contain R: 400; with positive gain: 100
+  best: phase 0.156 a_C 0.33 x0 0.8 c_R 3.37 m_R 4.43 M_R 10.24 gain 0.3731 | loosened (1.05, 0.05, 0.3) k=1 gain 0.354 no margin -12 | loosened (1.05, 0.05, 0.3) k=2 gain 0.433 no margin -7.3 | loosened (1.1, 0.1, 1.0) k=1 gain 0.32 no margin -15 | loosened (1.1, 0.1, 1.0) k=2 gain 0.421 no margin -7.7
+  best: phase 0.156 a_C 0.33 x0 0.8 c_R 3.37 m_R 4.43 M_R 10.24 gain 0.3731 | loosened (1.05, 0.05, 0.3) k=1 gain 0.354 no margin -12 | loosened (1.05, 0.05, 0.3) k=2 gain 0.433 no margin -7.3 | loosened (1.1, 0.1, 1.0) k=1 gain 0.32 no margin -15 | loosened (1.1, 0.1, 1.0) k=2 gain 0.421 no margin -7.7
+  best: phase 0.688 a_C 0.33 x0 0.8 c_R 3.37 m_R 4.43 M_R 10.24 gain 0.3731 | loosened (1.05, 0.05, 0.3) k=1 gain 0.354 no margin -12 | loosened (1.05, 0.05, 0.3) k=2 gain 0.433 no margin -7.3 | loosened (1.1, 0.1, 1.0) k=1 gain 0.32 no margin -15 | loosened (1.1, 0.1, 1.0) k=2 gain 0.421 no margin -7.7
+  best: phase 0.656 a_C 0.33 x0 0.8 c_R 3.37 m_R 4.43 M_R 10.24 gain 0.3731 | loosened (1.05, 0.05, 0.3) k=1 gain 0.354 no margin -12 | loosened (1.05, 0.05, 0.3) k=2 gain 0.433 no margin -7.3 | loosened (1.1, 0.1, 1.0) k=1 gain 0.32 no margin -15 | loosened (1.1, 0.1, 1.0) k=2 gain 0.421 no margin -7.7
+D2_34_113 ['200', '12', '10', '.03'] H 9.2274 1-kappa 0.2696 rates +2.5446(+) +1.5166(+) +1.1419(+) sg 1.0
+  cones that contain R: 132; with positive gain: 3
+  best: phase 0.820 a_C 0.99 x0 0.1 c_R 2.52 m_R 1.24 M_R 5.41 gain 0.005268 | loosened (1.05, 0.05, 0.3) k=1 gain 0.00359 INVARIANT margin 0.0053 | loosened (1.05, 0.05, 0.3) k=2 gain 0.00361 INVARIANT margin 0.004 | loosened (1.1, 0.1, 1.0) k=1 gain 0.0012 INVARIANT margin 0.012 | loosened (1.1, 0.1, 1.0) k=2 gain 0.00121 INVARIANT margin 0.0079
+  best: phase 0.820 a_C 0.99 x0 0.05 c_R 3.40 m_R 0.71 M_R 5.41 gain 0.005081 | loosened (1.05, 0.05, 0.3) k=1 gain 0.00337 INVARIANT margin 0.0045 | loosened (1.05, 0.05, 0.3) k=2 gain 0.00339 INVARIANT margin 0.004 | loosened (1.1, 0.1, 1.0) k=1 gain 0.000934 INVARIANT margin 0.01 | loosened (1.1, 0.1, 1.0) k=2 gain 0.000953 INVARIANT margin 0.0079
+  best: phase 0.800 a_C 0.99 x0 0.3 c_R 1.77 m_R 1.19 M_R 1.64 gain 0.00219 | loosened (1.05, 0.05, 0.3) k=1 gain -0.0636 no margin nan | loosened (1.05, 0.05, 0.3) k=2 gain -0.0637 no margin nan | loosened (1.1, 0.1, 1.0) k=1 gain -0.185 no margin nan | loosened (1.1, 0.1, 1.0) k=2 gain -0.185 no margin nan
+  best: phase 0.780 a_C 0.99 x0 0.3 c_R 1.75 m_R 1.16 M_R 1.60 gain -0.06163
+s51_81 ['300', '12', '10', '.04'] H 5.6452 1-kappa 0.1951 rates +2.3156(+) +1.3096(+) +0.8700(+) sg 1.0
+  cones that contain R: 120; with positive gain: 16
+  best: phase 0.320 a_C 1.03 x0 0.1 c_R 2.23 m_R 1.29 M_R 3.31 gain 0.1918 | loosened (1.05, 0.05, 0.3) k=1 gain 0.153 INVARIANT margin 0.0091 | loosened (1.05, 0.05, 0.3) k=2 gain 0.15 INVARIANT margin 0.0094 | loosened (1.1, 0.1, 1.0) k=1 gain 0.0874 INVARIANT margin 0.018 | loosened (1.1, 0.1, 1.0) k=2 gain 0.0844 INVARIANT margin 0.019
+  best: phase 0.320 a_C 1.03 x0 0.2 c_R 1.76 m_R 1.29 M_R 3.31 gain 0.1537 | loosened (1.05, 0.05, 0.3) k=1 gain 0.12 INVARIANT margin 0.015 | loosened (1.05, 0.05, 0.3) k=2 gain 0.117 INVARIANT margin 0.014 | loosened (1.1, 0.1, 1.0) k=1 gain 0.0652 INVARIANT margin 0.03 | loosened (1.1, 0.1, 1.0) k=2 gain 0.0622 INVARIANT margin 0.027
+  best: phase 0.320 a_C 1.03 x0 0.05 c_R 3.45 m_R 1.29 M_R 3.63 gain 0.1523 | loosened (1.05, 0.05, 0.3) k=1 gain 0.122 INVARIANT margin 0.0028 | loosened (1.05, 0.05, 0.3) k=2 gain 0.119 INVARIANT margin 0.0041 | loosened (1.1, 0.1, 1.0) k=1 gain 0.069 INVARIANT margin 0.0058 | loosened (1.1, 0.1, 1.0) k=2 gain 0.066 INVARIANT margin 0.0082
+  best: phase 0.300 a_C 1.02 x0 0.2 c_R 2.10 m_R 1.22 M_R 2.95 gain 0.143 | loosened (1.05, 0.05, 0.3) k=1 gain 0.108 INVARIANT margin 0.02 | loosened (1.05, 0.05, 0.3) k=2 gain 0.105 INVARIANT margin 0.02 | loosened (1.1, 0.1, 1.0) k=1 gain 0.055 INVARIANT margin 0.039 | loosened (1.1, 0.1, 1.0) k=2 gain 0.0519 INVARIANT margin 0.04
+s61_97 ['300', '12', '10', '.04'] H 6.1192 1-kappa 0.1580 rates +2.2714(+) +1.3735(+) +0.9750(+) sg 1.0
+  cones that contain R: 120; with positive gain: 16
+  best: phase 0.300 a_C 1.02 x0 0.1 c_R 2.17 m_R 1.26 M_R 3.19 gain 0.1912 | loosened (1.05, 0.05, 0.3) k=1 gain 0.152 INVARIANT margin 0.01 | loosened (1.05, 0.05, 0.3) k=2 gain 0.148 INVARIANT margin 0.01 | loosened (1.1, 0.1, 1.0) k=1 gain 0.0852 INVARIANT margin 0.019 | loosened (1.1, 0.1, 1.0) k=2 gain 0.0816 INVARIANT margin 0.021
+  best: phase 0.300 a_C 1.02 x0 0.2 c_R 1.83 m_R 1.26 M_R 3.19 gain 0.1433 | loosened (1.05, 0.05, 0.3) k=1 gain 0.11 INVARIANT margin 0.018 | loosened (1.05, 0.05, 0.3) k=2 gain 0.107 INVARIANT margin 0.016 | loosened (1.1, 0.1, 1.0) k=1 gain 0.0586 INVARIANT margin 0.034 | loosened (1.1, 0.1, 1.0) k=2 gain 0.0549 INVARIANT margin 0.032
+  best: phase 0.320 a_C 1.03 x0 0.02 c_R 2.33 m_R 1.33 M_R 3.83 gain 0.137 | loosened (1.05, 0.05, 0.3) k=1 gain 0.11 INVARIANT margin 0.0012 | loosened (1.05, 0.05, 0.3) k=2 gain 0.106 INVARIANT margin 0.0013 | loosened (1.1, 0.1, 1.0) k=1 gain 0.0625 INVARIANT margin 0.0023 | loosened (1.1, 0.1, 1.0) k=2 gain 0.059 INVARIANT margin 0.0027
+  best: phase 0.320 a_C 1.03 x0 0.05 c_R 2.14 m_R 1.33 M_R 3.83 gain 0.1364 | loosened (1.05, 0.05, 0.3) k=1 gain 0.109 INVARIANT margin 0.0041 | loosened (1.05, 0.05, 0.3) k=2 gain 0.106 INVARIANT margin 0.0044 | loosened (1.1, 0.1, 1.0) k=1 gain 0.0621 INVARIANT margin 0.0081 | loosened (1.1, 0.1, 1.0) k=2 gain 0.0586 INVARIANT margin 0.0088

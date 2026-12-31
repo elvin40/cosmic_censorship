@@ -1,0 +1,25 @@
+N4=128
+q1_best_max_21.npz cH 5.467 (one-sided mean H<c+> 4.562; full form cH 301.976) lam4 -0.050 kappa 0.376 flux [-0.94,0.41] max b -3.1e-04
+   rates eps=0: +0.0000(+) -0.0000(-) -0.0828(-) -1.6472(+) | eps=1: +0.6822(+) +0.5362(-) +0.0000(+) -0.6473(-)
+   defects: phi 3e-10 phase 3e+00 shift 4e-01 law6 1e-09 | off grid: min P0 0.252, max b 3.1e-01, cH 5.479; q_h/(2log(1+a)) in [0.413,0.750]
+q1_best_full_13.npz cH 678.508 (one-sided mean H<c+> 399.399; full form cH 2.820) lam4 -3.689 kappa 0.618 flux [-1.64,0.41] max b -2.7e-03
+   rates eps=0: +0.0000(+) -0.0003(-) -5.0849(+) -9.3296(+) | eps=1: +0.3803(-) +0.0010(-) +0.0000(+) -3.6838(+)
+   defects: phi 7e-05 phase 6e-03 shift 4e-03 law6 6e-09 | off grid: min P0 0.123, max b -2.5e-03, cH 675.830; q_h/(2log(1+a)) in [0.575,0.699]
+N4=256
+q1_best_max_21.npz cH 5.479 (one-sided mean H<c+> 4.562; full form cH 386.994) lam4 -0.050 kappa 0.376 flux [-0.94,0.41] max b -1.9e-04
+   rates eps=0: +0.0000(+) -0.0000(-) -0.0828(-) -1.6472(+) | eps=1: +0.6201(-) +0.0018(-) +0.0000(+) -0.0483(+)
+   defects: phi 1e-10 phase 6e-03 shift 6e-03 law6 1e-11 | off grid: min P0 0.252, max b -2.0e-04, cH 5.479; q_h/(2log(1+a)) in [0.413,0.750]
+q1_best_full_13.npz cH 680.430 (one-sided mean H<c+> 399.399; full form cH 5.432) lam4 -3.690 kappa 0.618 flux [-1.64,0.41] max b -4.5e-04
+   rates eps=0: +0.0000(-) +0.0000(+) -4.6762(+) -9.0695(-) | eps=1: +0.3797(-) +0.0024(-) +0.0000(+) -3.6867(+)
+   defects: phi 1e-07 phase 1e-02 shift 4e-03 law6 3e-11 | off grid: min P0 0.123, max b -5.6e-04, cH 675.829; q_h/(2log(1+a)) in [0.575,0.699]
+q1_best_1.npz cH 6.864 (one-sided mean H<c+> 5.649; full form cH 150.505) lam4 -0.050 kappa 0.131 flux [-0.36,0.19] max b -1.4e-04
+   rates eps=0: +0.1193(+) +0.0000(-) +0.0000(+) -2.7247(-) | eps=1: +0.8262(-) +0.0023(-) +0.0000(+) -0.0089(+)
+   defects: phi 4e-11 phase 3e-02 shift 8e-02 law6 4e-09 | off grid: min P0 0.267, max b 3.7e-03, cH 6.871; q_h/(2log(1+a)) in [0.624,0.743]
+N4=512
+q1_best_max_21.npz cH 5.479 (one-sided mean H<c+> 4.562; full form cH 401.375) lam4 -0.050 kappa 0.376 flux [-0.94,0.41] max b -1.9e-04
+   rates eps=0: +0.0000(+) -0.0000(-) -0.0828(-) -1.6472(+) | eps=1: +0.6236(-) +0.0002(-) +0.0000(+) -0.0501(+)
+   defects: phi 1e-10 phase 6e-04 shift 2e-04 law6 3e-11 | off grid: min P0 0.252, max b -1.9e-04, cH 5.479; q_h/(2log(1+a)) in [0.413,0.750]
+N4=1024
+q1_best_max_21.npz cH 5.479 (one-sided mean H<c+> 4.562; full form cH 409.938) lam4 -0.050 kappa 0.376 flux [-0.94,0.41] max b -1.2e-05
+   rates eps=0: +0.0000(+) -0.0000(-) -0.0828(-) -1.6472(+) | eps=1: +0.6236(-) +0.0003(-) +0.0000(+) -0.0502(+)
+   defects: phi 3e-10 phase 8e-04 shift 2e-04 law6 5e-07 | off grid: min P0 0.252, max b -2.1e-05, cH 5.479; q_h/(2log(1+a)) in [0.413,0.750]

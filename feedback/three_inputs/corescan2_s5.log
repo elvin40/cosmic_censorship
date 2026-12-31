@@ -1,0 +1,5 @@
+s5t ['400', '12', '12', '.025'] H 9.3659 1-kappa 0.1406 rates +3.1568(-) +2.4445(-) +2.1339(-) sg -1.0
+  shells 1: cones that contain R: 301; with positive gain: 0
+  best: phase 0.800 a_C 1.00 x0 0.02 m_R 1.06 M_R 1.67 core [(-0.63, 2.05)] gain -0.08951
+  best: phase 0.820 a_C 1.00 x0 0.02 m_R 1.09 M_R 1.81 core [(-0.92, 2.21)] gain -0.2164
+  best: phase 0.800 a_C 1.00 x0 0.05 m_R 1.06 M_R 1.30 core [(-0.45, 1.46)] gain -0.5669

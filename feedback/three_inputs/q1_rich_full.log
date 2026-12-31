@@ -1,0 +1,3 @@
+seed 13 trial 0 it 2499: cH 815.244 (one-sided mean H<c+> 382.628; full form cH 3.197) lam4 -3.012 kappa 0.600 flux [-2.14,0.22] max b -1.5e-03
+seed 13 trial 1 it 2499: cH 678.508 (one-sided mean H<c+> 399.399; full form cH 2.820) lam4 -3.689 kappa 0.618 flux [-1.64,0.41] max b -2.7e-03
+seed 13 trial 2 it 2499: cH 16209225.513 (one-sided mean H<c+> 1483521.632; full form cH 2.682) lam4 -2.175 kappa 0.740 flux [-1.88,0.26] max b -3.1e-04

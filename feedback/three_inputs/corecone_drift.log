@@ -1,0 +1,73 @@
+s51_81 ['300', '12', '10', '.04'] H 5.6452 1-kappa 0.1951 rates +2.3156(+) +1.3096(+) +0.8700(+) sg 1.0
+ phase 0.340 a_C 1.04 theta_C +1.00
+   x0 0.05 c 2.24 m 1.32 M 4.42 (R: 2.14 1.37 3.92): k=1 INVARIANT gain/|z1|^k 0.0969 worst margin 0.00366 (c at x=0.048) violated 0 % | k=2 INVARIANT gain/|z1|^k 0.0939 worst margin 0.00387 (c at x=0.048) violated 0 %
+   x0 0.1 c 1.92 m 1.32 M 4.42 (R: 1.83 1.37 3.92): k=1 INVARIANT gain/|z1|^k 0.0955 worst margin 0.00712 (c at x=0.0992) violated 0 % | k=2 INVARIANT gain/|z1|^k 0.0925 worst margin 0.0069 (c at x=0.0992) violated 0 %
+   x0 0.1 c 2.02 m 1.27 M 4.92 (R: 1.83 1.37 3.92): k=1 INVARIANT gain/|z1|^k 0.0631 worst margin 0.0138 (c at x=0.0992) violated 0 % | k=2 INVARIANT gain/|z1|^k 0.06 worst margin 0.0138 (c at x=0.0992) violated 0 %
+   x0 0.15 c 1.63 m 1.27 M 4.92 (R: 1.48 1.37 3.92): k=1 INVARIANT gain/|z1|^k 0.0613 worst margin 0.0156 (c at x=0.127) violated 0 % | k=2 INVARIANT gain/|z1|^k 0.0583 worst margin 0.0146 (c at x=0.144) violated 0 %
+ phase 0.370 a_C 1.05 theta_C +1.01
+   x0 0.05 c 1.93 m 0.62 M 6.29 (R: 1.84 0.67 5.79): k=1 no gain/|z1|^k -0.00846 worst margin nan () violated 0 % | k=2 no gain/|z1|^k -0.013 worst margin nan () violated 0 %
+   x0 0.1 c 1.59 m 0.62 M 6.29 (R: 1.52 0.67 5.79): k=1 no gain/|z1|^k -0.00517 worst margin nan () violated 0 % | k=2 no gain/|z1|^k -0.00967 worst margin nan () violated 0 %
+   x0 0.1 c 1.67 m 0.57 M 6.79 (R: 1.52 0.67 5.79): k=1 no gain/|z1|^k -0.0527 worst margin nan () violated 0 % | k=2 no gain/|z1|^k -0.0574 worst margin nan () violated 0 %
+   x0 0.15 c 1.51 m 0.57 M 6.79 (R: 1.37 0.67 5.79): k=1 no gain/|z1|^k -0.0487 worst margin nan () violated 0 % | k=2 no gain/|z1|^k -0.0534 worst margin nan () violated 0 %
+ phase 0.400 a_C 1.06 theta_C +1.02
+   x0 0.05: R not in any cone of this type (J R(x0) 0.00085, m -3.8e+02)
+   x0 0.1: R not in any cone of this type (J R(x0) 0.0011, m -3.8e+02)
+   x0 0.1: R not in any cone of this type (J R(x0) 0.0011, m -3.8e+02)
+   x0 0.15: R not in any cone of this type (J R(x0) 0.00065, m -3.8e+02)
+
+s51_81 ['400', '14', '12', '.04'] H 5.6452 1-kappa 0.1951 rates +2.3159(+) +1.3095(+) +0.8700(+) sg 1.0
+ phase 0.370 a_C 1.05 theta_C +1.01
+   x0 0.05 c 1.97 m 0.62 M 6.30 (R: 1.88 0.67 5.80): k=1 no gain/|z1|^k 0.00194 worst margin -10.9 (U at x=0.368) violated 90 % | k=2 no gain/|z1|^k -0.000727 worst margin nan () violated 0 %
+   x0 0.1 c 1.59 m 0.62 M 6.30 (R: 1.52 0.67 5.80): k=1 no gain/|z1|^k 0.00334 worst margin -6.19 (U at x=0.354) violated 78 % | k=2 no gain/|z1|^k 0.00063 worst margin -0.00232 (L at x=0.194) violated 1 %
+   x0 0.1 c 1.67 m 0.57 M 6.80 (R: 1.52 0.67 5.80): k=1 no gain/|z1|^k -0.035 worst margin nan () violated 0 % | k=2 no gain/|z1|^k -0.0395 worst margin nan () violated 0 %
+   x0 0.15 c 1.51 m 0.57 M 6.80 (R: 1.37 0.67 5.80): k=1 no gain/|z1|^k -0.0318 worst margin nan () violated 0 % | k=2 no gain/|z1|^k -0.0361 worst margin nan () violated 0 %
+
+s61_97 ['300', '12', '10', '.04'] H 6.1192 1-kappa 0.1580 rates +2.2714(+) +1.3735(+) +0.9750(+) sg 1.0
+ phase 0.300 a_C 1.02 theta_C +0.99
+   x0 0.05 c 3.74 m 1.21 M 4.23 (R: 3.56 1.26 3.73): k=1 INVARIANT gain/|z1|^k 0.0862 worst margin 0.00245 (c at x=0.048) violated 0 % | k=2 INVARIANT gain/|z1|^k 0.0826 worst margin 0.00469 (c at x=0.048) violated 0 %
+   x0 0.1 c 2.28 m 1.21 M 3.69 (R: 2.17 1.26 3.19): k=1 INVARIANT gain/|z1|^k 0.13 worst margin 0.00993 (c at x=0.0992) violated 0 % | k=2 INVARIANT gain/|z1|^k 0.126 worst margin 0.0103 (c at x=0.0992) violated 0 %
+   x0 0.1 c 2.39 m 1.16 M 4.19 (R: 2.17 1.26 3.19): k=1 INVARIANT gain/|z1|^k 0.0852 worst margin 0.0195 (c at x=0.0992) violated 0 % | k=2 INVARIANT gain/|z1|^k 0.0816 worst margin 0.0205 (c at x=0.0992) violated 0 %
+   x0 0.15 c 1.89 m 1.16 M 4.19 (R: 1.72 1.26 3.19): k=1 INVARIANT gain/|z1|^k 0.0788 worst margin 0.0246 (c at x=0.144) violated 0 % | k=2 INVARIANT gain/|z1|^k 0.0751 worst margin 0.0237 (c at x=0.144) violated 0 %
+ phase 0.340 a_C 1.03 theta_C +0.99
+   x0 0.05 c 1.97 m 0.92 M 5.43 (R: 1.88 0.97 4.93): k=1 no gain/|z1|^k 0.0344 worst margin -0.124 (L at x=0.178) violated 4 % | k=2 INVARIANT gain/|z1|^k 0.031 worst margin 0.00332 (c at x=0.048) violated 0 %
+   x0 0.1 c 1.59 m 0.92 M 5.43 (R: 1.52 0.97 4.93): k=1 no gain/|z1|^k 0.0342 worst margin -0.125 (L at x=0.178) violated 4 % | k=2 INVARIANT gain/|z1|^k 0.0308 worst margin 0.00457 (c at x=0.0942) violated 0 %
+   x0 0.1 c 1.67 m 0.87 M 5.93 (R: 1.52 0.97 4.93): k=1 no gain/|z1|^k 0.0218 worst margin -0.186 (L at x=0.178) violated 5 % | k=2 INVARIANT gain/|z1|^k 0.0184 worst margin 0.00913 (c at x=0.0942) violated 0 %
+   x0 0.15 c 1.48 m 0.87 M 5.93 (R: 1.34 0.97 4.93): k=1 no gain/|z1|^k 0.0214 worst margin -0.192 (L at x=0.178) violated 5 % | k=2 INVARIANT gain/|z1|^k 0.018 worst margin 0.00911 (c at x=0.0942) violated 0 %
+ phase 0.370 a_C 1.04 theta_C +1.00
+   x0 0.05: R not in any cone of this type (J R(x0) 0.0011, m -1.4e+02)
+   x0 0.1: R not in any cone of this type (J R(x0) 0.0015, m -1.4e+02)
+   x0 0.1: R not in any cone of this type (J R(x0) 0.0015, m -1.4e+02)
+   x0 0.15: R not in any cone of this type (J R(x0) 0.0011, m -1.4e+02)
+ phase 0.400 a_C 1.05 theta_C +1.00
+   x0 0.05: R not in any cone of this type (J R(x0) 0.00024, m -38)
+   x0 0.1: R not in any cone of this type (J R(x0) -0.00015, m -38)
+   x0 0.1: R not in any cone of this type (J R(x0) -0.00015, m -38)
+   x0 0.15: R not in any cone of this type (J R(x0) -0.0012, m -38)
+
+D2_34_113 ['200', '12', '10', '.03'] H 9.2274 1-kappa 0.2696 rates +2.5446(+) +1.5166(+) +1.1419(+) sg 1.0
+ phase 0.800 a_C 0.99 theta_C -1.00
+   x0 0.05: R not in any cone of this type (J R(x0) -0.0032, m -29)
+   x0 0.1 c 7.35 m 1.14 M 7.41 (R: 7.00 1.19 6.91): k=1 no gain/|z1|^k -1.49 worst margin nan () violated 0 % | k=2 no gain/|z1|^k -1.49 worst margin nan () violated 0 %
+   x0 0.1 c 7.70 m 1.09 M 7.91 (R: 7.00 1.19 6.91): k=1 no gain/|z1|^k -1.9 worst margin nan () violated 0 % | k=2 no gain/|z1|^k -1.9 worst margin nan () violated 0 %
+   x0 0.15 c 4.64 m 1.09 M 4.97 (R: 4.22 1.19 3.97): k=1 no gain/|z1|^k -1.72 worst margin nan () violated 0 % | k=2 no gain/|z1|^k -1.72 worst margin nan () violated 0 %
+ phase 0.840 a_C 0.99 theta_C -1.00
+   x0 0.05: R not in any cone of this type (J R(x0) 0.0016, m -1.3e+02)
+   x0 0.1: R not in any cone of this type (J R(x0) -0.00041, m -96)
+   x0 0.1: R not in any cone of this type (J R(x0) -0.00041, m -96)
+   x0 0.15 c 13.61 m 1.20 M 10.94 (R: 12.37 1.30 9.94): k=1 no gain/|z1|^k -9.76 worst margin nan () violated 0 % | k=2 no gain/|z1|^k -9.76 worst margin nan () violated 0 %
+ phase 0.875 a_C 0.99 theta_C -1.00
+   x0 0.05: R not in any cone of this type (J R(x0) -0.0014, m -74)
+   x0 0.1: R not in any cone of this type (J R(x0) -0.0048, m -74)
+   x0 0.1: R not in any cone of this type (J R(x0) -0.0048, m -74)
+   x0 0.15: R not in any cone of this type (J R(x0) -0.0067, m -74)
+ phase 0.900 a_C 0.99 theta_C -0.99
+   x0 0.05: R not in any cone of this type (J R(x0) -0.0025, m -94)
+   x0 0.1: R not in any cone of this type (J R(x0) -0.0063, m -94)
+   x0 0.1: R not in any cone of this type (J R(x0) -0.0063, m -94)
+   x0 0.15: R not in any cone of this type (J R(x0) -0.01, m -94)
+ phase 0.950 a_C 0.99 theta_C -0.99
+   x0 0.05: R not in any cone of this type (J R(x0) -0.0028, m -4.1e+02)
+   x0 0.1: R not in any cone of this type (J R(x0) -0.0073, m -4.1e+02)
+   x0 0.1: R not in any cone of this type (J R(x0) -0.0073, m -4.1e+02)
+   x0 0.15: R not in any cone of this type (J R(x0) -0.012, m -4.1e+02)
+

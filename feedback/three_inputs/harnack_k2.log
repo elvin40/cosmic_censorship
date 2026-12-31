@@ -1,0 +1,183 @@
+s1el ['200', '7', '12', '.05', '.7:2.05', '16', '2'] H 1.7228 1-kappa 0.6138 rates +2.6740(-) +0.6138(-) +0.0000(+) sg -1.0
+  representation error 1.1e-13
+ half periods 2; eigenvector tau_R/(J tau_R) in [-29.582, 58.121], J tau_R>0: False
+ phase 0.000 a_C 0.45 theta_C +0.16
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -30] min gain/|z1| 0.126 -> rate>=2.072; tau<mJtau possible at 34 nodes (x 0.000534..1); tau>MJtau at 62 nodes (x 0.000534..0.565)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-44.673, 20.212], J tau_R>0: False
+ phase 0.060 a_C 0.41 theta_C +0.08
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -24] min gain/|z1| 0.129 -> rate>=2.079; tau<mJtau possible at 32 nodes (x 0.000534..1); tau>MJtau at 63 nodes (x 0.000534..0.538)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-219.858, 22.942], J tau_R>0: False
+ phase 0.125 a_C 0.37 theta_C -0.01
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -13] min gain/|z1| 0.106 -> rate>=2.022; tau<mJtau possible at 31 nodes (x 0.000534..1); tau>MJtau at 62 nodes (x 0.000534..0.505)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-74.567, 49.210], J tau_R>0: False
+ phase 0.185 a_C 0.33 theta_C -0.09
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -6.2] min gain/|z1| 0.0672 -> rate>=1.890; tau<mJtau possible at 25 nodes (x 0.000534..1); tau>MJtau at 62 nodes (x 0.000534..0.505)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-11.251, 25.854], J tau_R>0: False
+ phase 0.250 a_C 0.30 theta_C -0.18
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -8.5] min gain/|z1| 0.0102 -> rate>=1.342; tau<mJtau possible at 57 nodes (x 0.000534..1); tau>MJtau at 62 nodes (x 0.000534..0.505)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-74.836, 25.297], J tau_R>0: False
+ phase 0.310 a_C 0.28 theta_C -0.26
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -11] min gain/|z1| -0.0788 -> rate>=-3.341; tau<mJtau possible at 77 nodes (x 0.000534..1); tau>MJtau at 77 nodes (x 0.000534..1)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-11.791, 66.489], J tau_R>0: False
+ phase 0.375 a_C 0.27 theta_C -0.33
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -14] min gain/|z1| -0.196 -> rate>=-3.341; tau<mJtau possible at 77 nodes (x 0.000534..1); tau>MJtau at 77 nodes (x 0.000534..1)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-69.639, 21.350], J tau_R>0: False
+ phase 0.435 a_C 0.28 theta_C -0.39
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -16] min gain/|z1| -0.315 -> rate>=-3.341; tau<mJtau possible at 77 nodes (x 0.000534..1); tau>MJtau at 77 nodes (x 0.000534..1)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-10.986, 83.784], J tau_R>0: False
+ phase 0.500 a_C 0.31 theta_C -0.43
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -17] min gain/|z1| -0.434 -> rate>=-3.341; tau<mJtau possible at 77 nodes (x 0.000534..1); tau>MJtau at 77 nodes (x 0.000534..1)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-25.140, 62.162], J tau_R>0: False
+ phase 0.560 a_C 0.35 theta_C -0.46
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -20] min gain/|z1| -0.514 -> rate>=-3.341; tau<mJtau possible at 77 nodes (x 0.000534..1); tau>MJtau at 77 nodes (x 0.000534..1)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-38.846, 27.966], J tau_R>0: False
+ phase 0.625 a_C 0.41 theta_C -0.46
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -32] min gain/|z1| -0.532 -> rate>=-3.341; tau<mJtau possible at 77 nodes (x 0.000534..1); tau>MJtau at 77 nodes (x 0.000534..1)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-14.723, 68.578], J tau_R>0: False
+ phase 0.685 a_C 0.46 theta_C -0.45
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -43] min gain/|z1| -0.435 -> rate>=-3.341; tau<mJtau possible at 77 nodes (x 0.000534..1); tau>MJtau at 77 nodes (x 0.000534..1)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-16.611, 30.395], J tau_R>0: False
+ phase 0.750 a_C 0.49 theta_C -0.41
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -50] min gain/|z1| -0.191 -> rate>=-3.341; tau<mJtau possible at 28 nodes (x 0.0597..0.223); tau>MJtau at 44 nodes (x 0.0191..1)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-101.591, 15.802], J tau_R>0: False
+ phase 0.810 a_C 0.50 theta_C -0.37
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -51] min gain/|z1| 0.00804 -> rate>=1.274; tau<mJtau possible at 33 nodes (x 0.0225..0.173); tau>MJtau at 41 nodes (x 0.137..1)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-20.382, 67.840], J tau_R>0: False
+ phase 0.875 a_C 0.50 theta_C -0.30
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -45] min gain/|z1| 0.0502 -> rate>=1.806; tau<mJtau possible at 38 nodes (x 0.000534..0.148); tau>MJtau at 44 nodes (x 0.000534..0.797)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-82.862, 17.259], J tau_R>0: False
+ phase 0.935 a_C 0.48 theta_C -0.24
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -38] min gain/|z1| 0.0949 -> rate>=1.991; tau<mJtau possible at 35 nodes (x 0.000534..0.122); tau>MJtau at 48 nodes (x 0.000534..0.646)
+
+s2r ['200', '12', '10', '.03', '.7:2.05', '16', '2'] H 3.8482 1-kappa 0.3390 rates +2.8771(-) +1.7618(-) +1.1127(-) sg -1.0
+  representation error 1.3e-13
+ half periods 2; eigenvector tau_R/(J tau_R) in [-31.496, 1065.422], J tau_R>0: False
+ phase 0.000 a_C 0.63 theta_C +0.28
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -14] min gain/|z1| 0.279 -> rate>=2.711; tau<mJtau possible at 66 nodes (x 0.000317..1); tau>MJtau at 31 nodes (x 0.000317..0.455)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-18.560, 117.195], J tau_R>0: False
+ phase 0.060 a_C 0.54 theta_C +0.10
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -17] min gain/|z1| 0.265 -> rate>=2.704; tau<mJtau possible at 70 nodes (x 0.000317..1); tau>MJtau at 38 nodes (x 0.000317..0.542)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-17.420, 115.812], J tau_R>0: False
+ phase 0.125 a_C 0.45 theta_C -0.11
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -20] min gain/|z1| 0.238 -> rate>=2.690; tau<mJtau possible at 72 nodes (x 0.000317..1); tau>MJtau at 37 nodes (x 0.000317..0.574)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-163.281, 20.227], J tau_R>0: False
+ phase 0.185 a_C 0.38 theta_C -0.32
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -24] min gain/|z1| 0.199 -> rate>=2.667; tau<mJtau possible at 73 nodes (x 0.000317..1); tau>MJtau at 39 nodes (x 0.000317..0.574)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-36.520, 29.606], J tau_R>0: False
+ phase 0.250 a_C 0.34 theta_C -0.53
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -31] min gain/|z1| 0.137 -> rate>=2.619; tau<mJtau possible at 76 nodes (x 0.000317..1); tau>MJtau at 37 nodes (x 0.000317..0.502)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-52.757, 36.039], J tau_R>0: False
+ phase 0.310 a_C 0.36 theta_C -0.69
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -44] min gain/|z1| 0.063 -> rate>=2.518; tau<mJtau possible at 80 nodes (x 0.000317..1); tau>MJtau at 32 nodes (x 0.000317..0.404)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-39.475, 27.687], J tau_R>0: False
+ phase 0.375 a_C 0.48 theta_C -0.83
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -74] min gain/|z1| -0.0532 -> rate>=0.185; tau<mJtau possible at 108 nodes (x 0.000317..1); tau>MJtau at 108 nodes (x 0.000317..1)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-145.601, 19.125], J tau_R>0: False
+ phase 0.435 a_C 0.67 theta_C -0.90
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -1.1e+02] min gain/|z1| -0.258 -> rate>=0.185; tau<mJtau possible at 108 nodes (x 0.000317..1); tau>MJtau at 108 nodes (x 0.000317..1)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-258.735, 38.244], J tau_R>0: False
+ phase 0.500 a_C 0.84 theta_C -0.93
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -1.6e+02] min gain/|z1| -0.183 -> rate>=0.185; tau<mJtau possible at 108 nodes (x 0.000317..1); tau>MJtau at 108 nodes (x 0.000317..1)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-29.180, 142.955], J tau_R>0: False
+ phase 0.560 a_C 0.91 theta_C -0.91
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -3e+02] min gain/|z1| 0.00733 -> rate>=2.239; tau<mJtau possible at 23 nodes (x 0.031..0.0837); tau>MJtau at 77 nodes (x 0.0062..1)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-276.260, 19.015], J tau_R>0: False
+ phase 0.625 a_C 0.91 theta_C -0.88
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -2.7e+02] min gain/|z1| 0.0868 -> rate>=2.560; tau<mJtau possible at 35 nodes (x 0.00123..0.0571); tau>MJtau at 66 nodes (x 0.0396..0.574)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-33.209, 688.660], J tau_R>0: False
+ phase 0.685 a_C 0.90 theta_C -0.84
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -1.7e+02] min gain/|z1| 0.167 -> rate>=2.645; tau<mJtau possible at 30 nodes (x 0.000317..0.042); tau>MJtau at 68 nodes (x 0.000317..0.32)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-97.621, 49.184], J tau_R>0: False
+ phase 0.750 a_C 0.87 theta_C -0.77
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -95] min gain/|z1| 0.228 -> rate>=2.685; tau<mJtau possible at 24 nodes (x 0.000317..0.0335); tau>MJtau at 75 nodes (x 0.000317..0.268)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-35.111, 161.119], J tau_R>0: False
+ phase 0.810 a_C 0.83 theta_C -0.70
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -20] min gain/|z1| 0.26 -> rate>=2.702; tau<mJtau possible at 18 nodes (x 0.000317..0.0228); tau>MJtau at 77 nodes (x 0.000317..0.302)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-131.651, 269.845], J tau_R>0: False
+ phase 0.875 a_C 0.77 theta_C -0.58
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -9.7] min gain/|z1| 0.278 -> rate>=2.711; tau<mJtau possible at 26 nodes (x 0.000317..0.132); tau>MJtau at 49 nodes (x 0.000317..0.353)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-36.396, 2357.807], J tau_R>0: False
+ phase 0.935 a_C 0.71 theta_C -0.45
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -12] min gain/|z1| 0.283 -> rate>=2.713; tau<mJtau possible at 49 nodes (x 0.0135..0.158); tau>MJtau at 27 nodes (x 0.149..0.404)
+
+s3a ['300', '14', '10', '.025', '.7:2.05', '16', '2'] H 5.6625 1-kappa 0.2323 rates +3.0918(-) +2.1923(-) +1.6780(-) sg -1.0
+  representation error 1.7e-13
+ half periods 2; eigenvector tau_R/(J tau_R) in [-150.670, 22.637], J tau_R>0: False
+ phase 0.000 a_C 0.66 theta_C -0.35
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -51] min gain/|z1| 0.353 -> rate>=3.000; tau<mJtau possible at 64 nodes (x 0.000236..0.111); tau>MJtau at 55 nodes (x 0.000236..0.445)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-101727.992, 36.792], J tau_R>0: False
+ phase 0.060 a_C 0.54 theta_C -0.09
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -54] min gain/|z1| 0.352 -> rate>=2.999; tau<mJtau possible at 70 nodes (x 0.000236..1); tau>MJtau at 63 nodes (x 0.000236..0.578)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-217.931, 43.986], J tau_R>0: False
+ phase 0.123 a_C 0.41 theta_C +0.22
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -60] min gain/|z1| 0.317 -> rate>=2.990; tau<mJtau possible at 73 nodes (x 0.000236..1); tau>MJtau at 61 nodes (x 0.000236..0.578)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-226.016, 196.728], J tau_R>0: False
+ phase 0.187 a_C 0.34 theta_C +0.53
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -76] min gain/|z1| 0.24 -> rate>=2.966; tau<mJtau possible at 79 nodes (x 0.000236..1); tau>MJtau at 51 nodes (x 0.000236..0.494)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-51.767, 27.979], J tau_R>0: False
+ phase 0.250 a_C 0.40 theta_C +0.78
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -1.2e+02] min gain/|z1| 0.124 -> rate>=2.907; tau<mJtau possible at 87 nodes (x 0.000236..1); tau>MJtau at 42 nodes (x 0.000236..0.361)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-66.227, 36.298], J tau_R>0: False
+ phase 0.310 a_C 0.65 theta_C +0.92
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -2.4e+02] min gain/|z1| 0.0228 -> rate>=2.758; tau<mJtau possible at 92 nodes (x 0.000236..1); tau>MJtau at 32 nodes (x 0.000236..0.201)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-154.745, 25.851], J tau_R>0: False
+ phase 0.373 a_C 0.91 theta_C +0.98
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -6.9e+02] min gain/|z1| -0.0762 -> rate>=1.262; tau<mJtau possible at 126 nodes (x 0.000236..1); tau>MJtau at 126 nodes (x 0.000236..1)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-68.252, 50.107], J tau_R>0: False
+ phase 0.437 a_C 0.98 theta_C +0.99
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -1.5e+03] min gain/|z1| -0.166 -> rate>=1.262; tau<mJtau possible at 126 nodes (x 0.000236..1); tau>MJtau at 126 nodes (x 0.000236..1)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-32.981, 81.022], J tau_R>0: False
+ phase 0.500 a_C 0.99 theta_C +0.99
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -1.9e+03] min gain/|z1| 0.044 -> rate>=2.816; tau<mJtau possible at 17 nodes (x 0.00324..0.0178); tau>MJtau at 77 nodes (x 0.0144..0.288)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-23.697, 242.177], J tau_R>0: False
+ phase 0.560 a_C 0.99 theta_C +0.98
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -1e+03] min gain/|z1| 0.092 -> rate>=2.881; tau<mJtau possible at 13 nodes (x 0.000236..0.0114); tau>MJtau at 65 nodes (x 0.000236..0.115)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-75.226, 31.818], J tau_R>0: False
+ phase 0.623 a_C 0.98 theta_C +0.96
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -2.3e+02] min gain/|z1| 0.136 -> rate>=2.915; tau<mJtau possible at 11 nodes (x 0.000236..0.00892); tau>MJtau at 59 nodes (x 0.000236..0.0967)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-18.490, 126.810], J tau_R>0: False
+ phase 0.687 a_C 0.97 theta_C +0.94
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -41] min gain/|z1| 0.176 -> rate>=2.938; tau<mJtau possible at 26 nodes (x 0.0144..0.0466); tau>MJtau at 36 nodes (x 0.000236..0.126)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-17.527, 1231.990], J tau_R>0: False
+ phase 0.750 a_C 0.94 theta_C +0.90
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -50] min gain/|z1| 0.22 -> rate>=2.958; tau<mJtau possible at 47 nodes (x 0.000236..0.0595); tau>MJtau at 36 nodes (x 0.000236..0.164)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-239.599, 26.891], J tau_R>0: False
+ phase 0.810 a_C 0.91 theta_C +0.83
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -53] min gain/|z1| 0.259 -> rate>=2.972; tau<mJtau possible at 50 nodes (x 0.000236..0.0697); tau>MJtau at 42 nodes (x 0.000236..0.208)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-20.528, 190.144], J tau_R>0: False
+ phase 0.873 a_C 0.85 theta_C +0.73
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -52] min gain/|z1| 0.301 -> rate>=2.986; tau<mJtau possible at 56 nodes (x 0.000236..0.083); tau>MJtau at 43 nodes (x 0.000236..0.251)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-30.033, 104.512], J tau_R>0: False
+ phase 0.937 a_C 0.77 theta_C +0.57
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -51] min gain/|z1| 0.333 -> rate>=2.995; tau<mJtau possible at 59 nodes (x 0.000236..0.0967); tau>MJtau at 48 nodes (x 0.000236..0.309)
+
+s4r ['400', '12', '12', '.025', '.7:2.05', '.5,.56,.6,.64,.68,.72,.78,.84,.9', '2'] H 7.5057 1-kappa 0.1755 rates +3.2117(-) +2.4456(-) +2.0095(-) sg -1.0
+  representation error 1.4e-13
+ half periods 2; eigenvector tau_R/(J tau_R) in [-39.295, 36.030], J tau_R>0: False
+ phase 0.500 a_C 0.78 theta_C +0.96
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -8.4e+02] min gain/|z1| 0.0202 -> rate>=2.952; tau<mJtau possible at 89 nodes (x 0.000185..1); tau>MJtau at 37 nodes (x 0.000185..0.13)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-63.512, 1186.582], J tau_R>0: False
+ phase 0.560 a_C 0.97 theta_C +1.00
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -3.6e+03] min gain/|z1| -0.258 -> rate>=1.831; tau<mJtau possible at 132 nodes (x 0.000185..1); tau>MJtau at 132 nodes (x 0.000185..1)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-31.876, 1478.562], J tau_R>0: False
+ phase 0.600 a_C 0.99 theta_C +1.00
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -5.2e+03] min gain/|z1| -0.667 -> rate>=1.831; tau<mJtau possible at 132 nodes (x 0.000185..1); tau>MJtau at 132 nodes (x 0.000185..1)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-486.596, 23.846], J tau_R>0: False
+ phase 0.640 a_C 1.00 theta_C +1.00
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -1.1e+04] min gain/|z1| 0.00621 -> rate>=2.873; tau<mJtau possible at 4 nodes (x 0.00393..0.00767); tau>MJtau at 77 nodes (x 0.00158..0.188)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-57.916, 25.379], J tau_R>0: False
+ phase 0.680 a_C 1.00 theta_C +1.00
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -9e+03] min gain/|z1| 0.0239 -> rate>=2.963; tau<mJtau possible at 5 nodes (x 0.000185..0.00393); tau>MJtau at 56 nodes (x 0.00393..0.089)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-121.628, 39.272], J tau_R>0: False
+ phase 0.720 a_C 1.00 theta_C +1.00
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -5.5e+03] min gain/|z1| 0.0403 -> rate>=2.998; tau<mJtau possible at 5 nodes (x 0.000185..0.00393); tau>MJtau at 36 nodes (x 0.000185..0.0359)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-18.812, 34.693], J tau_R>0: False
+ phase 0.780 a_C 1.00 theta_C +0.99
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -4.6e+02] min gain/|z1| 0.0669 -> rate>=3.032; tau<mJtau possible at 12 nodes (x 0.000185..0.0122); tau>MJtau at 27 nodes (x 0.000185..0.0344)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-32.019, 34.469], J tau_R>0: False
+ phase 0.840 a_C 0.99 theta_C +0.99
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -2.5e+02] min gain/|z1| 0.101 -> rate>=3.059; tau<mJtau possible at 17 nodes (x 0.000725..0.0166); tau>MJtau at 27 nodes (x 0.0151..0.0505)
+ half periods 2; eigenvector tau_R/(J tau_R) in [-1886.751, 17.184], J tau_R>0: False
+ phase 0.900 a_C 0.99 theta_C +0.98
+    m 0.7 M 2.05: no        [unsolved 0, worst margin -2.7e+02] min gain/|z1| 0.143 -> rate>=3.082; tau<mJtau possible at 25 nodes (x 0.000185..0.022); tau>MJtau at 36 nodes (x 0.000185..0.0707)
+

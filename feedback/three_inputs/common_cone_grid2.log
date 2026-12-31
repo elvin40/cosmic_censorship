@@ -1,0 +1,45 @@
+s3a ['400', '12', '12', '.025'] H 5.6625 1-kappa 0.2323 rates +3.0923(-) +2.1911(-) +1.6790(-) sg -1.0
+  phase 0.630 a_C 0.979 x0 0.14: k=1 gain 0.0596 rate>=2.594 INVARIANT (violated 0 of 264, unsolved 0)
+  phase 0.630 a_C 0.979 x0 0.15: k=1 gain 0.024 rate>=2.433 INVARIANT (violated 0 of 264, unsolved 0)
+  phase 0.630 a_C 0.979 x0 0.16: k=1 gain -0.0368
+  phase 0.640 a_C 0.977 x0 0.14: k=1 gain 0.0703 rate>=2.623 INVARIANT (violated 0 of 264, unsolved 0)
+  phase 0.640 a_C 0.977 x0 0.15: k=1 gain 0.0334 rate>=2.492 INVARIANT (violated 0 of 264, unsolved 0)
+  phase 0.640 a_C 0.977 x0 0.16: k=1 gain -0.0139
+  phase 0.650 a_C 0.975 x0 0.14: k=1 gain 0.0798 rate>=2.646 INVARIANT (violated 0 of 264, unsolved 0)
+  phase 0.650 a_C 0.975 x0 0.15: k=1 gain 0.042 rate>=2.533 INVARIANT (violated 0 of 264, unsolved 0)
+  phase 0.650 a_C 0.975 x0 0.16: k=1 gain 0.00463 rate>=2.143 no (violated 208 of 264, unsolved 0)
+s4r ['500', '14', '10', '.025'] H 7.5057 1-kappa 0.1755 rates +3.2131(-) +2.4423(-) +2.0124(-) sg -1.0
+  phase 0.770 a_C 0.997 x0 0.045: k=1 gain 0.069 rate>=2.857 INVARIANT (violated 0 of 252, unsolved 0)
+  phase 0.770 a_C 0.997 x0 0.05: k=1 gain 0.0367 rate>=2.773 INVARIANT (violated 0 of 252, unsolved 0)
+  phase 0.770 a_C 0.997 x0 0.055: k=1 gain -0.00233
+  phase 0.780 a_C 0.997 x0 0.045: k=1 gain 0.0814 rate>=2.879 no (violated 4 of 252, unsolved 0)
+  phase 0.780 a_C 0.997 x0 0.05: k=1 gain 0.0476 rate>=2.807 INVARIANT (violated 0 of 252, unsolved 0)
+  phase 0.780 a_C 0.997 x0 0.055: k=1 gain 0.0101 rate>=2.601 no (violated 9 of 252, unsolved 0)
+  phase 0.790 a_C 0.997 x0 0.045: k=1 gain 0.0944 rate>=2.899 no (violated 10 of 252, unsolved 0)
+  phase 0.790 a_C 0.997 x0 0.05: k=1 gain 0.0597 rate>=2.838 no (violated 2 of 252, unsolved 0)
+  phase 0.790 a_C 0.997 x0 0.055: k=1 gain 0.0237 rate>=2.714 no (violated 2 of 252, unsolved 0)
+s5t ['500', '14', '12', '.025'] H 9.3659 1-kappa 0.1406 rates +3.1534(-) +2.4567(-) +2.1272(-) sg -1.0
+  phase 0.700 a_C 1.000 x0 0.01: k=1 gain -0.0773
+  phase 0.700 a_C 1.000 x0 0.015: k=1 gain -0.247
+  phase 0.700 a_C 1.000 x0 0.02: k=1 gain -0.361
+  phase 0.700 a_C 1.000 x0 0.03: k=1 gain -0.492
+  phase 0.740 a_C 1.000 x0 0.01: k=1 gain 0.0585 rate>=2.850 no (violated 92 of 308, unsolved 0)
+  phase 0.740 a_C 1.000 x0 0.015: k=1 gain 0.0234 rate>=2.753 no (violated 91 of 308, unsolved 0)
+  phase 0.740 a_C 1.000 x0 0.02: k=1 gain -0.109
+  phase 0.740 a_C 1.000 x0 0.03: k=1 gain -0.429
+  phase 0.780 a_C 1.000 x0 0.01: k=1 gain 0.119 rate>=2.926 no (violated 44 of 308, unsolved 0)
+  phase 0.780 a_C 1.000 x0 0.015: k=1 gain 0.0827 rate>=2.887 no (violated 41 of 308, unsolved 0)
+  phase 0.780 a_C 1.000 x0 0.02: k=1 gain 0.0351 rate>=2.796 no (violated 39 of 308, unsolved 0)
+  phase 0.780 a_C 1.000 x0 0.03: k=1 gain -0.27
+  phase 0.800 a_C 1.000 x0 0.01: k=1 gain 0.145 rate>=2.947 no (violated 28 of 308, unsolved 0)
+  phase 0.800 a_C 1.000 x0 0.015: k=1 gain 0.109 rate>=2.917 no (violated 23 of 308, unsolved 0)
+  phase 0.800 a_C 1.000 x0 0.02: k=1 gain 0.0635 rate>=2.859 no (violated 15 of 308, unsolved 0)
+  phase 0.800 a_C 1.000 x0 0.03: k=1 gain -0.195
+  phase 0.820 a_C 1.000 x0 0.01: k=1 gain 0.17 rate>=2.964 no (violated 28 of 308, unsolved 0)
+  phase 0.820 a_C 1.000 x0 0.015: k=1 gain 0.14 rate>=2.943 no (violated 19 of 308, unsolved 0)
+  phase 0.820 a_C 1.000 x0 0.02: k=1 gain 0.092 rate>=2.899 no (violated 18 of 308, unsolved 0)
+  phase 0.820 a_C 1.000 x0 0.03: k=1 gain -0.108
+  phase 0.840 a_C 0.999 x0 0.01: k=1 gain 0.194 rate>=2.978 no (violated 39 of 308, unsolved 0)
+  phase 0.840 a_C 0.999 x0 0.015: k=1 gain 0.172 rate>=2.965 no (violated 26 of 308, unsolved 0)
+  phase 0.840 a_C 0.999 x0 0.02: k=1 gain 0.12 rate>=2.927 no (violated 23 of 308, unsolved 0)
+  phase 0.840 a_C 0.999 x0 0.03: k=1 gain 0.0076 rate>=2.632 no (violated 18 of 308, unsolved 0)

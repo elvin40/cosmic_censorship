@@ -1,0 +1,12 @@
+seed 1 trial 0 it 1499: cH 6.875 (one-sided mean H<c+> 5.650; full form cH 135.907) lam4 -0.050 kappa 0.136 flux [-0.37,0.20] max b -3.3e-04
+seed 1 trial 1 it 1499: cH 6.869 (one-sided mean H<c+> 5.649; full form cH 132.300) lam4 -0.050 kappa 0.131 flux [-0.36,0.19] max b -4.9e-04
+seed 1 trial 2 it 1499: cH 6.875 (one-sided mean H<c+> 5.649; full form cH 131.003) lam4 -0.050 kappa 0.138 flux [-0.38,0.20] max b -2.3e-04
+seed 1 trial 3 it 1499: cH 6.875 (one-sided mean H<c+> 5.651; full form cH 131.950) lam4 -0.050 kappa 0.133 flux [-0.36,0.20] max b -8.4e-05
+seed 1 trial 4 it 1499: cH 6.874 (one-sided mean H<c+> 5.651; full form cH 133.529) lam4 -0.050 kappa 0.130 flux [-0.36,0.19] max b -2.3e-04
+seed 1 trial 5 it 1499: cH 6.874 (one-sided mean H<c+> 5.651; full form cH 131.749) lam4 -0.050 kappa 0.131 flux [-0.36,0.19] max b -2.0e-04
+seed 1 trial 6 it 1499: cH 6.875 (one-sided mean H<c+> 5.651; full form cH 133.680) lam4 -0.050 kappa 0.130 flux [-0.36,0.19] max b -2.4e-04
+seed 1 trial 7 it 1499: cH 6.879 (one-sided mean H<c+> 5.655; full form cH 135.168) lam4 -0.050 kappa 0.120 flux [-0.33,0.18] max b -9.2e-04
+seed 1 trial 8 it 1499: cH 6.874 (one-sided mean H<c+> 5.650; full form cH 131.618) lam4 -0.050 kappa 0.133 flux [-0.36,0.20] max b -7.3e-05
+seed 1 trial 9 it 1499: cH 6.875 (one-sided mean H<c+> 5.650; full form cH 134.686) lam4 -0.050 kappa 0.125 flux [-0.34,0.19] max b -5.4e-04
+seed 1 trial 10 it 1499: cH 6.880 (one-sided mean H<c+> 5.650; full form cH 137.365) lam4 -0.050 kappa 0.135 flux [-0.37,0.20] max b -5.3e-04
+seed 1 trial 11 it 1499: cH 6.876 (one-sided mean H<c+> 5.650; full form cH 132.602) lam4 -0.050 kappa 0.133 flux [-0.36,0.20] max b -5.8e-05

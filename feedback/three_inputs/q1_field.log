@@ -1,0 +1,7 @@
+K13:32:10:10:.05 min P0/R0 0.687, reference P0 | dP0: cH 0.00, H<c+> 0.00 | dP1: cH 0.00, H<c+> 0.00
+s1el:200:7:12:.05 min P0/R0 0.073, reference P0 | dP0: cH 6.75, H<c+> 2.10 | dP1: cH 17.10, H<c+> 8.15
+s1el:200:9:10:.05 min P0/R0 0.072, reference P0 | dP0: cH 6.79, H<c+> 2.11 | dP1: cH 17.10, H<c+> 8.15
+s2a:200:10:12:.03 min P0/R0 -0.022, reference R0 | dP0: cH 3.51, H<c+> 1.06 | dP1: cH 15.46, H<c+> 4.89
+s2r:200:12:10:.03 min P0/R0 -0.021, reference R0 | dP0: cH 3.51, H<c+> 1.06 | dP1: cH 15.46, H<c+> 4.89
+s3a:300:14:10:.025 min P0/R0 -0.009, reference R0 | dP0: cH 5.27, H<c+> 1.16 | dP1: cH 18.75, H<c+> 4.78
+s4r:400:12:12:.025 min P0/R0 -0.005, reference R0 | dP0: cH 6.93, H<c+> 1.18 | dP1: cH 23.87, H<c+> 4.52
