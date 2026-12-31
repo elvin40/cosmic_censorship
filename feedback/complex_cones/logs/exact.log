@@ -1,0 +1,11 @@
+kappa^2 on C = (3*sqrt(3)*z**3 + 3*z**2 - 5*sqrt(3)*z + 3)/((z**2 - 3)*(sqrt(3)*z - 3))
+d_p = (z**4 + 2*sqrt(3)*z**3 - 8*z**2 - 6*sqrt(3)*z - 1)/((z + sqrt(3))**2*(z**2 - 3)) 
+d_N = (sqrt(3)*z**7 + 3*z**6 - 37*sqrt(3)*z**5 - 63*z**4 + 51*sqrt(3)*z**3 - 39*z**2 - 39*sqrt(3)*z + 27)/((z + sqrt(3))**2*(z**2 - 3)**2*(sqrt(3)*z - 3))
+d_p zeros [(-4.704630114138126+0j), (-0.9004040434956551+0j), (-0.10510423535015434+0j), (2.246036771684885+0j)] poles [(-1.7320508075688772, 3), (1.7320508075688772, 1)]
+d_N zeros [(-6.4138520658016205+0j), (-1.7320508062839508+0j), (-0.8390996316447854+0j), (0.36397023452445865+0j), (5.671281822025776+0j), (0.6088498197495937-0.6629081731662154j), (0.6088498197495937+0.6629081731662154j)] poles [(-1.7320508075688772, 4), (1.7320508075688772, 3)]
+1. grid 300: value at the grid points 0.191 pi; along the refined path max|arg d| 0.9995 pi at z=-1.7313+0.0013i, total change of the argument -2.000 pi
+1. grid 1000: value at the grid points 0.191 pi; along the refined path max|arg d| 1.0000 pi at z=-1.7317+0.0007i, total change of the argument -2.000 pi
+2. d_p: smallest possible max|arg| in the strip, steps refined: 1.0000 pi
+2. d_N: smallest possible max|arg| in the strip, steps refined: 1.0000 pi
+2. constant height Im y=eta: total change of arg/pi for d_p, d_N: [(0.01, -2.0, -2.0), (0.5, -2.0, -2.0), (1.0, -2.0, -4.0), (1.5, -2.0, -4.0)]
+3. dt/dq=0 at z=sqrt3 (2m/r=1): Im t = 0.574951, (sqrt3-1)pi/4 = 0.574951; curvature singularity r=0 at Im q = sqrt3 pi/4 = 1.3603

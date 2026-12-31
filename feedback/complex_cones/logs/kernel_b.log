@@ -1,0 +1,52 @@
+== s4 H 7.5057, Fourier modes up to 499
+  real time: d_p at C in [-0.532,0.995], sign changes 2; d_N at C in [-0.876,2.983], sign changes 2; d_p at x=.25rho_c minimum of d_p/x^2*rho_c^2 0.004
+  change of the argument over one half period (units of pi) of d_p, d_N at C, by height eta (last: largest step): [(0, 0.0, -2.0, 1.0), (0.01, -2.0, -2.0, 0.06), (0.02, -2.0, -2.0, 0.03), (0.03, -2.0, -2.0, 0.02), (0.04, -2.0, -2.0, 0.01), (0.05, -2.0, -2.0, 0.01), (0.06, -2.0, -2.0, 0.01)]
+  eta 0.000 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 98.9 (sup of |K| integrated 57.4) | N: 0.00, 180 deg, b 1309.1 (895.2)
+  eta 0.010 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 101.1 (sup of |K| integrated 58.7) | N: 0.00, 180 deg, b 1197.0 (752.6)
+  eta 0.020 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 108.3 (sup of |K| integrated 62.7) | N: 0.00, 180 deg, b 1209.0 (794.3)
+  eta 0.030 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 122.3 (sup of |K| integrated 70.3) | N: 0.00, 180 deg, b 1235.9 (877.1)
+  eta 0.040 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 148.1 (sup of |K| integrated 84.1) | N: 0.00, 180 deg, b 1305.5 (1026.7)
+  eta 0.050 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 197.2 (sup of |K| integrated 109.9) | N: 0.00, 180 deg, b 1495.4 (1298.2)
+  eta 0.060 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 302.3 (sup of |K| integrated 164.8) | N: 0.00, 180 deg, b 1876.5 (1840.4)
+== s5 H 9.3421, Fourier modes up to 629
+  real time: d_p at C in [-0.532,0.999], sign changes 2; d_N at C in [-0.876,2.998], sign changes 2; d_p at x=.25rho_c minimum of d_p/x^2*rho_c^2 0.002
+  change of the argument over one half period (units of pi) of d_p, d_N at C, by height eta (last: largest step): [(0, 2.0, 0.0, 1.0), (0.01, -2.0, -2.0, 0.07), (0.02, -2.0, -2.0, 0.04), (0.03, -2.0, -2.0, 0.02), (0.04, -2.0, -2.0, 0.02), (0.05, -2.0, -2.0, 0.01), (0.06, -2.0, -2.0, 0.01)]
+  eta 0.000 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 112.7 (sup of |K| integrated 69.0) | N: 0.00, 180 deg, b 1787.6 (1517.2)
+  eta 0.010 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 115.3 (sup of |K| integrated 70.5) | N: 0.00, 180 deg, b 1738.4 (1098.6)
+  eta 0.020 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 123.8 (sup of |K| integrated 75.3) | N: 0.00, 180 deg, b 1760.0 (1166.3)
+  eta 0.030 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 141.0 (sup of |K| integrated 84.6) | N: 0.00, 180 deg, b 1806.8 (1302.6)
+  eta 0.040 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 172.8 (sup of |K| integrated 101.7) | N: 0.00, 180 deg, b 1933.9 (1552.7)
+  eta 0.050 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 235.4 (sup of |K| integrated 134.8) | N: 0.00, 180 deg, b 2268.8 (2020.3)
+  eta 0.060 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 375.5 (sup of |K| integrated 208.1) | N: 0.00, 180 deg, b 2968.3 (2989.7)
+feedback/cone_long_period/../ladder/full.py:36: RuntimeWarning: overflow encountered in exp
+  th=h-h@s.A.T; E=np.exp((th*th*s.xi)@s.I1.T); G1=1/(E@s.AC); G=E*G1[:,None]; return th,G,G@s.A.T
+feedback/cone_long_period/../ladder/full.py:36: RuntimeWarning: invalid value encountered in divide
+  th=h-h@s.A.T; E=np.exp((th*th*s.xi)@s.I1.T); G1=1/(E@s.AC); G=E*G1[:,None]; return th,G,G@s.A.T
+== s3A H 5.6625, Fourier modes up to 923
+  real time: d_p at C in [-0.530,0.960], sign changes 2; d_N at C in [-0.880,2.869], sign changes 2; d_p at x=.25rho_c minimum of d_p/x^2*rho_c^2 0.000
+  change of the argument over one half period (units of pi) of d_p, d_N at C, by height eta (last: largest step): [(0, -2.0, 0.0, 1.0), (0.01, -2.0, -2.0, 0.04), (0.02, -2.0, -2.0, 0.02), (0.03, -2.0, -2.0, 0.02), (0.04, nan, nan, nan), (0.05, nan, nan, nan), (0.06, nan, nan, nan)]
+  eta 0.000 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 84.2 (sup of |K| integrated 45.7) | N: 0.00, 180 deg, b 943.6 (565.7)
+  eta 0.010 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 85.9 (sup of |K| integrated 46.6) | N: 0.00, 180 deg, b 741.7 (449.7)
+  eta 0.020 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 90.6 (sup of |K| integrated 49.4) | N: 0.00, 180 deg, b 750.5 (467.6)
+  eta 0.030 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 841.6 (sup of |K| integrated 612.6) | N: 0.00, 180 deg, b 5248.2 (3213.9)
+feedback/complex_cones/kernel.py:12: RuntimeWarning: invalid value encountered in divide
+  o=q.o; th,G,B=(v[0] for v in o.fields(h[None])); a=G/B-1; kap=(o.I@(B*th*o.xi))/B; return dict(th=th,B=B,a=a,kap=kap,hx=o.D@h,G=G)
+Traceback (most recent call last):
+  File "feedback/complex_cones/kernel.py", line 49, in <module>
+    else: scan(nm,[0,.03,.06,.09,.12] if nm in('s1','s1B','half','loopb','loop3') else [0,.01,.02,.03,.04,.05,.06])
+          ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "feedback/complex_cones/kernel.py", line 44, in scan
+    k,M,F=f(h); W=(lambda y:1. if j==0 else (y/rc[i])**2/(1+(y/rc[i])**2)); C=k*M*W(q.w)/(W(x)[:,None] if j else 1.); v=x>.02*rc[i]; ac=abs(C); big=ac>1e-3*ac.sum(1).max()/len(q.w)*0+1e-6*ac.max(1)[:,None]; ang=np.where(big,abs(np.angle(C)),0)[v]; A[i,j]=ang.max(); d=(ac-C.real).sum(1)[v]; S[i,j]=d.max(); L[i,j]=(ac.sum(1)[v]).max()
+          ~^^^
+  File "feedback/complex_cones/kernel.py", line 16, in p
+    o=q.o; F=q.f(h); th,B,a,G,hx=(F[k] for k in('th','B','a','G','hx')); x=o.x; n=q.n-1; V=B*hx+(G-B)*th*o.xi; Vx=o.D@V; I=o.I@(2*th*B*o.xi); Fa,FB,FI=(q.full(v) for v in(a,B,I)); g=(1+Fa)/(q.y**2*FB); P1=q.prim(g*FI); P0=q.prim(g); Iw=FI[None,n:]; X=x[1:,None]
+                                                                                                                                                                                                             ~~~~~~^^^^^^
+  File "feedback/complex_cones/kernel.py", line 13, in prim
+    def prim(q,v): F=CubicSpline(q.ly,(v*q.y)[q.s]); return F.antiderivative()(q.ly)[q.inv]      # int v dy on nodes 1.. and points w
+                     ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "feedback/.venv/lib/python3.13/site-packages/scipy/interpolate/_cubic.py", line 797, in __init__
+    x, dx, y, axis, _ = prepare_input(x, y, axis, xp=np_compat)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "feedback/.venv/lib/python3.13/site-packages/scipy/interpolate/_cubic.py", line 58, in prepare_input
+    raise ValueError("`y` must contain only finite values.")
+ValueError: `y` must contain only finite values.

@@ -1,0 +1,16 @@
+== s2B H 3.8482
+  shift 0.40 m mode 0.01, V changes sign | al 0.02 need 1.2 (margin 0.0) adm 0.93 ; al 0.05 need 1.0 (margin 0.009) adm 0.91 ; al 0.10 need 0.95 (margin 0.009) adm 0.88 ; al 0.20 need 0.85 (margin 0.009) adm 0.75 ; al 0.40 need 0.7 (margin 0.009) adm 0.50 ; al 0.80 need 0.55 (margin 0.009) adm 0.31
+  shift 0.50 m mode 0.43, V changes sign | al 0.02 need 1.2 (margin 0.0) adm 0.90 ; al 0.05 need 1.0 (margin 0.042) adm 0.88 ; al 0.10 need 0.9 (margin 0.218) adm 0.85 ; al 0.20 need 0.8 (margin 0.36) adm 0.79 ; al 0.40 need 0.65 (margin 0.395) adm 0.60 ; al 0.80 need 0.5 (margin 0.402) adm 0.35
+  shift 0.50 N: mode not >=0 modulo V (-0.39)
+  shift 0.60 m mode 0.45, V changes sign | al 0.02 need 1.2 (margin 0.007) adm 0.87 ; al 0.05 need 1.0 (margin 0.048) adm 0.85 ; al 0.10 need 0.85 (margin 0.104) adm 0.82 ; al 0.20 need 0.75 (margin 0.308) adm 0.77 << ; al 0.40 need 0.6 (margin 0.393) adm 0.68 << ; al 0.80 need 0.45 (margin 0.383) adm 0.39
+  shift 0.60 N: mode not >=0 modulo V (-0.44)
+  shift 0.70 m mode 0.44, V changes sign | al 0.02 need 1.2 (margin 0.011) adm 0.81 ; al 0.05 need 1.0 (margin 0.047) adm 0.79 ; al 0.10 need 0.85 (margin 0.097) adm 0.76 ; al 0.20 need 0.75 (margin 0.292) adm 0.71 ; al 0.40 need 0.6 (margin 0.377) adm 0.63 << ; al 0.80 need 0.45 (margin 0.375) adm 0.45 <<
+  shift 0.70 N: mode not >=0 modulo V (-0.46)
+  shift 0.80 m mode 0.42, V changes sign | al 0.02 need 1.2 (margin 0.017) adm 0.78 ; al 0.05 need 1.0 (margin 0.046) adm 0.77 ; al 0.10 need 0.85 (margin 0.09) adm 0.74 ; al 0.20 need 0.75 (margin 0.268) adm 0.69 ; al 0.40 need 0.65 (margin 0.393) adm 0.60 ; al 0.80 need 0.5 (margin 0.398) adm 0.49
+  shift 0.80 N: mode not >=0 modulo V (-0.43)
+  shift 0.90 m mode 0.33, V changes sign | al 0.02 need 1.2 (margin 0.032) adm 0.76 ; al 0.05 need 1.0 (margin 0.055) adm 0.74 ; al 0.10 need 0.85 (margin 0.089) adm 0.71 ; al 0.20 need 0.75 (margin 0.234) adm 0.66 ; al 0.40 need 0.65 (margin 0.321) adm 0.58 ; al 0.80 need 0.5 (margin 0.322) adm 0.47
+  shift 0.90 N: mode not >=0 modulo V (-0.33)
+  shift 1.00 m mode 0.24, V changes sign | al 0.02 need 1.2 (margin 0.065) adm 0.74 ; al 0.05 need 1.0 (margin 0.079) adm 0.72 ; al 0.10 need 0.9 (margin 0.159) adm 0.69 ; al 0.20 need 0.8 (margin 0.225) adm 0.65 ; al 0.40 need 0.65 (margin 0.233) adm 0.57 ; al 0.80 need 0.5 (margin 0.235) adm 0.45
+  shift 1.00 N: mode not >=0 modulo V (-0.16)
+  shift 1.20 m mode 0.11, V changes sign | al 0.02 need 1.15 (margin 0.043) adm 0.66 ; al 0.05 need 1.0 (margin 0.101) adm 0.65 ; al 0.10 need 0.95 (margin 0.101) adm 0.62 ; al 0.20 need 0.85 (margin 0.101) adm 0.58 ; al 0.40 need 0.7 (margin 0.1) adm 0.51 ; al 0.80 need 0.55 (margin 0.1) adm 0.40
+  shift 1.20 N: mode not >=0 modulo V (-0.14)

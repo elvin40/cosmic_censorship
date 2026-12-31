@@ -1,0 +1,4 @@
+== s3B H 5.6625 nx 469 leading multiplier sign -1, rates [3.092 2.191 1.679]
+  p: margin of the mode modulo V at 8 phases: [-0.69 -0.67 -0.64 -0.84 -0.43 -0.06 -0.24 -0.67] | images of nonnegative bumps: in the cone (after removal of the sign of the leading multiplier) 1, in its negative 0, in neither 335
+  N: margin of the mode modulo V at 8 phases: [-0.68 -0.52 -0.31 -0.08 -0.    0.17 -0.05 -0.58] | images of nonnegative bumps: in the cone (after removal of the sign of the leading multiplier) 39, in its negative 0, in neither 129
+  m: margin of the mode modulo V at 8 phases: [0.1  0.08 0.13 0.14 0.35 0.74 0.31 0.31] | images of nonnegative bumps: in the cone (after removal of the sign of the leading multiplier) 226, in its negative 84, in neither 26

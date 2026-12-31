@@ -1,0 +1,63 @@
+check of the N equation, s1 relative difference at 10 phases: median 4.0e-03 max 4.6e-01
+check of the N equation, s2 relative difference at 10 phases: median 1.5e-04 max 1.4e-01
+check of the N equation, s3 relative difference at 10 phases: median 3.8e-06 max 1.3e-01
+== s1 H 1.7227, Fourier modes up to 71
+  real time: d_p at C in [-0.410,-0.063], sign changes 0; d_N at C in [-1.149,-0.837], sign changes 0; d_p at x=.25rho_c minimum of d_p/x^2*rho_c^2 0.000
+  change of the argument over one half period (units of pi) of d_p, d_N at C, by height eta (last: largest step): [(0, 0.0, 0.0, 0.0), (0.03, 0.0, -0.0, 0.0), (0.06, 0.0, 0.0, 0.0), (0.09, 0.0, 0.0, 0.0), (0.12, 0.0, 0.0, 0.0)]
+  eta 0.000 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 37.9 (sup of |K| integrated 19.3) | N: 0.00, 180 deg, b 325.2 (217.2)
+  eta 0.030 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 40.4 (sup of |K| integrated 20.6) | N: 0.00, 180 deg, b 179.3 (91.7)
+  eta 0.060 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 49.6 (sup of |K| integrated 25.4) | N: 0.00, 180 deg, b 181.1 (93.5)
+  eta 0.090 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 74.7 (sup of |K| integrated 38.3) | N: 0.00, 180 deg, b 184.1 (115.0)
+  eta 0.120 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 166.0 (sup of |K| integrated 85.4) | N: 0.00, 180 deg, b 235.4 (223.8)
+== s1B H 1.7227, Fourier modes up to 71
+  real time: d_p at C in [-0.410,-0.063], sign changes 0; d_N at C in [-1.149,-0.837], sign changes 0; d_p at x=.25rho_c minimum of d_p/x^2*rho_c^2 0.000
+  change of the argument over one half period (units of pi) of d_p, d_N at C, by height eta (last: largest step): [(0, 0.0, 0.0, 0.0), (0.03, 0.0, 0.0, 0.0), (0.06, -0.0, 0.0, 0.0), (0.09, 0.0, 0.0, 0.0), (0.12, 0.0, -0.0, 0.0)]
+  eta 0.000 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 37.8 (sup of |K| integrated 19.3) | N: 0.00, 180 deg, b 460.8 (269.3)
+  eta 0.030 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 40.3 (sup of |K| integrated 20.6) | N: 0.00, 180 deg, b 175.4 (89.7)
+  eta 0.060 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 49.5 (sup of |K| integrated 25.4) | N: 0.00, 180 deg, b 177.1 (91.5)
+  eta 0.090 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 74.4 (sup of |K| integrated 38.3) | N: 0.00, 180 deg, b 180.1 (113.4)
+  eta 0.120 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 164.3 (sup of |K| integrated 85.0) | N: 0.00, 180 deg, b 231.4 (222.1)
+== half H 1.7228, Fourier modes up to 49
+  real time: d_p at C in [-0.123,-0.028], sign changes 0; d_N at C in [-1.084,-0.419], sign changes 0; d_p at x=.25rho_c minimum of d_p/x^2*rho_c^2 0.001
+  change of the argument over one half period (units of pi) of d_p, d_N at C, by height eta (last: largest step): [(0, 0.0, 0.0, 0.0), (0.03, 0.0, 0.0, 0.0), (0.06, 0.0, -0.0, 0.0), (0.09, 0.0, 0.0, 0.0), (0.12, 0.0, 0.0, 0.0)]
+  eta 0.000 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 11.9 (sup of |K| integrated 6.1) | N: 0.00, 180 deg, b 188.5 (122.0)
+  eta 0.030 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 12.7 (sup of |K| integrated 6.5) | N: 0.00, 180 deg, b 156.8 (81.3)
+  eta 0.060 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 15.3 (sup of |K| integrated 7.8) | N: 0.00, 180 deg, b 157.2 (82.0)
+  eta 0.090 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 21.7 (sup of |K| integrated 11.2) | N: 0.00, 180 deg, b 160.1 (89.4)
+  eta 0.120 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 38.6 (sup of |K| integrated 20.1) | N: 0.00, 180 deg, b 177.2 (134.7)
+== loopb H 1.7228, Fourier modes up to 49
+  real time: d_p at C in [-0.459,-0.061], sign changes 0; d_N at C in [-1.149,-0.721], sign changes 0; d_p at x=.25rho_c minimum of d_p/x^2*rho_c^2 0.004
+  change of the argument over one half period (units of pi) of d_p, d_N at C, by height eta (last: largest step): [(0, 0.0, 0.0, 0.0), (0.03, 0.0, 0.0, 0.0), (0.06, -0.0, 0.0, 0.0), (0.09, 0.0, 0.0, 0.0), (0.12, -0.0, -0.0, 0.0)]
+  eta 0.000 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 191.5 (sup of |K| integrated 169.2) | N: 0.00, 180 deg, b 296.6 (1203.4)
+  eta 0.030 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 206.1 (sup of |K| integrated 187.0) | N: 0.00, 180 deg, b 144.3 (1158.9)
+  eta 0.060 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 252.7 (sup of |K| integrated 234.5) | N: 0.00, 180 deg, b 247.9 (1262.7)
+  eta 0.090 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 341.7 (sup of |K| integrated 316.8) | N: 0.00, 180 deg, b 482.3 (1494.5)
+  eta 0.120 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 520.2 (sup of |K| integrated 471.5) | N: 0.00, 180 deg, b 1121.6 (2126.0)
+== loop3 H 1.7228, Fourier modes up to 57
+  real time: d_p at C in [-0.460,-0.067], sign changes 0; d_N at C in [-1.167,-0.672], sign changes 0; d_p at x=.25rho_c minimum of d_p/x^2*rho_c^2 -0.002
+  change of the argument over one half period (units of pi) of d_p, d_N at C, by height eta (last: largest step): [(0, 0.0, 0.0, 0.0), (0.03, 0.0, 0.0, 0.0), (0.06, 0.0, 0.0, 0.0), (0.09, 0.0, 0.0, 0.0), (0.12, 0.0, 0.0, 0.0)]
+  eta 0.000 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 755.8 (sup of |K| integrated 409.9) | N: 0.00, 180 deg, b 276.1 (427.9)
+  eta 0.030 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 778.3 (sup of |K| integrated 433.9) | N: 0.00, 180 deg, b 280.0 (435.4)
+  eta 0.060 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 848.8 (sup of |K| integrated 504.5) | N: 0.00, 180 deg, b 548.5 (701.6)
+  eta 0.090 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 1018.0 (sup of |K| integrated 672.7) | N: 0.00, 180 deg, b 1291.3 (1449.0)
+  eta 0.120 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 1560.0 (sup of |K| integrated 1212.9) | N: 0.00, 180 deg, b 3473.3 (3605.3)
+== s2 H 3.8482, Fourier modes up to 209
+  real time: d_p at C in [-0.528,0.737], sign changes 2; d_N at C in [-0.878,2.016], sign changes 2; d_p at x=.25rho_c minimum of d_p/x^2*rho_c^2 0.000
+  change of the argument over one half period (units of pi) of d_p, d_N at C, by height eta (last: largest step): [(0, 0.0, 0.0, 1.0), (0.01, -2.0, -2.0, 0.03), (0.02, -2.0, -2.0, 0.02), (0.03, -2.0, -2.0, 0.01), (0.04, -2.0, -2.0, 0.01), (0.05, -2.0, -2.0, 0.01), (0.06, -2.0, -2.0, 0.01)]
+  eta 0.000 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 64.8 (sup of |K| integrated 33.2) | N: 0.00, 180 deg, b 528.9 (333.4)
+  eta 0.010 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 65.7 (sup of |K| integrated 33.7) | N: 0.00, 180 deg, b 426.1 (225.8)
+  eta 0.020 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 68.5 (sup of |K| integrated 35.2) | N: 0.00, 180 deg, b 426.0 (230.5)
+  eta 0.030 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 73.5 (sup of |K| integrated 37.9) | N: 0.00, 180 deg, b 426.8 (240.3)
+  eta 0.040 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 81.6 (sup of |K| integrated 42.2) | N: 0.00, 180 deg, b 428.5 (257.1)
+  eta 0.050 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 94.5 (sup of |K| integrated 48.9) | N: 0.00, 180 deg, b 432.1 (284.4)
+  eta 0.060 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 115.5 (sup of |K| integrated 59.8) | N: 0.00, 180 deg, b 447.1 (328.6)
+== s3 H 5.6625, Fourier modes up to 357
+  real time: d_p at C in [-0.530,0.960], sign changes 2; d_N at C in [-0.880,2.869], sign changes 2; d_p at x=.25rho_c minimum of d_p/x^2*rho_c^2 0.000
+  change of the argument over one half period (units of pi) of d_p, d_N at C, by height eta (last: largest step): [(0, 0.0, 0.0, 1.0), (0.01, -2.0, -2.0, 0.04), (0.02, -2.0, -2.0, 0.02), (0.03, -2.0, -2.0, 0.02), (0.04, -2.0, -2.0, 0.01), (0.05, -2.0, -2.0, 0.01), (0.06, -2.0, -2.0, 0.01)]
+  eta 0.000 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 84.5 (sup of |K| integrated 45.8) | N: 0.00, 180 deg, b 805.1 (519.3)
+  eta 0.010 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 86.1 (sup of |K| integrated 46.7) | N: 0.00, 180 deg, b 760.3 (457.6)
+  eta 0.020 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 91.3 (sup of |K| integrated 49.6) | N: 0.00, 180 deg, b 763.8 (477.2)
+  eta 0.030 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 101.3 (sup of |K| integrated 55.0) | N: 0.00, 180 deg, b 773.1 (515.6)
+  eta 0.040 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 119.0 (sup of |K| integrated 64.4) | N: 0.00, 180 deg, b 797.9 (582.5)
+  eta 0.050 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 150.5 (sup of |K| integrated 81.0) | N: 0.00, 180 deg, b 870.3 (699.1)
+  eta 0.060 | p: phases with max|arg K|<90deg: 0.00, max angle 180 deg, budget b 211.3 (sup of |K| integrated 112.8) | N: 0.00, 180 deg, b 1019.6 (913.8)

@@ -1,0 +1,8 @@
+== s1B H 1.7227 nx 261 leading multiplier sign -1, rates [2.674 0.614 0.   ]
+  p: margin of the mode modulo V at 8 phases: [-0.95 -0.77 -0.76 -0.68 -0.54 -0.45 -0.42 -0.4 ] | images of nonnegative bumps: in the cone (after removal of the sign of the leading multiplier) 0, in its negative 3, in neither 333
+  N: margin of the mode modulo V at 8 phases: [-0.27 -0.26 -0.12 -0.12 -0.09 -0.06 -0.07 -0.15] | images of nonnegative bumps: in the cone (after removal of the sign of the leading multiplier) 0, in its negative 0, in neither 0
+  m: margin of the mode modulo V at 8 phases: [0.   0.08 0.14 0.14 0.16 0.17 0.12 0.11] | images of nonnegative bumps: in the cone (after removal of the sign of the leading multiplier) 159, in its negative 68, in neither 109
+== s2B H 3.8482 nx 443 leading multiplier sign -1, rates [2.877 1.761 1.113]
+  p: margin of the mode modulo V at 8 phases: [-0.41 -0.48 -0.53 -0.68 -0.51 -0.42 -0.4  -0.2 ] | images of nonnegative bumps: in the cone (after removal of the sign of the leading multiplier) 0, in its negative 0, in neither 336
+  N: margin of the mode modulo V at 8 phases: [-0.27 -0.27 -0.18 -0.09 -0.06 -0.12 -0.46 -0.08] | images of nonnegative bumps: in the cone (after removal of the sign of the leading multiplier) 0, in its negative 0, in neither 126
+  m: margin of the mode modulo V at 8 phases: [0.07 0.08 0.11 0.12 0.19 0.28 0.45 0.16] | images of nonnegative bumps: in the cone (after removal of the sign of the leading multiplier) 228, in its negative 91, in neither 17

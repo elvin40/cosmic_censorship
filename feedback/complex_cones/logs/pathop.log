@@ -1,0 +1,9 @@
+real path: multipliers [-100.1506+0.j   -2.8804-0.j   -0.9724+0.j] rate 2.6740, largest norm 3.1e+02
+eta 0.02: multipliers [-100.1506-0.j   -2.8804+0.j   -0.9724-0.j] images of x, x^2, cos 2x: relative difference to the real path 4.7e-08; largest norm of the propagator on grid functions 3.1e+02
+eta 0.05: multipliers [-100.1506-0.j   -2.8804+0.j   -0.9724-0.j] images of x, x^2, cos 2x: relative difference to the real path 1.2e-07; largest norm of the propagator on grid functions 3.1e+02
+eta 0.08: multipliers [-100.1506-0.j   -2.8804+0.j   -0.9724-0.j] images of x, x^2, cos 2x: relative difference to the real path 2.0e-07; largest norm of the propagator on grid functions 3.1e+02
+eta 0.12: multipliers [-100.1506-0.j   -2.8804+0.j   -0.9724-0.j] images of x, x^2, cos 2x: relative difference to the real path 3.2e-07; largest norm of the propagator on grid functions 3.1e+02
+(ii) kernel in a sector of half-angle 0 deg, step 0.02: share of extreme data that leave the cone 0.0000, largest opening of the image 90.00 deg
+(ii) kernel in a sector of half-angle 10 deg, step 0.02: share of extreme data that leave the cone 0.1931, largest opening of the image 100.21 deg
+(ii) kernel in a sector of half-angle 34 deg, step 0.02: share of extreme data that leave the cone 0.3656, largest opening of the image 134.23 deg
+(ii) kernel in a sector of half-angle 60 deg, step 0.02: share of extreme data that leave the cone 0.4282, largest opening of the image 163.77 deg

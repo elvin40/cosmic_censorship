@@ -1,0 +1,85 @@
+== s1 H 1.7227 nx 226 sg -1 min rho_c 0.32034 (rho_c in the convention |u|/r_C)
+  x=0.00000 (0.00 min rho_c): strip half-width from Fourier decay 0.399 (fit up to k=29) | nearest singularities t0+i*delta (t0 mod H):  0.033+0.405i 0.032+0.407i 0.030+0.445i 0.028+0.455i
+  x=0.08009 (0.25 min rho_c): strip half-width from Fourier decay 0.235 (fit up to k=45) | nearest singularities t0+i*delta (t0 mod H):  1.411+0.229i 1.412+0.230i 1.401+0.274i 1.409+0.276i
+  x=0.32034 (1.00 min rho_c): strip half-width from Fourier decay 0.236 (fit up to k=43) | nearest singularities t0+i*delta (t0 mod H):  0.819+0.230i 0.820+0.231i 0.907+0.232i 0.818+0.272i
+  x=0.10000 (0.31 min rho_c): strip half-width from Fourier decay 0.210 (fit up to k=51) | nearest singularities t0+i*delta (t0 mod H):  1.352+0.205i 1.353+0.206i 1.353+0.239i 1.360+0.241i
+  x=0.30000 (0.94 min rho_c): strip half-width from Fourier decay 0.215 (fit up to k=47) | nearest singularities t0+i*delta (t0 mod H):  0.932+0.190i 0.862+0.210i 0.862+0.212i 0.865+0.244i
+  x=0.60000 (1.87 min rho_c): strip half-width from Fourier decay 0.449 (fit up to k=23) | nearest singularities t0+i*delta (t0 mod H):  0.038+0.433i 0.032+0.435i 0.081+0.534i 0.032+0.551i
+  x=1.00000 (3.12 min rho_c): strip half-width from Fourier decay 0.448 (fit up to k=23) | nearest singularities t0+i*delta (t0 mod H):  0.032+0.434i 0.029+0.435i 0.882+0.520i 0.035+0.544i
+  real zeros of theta_C at t = [0.2]  of h_x(t,0) at t = [0.042]  time of min rho_c 1.415
+== s1B H 1.7227 nx 170 sg -1 min rho_c 0.32034 (rho_c in the convention |u|/r_C)
+  x=0.00000 (0.00 min rho_c): strip half-width from Fourier decay 0.396 (fit up to k=29) | nearest singularities t0+i*delta (t0 mod H):  1.635+0.236i 1.198+0.286i 1.098+0.288i 0.168+0.300i
+  x=0.08009 (0.25 min rho_c): strip half-width from Fourier decay 0.235 (fit up to k=45) | nearest singularities t0+i*delta (t0 mod H):  1.411+0.230i 1.412+0.230i 1.409+0.281i 1.411+0.282i
+  x=0.32034 (1.00 min rho_c): strip half-width from Fourier decay 0.235 (fit up to k=43) | nearest singularities t0+i*delta (t0 mod H):  0.912+0.182i 0.819+0.234i 0.821+0.234i 1.123+0.279i
+  x=0.10000 (0.31 min rho_c): strip half-width from Fourier decay 0.210 (fit up to k=51) | nearest singularities t0+i*delta (t0 mod H):  1.351+0.206i 1.351+0.207i 1.338+0.243i 1.298+0.251i
+  x=0.30000 (0.94 min rho_c): strip half-width from Fourier decay 0.215 (fit up to k=47) | nearest singularities t0+i*delta (t0 mod H):  0.930+0.161i 0.963+0.167i 0.862+0.213i 0.861+0.214i
+  x=0.60000 (1.87 min rho_c): strip half-width from Fourier decay 0.452 (fit up to k=23) | nearest singularities t0+i*delta (t0 mod H):  1.303+0.340i 1.261+0.374i 0.029+0.425i 0.025+0.433i
+  x=1.00000 (3.12 min rho_c): strip half-width from Fourier decay 0.451 (fit up to k=23) | nearest singularities t0+i*delta (t0 mod H):  0.002+0.290i 0.032+0.437i 0.029+0.444i 0.020+0.557i
+  real zeros of theta_C at t = [0.2]  of h_x(t,0) at t = [0.042]  time of min rho_c 1.415
+== s2 H 3.8482 nx 183 sg -1 min rho_c 0.11491 (rho_c in the convention |u|/r_C)
+  x=0.00000 (0.00 min rho_c): strip half-width from Fourier decay 0.480 (fit up to k=55) | nearest singularities t0+i*delta (t0 mod H):  2.764+0.259i 0.011+0.280i 2.474+0.292i 3.458+0.297i
+  x=0.02873 (0.25 min rho_c): strip half-width from Fourier decay 0.243 (fit up to k=99) | nearest singularities t0+i*delta (t0 mod H):  2.238+0.238i 2.293+0.239i 2.293+0.242i 2.262+0.299i
+  x=0.11491 (1.00 min rho_c): strip half-width from Fourier decay 0.124 (fit up to k=177) | nearest singularities t0+i*delta (t0 mod H):  1.738+0.095i 1.829+0.101i 1.839+0.104i 1.782+0.124i
+  x=0.45963 (4.00 min rho_c): strip half-width from Fourier decay 0.492 (fit up to k=45) | nearest singularities t0+i*delta (t0 mod H):  2.492+0.417i 1.218+0.481i 1.221+0.484i 2.679+0.550i
+  x=0.10000 (0.87 min rho_c): strip half-width from Fourier decay 0.121 (fit up to k=185) | nearest singularities t0+i*delta (t0 mod H):  1.825+0.087i 1.842+0.120i 1.844+0.120i 1.918+0.121i
+  x=0.30000 (2.61 min rho_c): strip half-width from Fourier decay 0.347 (fit up to k=61) | nearest singularities t0+i*delta (t0 mod H):  1.429+0.347i 1.429+0.347i 1.245+0.388i 1.264+0.397i
+  x=0.60000 (5.22 min rho_c): strip half-width from Fourier decay 0.545 (fit up to k=41) | nearest singularities t0+i*delta (t0 mod H):  2.537+0.382i 1.551+0.448i 1.641+0.498i 2.680+0.551i
+  x=1.00000 (8.70 min rho_c): strip half-width from Fourier decay 0.547 (fit up to k=41) | nearest singularities t0+i*delta (t0 mod H):  2.510+0.449i 2.682+0.550i 2.674+0.556i 1.746+0.606i
+  real zeros of theta_C at t = [0.349]  of h_x(t,0) at t = [2.732]  time of min rho_c 2.266
+== s3 H 5.6625 nx 209 sg -1 min rho_c 0.03721 (rho_c in the convention |u|/r_C)
+  x=0.00000 (0.00 min rho_c): strip half-width from Fourier decay 0.478 (fit up to k=85) | nearest singularities t0+i*delta (t0 mod H):  3.202+0.302i 4.646+0.324i 3.922+0.339i 4.870+0.342i
+  x=0.00930 (0.25 min rho_c): strip half-width from Fourier decay 0.233 (fit up to k=153) | nearest singularities t0+i*delta (t0 mod H):  2.742+0.228i 2.741+0.230i 2.750+0.284i 2.735+0.302i
+  x=0.03721 (1.00 min rho_c): strip half-width from Fourier decay 0.103 (fit up to k=311) | nearest singularities t0+i*delta (t0 mod H):  2.244+0.099i 2.244+0.099i 2.253+0.126i 2.252+0.128i
+  x=0.14884 (4.00 min rho_c): strip half-width from Fourier decay 0.222 (fit up to k=141) | nearest singularities t0+i*delta (t0 mod H):  1.825+0.215i 1.826+0.216i 1.796+0.256i 1.806+0.272i
+  x=0.10000 (2.69 min rho_c): strip half-width from Fourier decay 0.181 (fit up to k=169) | nearest singularities t0+i*delta (t0 mod H):  1.806+0.183i 1.807+0.184i 1.943+0.205i 1.943+0.206i
+  x=0.30000 (8.06 min rho_c): strip half-width from Fourier decay 0.325 (fit up to k=97) | nearest singularities t0+i*delta (t0 mod H):  1.548+0.311i 1.547+0.316i 1.552+0.349i 1.545+0.381i
+  x=0.60000 (16.13 min rho_c): strip half-width from Fourier decay 0.565 (fit up to k=57) | nearest singularities t0+i*delta (t0 mod H):  3.161+0.555i 3.153+0.569i 2.412+0.620i 1.861+0.653i
+  x=1.00000 (26.88 min rho_c): strip half-width from Fourier decay 0.565 (fit up to k=57) | nearest singularities t0+i*delta (t0 mod H):  3.800+0.493i 3.144+0.563i 3.148+0.565i 1.882+0.636i
+  real zeros of theta_C at t = [0.442]  of h_x(t,0) at t = [3.202]  time of min rho_c 2.699
+== s4 H 7.5057 nx 256 sg -1 min rho_c 0.01167 (rho_c in the convention |u|/r_C)
+  x=0.00000 (0.00 min rho_c): strip half-width from Fourier decay 0.186 (fit up to k=193) | nearest singularities t0+i*delta (t0 mod H):  5.672+0.473i 5.329+0.498i 5.327+0.498i 5.600+0.527i
+  x=0.00292 (0.25 min rho_c): strip half-width from Fourier decay 0.224 (fit up to k=209) | nearest singularities t0+i*delta (t0 mod H):  4.903+0.219i 4.903+0.219i 4.909+0.260i 4.906+0.261i
+  x=0.01167 (1.00 min rho_c): strip half-width from Fourier decay 0.095 (fit up to k=447) | nearest singularities t0+i*delta (t0 mod H):  4.403+0.093i 4.402+0.093i 4.400+0.112i 4.398+0.113i
+  x=0.04670 (4.00 min rho_c): strip half-width from Fourier decay 0.162 (fit up to k=255) | nearest singularities t0+i*delta (t0 mod H):  3.820+0.163i 3.820+0.163i 4.015+0.169i 4.015+0.170i
+  x=0.10000 (8.57 min rho_c): strip half-width from Fourier decay 0.191 (fit up to k=211) | nearest singularities t0+i*delta (t0 mod H):  3.788+0.184i 3.788+0.184i 3.775+0.216i 3.781+0.219i
+  x=0.30000 (25.70 min rho_c): strip half-width from Fourier decay 0.332 (fit up to k=123) | nearest singularities t0+i*delta (t0 mod H):  3.394+0.317i 3.394+0.323i 3.397+0.354i 3.382+0.387i
+  x=0.60000 (51.39 min rho_c): strip half-width from Fourier decay 0.567 (fit up to k=73) | nearest singularities t0+i*delta (t0 mod H):  5.320+0.537i 5.321+0.538i 4.754+0.578i 4.629+0.597i
+  x=1.00000 (85.65 min rho_c): strip half-width from Fourier decay 0.568 (fit up to k=73) | nearest singularities t0+i*delta (t0 mod H):  5.322+0.535i 5.322+0.540i 3.724+0.635i 3.726+0.642i
+  real zeros of theta_C at t = [2.28]  of h_x(t,0) at t = [5.373]  time of min rho_c 4.852
+== s5 H 9.3421 nx 324 sg -1 min rho_c 0.00367 (rho_c in the convention |u|/r_C)
+  x=0.00000 (0.00 min rho_c): strip half-width from Fourier decay 0.063 (fit up to k=423) | nearest singularities t0+i*delta (t0 mod H):  6.014+0.351i 5.136+0.360i 5.184+0.390i 7.170+0.499i
+  x=0.00092 (0.25 min rho_c): strip half-width from Fourier decay 0.222 (fit up to k=265) | nearest singularities t0+i*delta (t0 mod H):  6.735+0.218i 6.735+0.219i 6.737+0.265i 6.736+0.274i
+  x=0.00367 (1.00 min rho_c): strip half-width from Fourier decay 0.093 (fit up to k=567) | nearest singularities t0+i*delta (t0 mod H):  6.233+0.091i 6.234+0.092i 6.228+0.115i 6.232+0.123i
+  x=0.01468 (4.00 min rho_c): strip half-width from Fourier decay 0.131 (fit up to k=395) | nearest singularities t0+i*delta (t0 mod H):  5.675+0.131i 5.675+0.132i 5.891+0.160i 5.852+0.161i
+  x=0.10000 (27.24 min rho_c): strip half-width from Fourier decay 0.196 (fit up to k=251) | nearest singularities t0+i*delta (t0 mod H):  5.307+0.188i 5.306+0.190i 5.252+0.211i 5.285+0.215i
+  x=0.30000 (81.73 min rho_c): strip half-width from Fourier decay 0.331 (fit up to k=149) | nearest singularities t0+i*delta (t0 mod H):  4.914+0.320i 4.914+0.323i 4.922+0.375i 4.923+0.411i
+  x=0.60000 (163.46 min rho_c): strip half-width from Fourier decay 0.577 (fit up to k=89) | nearest singularities t0+i*delta (t0 mod H):  5.843+0.446i 7.156+0.536i 7.164+0.546i 6.180+0.577i
+  x=1.00000 (272.43 min rho_c): strip half-width from Fourier decay 0.575 (fit up to k=89) | nearest singularities t0+i*delta (t0 mod H):  6.044+0.444i 6.062+0.446i 7.159+0.541i 7.163+0.542i
+  real zeros of theta_C at t = [3.804]  of h_x(t,0) at t = [7.216]  time of min rho_c 6.678
+== half H 1.7228 nx 76 sg -1 min rho_c 0.76421 (rho_c in the convention |u|/r_C)
+  x=0.00000 (0.00 min rho_c): strip half-width from Fourier decay 0.162 (fit up to k=47) | nearest singularities t0+i*delta (t0 mod H):  0.020+0.135i 0.539+0.149i 0.638+0.154i 0.792+0.168i
+  x=0.19105 (0.25 min rho_c): strip half-width from Fourier decay 0.243 (fit up to k=47) | nearest singularities t0+i*delta (t0 mod H):  1.650+0.144i 1.558+0.154i 1.419+0.155i 1.428+0.162i
+  x=0.76421 (1.00 min rho_c): strip half-width from Fourier decay 0.183 (fit up to k=41) | nearest singularities t0+i*delta (t0 mod H):  1.116+0.197i 1.012+0.199i 1.229+0.211i 0.786+0.211i
+  x=0.10000 (0.13 min rho_c): strip half-width from Fourier decay 0.212 (fit up to k=47) | nearest singularities t0+i*delta (t0 mod H):  1.671+0.162i 0.814+0.175i 0.800+0.177i 1.542+0.181i
+  x=0.30000 (0.39 min rho_c): strip half-width from Fourier decay 0.208 (fit up to k=47) | nearest singularities t0+i*delta (t0 mod H):  0.950+0.133i 1.215+0.135i 1.171+0.145i 1.226+0.163i
+  x=0.60000 (0.79 min rho_c): strip half-width from Fourier decay 0.155 (fit up to k=45) | nearest singularities t0+i*delta (t0 mod H):  1.126+0.129i 1.196+0.141i 1.038+0.153i 0.945+0.170i
+  x=1.00000 (1.31 min rho_c): strip half-width from Fourier decay 0.205 (fit up to k=37) | nearest singularities t0+i*delta (t0 mod H):  0.789+0.203i 0.761+0.208i 1.093+0.219i 0.991+0.221i
+  real zeros of theta_C at t = [0.199]  of h_x(t,0) at t = [0.04]  time of min rho_c 1.443
+== loop3 H 1.7228 nx 76 sg -1 min rho_c 0.33634 (rho_c in the convention |u|/r_C)
+  x=0.00000 (0.00 min rho_c): strip half-width from Fourier decay 0.086 (fit up to k=57) | nearest singularities t0+i*delta (t0 mod H):  0.766+0.154i 0.268+0.159i 0.792+0.161i 0.908+0.163i
+  x=0.08409 (0.25 min rho_c): strip half-width from Fourier decay 0.134 (fit up to k=55) | nearest singularities t0+i*delta (t0 mod H):  1.001+0.105i 0.732+0.142i 1.332+0.154i 1.251+0.155i
+  x=0.33634 (1.00 min rho_c): strip half-width from Fourier decay 0.171 (fit up to k=55) | nearest singularities t0+i*delta (t0 mod H):  1.216+0.129i 0.839+0.133i 0.822+0.135i 0.764+0.141i
+  x=0.10000 (0.30 min rho_c): strip half-width from Fourier decay 0.160 (fit up to k=55) | nearest singularities t0+i*delta (t0 mod H):  1.366+0.152i 1.281+0.154i 0.352+0.155i 0.917+0.157i
+  x=0.30000 (0.89 min rho_c): strip half-width from Fourier decay 0.174 (fit up to k=55) | nearest singularities t0+i*delta (t0 mod H):  0.618+0.138i 1.237+0.142i 1.289+0.153i 0.452+0.161i
+  x=0.60000 (1.78 min rho_c): strip half-width from Fourier decay 0.174 (fit up to k=55) | nearest singularities t0+i*delta (t0 mod H):  1.716+0.151i 0.052+0.154i 0.458+0.155i 0.558+0.157i
+  x=1.00000 (2.97 min rho_c): strip half-width from Fourier decay 0.154 (fit up to k=55) | nearest singularities t0+i*delta (t0 mod H):  1.469+0.125i 1.357+0.153i 1.360+0.154i 1.024+0.160i
+  real zeros of theta_C at t = [0.202]  of h_x(t,0) at t = [0.077 0.666 0.996 1.406 1.581]  time of min rho_c 1.299
+== loopb H 1.7228 nx 76 sg -1 min rho_c 0.39724 (rho_c in the convention |u|/r_C)
+  x=0.00000 (0.00 min rho_c): strip half-width from Fourier decay 0.203 (fit up to k=55) | nearest singularities t0+i*delta (t0 mod H):  1.699+0.138i 1.655+0.175i 1.329+0.252i 1.221+0.255i
+  x=0.09931 (0.25 min rho_c): strip half-width from Fourier decay 0.231 (fit up to k=47) | nearest singularities t0+i*delta (t0 mod H):  1.091+0.268i 1.081+0.272i 0.988+0.273i 0.983+0.276i
+  x=0.39724 (1.00 min rho_c): strip half-width from Fourier decay 0.238 (fit up to k=45) | nearest singularities t0+i*delta (t0 mod H):  1.078+0.268i 1.068+0.273i 0.871+0.277i 0.867+0.286i
+  x=0.10000 (0.25 min rho_c): strip half-width from Fourier decay 0.230 (fit up to k=47) | nearest singularities t0+i*delta (t0 mod H):  1.080+0.266i 1.080+0.267i 0.980+0.273i 0.980+0.274i
+  x=0.30000 (0.76 min rho_c): strip half-width from Fourier decay 0.229 (fit up to k=47) | nearest singularities t0+i*delta (t0 mod H):  0.906+0.221i 0.932+0.226i 1.037+0.242i 1.022+0.243i
+  x=0.60000 (1.51 min rho_c): strip half-width from Fourier decay 0.249 (fit up to k=45) | nearest singularities t0+i*delta (t0 mod H):  1.077+0.288i 0.878+0.290i 0.883+0.297i 1.317+0.299i
+  x=1.00000 (2.52 min rho_c): strip half-width from Fourier decay 0.321 (fit up to k=37) | nearest singularities t0+i*delta (t0 mod H):  1.099+0.386i 0.914+0.386i 1.099+0.386i 0.914+0.386i
+  real zeros of theta_C at t = [0.262]  of h_x(t,0) at t = [0.03]  time of min rho_c 1.501

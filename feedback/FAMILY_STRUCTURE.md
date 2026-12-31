@@ -1,5 +1,7 @@
 # How the infinite family of echoing solutions is organized (2027-01-01)
 
+> **Correction (2027-01-01).** The value 34 degrees in Section 6.5 is refuted: one step of the grid search jumped over a pole at z = -sqrt(3), and along the refined path the angle reaches 180 degrees. See `COMPLEX_CONES.md`, results 2 and 3.
+
 **Link to WCC/SCC.** Both conjectures need a stability statement: at every collapse whose tip is not enclosed by trapped surfaces, a smooth growing physical mode exists. In the spherically symmetric Einstein-scalar model, criteria exist for single echoing (discretely self-similar) solutions, but there is no statement on how the infinite family of echoing solutions is organized. A uniform description of the family would allow uniform arguments.
 
 **Result.**
