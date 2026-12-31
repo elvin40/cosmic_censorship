@@ -1,0 +1,1 @@
+s4B:.5  N0 200 n 350 | (K3) (K2) rate: K1prime 0.13519 0.12902 3.0351 | grid value at t0 (old) 0.13527 0.12906 3.0351 | K0 x2 on first 10 steps 0.14964 0.13721 3.0279 | return defects 0.0169 0.0565 | largest width/w0 1.96 | largest surplus mu/w0 0.0598 | sup K0/ell 0.484, B(0)/B_i 0.0983 | min m* 0.327 | V: 5 sign changes, distance 657

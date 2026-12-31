@@ -1,0 +1,7 @@
+s2   |log(H_A/H_B)| 4.4e-07 | sup|d_x(h_A-h_B)| 3.84e-03 (phase offset -5.0e-03) | weighted by x+rho_c: 9.60e-04, and sup of (x+rho_c)|h_x| 10.27, (x+rho_c)^2|h_xx| 188.2 | sup|h_x| 51.6, sup|h_xx| 5.2e+03
+s3   |log(H_A/H_B)| 6.0e-07 | sup|d_x(h_A-h_B)| 2.47e-01 (phase offset 4.2e-03) | weighted by x+rho_c: 1.59e-02, and sup of (x+rho_c)|h_x| 10.66, (x+rho_c)^2|h_xx| 204.8 | sup|h_x| 171.4, sup|h_xx| 5.7e+04
+s4   |log(H_A/H_B)| 3.2e-04 | sup|d_x(h_A-h_B)| 5.58e+00 (phase offset -3.9e-04) | weighted by x+rho_c: 1.34e-01, and sup of (x+rho_c)|h_x| 10.98, (x+rho_c)^2|h_xx| 214.6 | sup|h_x| 575.0, sup|h_xx| 6.4e+05
+s5   |log(H_A/H_B)| 4.0e-05 | sup|d_x(h_A-h_B)| 5.07e+00 (phase offset -6.3e-05) | weighted by x+rho_c: 3.94e-02, and sup of (x+rho_c)|h_x| 11.16, (x+rho_c)^2|h_xx| 223.4 | sup|h_x| 1875.4, sup|h_xx| 6.7e+06
+d32  |log(H_A/H_B)| 6.7e-05 | sup|d_x(h_A-h_B)| 7.40e-02 (phase offset -4.1e-03) | weighted by x+rho_c: 2.89e-02, and sup of (x+rho_c)|h_x| 10.94, (x+rho_c)^2|h_xx| 205.5 | sup|h_x| 65.2, sup|h_xx| 8.3e+03
+d51  |log(H_A/H_B)| 1.3e-03 | sup|d_x(h_A-h_B)| 4.56e-01 (phase offset -1.4e-04) | weighted by x+rho_c: 2.55e-01, and sup of (x+rho_c)|h_x| 12.23, (x+rho_c)^2|h_xx| 237.2 | sup|h_x| 29.8, sup|h_xx| 1.9e+03
+d61  |log(H_A/H_B)| 1.6e-02 | sup|d_x(h_A-h_B)| 5.28e+00 (phase offset -1.7e-03) | weighted by x+rho_c: 2.88e+00, and sup of (x+rho_c)|h_x| 12.38, (x+rho_c)^2|h_xx| 244.4 | sup|h_x| 31.9, sup|h_xx| 2.1e+03
