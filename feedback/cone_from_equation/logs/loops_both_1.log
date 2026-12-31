@@ -1,0 +1,32 @@
+1 round 0 cost 1.547e+01 laws 4.5e-03 C [1.356 1.356] center [2.08  1.036] |p| 0.21
+1 round 1 cost 1.379e+01 laws 4.4e-03 C [1.321 1.321] center [1.962 1.099] |p| 0.21
+1 round 2 cost 7.346e+00 laws 6.1e-03 C [1.019 1.019] center [1.358 1.341] |p| 0.26
+1 round 3 cost 7.085e+00 laws 3.6e-03 C [0.994 0.994] center [1.328 1.328] |p| 0.26
+1 round 4 cost 6.966e+00 laws 1.4e-03 C [0.938 0.938] center [1.32 1.32] |p| 0.26
+1 round 5 cost 6.865e+00 laws 2.1e-03 C [0.945 0.945] center [1.303 1.303] |p| 0.26
+1 round 6 cost 6.771e+00 laws 1.8e-03 C [0.879 0.879] center [1.298 1.298] |p| 0.26
+1 round 7 cost 6.685e+00 laws 1.9e-03 C [0.909 0.909] center [1.28 1.28] |p| 0.26
+1 round 8 cost 6.597e+00 laws 1.9e-03 C [0.847 0.847] center [1.276 1.276] |p| 0.26
+1 round 9 cost 6.516e+00 laws 1.9e-03 C [0.884 0.884] center [1.258 1.258] |p| 0.26
+1 round 10 cost 6.429e+00 laws 2.0e-03 C [0.83 0.83] center [1.256 1.256] |p| 0.26
+1 round 11 cost 6.349e+00 laws 1.9e-03 C [0.867 0.867] center [1.237 1.237] |p| 0.27
+1 round 12 cost 6.259e+00 laws 2.0e-03 C [0.82 0.82] center [1.235 1.235] |p| 0.27
+1 round 13 cost 6.177e+00 laws 1.9e-03 C [0.853 0.853] center [1.217 1.217] |p| 0.27
+1 round 14 cost 6.082e+00 laws 2.0e-03 C [0.814 0.814] center [1.216 1.216] |p| 0.27
+1 round 15 cost 5.993e+00 laws 1.9e-03 C [0.841 0.841] center [1.198 1.198] |p| 0.27
+1 round 16 cost 5.896e+00 laws 2.1e-03 C [0.806 0.806] center [1.198 1.198] |p| 0.27
+1 round 17 cost 5.812e+00 laws 1.9e-03 C [0.83 0.83] center [1.182 1.182] |p| 0.27
+1 round 18 cost 5.732e+00 laws 2.2e-03 C [0.819 0.797] center [1.184 1.184] |p| 0.27
+1 round 19 cost 5.671e+00 laws 2.1e-03 C [0.804 0.804] center [1.178 1.178] |p| 0.27
+1 round 20 cost 5.477e+00 laws 2.1e-03 C [0.809 0.809] center [1.158 1.158] |p| 0.28
+1 round 21 cost 5.416e+00 laws 2.2e-03 C [0.798 0.798] center [1.158 1.158] |p| 0.28
+1 round 22 cost 5.362e+00 laws 2.0e-03 C [0.799 0.799] center [1.154 1.154] |p| 0.28
+1 round 23 cost 5.314e+00 laws 2.0e-03 C [0.794 0.794] center [1.152 1.152] |p| 0.28
+1 round 24 cost 5.260e+00 laws 2.0e-03 C [0.795 0.795] center [1.148 1.148] |p| 0.28
+1 round 25 cost 5.213e+00 laws 2.0e-03 C [0.79 0.79] center [1.147 1.147] |p| 0.28
+1 round 26 cost 5.161e+00 laws 1.9e-03 C [0.791 0.791] center [1.149 1.149] |p| 0.28
+1 round 27 cost 5.116e+00 laws 1.9e-03 C [0.786 0.786] center [1.149 1.149] |p| 0.28
+1 round 28 cost 5.067e+00 laws 1.9e-03 C [0.788 0.788] center [1.152 1.152] |p| 0.28
+1 round 29 cost 5.045e+00 laws 2.0e-03 C [0.779 0.779] center [1.149 1.149] |p| 0.28
+1 CHECK nx 46 C [0.783 0.77  0.77 ] center [1.147 1.147 1.14 ] | kappa 0.4192 zeta^2 0.4189 laws 6.2e-03 3.7e-03 f_C [-0.74,0.22] residual 0.78 max a 1.10
+1 CHECK nx 69 C [0.785 0.769 0.769] center [1.147 1.147 1.14 ] | kappa 0.4192 zeta^2 0.4186 laws 9.7e-03 5.3e-03 f_C [-0.74,0.22] residual 0.78 max a 1.10

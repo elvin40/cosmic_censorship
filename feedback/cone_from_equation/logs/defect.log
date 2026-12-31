@@ -1,0 +1,8 @@
+1.0*sol1   nx 46 n 200 rate of the real mode 2.672 | rms relative to (1+a)q: law without X 4.25e-03, with X 4.25e-03, size of X 0.00, of 2 zeta dzeta 1.23
+0.8*sol1   nx 46 n 200 rate of the real mode 3.318 | rms relative to (1+a)q: law without X 8.37e-01, with X 4.20e-03, size of X 0.84, of 2 zeta dzeta 1.14
+0.5*sol1   nx 46 n 200 rate of the real mode -0.616 | rms relative to (1+a)q: law without X 9.99e-01, with X 4.19e-03, size of X 1.00, of 2 zeta dzeta 2.54
+loop3      nx 46 n 200 rate of the real mode 0.742 | rms relative to (1+a)q: law without X 1.15e+00, with X 2.44e-02, size of X 1.14, of 2 zeta dzeta 2.71
+1.0*sol1   nx 69 n 400 rate of the real mode 2.674 | rms relative to (1+a)q: law without X 2.23e-03, with X 2.23e-03, size of X 0.00, of 2 zeta dzeta 1.23
+0.8*sol1   nx 69 n 400 rate of the real mode 3.318 | rms relative to (1+a)q: law without X 8.37e-01, with X 2.30e-03, size of X 0.84, of 2 zeta dzeta 1.14
+0.5*sol1   nx 69 n 400 rate of the real mode -0.616 | rms relative to (1+a)q: law without X 1.00e+00, with X 2.43e-03, size of X 1.00, of 2 zeta dzeta 2.54
+loop3      nx 69 n 400 rate of the real mode 0.740 | rms relative to (1+a)q: law without X 1.14e+00, with X 1.46e-02, size of X 1.14, of 2 zeta dzeta 2.72

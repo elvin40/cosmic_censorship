@@ -1,0 +1,14 @@
+K 0.3333 min k/(x w) +0.1875
+K 0.3340 min k/(x w) +0.1879
+K 0.3360 min k/(x w) +0.1892
+K 0.3400 min k/(x w) +0.1918
+nx 55 h_t spread 2.0e-03 rates at fixed central time [ 1.    +0.j     -1.2296-0.4425j -1.2296+0.4425j -2.2815-1.8784j] min V_x 0.612 max 256.679
+  T  2.0 inf p/sup p over images of bumps (width .08, centers 0..1): min 0.0003
+  T  4.0 inf p/sup p over images of bumps (width .08, centers 0..1): min 0.0024
+  T  8.0 inf p/sup p over images of bumps (width .08, centers 0..1): min 0.0024
+  T 12.0 inf p/sup p over images of bumps (width .08, centers 0..1): min 0.0024
+nx 100 h_t spread 2.7e-05 rates at fixed central time [ 1.    +0.j     -1.11  +0.j     -1.4764-0.5434j -1.4764+0.5434j] min V_x 0.612 max 262.672
+  T  2.0 inf p/sup p over images of bumps (width .08, centers 0..1): min 0.0003
+  T  4.0 inf p/sup p over images of bumps (width .08, centers 0..1): min 0.0023
+  T  8.0 inf p/sup p over images of bumps (width .08, centers 0..1): min 0.0023
+  T 12.0 inf p/sup p over images of bumps (width .08, centers 0..1): min 0.0023

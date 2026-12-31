@@ -1,5 +1,7 @@
 # Domination and one increasing scalar for a limit set that is only known to be untrapped (2027-01-01)
 
+
+> **Corrections (2027-01-01).** See `REVIEW_DOMINATION.md`, Section 10, for eight corrections; the conjecture of Section 6 is refuted as stated. The control in 2.4, row 4, depends on the label (rate 0.74 with the label fixed at C, 2.58 with the label fixed at the center); `CONE_FROM_EQUATION.md` replaces it by a new loop with largest rates 0.62 and 0.93 in the two labels.
 **Link to WCC/SCC.** Both conjectures need a stability statement: at every collapse whose tip is not enclosed by trapped surfaces, some nearby smooth data leave a neighborhood of the limit set, or become enclosed. In the spherically symmetric Einstein-scalar model, a reviewed criterion (Theorem A) reduces it, for a given limit set, to two hypotheses. The harder one, (D1), is open even for one unknown periodic orbit. A proof of (D1) from "the tip is not enclosed" is the core of the stability statement in this model.
 
 **Result.**

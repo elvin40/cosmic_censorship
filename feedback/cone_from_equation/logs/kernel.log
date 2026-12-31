@@ -1,0 +1,7 @@
+K 0.3333 a_C 0.3333 (=K) theta_C 1.7320 | min k*(x/w)/theta^2 = +2.0000 at x 0.000 w 0.000 | min c1/theta^2 2.000 c2/theta 1.000 | V_x>0 on x<1.000, min V_x/max 0.004
+K 0.4000 a_C 0.4000 (=K) theta_C 1.5813 | min k*(x/w)/theta^2 = -78.2084 at x 0.982 w 0.000 | min c1/theta^2 2.000 c2/theta 1.000 | V_x>0 on x<0.982, min V_x/max -0.283
+K 0.5000 a_C 0.5000 (=K) theta_C 1.4142 | min k*(x/w)/theta^2 = -724.5184 at x 0.982 w 0.000 | min c1/theta^2 2.000 c2/theta 0.864 | V_x>0 on x<0.946, min V_x/max -8.367
+K 0.5500 a_C 0.5500 (=K) theta_C 1.3484 | min k*(x/w)/theta^2 = -899.9113 at x 0.982 w 0.000 | min c1/theta^2 2.000 c2/theta -4.878 | V_x>0 on x<0.911, min V_x/max -11.741
+K 0.5761 a_C 0.5761 (=K) theta_C 1.3175 | min k*(x/w)/theta^2 = -904.2246 at x 0.981 w 0.000 | min c1/theta^2 2.000 c2/theta -7.422 | V_x>0 on x<0.911, min V_x/max -12.286
+K 0.6200 a_C 0.6200 (=K) theta_C 1.2700 | min k*(x/w)/theta^2 = -727.2148 at x 0.981 w 0.000 | min c1/theta^2 2.000 c2/theta -10.390 | V_x>0 on x<0.877, min V_x/max -10.556
+K 0.6969 a_C 0.6969 (=K) theta_C 1.1979 | min k*(x/w)/theta^2 = -341.8684 at x 0.945 w 0.000 | min c1/theta^2 2.000 c2/theta -10.131 | V_x>0 on x<0.845, min V_x/max -6.729
