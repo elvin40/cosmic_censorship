@@ -1,0 +1,8 @@
+control Z 7.74 exponent/log L [4.139 4.134 4.131] Bessel 4.127
+control Z 15.57 exponent/log L [11.025 11.004 10.993] Bessel 10.982
+control Z 40.00 exponent/log L [33.936 33.817 33.753] Bessel 33.687
+core curve of solution 6 scaled to H=11.2: 1+exponent/H = 3.0892; limit by Theorem A 3.630; (limit-value)*H^(2/3) = 2.704
+core curve of solution 6 scaled to H=22.4: 1+exponent/H = 3.3093; limit by Theorem A 3.630; (limit-value)*H^(2/3) = 2.548
+core curve of solution 6 scaled to H=44.7: 1+exponent/H = 3.4456; limit by Theorem A 3.630; (limit-value)*H^(2/3) = 2.323
+core curve of solution 6 scaled to H=89.4: 1+exponent/H = 3.5327; limit by Theorem A 3.630; (limit-value)*H^(2/3) = 1.946
+core curve of solution 6 scaled to H=178.8: 1+exponent/H = 3.5781; limit by Theorem A 3.630; (limit-value)*H^(2/3) = 1.647

@@ -1,0 +1,32 @@
+period steps [3.6287 3.6864 3.6728 3.668  3.6538]  (last one is an input)
+
+leading rate: two-parameter laws, fitted on solutions 2-5 and on 3-5, prediction for 6 (3.3430) and 7 (3.3713, approximate)
+  A+B/H (isolated leading exponent, homoclinic)              fit from 2: p=(3.5723,-2.6851) limit 3.572 rms 0.00401 | error of prediction 6: -0.0109 7: -0.0055
+  A+B/H (isolated leading exponent, homoclinic)              fit from 3: p=(3.5909,-2.8256) limit 3.591 rms 0.00122 | error of prediction 6: -0.0049 7: +0.0023
+  A+B H^(-2/3) (first term of the turning-point expansion)   fit from 2: p=(3.8040,-2.2709) limit 3.804 rms 0.00235 | error of prediction 6: +0.0067 7: +0.0220
+  A+B H^(-2/3) (first term of the turning-point expansion)   fit from 3: p=(3.7876,-2.2070) limit 3.788 rms 0.00061 | error of prediction 6: +0.0031 7: +0.0171
+  Bessel, Z=cH+b                                             fit from 2: p=(2.1903,0.9212) limit 3.884 rms 0.00408 | error of prediction 6: +0.0118 7: +0.0301
+  Bessel, Z=cH+b                                             fit from 3: p=(2.1745,1.0414) limit 3.864 rms 0.00119 | error of prediction 6: +0.0057 7: +0.0221
+
+all rates above 0.4 with the one fitted b (Bessel, c and b of the leading rate, fit from 3): measured minus predicted
+   s2B Z 9.41 n of zeros above 0: 4 [-0.02  -0.175 -0.055]
+   s3B Z 13.35 n of zeros above 0: 6 [-0.001 -0.161 -0.076 -0.11  -0.059]
+   s4C Z 17.36 n of zeros above 0: 8 [ 0.002 -0.155 -0.088 -0.111 -0.076 -0.093]
+   s5B Z 21.36 n of zeros above 0: 10 [-0.001 -0.15  -0.094 -0.115 -0.085 -0.096 -0.073]
+   p6 Z 25.34 n of zeros above 0: 13 [-0.006 -0.147 -0.099 -0.119 -0.092 -0.101 -0.082 -0.091  0.035  0.206]
+   y7 Z 29.32 n of zeros above 0: 15 [-0.022 -0.157 -0.109 -0.132 -0.103 -0.114 -0.092 -0.112 -0.029  0.091]
+
+limit of the leading rate from the core curve: 1+(sqrt3/H) int sqrt(dT^2-dx^2) (proper time of the core curve in the flat plateau plane, spacelike parts omitted), and the mean of 1+sqrt(3(k^2-1)_+)
+  s2B proper time 3.414 | 1+c log L 3.649 | measured 2.877
+  s3B proper time 3.533 | 1+c log L 3.714 | measured 3.093
+  s4C proper time 3.589 | 1+c log L 3.732 | measured 3.213
+  s5B proper time 3.618 | 1+c log L 3.740 | measured 3.289
+  p6 proper time 3.637 | 1+c log L 3.743 | measured 3.343
+  y7 proper time 3.634 | 1+c log L 3.741 | measured 3.371
+
+period step 4/G(c) if two half waves are added per solution: [3.7521 3.7012 3.6878 3.6818 3.6791 3.6806] with c+b/H of the fit, c=2.1745: 3.5892
+
+drift family (n,1): leading rate =1.741+3.246/P, residuals [-0.0008  0.0012  0.0005 -0.0002 -0.0006] ; law A+B P^(-2/3): [2.883 1.407] [ 0.0015 -0.0013 -0.0018 -0.0004  0.002 ]
+  period steps [0.641 0.572 0.499 0.434] ratios [0.893 0.872 0.871]
+  second rates [0.746, 1.054, 1.219, 1.311, 1.366]
+  P(1-kappa) [1.774 1.459 1.249 1.099 0.987]
