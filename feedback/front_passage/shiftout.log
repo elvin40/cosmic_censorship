@@ -1,0 +1,6 @@
+s2B x_i 2 rho_c | sign changes of m[V] on [x_i,1] at t0: 0 | max |rho_V-rho*| 4.59, min 0.01
+s3B x_i 2 rho_c | sign changes of m[V] on [x_i,1] at t0: 2 | max |rho_V-rho*| 709.17, min 0.00
+s4B x_i 2 rho_c | sign changes of m[V] on [x_i,1] at t0: 2 | max |rho_V-rho*| 8509.84, min 0.01
+d32B x_i 1.5 rho_c | sign changes of m[V] on [x_i,1] at t0: 2 | max |rho_V-rho*| 468.09, min 0.00
+d51B x_i 1.2 rho_c | sign changes of m[V] on [x_i,1] at t0: 2 | max |rho_V-rho*| 817.76, min 0.01
+d61B x_i 1.2 rho_c | sign changes of m[V] on [x_i,1] at t0: 2 | max |rho_V-rho*| 58041.87, min 0.00

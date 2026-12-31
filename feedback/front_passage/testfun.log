@@ -1,0 +1,6 @@
+s2B x_i 2.0 rho_c | distance to the mode: psi_0 1.4228 psi_1 0.0079 psi_2 0.0001 psi_3 0.0000 psi_4 0.0000 | successive: psi_2,psi_1 0.0078 psi_3,psi_2 0.0001 psi_4,psi_3 0.0000
+d32B x_i 1.5 rho_c | distance to the mode: psi_0 0.4981 psi_1 0.0000 psi_2 0.0000 psi_3 0.0000 psi_4 0.0000 | successive: psi_2,psi_1 0.0000 psi_3,psi_2 0.0000 psi_4,psi_3 0.0000
+d51B x_i 1.2 rho_c | distance to the mode: psi_0 0.7624 psi_1 0.0060 psi_2 0.0000 psi_3 0.0000 psi_4 0.0000 | successive: psi_2,psi_1 0.0060 psi_3,psi_2 0.0000 psi_4,psi_3 0.0000
+d61B x_i 1.2 rho_c | distance to the mode: psi_0 0.6828 psi_1 0.0078 psi_2 0.0000 psi_3 0.0000 psi_4 0.0000 | successive: psi_2,psi_1 0.0077 psi_3,psi_2 0.0000 psi_4,psi_3 0.0000
+s3B x_i 2.0 rho_c | distance to the mode: psi_0 0.6346 psi_1 0.0029 psi_2 0.0000 psi_3 0.0000 psi_4 0.0000 | successive: psi_2,psi_1 0.0028 psi_3,psi_2 0.0000 psi_4,psi_3 0.0000
+s4B x_i 2.0 rho_c | distance to the mode: psi_0 0.8407 psi_1 0.0012 psi_2 0.0000 psi_3 0.0000 psi_4 0.0000 | successive: psi_2,psi_1 0.0012 psi_3,psi_2 0.0000 psi_4,psi_3 0.0000

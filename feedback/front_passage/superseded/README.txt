@@ -1,0 +1,2 @@
+Logs in this folder were made with x_i = g rho_c without the condition dx_i/dt >= x_i - B(x_i). For g >= 2 ingoing rays then enter the outer region from the core, so the outer bounds in these logs are not valid. ratio.py: first label rule, large widths; replaced by ratio2.py.
+lin_sign/: linear_core.py before a sign error was corrected (mass perturbation counted with the wrong sign when the computed mode has negative mass at C).

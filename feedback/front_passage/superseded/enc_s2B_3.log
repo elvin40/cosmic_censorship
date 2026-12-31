@@ -1,0 +1,6 @@
+s2B x_i=3.0 rho_c    residuals relative to B f/x: D tau 2.4e-02  D m 6.6e-03  L kappa 6.0e-06 | m>0 on x>=x_i: True
+  w0 0.02 | min m(x_i)>0 on K at all times: True | wi(t)/w0: 0.6:0.45 1.0:0.35 1.3:0.25 1.7:0.18 2.0:0.13 2.4:0.11 2.8:0.12 3.1:0.26 3.5:0.68 3.9:0.016 4.2:0.013 | core at t0+H relative to its bound: max 0.127
+     factor 0.0 on wi: outer width at t0+H / w0 = 0.006 (max during H 1.00) | rate bound at C >= 2.87
+     factor 1.0 on wi: outer width at t0+H / w0 = 0.051 (max during H 1.00) | rate bound at C >= 2.86
+     factor 1.5 on wi: outer width at t0+H / w0 = 0.074 (max during H 1.00) | rate bound at C >= 2.85
+     factor 2.0 on wi: outer width at t0+H / w0 = 0.098 (max during H 1.03) | rate bound at C >= 2.85

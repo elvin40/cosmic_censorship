@@ -1,0 +1,13 @@
+d51B rule 0.05 | m<=0 at 99 % of the times, t 0.60..6.25, largest x/rho_c with m<=0: 4.95, largest x 1.000 | c(end)/c(0) 1.000
+d51B rule 0.5 | m<=0 at 99 % of the times, t 0.60..6.25, largest x/rho_c with m<=0: 4.99, largest x 1.000 | c(end)/c(0) 1.000
+d51B rule 1 | m<=0 at 98 % of the times, t 0.60..6.25, largest x/rho_c with m<=0: 4.90, largest x 1.000 | c(end)/c(0) 1.000
+d51B rule 1.5 | m<=0 at 98 % of the times, t 0.60..6.25, largest x/rho_c with m<=0: 4.73, largest x 1.000 | c(end)/c(0) 1.000
+d51B rule 2 | m<=0 at 97 % of the times, t 0.60..6.25, largest x/rho_c with m<=0: 3.31, largest x 0.901 | c(end)/c(0) 1.000
+d51B rule 3 | m<=0 at 95 % of the times, t 0.60..6.25, largest x/rho_c with m<=0: 1.48, largest x 0.521 | c(end)/c(0) 1.000
+d51B rule 4 | m<=0 at 94 % of the times, t 0.60..6.25, largest x/rho_c with m<=0: 1.48, largest x 0.521 | c(end)/c(0) 1.000
+gauge2.py:24: RuntimeWarning: invalid value encountered in scalar divide
+  print(nm,'rule',rule,'| m>0 everywhere at all times' if not len(tb) else '| m<=0 at %d %% of the times, t %.2f..%.2f, largest x/rho_c with m<=0: %.2f, largest x %.3f'%(100*len(tb)/(n+1),t[tb[0]],t[tb[-1]],max((xs[bad[j]].max()/rc[j]) for j in tb),max(xs[bad[j]].max() for j in tb)),'| c(end)/c(0) %.3f'%(C[-1]/C[0]),flush=True)
+d51B rule 6 | m<=0 at 94 % of the times, t 0.60..6.25, largest x/rho_c with m<=0: 1.48, largest x 0.521 | c(end)/c(0) nan
+d51B rule f1 | m<=0 at 98 % of the times, t 0.60..6.25, largest x/rho_c with m<=0: 4.86, largest x 1.000 | c(end)/c(0) 1.000
+d51B rule f2 | m<=0 at 97 % of the times, t 0.60..6.25, largest x/rho_c with m<=0: 3.31, largest x 0.901 | c(end)/c(0) 1.000
+d51B rule f4 | m<=0 at 94 % of the times, t 0.60..6.25, largest x/rho_c with m<=0: 1.48, largest x 0.521 | c(end)/c(0) 1.000

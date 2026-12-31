@@ -1,0 +1,11 @@
+d32B rule 0.05 | m<=0 at 100 % of the times, t 0.60..9.83, largest x/rho_c with m<=0: 7.94, largest x 1.000 | c(end)/c(0) 1.000
+d32B rule 0.5 | m<=0 at 100 % of the times, t 0.60..9.83, largest x/rho_c with m<=0: 8.13, largest x 1.000 | c(end)/c(0) 1.000
+d32B rule 1 | m<=0 at 100 % of the times, t 0.60..9.83, largest x/rho_c with m<=0: 8.67, largest x 1.000 | c(end)/c(0) 1.000
+d32B rule 1.5 | m<=0 at 100 % of the times, t 0.60..9.83, largest x/rho_c with m<=0: 8.13, largest x 1.000 | c(end)/c(0) 1.000
+d32B rule 2 | m<=0 at 100 % of the times, t 0.60..9.83, largest x/rho_c with m<=0: 7.41, largest x 1.000 | c(end)/c(0) 1.000
+d32B rule 3 | m<=0 at 100 % of the times, t 0.60..9.83, largest x/rho_c with m<=0: 3.18, largest x 0.620 | c(end)/c(0) 1.000
+d32B rule 4 | m<=0 at 100 % of the times, t 0.60..9.83, largest x/rho_c with m<=0: 2.88, largest x 0.600 | c(end)/c(0) 1.000
+d32B rule 6 | m<=0 at 100 % of the times, t 0.60..9.83, largest x/rho_c with m<=0: 2.64, largest x 0.600 | c(end)/c(0) 1.000
+d32B rule f1 | m<=0 at 100 % of the times, t 0.60..9.83, largest x/rho_c with m<=0: 7.41, largest x 1.000 | c(end)/c(0) 1.000
+d32B rule f2 | m<=0 at 100 % of the times, t 0.60..9.83, largest x/rho_c with m<=0: 6.61, largest x 1.000 | c(end)/c(0) 1.000
+d32B rule f4 | m<=0 at 100 % of the times, t 0.60..9.83, largest x/rho_c with m<=0: 2.88, largest x 0.600 | c(end)/c(0) 1.000

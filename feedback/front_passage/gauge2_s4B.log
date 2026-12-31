@@ -1,0 +1,11 @@
+s4B rule 0.05 | m<=0 at 50 % of the times, t 0.60..7.99, largest x/rho_c with m<=0: 1.32, largest x 0.055 | c(end)/c(0) 1.000
+s4B rule 0.5 | m<=0 at 50 % of the times, t 0.60..8.11, largest x/rho_c with m<=0: 1.32, largest x 0.055 | c(end)/c(0) 1.000
+s4B rule 1 | m<=0 at 96 % of the times, t 0.60..8.11, largest x/rho_c with m<=0: 1.34, largest x 0.056 | c(end)/c(0) 1.000
+s4B rule 1.5 | m<=0 at 97 % of the times, t 0.60..8.11, largest x/rho_c with m<=0: 1.34, largest x 0.079 | c(end)/c(0) 1.000
+s4B rule 2 | m<=0 at 100 % of the times, t 0.60..8.11, largest x/rho_c with m<=0: 1.44, largest x 0.093 | c(end)/c(0) 1.000
+s4B rule 3 | m<=0 at 100 % of the times, t 0.60..8.11, largest x/rho_c with m<=0: 2.30, largest x 0.105 | c(end)/c(0) 1.000
+s4B rule 4 | m<=0 at 100 % of the times, t 0.60..8.11, largest x/rho_c with m<=0: 3.05, largest x 0.111 | c(end)/c(0) 1.000
+s4B rule 6 | m<=0 at 100 % of the times, t 0.60..8.11, largest x/rho_c with m<=0: 4.05, largest x 0.118 | c(end)/c(0) 1.000
+s4B rule f1 | m<=0 at 96 % of the times, t 0.60..8.11, largest x/rho_c with m<=0: 1.35, largest x 0.118 | c(end)/c(0) 1.000
+s4B rule f2 | m<=0 at 100 % of the times, t 0.60..8.11, largest x/rho_c with m<=0: 1.93, largest x 0.118 | c(end)/c(0) 1.000
+s4B rule f4 | m<=0 at 100 % of the times, t 0.60..8.11, largest x/rho_c with m<=0: 3.25, largest x 0.119 | c(end)/c(0) 1.000

@@ -1,0 +1,9 @@
+s2B nx 1041 jump representation error 9.209891896733874e-15
+   w 0.010 minus w 0.020: extremum -2.8397e+02 at x 0.352, formula -2.8753e+02 at 0.351
+   w 0.005 minus w 0.010: extremum -5.1020e+02 at x 0.351, formula -5.7506e+02 at 0.351
+s3B nx 1041 jump representation error 1.0743458679571562e-14
+   w 0.010 minus w 0.020: extremum -1.6744e+03 at x 0.286, formula -1.7762e+03 at 0.285
+   w 0.005 minus w 0.010: extremum -2.9553e+03 at x 0.285, formula -3.5524e+03 at 0.285
+d32B nx 1041 jump representation error 4.90959040415087e-15
+   w 0.010 minus w 0.020: extremum -8.5902e+03 at x 0.198, formula 9.6283e+03 at 0.256
+   w 0.005 minus w 0.010: extremum 1.6791e+04 at x 0.256, formula 1.9257e+04 at 0.256

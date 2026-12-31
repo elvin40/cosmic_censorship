@@ -1,0 +1,11 @@
+s2B rule 0.05 | m<=0 at 29 % of the times, t 0.60..4.28, largest x/rho_c with m<=0: 1.23, largest x 0.262 | c(end)/c(0) 1.000
+s2B rule 0.5 | m<=0 at 28 % of the times, t 0.60..4.36, largest x/rho_c with m<=0: 1.23, largest x 0.264 | c(end)/c(0) 1.000
+s2B rule 1 | m<=0 at 66 % of the times, t 0.60..4.45, largest x/rho_c with m<=0: 1.24, largest x 0.266 | c(end)/c(0) 1.000
+s2B rule 1.5 | m<=0 at 89 % of the times, t 0.60..4.45, largest x/rho_c with m<=0: 1.24, largest x 0.264 | c(end)/c(0) 1.000
+s2B rule 2 | m<=0 at 98 % of the times, t 0.60..4.45, largest x/rho_c with m<=0: 1.27, largest x 0.260 | c(end)/c(0) 1.000
+s2B rule 3 | m<=0 at 100 % of the times, t 0.60..4.45, largest x/rho_c with m<=0: 1.71, largest x 0.266 | c(end)/c(0) 1.000
+s2B rule 4 | m<=0 at 100 % of the times, t 0.60..4.45, largest x/rho_c with m<=0: 2.03, largest x 0.276 | c(end)/c(0) 1.000
+s2B rule 6 | m<=0 at 100 % of the times, t 0.60..4.45, largest x/rho_c with m<=0: 2.36, largest x 0.313 | c(end)/c(0) 1.000
+s2B rule f1 | m<=0 at 88 % of the times, t 0.60..4.45, largest x/rho_c with m<=0: 1.24, largest x 0.266 | c(end)/c(0) 1.000
+s2B rule f2 | m<=0 at 98 % of the times, t 0.60..4.45, largest x/rho_c with m<=0: 1.36, largest x 0.262 | c(end)/c(0) 1.000
+s2B rule f4 | m<=0 at 100 % of the times, t 0.60..4.45, largest x/rho_c with m<=0: 2.04, largest x 0.276 | c(end)/c(0) 1.000

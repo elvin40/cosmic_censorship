@@ -1,0 +1,24 @@
+s4B x_i=2.0 rho_c (max x_i/rho_c 2.18, max x_i 0.178), nx 521 m>0 on x>=x_i: True 
+   wi(t)/w0: 0.6:0.56 1.0:0.31 1.4:0.18 1.7:0.11 2.1:0.073 2.5:0.052 2.9:0.039 3.2:0.029 3.6:0.022 4.0:0.017 4.4:0.013 4.7:0.01 5.1:0.013 5.5:0.013 5.9:0.0087 6.2:0.0047 6.6:0.004 7.0:0.075 7.4:0.24 7.7:0.0026 8.1:0.00025 (max 5.91 at 7.16) 
+   core at t0+H relative to its bound: max 0.0111 at x/x_i 0.001; for x>.1 x_i: 0.00172
+   factor 0.0 on wi | outer width at t0+H / w0: w0=0.0001: 0.029 (max 94.9, rate 3.21) w0=0.02: 0.034 (max 126.3, rate 3.14) w0=0.05: 0.050 (max 243.5, rate 2.96) w0=0.1: unbounded w0=0.2: unbounded w0=0.3: unbounded
+   factor 1.0 on wi | outer width at t0+H / w0: w0=0.0001: 0.113 (max 120.6, rate 3.21) w0=0.02: 0.119 (max 171.6, rate 3.12) w0=0.05: 0.155 (max 427.5, rate 2.85) w0=0.1: unbounded w0=0.2: unbounded w0=0.3: unbounded
+   factor 1.5 on wi | outer width at t0+H / w0: w0=0.0001: 0.160 (max 133.5, rate 3.21) w0=0.02: 0.170 (max 196.8, rate 3.11) w0=0.05: 0.227 (max 580.0, rate 2.79) w0=0.1: unbounded w0=0.2: unbounded w0=0.3: unbounded
+   factor 2.0 on wi | outer width at t0+H / w0: w0=0.0001: 0.208 (max 146.4, rate 3.21) w0=0.02: 0.222 (max 223.9, rate 3.09) w0=0.05: 0.333 (max 811.0, rate 2.70) w0=0.1: unbounded w0=0.2: unbounded w0=0.3: unbounded
+   factor 3.0 on wi | outer width at t0+H / w0: w0=0.0001: 0.302 (max 172.2, rate 3.21) w0=0.02: 0.331 (max 285.0, rate 3.07) w0=0.05: unbounded w0=0.1: unbounded w0=0.2: unbounded w0=0.3: unbounded
+s4B x_i=2.2 rho_c (max x_i/rho_c 2.61, max x_i 0.196), nx 521 m>0 on x>=x_i: True 
+   wi(t)/w0: 0.6:0.58 1.0:0.31 1.4:0.18 1.7:0.11 2.1:0.075 2.5:0.055 2.9:0.041 3.2:0.031 3.6:0.024 4.0:0.019 4.4:0.015 4.7:0.012 5.1:0.012 5.5:0.011 5.9:0.0078 6.2:0.0048 6.6:0.0054 7.0:0.16 7.4:0.08 7.7:0.00098 8.1:0.00035 (max 2.2 at 7.12) 
+   core at t0+H relative to its bound: max 0.00814 at x/x_i 0.000; for x>.1 x_i: 0.00154
+   factor 0.0 on wi | outer width at t0+H / w0: w0=0.0001: 0.019 (max 59.0, rate 3.21) w0=0.02: 0.022 (max 73.9, rate 3.15) w0=0.05: 0.029 (max 118.2, rate 3.03) w0=0.1: unbounded w0=0.2: unbounded w0=0.3: unbounded
+   factor 1.0 on wi | outer width at t0+H / w0: w0=0.0001: 0.064 (max 76.8, rate 3.21) w0=0.02: 0.069 (max 101.0, rate 3.14) w0=0.05: 0.086 (max 189.2, rate 2.96) w0=0.1: unbounded w0=0.2: unbounded w0=0.3: unbounded
+   factor 1.5 on wi | outer width at t0+H / w0: w0=0.0001: 0.088 (max 85.6, rate 3.21) w0=0.02: 0.094 (max 115.8, rate 3.13) w0=0.05: 0.119 (max 239.0, rate 2.93) w0=0.1: unbounded w0=0.2: unbounded w0=0.3: unbounded
+   factor 2.0 on wi | outer width at t0+H / w0: w0=0.0001: 0.114 (max 94.5, rate 3.21) w0=0.02: 0.120 (max 131.4, rate 3.12) w0=0.05: 0.157 (max 303.7, rate 2.88) w0=0.1: unbounded w0=0.2: unbounded w0=0.3: unbounded
+   factor 3.0 on wi | outer width at t0+H / w0: w0=0.0001: 0.166 (max 112.3, rate 3.21) w0=0.02: 0.177 (max 165.7, rate 3.10) w0=0.05: 0.257 (max 510.5, rate 2.77) w0=0.1: unbounded w0=0.2: unbounded w0=0.3: unbounded
+s4B x_i=2.5 rho_c (max x_i/rho_c 3.41, max x_i 0.223), nx 521 m>0 on x>=x_i: True 
+   wi(t)/w0: 0.6:0.6 1.0:0.3 1.4:0.17 1.7:0.11 2.1:0.076 2.5:0.056 2.9:0.043 3.2:0.033 3.6:0.026 4.0:0.02 4.4:0.016 4.7:0.013 5.1:0.012 5.5:0.0098 5.9:0.0072 6.2:0.0051 6.6:0.0082 7.0:0.37 7.4:0.023 7.7:0.00044 8.1:0.00051 (max 0.86 at 7.08) 
+   core at t0+H relative to its bound: max 0.0029 at x/x_i 0.000; for x>.1 x_i: 0.00215
+   factor 0.0 on wi | outer width at t0+H / w0: w0=0.0001: 0.011 (max 30.7, rate 3.21) w0=0.02: 0.012 (max 36.4, rate 3.17) w0=0.05: 0.015 (max 50.6, rate 3.08) w0=0.1: 0.031 (max 142.7, rate 2.79) w0=0.2: unbounded w0=0.3: unbounded
+   factor 1.0 on wi | outer width at t0+H / w0: w0=0.0001: 0.038 (max 41.1, rate 3.21) w0=0.02: 0.041 (max 50.4, rate 3.16) w0=0.05: 0.047 (max 76.7, rate 3.05) w0=0.1: 0.174 (max 463.0, rate 2.47) w0=0.2: unbounded w0=0.3: unbounded
+   factor 1.5 on wi | outer width at t0+H / w0: w0=0.0001: 0.052 (max 46.3, rate 3.21) w0=0.02: 0.055 (max 57.8, rate 3.15) w0=0.05: 0.064 (max 93.0, rate 3.02) w0=0.1: unbounded w0=0.2: unbounded w0=0.3: unbounded
+   factor 2.0 on wi | outer width at t0+H / w0: w0=0.0001: 0.065 (max 51.4, rate 3.21) w0=0.02: 0.070 (max 65.5, rate 3.15) w0=0.05: 0.082 (max 112.0, rate 3.00) w0=0.1: unbounded w0=0.2: unbounded w0=0.3: unbounded
+   factor 3.0 on wi | outer width at t0+H / w0: w0=0.0001: 0.093 (max 61.8, rate 3.21) w0=0.02: 0.100 (max 82.1, rate 3.14) w0=0.05: 0.122 (max 162.1, rate 2.94) w0=0.1: unbounded w0=0.2: unbounded w0=0.3: unbounded

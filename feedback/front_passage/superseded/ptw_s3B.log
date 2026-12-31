@@ -1,0 +1,12 @@
+s3B x_i=1.5 rho_c    residuals relative to B f/x: D tau 3.0e-02  D m 1.1e-02  L kappa 2.4e-03 | m>0 on x>=x_i: True
+   multiplier: exact kernel 8.84e-02 4.05e-03 3.29e-03 3.25e-03 3.25e-03 (second/leading 6.06e-03, shift/leading 9.25e-08) | majorant 8.19e+16 1.00e+16 1.00e+16 1.00e+16 1.00e+16 1.00e+16 
+   majorant history 0.6:9.4e-01 1.0:2.3e-01 1.4:1.6e-01 1.8:1.5e-01 2.2:1.4e-01 2.6:1.3e-01 3.0:1.3e-01 3.4:1.5e-01 3.8:4.5e-01 4.2:1.2e+00 4.6:4.0e+00 5.0:1.7e+01 5.4:2.4e+08 5.8:2.0e+16 6.1:1.5e+16
+s3B x_i=2.0 rho_c    residuals relative to B f/x: D tau 2.9e-02  D m 9.8e-03  L kappa 1.4e-03 | m>0 on x>=x_i: True
+   multiplier: exact kernel 7.21e-02 1.07e-02 1.00e-02 1.00e-02 1.00e-02 (second/leading 6.06e-03, shift/leading 9.25e-08) | majorant 4.68e+15 5.30e+14 5.30e+14 5.30e+14 5.30e+14 5.30e+14 
+   majorant history 0.6:9.4e-01 1.0:2.5e-01 1.4:1.9e-01 1.8:1.9e-01 2.2:1.9e-01 2.6:2.1e-01 3.0:2.3e-01 3.4:2.9e-01 3.8:4.8e-01 4.2:7.9e-01 4.6:2.0e+00 5.0:7.6e+01 5.4:2.9e+11 5.8:8.7e+14 6.1:8.2e+14
+s3B x_i=3.0 rho_c    residuals relative to B f/x: D tau 2.5e-02  D m 7.7e-03  L kappa 8.1e-04 | m>0 on x>=x_i: True
+   multiplier: exact kernel 5.05e-02 7.20e-03 6.22e-03 6.21e-03 6.21e-03 (second/leading 6.06e-03, shift/leading 9.25e-08) | majorant 2.87e+14 2.85e+13 2.85e+13 2.85e+13 2.85e+13 2.85e+13 
+   majorant history 0.6:9.3e-01 1.0:3.1e-01 1.4:2.8e-01 1.8:2.9e-01 2.2:3.3e-01 2.6:3.9e-01 3.0:5.0e-01 3.4:7.1e-01 3.8:1.1e+00 4.2:2.0e+00 4.6:1.0e+01 5.0:7.0e+03 5.4:4.6e+12 5.8:4.9e+13 6.1:4.9e+13
+s3B x_i=4.0 rho_c    residuals relative to B f/x: D tau 1.8e-02  D m 5.5e-03  L kappa 5.3e-04 | m>0 on x>=x_i: True
+   multiplier: exact kernel 2.87e-02 3.39e-03 1.84e-03 1.30e-03 8.14e-04 (second/leading 6.06e-03, shift/leading 9.25e-08) | majorant 2.16e+13 2.31e+12 2.31e+12 2.31e+12 2.31e+12 2.31e+12 
+   majorant history 0.6:9.1e-01 1.0:4.4e-01 1.4:4.2e-01 1.8:4.6e-01 2.2:5.4e-01 2.6:6.8e-01 3.0:9.3e-01 3.4:1.5e+00 3.8:2.4e+00 4.2:5.9e+00 4.6:9.2e+01 5.0:2.9e+05 5.4:2.4e+11 5.8:5.1e+12 6.1:4.6e+12

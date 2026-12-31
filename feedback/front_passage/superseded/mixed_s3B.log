@@ -1,0 +1,24 @@
+s3B g 2.0 positive m True | exact multiplier 1.00e-02 | full exact |Phi| 1.08e-02
+   exact on [1.30, 5.65] (length 4.35 of H 5.66; zero of theta from 0.00 rho_c): r = 0.471 | half length: r = 6.8e+00
+   exact on [2.32, 5.75] (length 3.43 of H 5.66; zero of theta from 0.00 rho_c): r = 0.470 | half length: r = 8.9e+00
+   exact on [2.92, 5.85] (length 2.93 of H 5.66; zero of theta from 0.00 rho_c): r = 0.447 | half length: r = 6.9e+00
+   exact on [3.33, 5.96] (length 2.63 of H 5.66; zero of theta from 0.00 rho_c): r = 0.443 | half length: r = 7.9e+00
+   exact on [3.43, 6.06] (length 2.63 of H 5.66; zero of theta from 6.84 rho_c): r = 0.355 | half length: r = 7.8e+00
+   exact on [3.64, 6.16] (length 2.53 of H 5.66; zero of theta from 6.09 rho_c): r = 0.497 | half length: r = 1.1e+01
+   exact on [3.74, 6.26] (length 2.53 of H 5.66; zero of theta from 5.53 rho_c): r = 0.500 | half length: r = 2.8e+01
+s3B g 3.0 positive m True | exact multiplier 6.21e-03 | full exact |Phi| 6.67e-03
+   exact on [1.30, 5.65] (length 4.35 of H 5.66; zero of theta from 0.00 rho_c): r = 0.473 | half length: r = 1.4e+01
+   exact on [2.02, 5.75] (length 3.74 of H 5.66; zero of theta from 0.00 rho_c): r = 0.433 | half length: r = 1.1e+01
+   exact on [2.63, 5.85] (length 3.23 of H 5.66; zero of theta from 0.00 rho_c): r = 0.474 | half length: r = 1.1e+01
+   exact on [3.02, 5.96] (length 2.93 of H 5.66; zero of theta from 0.00 rho_c): r = 0.496 | half length: r = 9.9e+00
+   exact on [3.23, 6.06] (length 2.83 of H 5.66; zero of theta from 0.00 rho_c): r = 0.470 | half length: r = 1.7e+01
+   exact on [3.33, 6.16] (length 2.83 of H 5.66; zero of theta from 0.00 rho_c): r = 0.421 | half length: r = 3.3e+01
+   exact on [3.43, 6.26] (length 2.83 of H 5.66; zero of theta from 6.89 rho_c): r = 0.406 | half length: r = 9.7e+01
+s3B g 4.0 positive m True | exact multiplier 1.47e-03 | full exact |Phi| 2.81e-03
+   exact on [1.51, 5.65] (length 4.14 of H 5.66; zero of theta from 0.00 rho_c): r = 0.493 | half length: r = 1.9e+01
+   exact on [2.22, 5.75] (length 3.53 of H 5.66; zero of theta from 0.00 rho_c): r = 0.498 | half length: r = 1.5e+01
+   exact on [2.63, 5.85] (length 3.23 of H 5.66; zero of theta from 0.00 rho_c): r = 0.422 | half length: r = 1.4e+01
+   exact on [2.92, 5.96] (length 3.04 of H 5.66; zero of theta from 0.00 rho_c): r = 0.412 | half length: r = 2.2e+01
+   exact on [3.13, 6.06] (length 2.93 of H 5.66; zero of theta from 0.00 rho_c): r = 0.431 | half length: r = 3.3e+01
+   exact on [3.23, 6.16] (length 2.93 of H 5.66; zero of theta from 0.00 rho_c): r = 0.407 | half length: r = 6.6e+01
+   exact on [3.33, 6.26] (length 2.93 of H 5.66; zero of theta from 0.00 rho_c): r = 0.404 | half length: r = 1.8e+02

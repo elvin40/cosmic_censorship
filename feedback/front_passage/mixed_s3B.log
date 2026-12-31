@@ -1,0 +1,8 @@
+s3B g 2.0 positive m True | exact multiplier 6.11e-03 | full exact |Phi| 7.01e-03
+   exact on [1.61, 5.65] (length 4.04 of H 5.66; zero of theta from 0.00 rho_c): r = 0.488 | half length: r = 9.4e+00
+   exact on [2.53, 5.75] (length 3.23 of H 5.66; zero of theta from 0.00 rho_c): r = 0.471 | half length: r = 8.1e+00
+   exact on [3.13, 5.85] (length 2.73 of H 5.66; zero of theta from 0.00 rho_c): r = 0.462 | half length: r = 6.9e+00
+   exact on [3.43, 5.96] (length 2.53 of H 5.66; zero of theta from 6.85 rho_c): r = 0.406 | half length: r = 6.6e+00
+   exact on [3.64, 6.06] (length 2.42 of H 5.66; zero of theta from 6.11 rho_c): r = 0.489 | half length: r = 1.3e+01
+   exact on [3.74, 6.16] (length 2.42 of H 5.66; zero of theta from 5.55 rho_c): r = 0.449 | half length: r = 3.2e+01
+   exact on [3.84, 6.26] (length 2.42 of H 5.66; zero of theta from 5.30 rho_c): r = 0.428 | half length: r = 1.6e+02

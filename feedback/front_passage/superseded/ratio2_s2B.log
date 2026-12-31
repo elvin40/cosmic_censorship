@@ -1,0 +1,20 @@
+s2B x_i = 1.5 rho_c    residuals relative to B f/x: D tau 4.2e-02  D m 1.5e-02  L kappa 2.0e-05 | m>0 on x>=x_i: True
+   mode on x>=x_i: 2 th rho -2.06..5.26, |chi| max 8.0, |eta| max 5.1
+   unit width of rho(t0): width of rho after H 0.423 (at C 0.423) | time:max  0.7:1 1.0:3.9 1.2:8.4 1.5:17 1.8:29 2.0:22 2.3:10 2.6:6.1 2.9:3.9 3.1:2.2 3.4:1.3 3.7:0.73 3.9:0.47 4.2:0.38 0.6:0.4
+   unit width of chi(x_i): width of rho after H 3.63 (at C 3.63) | time:max  0.7:0 1.0:0.37 1.2:1.5 1.5:5.3 1.8:14 2.0:14 2.3:7.6 2.6:5.1 2.9:4 3.1:3 3.4:2.6 3.7:3.9 3.9:1.6 4.2:2.1 0.6:3.2
+s2B x_i = 2.0 rho_c    residuals relative to B f/x: D tau 4.2e-02  D m 1.3e-02  L kappa 1.1e-05 | m>0 on x>=x_i: True
+   mode on x>=x_i: 2 th rho -1.08..4.03, |chi| max 6.7, |eta| max 3.2
+   unit width of rho(t0): width of rho after H 0.0751 (at C 0.0751) | time:max  0.7:1 1.0:2.1 1.2:3.2 1.5:4.4 1.8:5.2 2.0:3.8 2.3:2.1 2.6:1.3 2.9:0.87 3.1:0.53 3.4:0.32 3.7:0.18 3.9:0.11 4.2:0.083 0.6:0.075
+   unit width of chi(x_i): width of rho after H 1.21 (at C 1.21) | time:max  0.7:0 1.0:0.3 1.2:0.86 1.5:2.2 1.8:4.1 2.0:4.4 2.3:3.1 2.6:2.6 2.9:2.5 3.1:2 3.4:1.8 3.7:1.2 3.9:0.88 4.2:0.85 0.6:1.1
+s2B x_i = 3.0 rho_c    residuals relative to B f/x: D tau 2.4e-02  D m 6.6e-03  L kappa 3.8e-06 | m>0 on x>=x_i: True
+   mode on x>=x_i: 2 th rho -0.20..3.40, |chi| max 6.2, |eta| max 2.2
+   unit width of rho(t0): width of rho after H 0.00574 (at C 0.00574) | time:max  0.7:1 1.0:0.94 1.2:0.85 1.5:0.7 1.8:0.53 2.0:0.34 2.3:0.21 2.6:0.14 2.9:0.1 3.1:0.08 3.4:0.045 3.7:0.023 3.9:0.014 4.2:0.0092 0.6:0.0063
+   unit width of chi(x_i): width of rho after H 0.428 (at C 0.305) | time:max  0.7:0 1.0:0.25 1.2:0.4 1.5:0.55 1.8:0.81 2.0:0.94 2.3:0.95 2.6:1 2.9:1.2 3.1:1.3 3.4:1 3.7:0.5 3.9:0.39 4.2:0.35 0.6:0.41
+s2B x_i = 4.0 rho_c    residuals relative to B f/x: D tau 2.8e-04  D m 2.3e-04  L kappa 1.0e-06 | m>0 on x>=x_i: True
+   mode on x>=x_i: 2 th rho -0.14..3.14, |chi| max 5.8, |eta| max 1.6
+   unit width of rho(t0): width of rho after H 0.00127 (at C 0.00127) | time:max  0.7:1 1.0:0.62 1.2:0.38 1.5:0.23 1.8:0.14 2.0:0.082 2.3:0.051 2.6:0.035 2.9:0.028 3.1:0.026 3.4:0.014 3.7:0.0063 3.9:0.0038 4.2:0.0024 0.6:0.0015
+   unit width of chi(x_i): width of rho after H 0.392 (at C 0.183) | time:max  0.7:0 1.0:0.22 1.2:0.29 1.5:0.23 1.8:0.17 2.0:0.23 2.3:0.29 2.6:0.4 2.9:0.61 3.1:0.86 3.4:0.63 3.7:0.29 3.9:0.27 4.2:0.32 0.6:0.38
+s2B x_i = 6.0 rho_c    residuals relative to B f/x: D tau 5.5e-05  D m 1.8e-04  L kappa 1.3e-07 | m>0 on x>=x_i: True
+   mode on x>=x_i: 2 th rho -0.21..2.39, |chi| max 3.6, |eta| max 0.7
+   unit width of rho(t0): width of rho after H 0.000352 (at C 0.000352) | time:max  0.7:1 1.0:0.53 1.2:0.29 1.5:0.17 1.8:0.099 2.0:0.061 2.3:0.04 2.6:0.028 2.9:0.022 3.1:0.019 3.4:0.0074 3.7:0.0028 3.9:0.0014 4.2:0.00078 0.6:0.00042
+   unit width of chi(x_i): width of rho after H 0.299 (at C 0.23) | time:max  0.7:0 1.0:0.12 1.2:0.19 1.5:0.21 1.8:0.18 2.0:0.12 2.3:0.17 2.6:0.29 2.9:0.49 3.1:0.67 3.4:0.31 3.7:0.2 3.9:0.25 4.2:0.3 0.6:0.31

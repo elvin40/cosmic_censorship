@@ -1,0 +1,42 @@
+s2B x_* = 0.3726, log(1/x_*) = 0.987, H(1-kap) = 1.304
+   ray from 0.7491 ends at 0.3511; jump factor e^3.34, leading multiplier e^11.07, ratio 4.39e-04
+   w 0.080 | start: min S/m_C 0.2176, max N/m (x>x1) 1.757 | image: min S/m_C near the ray 12.171
+   w 0.040 | start: min S/m_C 0.2176, max N/m (x>x1) 1.757 | image: min S/m_C near the ray 12.171
+   w 0.020 | start: min S/m_C 0.2176, max N/m (x>x1) 1.757 | image: min S/m_C near the ray 12.171
+   w 0.010 | start: min S/m_C 0.2176, max N/m (x>x1) 1.757 | image: min S/m_C near the ray 12.172
+   w 0.005 | start: min S/m_C 0.2176, max N/m (x>x1) 1.757 | image: min S/m_C near the ray 12.172
+s3B x_* = 0.2847, log(1/x_*) = 1.256, H(1-kap) = 1.315
+   ray from 0.7139 ends at 0.2849; jump factor e^5.25, leading multiplier e^17.51, ratio 4.72e-06
+   w 0.080 | start: min S/m_C 0.1927, max N/m (x>x1) 1.758 | image: min S/m_C near the ray 11.363
+   w 0.040 | start: min S/m_C 0.1927, max N/m (x>x1) 1.758 | image: min S/m_C near the ray 11.363
+   w 0.020 | start: min S/m_C 0.1927, max N/m (x>x1) 1.758 | image: min S/m_C near the ray 11.363
+   w 0.010 | start: min S/m_C 0.1927, max N/m (x>x1) 1.758 | image: min S/m_C near the ray 11.363
+   w 0.005 | start: min S/m_C 0.1927, max N/m (x>x1) 1.758 | image: min S/m_C near the ray 11.363
+s4B x_* = 0.2103, log(1/x_*) = 1.559, H(1-kap) = 1.317
+   ray from 0.6841 ends at 0.2431; jump factor e^7.23, leading multiplier e^24.11, ratio 4.65e-08
+   w 0.080 | start: min S/m_C 0.1883, max N/m (x>x1) 1.757 | image: min S/m_C near the ray 13.880
+   w 0.040 | start: min S/m_C 0.1883, max N/m (x>x1) 1.757 | image: min S/m_C near the ray 13.880
+   w 0.020 | start: min S/m_C 0.1883, max N/m (x>x1) 1.757 | image: min S/m_C near the ray 13.880
+   w 0.010 | start: min S/m_C 0.1883, max N/m (x>x1) 1.757 | image: min S/m_C near the ray 13.880
+   w 0.005 | start: min S/m_C 0.1883, max N/m (x>x1) 1.757 | image: min S/m_C near the ray 13.880
+d32B x_* = 0.7526, log(1/x_*) = 0.284, H(1-kap) = 2.488
+   ray from 0.9010 ends at 0.2558; jump factor e^7.93, leading multiplier e^23.60, ratio 1.57e-07
+   w 0.080 | start: min S/m_C 0.2127, max N/m (x>x1) 1.758 | image: min S/m_C near the ray 11.690
+   w 0.040 | start: min S/m_C 0.2127, max N/m (x>x1) 1.758 | image: min S/m_C near the ray 11.690
+   w 0.020 | start: min S/m_C 0.2127, max N/m (x>x1) 1.758 | image: min S/m_C near the ray 11.690
+   w 0.010 | start: min S/m_C 0.2127, max N/m (x>x1) 1.758 | image: min S/m_C near the ray 11.690
+   w 0.005 | start: min S/m_C 0.2127, max N/m (x>x1) 1.758 | image: min S/m_C near the ray 11.690
+d51B x_* = 0.6662, log(1/x_*) = 0.406, H(1-kap) = 1.099
+   ray from 0.8665 ends at 0.5529; jump factor e^4.40, leading multiplier e^13.09, ratio 1.69e-04
+   w 0.080 | start: min S/m_C 0.2593, max N/m (x>x1) 1.758 | image: min S/m_C near the ray 9.413
+   w 0.040 | start: min S/m_C 0.2593, max N/m (x>x1) 1.758 | image: min S/m_C near the ray 9.413
+   w 0.020 | start: min S/m_C 0.2593, max N/m (x>x1) 1.758 | image: min S/m_C near the ray 9.413
+   w 0.010 | start: min S/m_C 0.2593, max N/m (x>x1) 1.758 | image: min S/m_C near the ray 9.414
+   w 0.005 | start: min S/m_C 0.2593, max N/m (x>x1) 1.758 | image: min S/m_C near the ray 9.414
+d61B x_* = 0.6507, log(1/x_*) = 0.430, H(1-kap) = 0.987
+   ray from 0.8603 ends at 0.5757; jump factor e^4.89, leading multiplier e^13.84, ratio 1.29e-04
+   w 0.080 | start: min S/m_C 0.2561, max N/m (x>x1) 1.758 | image: min S/m_C near the ray 9.640
+   w 0.040 | start: min S/m_C 0.2561, max N/m (x>x1) 1.758 | image: min S/m_C near the ray 9.640
+   w 0.020 | start: min S/m_C 0.2561, max N/m (x>x1) 1.758 | image: min S/m_C near the ray 9.640
+   w 0.010 | start: min S/m_C 0.2561, max N/m (x>x1) 1.758 | image: min S/m_C near the ray 9.640
+   w 0.005 | start: min S/m_C 0.2561, max N/m (x>x1) 1.758 | image: min S/m_C near the ray 9.640
