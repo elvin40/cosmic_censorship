@@ -1,0 +1,4 @@
+eps=1e-02 excursions out of |z|<0.3 up to t=400: 25; max|z| on t>300: 1.414; min|z| on t>300: 3.7e-05; max|H| on t>300: 9.7e-09
+eps=1e-04 excursions out of |z|<0.3 up to t=400: 21; max|z| on t>300: 1.414; min|z| on t>300: 1.4e-05; max|H| on t>300: 1.3e-09
+eps=1e-06 excursions out of |z|<0.3 up to t=400: 17; max|z| on t>300: 1.414; min|z| on t>300: 3.8e-06; max|H| on t>300: 7.1e-11
+eps=1e-08 excursions out of |z|<0.3 up to t=400: 15; max|z| on t>300: 1.414; min|z| on t>300: 1.4e-06; max|H| on t>300: 4.2e-12

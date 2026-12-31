@@ -1,0 +1,57 @@
+0.3 step a=0.5 min I/J 1.0000 at t,rho,y,v,K [0.    0.312 0.006 0.325 0.   ]
+0.3 step a=1.0 min I/J 1.0000 at t,rho,y,v,K [0.    0.312 0.006 0.325 0.   ]
+0.3 step a=1.5 min I/J 1.0000 at t,rho,y,v,K [0.    0.312 0.006 0.325 0.   ]
+0.3 step 2.0 singular
+0.3 ramp a=0.5 min I/J 1.0000 at t,rho,y,v,K [0.    0.312 0.006 0.325 0.   ]
+0.3 ramp a=1.0 min I/J 1.0000 at t,rho,y,v,K [0.    0.312 0.006 0.325 0.   ]
+0.3 ramp a=1.5 min I/J 1.0000 at t,rho,y,v,K [0.    0.312 0.006 0.325 0.   ]
+0.3 ramp a=2.0 min I/J 1.0000 at t,rho,y,v,K [0.    0.312 0.006 0.325 0.   ]
+0.3 ramp a=3.0 min I/J 1.0000 at t,rho,y,v,K [0.    0.312 0.006 0.325 0.   ]
+0.3 ramp 5.0 singular
+0.3 osc a=0.5 min I/J 1.0000 at t,rho,y,v,K [0.    0.312 0.006 0.325 0.   ]
+0.3 osc a=1.0 min I/J 1.0000 at t,rho,y,v,K [0.    0.312 0.006 0.325 0.   ]
+0.3 osc 1.5 singular
+0.3 pulse a=0.5 min I/J 1.0000 at t,rho,y,v,K [0.    0.312 0.006 0.325 0.   ]
+0.3 pulse a=1.0 min I/J 1.0000 at t,rho,y,v,K [0.    0.312 0.006 0.325 0.   ]
+0.3 pulse a=1.5 min I/J 1.0000 at t,rho,y,v,K [0.    0.312 0.006 0.325 0.   ]
+0.3 pulse 2.0 singular
+0.3 neg a=0.5 min I/J 1.0000 at t,rho,y,v,K [0.    0.312 0.006 0.325 0.   ]
+0.3 neg a=1.0 min I/J 1.0000 at t,rho,y,v,K [0.    0.312 0.006 0.325 0.   ]
+0.3 neg a=1.5 min I/J 0.7592 at t,rho,y,v,K [ 0.     0.931  0.3    0.95  17.339]
+0.3 neg 2.0 singular
+0.6 step a=0.5 min I/J 1.0000 at t,rho,y,v,K [0.    0.612 0.006 0.625 0.   ]
+0.6 step a=1.0 min I/J 1.0000 at t,rho,y,v,K [0.    0.612 0.006 0.625 0.   ]
+0.6 step 1.5 singular
+0.6 ramp a=0.5 min I/J 1.0000 at t,rho,y,v,K [0.    0.612 0.006 0.625 0.   ]
+0.6 ramp a=1.0 min I/J 1.0000 at t,rho,y,v,K [0.    0.612 0.006 0.625 0.   ]
+0.6 ramp a=1.5 min I/J 1.0000 at t,rho,y,v,K [0.    0.612 0.006 0.625 0.   ]
+0.6 ramp a=2.0 min I/J 1.0000 at t,rho,y,v,K [0.    0.612 0.006 0.625 0.   ]
+0.6 ramp 3.0 singular
+0.6 osc a=0.5 min I/J 1.0000 at t,rho,y,v,K [0.    0.612 0.006 0.625 0.   ]
+0.6 osc a=1.0 min I/J 1.0000 at t,rho,y,v,K [0.    0.612 0.006 0.625 0.   ]
+0.6 osc 1.5 singular
+0.6 pulse a=0.5 min I/J 1.0000 at t,rho,y,v,K [0.    0.612 0.006 0.625 0.   ]
+0.6 pulse a=1.0 min I/J 1.0000 at t,rho,y,v,K [0.    0.612 0.006 0.625 0.   ]
+0.6 pulse a=1.5 min I/J 0.8338 at t,rho,y,v,K [0.    0.8   0.6   0.9   1.301]
+0.6 pulse 2.0 singular
+0.6 neg a=0.5 min I/J 1.0000 at t,rho,y,v,K [0.    0.612 0.006 0.625 0.   ]
+0.6 neg a=1.0 min I/J 1.0000 at t,rho,y,v,K [0.    0.612 0.006 0.625 0.   ]
+0.6 neg 1.5 singular
+0.8 step a=0.5 min I/J 1.0000 at t,rho,y,v,K [0.    0.812 0.006 0.825 0.   ]
+0.8 step a=1.0 min I/J 1.0000 at t,rho,y,v,K [0.    0.812 0.006 0.825 0.   ]
+0.8 step 1.5 singular
+0.8 ramp a=0.5 min I/J 1.0000 at t,rho,y,v,K [0.    0.812 0.006 0.825 0.   ]
+0.8 ramp a=1.0 min I/J 1.0000 at t,rho,y,v,K [0.    0.812 0.006 0.825 0.   ]
+0.8 ramp a=1.5 min I/J 1.0000 at t,rho,y,v,K [0.    0.812 0.006 0.825 0.   ]
+0.8 ramp a=2.0 min I/J 1.0000 at t,rho,y,v,K [0.    0.812 0.006 0.825 0.   ]
+0.8 ramp 3.0 singular
+0.8 osc a=0.5 min I/J 1.0000 at t,rho,y,v,K [0.    0.812 0.006 0.825 0.   ]
+0.8 osc a=1.0 min I/J 1.0000 at t,rho,y,v,K [0.    0.812 0.006 0.825 0.   ]
+0.8 osc 1.5 singular
+0.8 pulse a=0.5 min I/J 1.0000 at t,rho,y,v,K [0.    0.812 0.006 0.825 0.   ]
+0.8 pulse a=1.0 min I/J 0.9995 at t,rho,y,v,K [0.    0.925 0.8   0.938 0.271]
+0.8 pulse a=1.5 min I/J -157.6103 at t,rho,y,v,K [ 0.     0.906  0.8    1.    23.487]
+0.8 pulse 2.0 singular
+0.8 neg a=0.5 min I/J 1.0000 at t,rho,y,v,K [0.    0.812 0.006 0.825 0.   ]
+0.8 neg a=1.0 min I/J 1.0000 at t,rho,y,v,K [0.    0.812 0.006 0.825 0.   ]
+0.8 neg 1.5 singular

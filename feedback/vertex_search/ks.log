@@ -1,0 +1,13 @@
+KS 229 errors 0
+  kappa 0.35-0.45: 13 runs; three smallest m8: 5.9e-02 (k=0.447, psi=0.0316, formula 0.4290, amp=0.044) | 9.7e-02 (k=0.444, psi=0.4287, formula 0.4322, amp=0.9) | 1.0e-01 (k=0.381, psi=0.4981, formula 0.5012, amp=1.1)
+  kappa 0.45-0.55: 10 runs; three smallest m8: 2.3e-02 (k=0.529, psi=0.2267, formula 0.3466, amp=0.46) | 3.2e-02 (k=0.477, psi=0.2225, formula 0.3988, amp=0.46) | 6.4e-02 (k=0.577, psi=0.2818, formula 0.3013, amp=0.55)
+  kappa 0.55-0.65: 9 runs; three smallest m8: 1.8e-02 (k=0.656, psi=0.2268, formula 0.2312, amp=0.51) | 2.2e-02 (k=0.602, psi=0.2701, formula 0.2783, amp=0.61) | 3.5e-02 (k=0.585, psi=0.2259, formula 0.2935, amp=0.47)
+  kappa 0.65-0.75: 19 runs; three smallest m8: 1.6e-03 (k=0.692, psi=0.2014, formula 0.2015, amp=0.43) | 1.6e-03 (k=0.668, psi=0.2218, formula 0.2214, amp=0.48) | 8.2e-03 (k=0.672, psi=0.2197, formula 0.2180, amp=0.48)
+  kappa 0.75-0.85: 10 runs; three smallest m8: 5.2e-03 (k=0.772, psi=0.1397, formula 0.1400, amp=0.3) | 5.7e-03 (k=0.761, psi=0.1486, formula 0.1482, amp=0.29) | 3.6e-02 (k=0.773, psi=0.1410, formula 0.1392, amp=0.28)
+  kappa 0.85-0.95: 10 runs; three smallest m8: 2.2e-02 (k=0.932, psi=0.0359, formula 0.0365, amp=0.075) | 2.7e-02 (k=0.905, psi=0.0101, formula 0.0518, amp=0.011) | 3.3e-02 (k=0.944, psi=0.0099, formula 0.0296, amp=0.02)
+  kappa 0.95-1.05: 18 runs; three smallest m8: 4.2e-04 (k=1.000, psi=0.0001, formula -0.0001, amp=0.00021) | 8.5e-04 (k=1.001, psi=0.0005, formula -0.0006, amp=0.001) | 2.0e-03 (k=0.996, psi=0.0007, formula 0.0019, amp=0.0012)
+  kappa 1.05-1.15: 15 runs; three smallest m8: 2.4e-02 (k=1.143, psi=0.0130, formula -0.0614, amp=0.03) | 3.0e-02 (k=1.065, psi=0.0142, formula -0.0303, amp=0.019) | 3.2e-02 (k=1.051, psi=0.0073, formula -0.0241, amp=0.011)
+  kappa 1.15-1.25: 12 runs; three smallest m8: 1.4e-02 (k=1.205, psi=0.0033, formula -0.0814, amp=0.0022) | 3.9e-02 (k=1.172, psi=0.0290, formula -0.0713, amp=0.051) | 4.3e-02 (k=1.205, psi=0.0109, formula -0.0816, amp=0.0058)
+  kappa 1.25-1.35: 21 runs; three smallest m8: 2.6e-02 (k=1.323, psi=0.0117, formula -0.1093, amp=0.0013) | 4.4e-02 (k=1.301, psi=0.0152, formula -0.1051, amp=0.02) | 5.1e-02 (k=1.295, psi=0.0200, formula -0.1039, amp=0.038)
+  kappa 1.35-1.45: 8 runs; three smallest m8: 6.4e-02 (k=1.414, psi=0.0181, formula -0.1213, amp=0.032) | 1.0e-01 (k=1.399, psi=0.0354, formula -0.1199, amp=0.062) | 1.2e-01 (k=1.378, psi=0.0656, formula -0.1176, amp=0.11)
+  kappa 1.45-1.55: 2 runs; three smallest m8: 3.3e-02 (k=1.490, psi=0.0031, formula -0.1250, amp=0.0015) | 1.2e-01 (k=1.456, psi=0.0527, formula -0.1240, amp=0.094)

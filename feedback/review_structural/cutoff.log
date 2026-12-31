@@ -1,0 +1,8 @@
+T 4.60 M 64 deg 24 sv ratio min 9.5e-04 dim 24 image norms of the weakest 3 directions [109.9  39.3   2. ] margin +0.5293 at c=0.82 c in [0.38,0.82] forced rate 2.637 translation multiplier err 4.6e-03
+T 4.60 M 96 deg 48 sv ratio min 2.1e-06 dim 48 image norms of the weakest 3 directions [74.4 18.5  0.4] margin +0.5289 at c=0.82 c in [0.38,0.82] forced rate 2.637 translation multiplier err 4.6e-03
+T 4.60 M 128 deg 48 sv ratio min 2.1e-06 dim 48 image norms of the weakest 3 directions [74.4 18.5  0.3] margin +0.5289 at c=0.82 c in [0.38,0.82] forced rate 2.637 translation multiplier err 4.6e-03
+T 4.60 M 128 deg 64 sv ratio min 3.9e-07 dim 63 image norms of the weakest 3 directions [93.4 56.9 14.2] margin +0.5289 at c=0.82 c in [0.38,0.82] forced rate 2.637 translation multiplier err 4.6e-03
+T 5.05 M 64 deg 24 sv ratio min 3.5e-03 dim 24 image norms of the weakest 3 directions [121.1  48.   21.1] margin +0.1610 at c=0.82 c in [0.70,0.82] forced rate 2.331 translation multiplier err 3.2e-03
+T 5.05 M 96 deg 48 sv ratio min 9.8e-06 dim 48 image norms of the weakest 3 directions [76.6 25.3  0.8] margin +0.1608 at c=0.82 c in [0.70,0.82] forced rate 2.331 translation multiplier err 3.1e-03
+T 5.05 M 128 deg 48 sv ratio min 9.8e-06 dim 48 image norms of the weakest 3 directions [76.6 25.3  0.8] margin +0.1608 at c=0.82 c in [0.70,0.82] forced rate 2.331 translation multiplier err 3.1e-03
+T 5.05 M 128 deg 64 sv ratio min 1.6e-07 dim 63 image norms of the weakest 3 directions [99.6 61.4 20. ] margin +0.1608 at c=0.82 c in [0.70,0.82] forced rate 2.331 translation multiplier err 3.1e-03

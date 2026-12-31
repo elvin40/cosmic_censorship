@@ -1,0 +1,1 @@
+import sys; from full import *; s,h,H=load(sys.argv[1]+'.npz'); h,H,ok=s.newton(h,H,it=12); save(sys.argv[2],s,h,H); q=s.cone(h,H); print(ok,'P %.8f P1a %.8f flux %.1e tails %.1e %.1e'%((2*H,q['P1a'],q['flux'])+s.tails(h)))

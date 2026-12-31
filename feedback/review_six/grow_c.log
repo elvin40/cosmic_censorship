@@ -1,0 +1,11 @@
+H 3.8481542612534523 <a> 0.6610134928946407 cone law residual 1.3e-10 of 8.7e-01
+N 4000 dt 0.005 alpha 1.0 eps +1: expected rate 0.3220, measured nan; trapped at t=6.15, sigma or max|delta| 0.289
+N 4000 dt 0.005 alpha 1.0 eps -1: expected rate 0.3220, measured nan; trapped at t=8.33, sigma or max|delta| 0.334
+N 4000 dt 0.005 alpha 1.5 eps +1: expected rate 0.1525, measured 0.1525; trapped at t=20.96, sigma or max|delta| 0.328
+N 4000 dt 0.005 alpha 1.5 eps -1: expected rate 0.1525, measured 0.1525; trapped at t=17.85, sigma or max|delta| 0.306
+N 4000 dt 0.005 alpha 1.8 eps +1: expected rate 0.0508, measured 0.0508; trapped at t=60.35, sigma or max|delta| 0.316
+N 4000 dt 0.005 alpha 1.8 eps -1: expected rate 0.0508, measured 0.0508; trapped at t=56.81, sigma or max|delta| 0.328
+N 4000 dt 0.005 alpha 2.1 eps +1: expected rate -0.0509, measured -0.0509; none at t=60.00, sigma or max|delta| 0.00188
+N 4000 dt 0.005 alpha 2.1 eps -1: expected rate -0.0509, measured -0.0509; none at t=60.00, sigma or max|delta| 0.00188
+N 4000 dt 0.005 alpha 2.5 eps +1: expected rate -0.1865, measured -0.1864; none at t=60.00, sigma or max|delta| 3.22e-07
+N 4000 dt 0.005 alpha 2.5 eps -1: expected rate -0.1865, measured -0.1864; none at t=60.00, sigma or max|delta| 3.22e-07

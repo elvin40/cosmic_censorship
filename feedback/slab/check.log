@@ -1,0 +1,8 @@
+s=0 identity K-(|T|^2-|R|^2)=K+ : max relative error 1.1e-11
+s=0 min |T|, (a,l,m,w,K+/K-): (np.float64(0.01693469423837348), 0.7, 2, 2, np.float64(0.7137000000000002), np.float64(-1.0552437457250652))
+s=2 min |C| on the grid: (np.float64(0.003524430160704166), 0.95, 3, 2, np.float64(1.0637))
+s=2 max |C|: (np.float64(56.664503634061155), 0.95, 2, 1, np.float64(0.3637))
+w=5  C=(0.0406-0.0572j)  first-order transport=(0.0601-0.032j)  ratio-1=0.468
+w=10  C=(0.0442-0.0524j)  first-order transport=(0.0549-0.0402j)  ratio-1=0.238
+w=20  C=(0.0459-0.0504j)  first-order transport=(0.0516-0.0445j)  ratio-1=0.120
+w=40  C=(0.0468-0.0495j)  first-order transport=(0.0497-0.0466j)  ratio-1=0.061

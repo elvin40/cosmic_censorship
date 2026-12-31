@@ -1,0 +1,16 @@
+K 0.15 c -1.0877e+00 gamma(0) +1.9986719 formula +1.9986711 ratio 1.0000004
+K 0.27 c -7.7287e-01 gamma(0) +1.2282824 formula +1.2282820 ratio 1.0000003
+K 0.31 c -3.8394e-01 gamma(0) +0.5690483 formula +0.5690481 ratio 1.0000004
+K 0.37 c +1.0382e+00 gamma(0) -1.3494932 formula -1.3494931 ratio 1.0000001
+K 0.42 c +4.5224e+00 gamma(0) -5.1110622 formula -5.1110619 ratio 1.0000001
+K 0.47 c +2.0679e+01 gamma(0) -19.6061800 formula -19.6060758 ratio 1.0000053
+K 0.55 c -1.2655e+01 gamma(0) +8.1673334 formula +8.1673166 ratio 1.0000021
+K 0.62 c +4.2523e+01 gamma(0) -16.7189079 formula -16.7188989 ratio 1.0000005
+K 0.68 c -2.1075e+02 gamma(0) +44.5887366 formula +44.5882600 ratio 1.0000107
+K 0.74 c +1.4200e+03 gamma(0) -118.4912104 formula -118.4907124 ratio 1.0000042
+n 0 dK +2e-04 rate +3.000341e-04 speed 1.50017 predicted 1.50000
+n 0 dK -2e-04 rate -2.999660e-04 speed 1.49983 predicted 1.50000
+n 1 dK +2e-04 rate +4.718773e-04 speed 2.35939 predicted 2.35922
+n 1 dK -2e-04 rate -4.718125e-04 speed 2.35906 predicted 2.35922
+n 2 dK +2e-04 rate +6.598483e-04 speed 3.29924 predicted 3.29901
+n 2 dK -2e-04 rate -6.597575e-04 speed 3.29879 predicted 3.29901

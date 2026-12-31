@@ -1,0 +1,91 @@
+one pulse N=801 s0 1.1284459677 V 3.07128 | below s0: min(1-mu), v<=V: 0.467; outflow/(2d+d log 1/d) max 0.101; S in [-0.94,6.09]; lambda_c(V) 2.42e-03
+   eps 1e-02: trapped at V-y 1.4790, (v-V)/(V-y) -0.38, r 1.06e-01 | V-v_* (grid) 1.2437 | V-Y from (E) 2.95e-01
+   eps 1e-03: trapped at V-y 1.1451, (v-V)/(V-y) -0.13, r 7.04e-02 | V-v_* (grid) 0.7735 | V-Y from (E) nan
+   eps 1e-04: trapped at V-y 0.7735, (v-V)/(V-y) -0.45, r 1.71e-02 | V-v_* (grid) 0.5787 | V-Y from (E) nan
+   eps 1e-05: trapped at V-y 0.5029, (v-V)/(V-y) -0.29, r 1.01e-02 | V-v_* (grid) 0.3134 | V-Y from (E) nan
+   eps 1e-06: trapped at V-y 0.3134, (v-V)/(V-y) -0.11, r 3.95e-03 | V-v_* (grid) 0.2133 | V-Y from (E) nan
+   eps 1e-07: trapped at V-y 0.1906, (v-V)/(V-y) -0.08, r 2.22e-03 | V-v_* (grid) 0.1054 | V-Y from (E) nan
+   eps 1e-08: trapped at V-y 0.1092, (v-V)/(V-y) -0.09, r 6.79e-04 | V-v_* (grid) 0.0697 | V-Y from (E) nan
+   eps 1e-09: trapped at V-y 0.0633, (v-V)/(V-y) +0.05, r 4.03e-04 | V-v_* (grid) 0.0334 | V-Y from (E) nan
+one pulse N=1601 s0 1.1284459511 V 3.07128 | below s0: min(1-mu), v<=V: 0.467; outflow/(2d+d log 1/d) max 0.117; S in [-0.95,6.11]; lambda_c(V) 1.97e-03
+   eps 1e-02: trapped at V-y 1.4926, (v-V)/(V-y) -0.14, r 1.37e-01 | V-v_* (grid) 1.2187 | V-Y from (E) 3.00e-01
+   eps 1e-03: trapped at V-y 1.1451, (v-V)/(V-y) -0.13, r 7.04e-02 | V-v_* (grid) 0.7638 | V-Y from (E) 1.49e-03
+   eps 1e-04: trapped at V-y 0.7930, (v-V)/(V-y) -0.05, r 2.52e-02 | V-v_* (grid) 0.5707 | V-Y from (E) nan
+   eps 1e-05: trapped at V-y 0.5101, (v-V)/(V-y) -0.23, r 1.12e-02 | V-v_* (grid) 0.2996 | V-Y from (E) nan
+   eps 1e-06: trapped at V-y 0.3134, (v-V)/(V-y) -0.11, r 3.95e-03 | V-v_* (grid) 0.2103 | V-Y from (E) nan
+   eps 1e-07: trapped at V-y 0.1906, (v-V)/(V-y) -0.09, r 2.22e-03 | V-v_* (grid) 0.1037 | V-Y from (E) nan
+   eps 1e-08: trapped at V-y 0.1102, (v-V)/(V-y) +0.01, r 7.89e-04 | V-v_* (grid) 0.0695 | V-Y from (E) nan
+   eps 1e-09: trapped at V-y 0.0633, (v-V)/(V-y) +0.04, r 4.04e-04 | V-v_* (grid) 0.0326 | V-Y from (E) nan
+pair N=801 s0 1.2009406969 V 4.20041 | below s0: min(1-mu), v<=V: 0.467; outflow/(2d+d log 1/d) max 0.112; S in [-0.89,4.50]; lambda_c(V) 3.33e-03
+   eps 1e-02: trapped at V-y 2.0383, (v-V)/(V-y) -0.35, r 2.49e-01 | V-v_* (grid) 1.4879 | V-Y from (E) 2.94e-01
+   eps 1e-03: trapped at V-y 1.4319, (v-V)/(V-y) -0.31, r 6.39e-02 | V-v_* (grid) 1.1688 | V-Y from (E) nan
+   eps 1e-04: trapped at V-y 1.0260, (v-V)/(V-y) -0.30, r 4.06e-02 | V-v_* (grid) 0.6712 | V-Y from (E) nan
+   eps 1e-05: trapped at V-y 0.6548, (v-V)/(V-y) -0.20, r 1.25e-02 | V-v_* (grid) 0.4862 | V-Y from (E) nan
+   eps 1e-06: trapped at V-y 0.4199, (v-V)/(V-y) -0.12, r 7.88e-03 | V-v_* (grid) 0.2405 | V-Y from (E) nan
+   eps 1e-07: trapped at V-y 0.2405, (v-V)/(V-y) -0.11, r 2.37e-03 | V-v_* (grid) 0.1631 | V-Y from (E) nan
+   eps 1e-08: trapped at V-y 0.1429, (v-V)/(V-y) +0.04, r 1.42e-03 | V-v_* (grid) 0.0773 | V-Y from (E) nan
+   eps 1e-09: trapped at V-y 0.0740, (v-V)/(V-y) +0.04, r 4.23e-04 | V-v_* (grid) 0.0515 | V-Y from (E) nan
+pair N=1601 s0 1.2009409091 V 4.20990 | below s0: min(1-mu), v<=V: 0.467; outflow/(2d+d log 1/d) max 0.102; S in [-0.94,4.55]; lambda_c(V) 2.90e-03
+   eps 1e-02: trapped at V-y 2.0478, (v-V)/(V-y) -0.36, r 2.49e-01 | V-v_* (grid) 1.4692 | V-Y from (E) 3.06e-01
+   eps 1e-03: trapped at V-y 1.4553, (v-V)/(V-y) -0.22, r 7.76e-02 | V-v_* (grid) 1.1537 | V-Y from (E) nan
+   eps 1e-04: trapped at V-y 1.0469, (v-V)/(V-y) -0.14, r 4.45e-02 | V-v_* (grid) 0.6725 | V-Y from (E) nan
+   eps 1e-05: trapped at V-y 0.6725, (v-V)/(V-y) -0.11, r 1.52e-02 | V-v_* (grid) 0.4897 | V-Y from (E) nan
+   eps 1e-06: trapped at V-y 0.4294, (v-V)/(V-y) -0.14, r 7.88e-03 | V-v_* (grid) 0.2481 | V-Y from (E) nan
+   eps 1e-07: trapped at V-y 0.2520, (v-V)/(V-y) -0.08, r 2.67e-03 | V-v_* (grid) 0.1723 | V-Y from (E) nan
+   eps 1e-08: trapped at V-y 0.1526, (v-V)/(V-y) +0.12, r 1.44e-03 | V-v_* (grid) 0.0851 | V-Y from (E) nan
+   eps 1e-09: trapped at V-y 0.0835, (v-V)/(V-y) -0.08, r 4.22e-04 | V-v_* (grid) 0.0588 | V-Y from (E) nan
+two opposite N=801 s0 1.0820931970 V 3.15608 | below s0: min(1-mu), v<=V: 0.467; outflow/(2d+d log 1/d) max 0.110; S in [-0.89,5.03]; lambda_c(V) 3.03e-03
+   eps 1e-02: trapped at V-y 1.0674, (v-V)/(V-y) -0.41, r 1.08e-01 | V-v_* (grid) 0.8172 | V-Y from (E) 1.83e-01
+   eps 1e-03: trapped at V-y 0.7761, (v-V)/(V-y) -0.34, r 2.80e-02 | V-v_* (grid) 0.5757 | V-Y from (E) nan
+   eps 1e-04: trapped at V-y 0.5597, (v-V)/(V-y) -0.33, r 1.75e-02 | V-v_* (grid) 0.3725 | V-Y from (E) nan
+   eps 1e-05: trapped at V-y 0.3513, (v-V)/(V-y) -0.23, r 5.62e-03 | V-v_* (grid) 0.2176 | V-Y from (E) nan
+   eps 1e-06: trapped at V-y 0.2234, (v-V)/(V-y) -0.20, r 3.34e-03 | V-v_* (grid) 0.1306 | V-Y from (E) nan
+   eps 1e-07: trapped at V-y 0.1286, (v-V)/(V-y) +0.00, r 1.34e-03 | V-v_* (grid) 0.0711 | V-Y from (E) nan
+   eps 1e-08: trapped at V-y 0.0746, (v-V)/(V-y) +0.05, r 6.04e-04 | V-v_* (grid) 0.0414 | V-Y from (E) nan
+   eps 1e-09: trapped at V-y 0.0369, (v-V)/(V-y) +0.00, r 1.62e-04 | V-v_* (grid) 0.0209 | V-Y from (E) nan
+two opposite N=1601 s0 1.0820932313 V 3.16217 | below s0: min(1-mu), v<=V: 0.467; outflow/(2d+d log 1/d) max 0.102; S in [-0.95,5.09]; lambda_c(V) 2.25e-03
+   eps 1e-02: trapped at V-y 1.0735, (v-V)/(V-y) -0.41, r 1.08e-01 | V-v_* (grid) 0.8129 | V-Y from (E) 1.89e-01
+   eps 1e-03: trapped at V-y 0.7924, (v-V)/(V-y) -0.26, r 3.47e-02 | V-v_* (grid) 0.5579 | V-Y from (E) nan
+   eps 1e-04: trapped at V-y 0.5658, (v-V)/(V-y) -0.34, r 1.75e-02 | V-v_* (grid) 0.3732 | V-Y from (E) nan
+   eps 1e-05: trapped at V-y 0.3626, (v-V)/(V-y) -0.16, r 6.76e-03 | V-v_* (grid) 0.2237 | V-Y from (E) nan
+   eps 1e-06: trapped at V-y 0.2295, (v-V)/(V-y) -0.22, r 3.34e-03 | V-v_* (grid) 0.1367 | V-Y from (E) nan
+   eps 1e-07: trapped at V-y 0.1347, (v-V)/(V-y) -0.05, r 1.34e-03 | V-v_* (grid) 0.0768 | V-Y from (E) nan
+   eps 1e-08: trapped at V-y 0.0807, (v-V)/(V-y) -0.05, r 6.07e-04 | V-v_* (grid) 0.0464 | V-Y from (E) nan
+   eps 1e-09: trapped at V-y 0.0442, (v-V)/(V-y) -0.05, r 2.09e-04 | V-v_* (grid) 0.0254 | V-Y from (E) nan
+two pulses, shell N=801 s0 0.8865359182 V 6.49965 | below s0: min(1-mu), v<=V: 0.460; outflow/(2d+d log 1/d) max 0.112; S in [-0.29,3.56]; lambda_c(V) 1.52e-03
+   eps 1e-02: trapped at V-y 1.1819, (v-V)/(V-y) -0.34, r 1.35e-01 | V-v_* (grid) 0.8454 | V-Y from (E) 2.01e-01
+   eps 1e-03: trapped at V-y 0.7359, (v-V)/(V-y) -0.04, r 4.71e-02 | V-v_* (grid) 0.3453 | V-Y from (E) 4.35e-03
+   eps 1e-04: trapped at V-y 0.3453, (v-V)/(V-y) -0.00, r 1.62e-02 | V-v_* (grid) 0.1203 | V-Y from (E) nan
+   eps 1e-05: trapped at V-y 0.0915, (v-V)/(V-y) -0.00, r 1.52e-03 | V-v_* (grid) 0.0273 | V-Y from (E) nan
+   eps 1e-06: trapped at V-y 0.0132, (v-V)/(V-y) +0.03, r 6.73e-05 | V-v_* (grid) 0.0034 | V-Y from (E) nan
+   eps 1e-07: trapped at V-y 0.0010, (v-V)/(V-y) +0.34, r 2.01e-06 | V-v_* (grid) 0.0002 | V-Y from (E) nan
+   eps 1e-08: unresolved | V-v_* (grid) -0.0002 | V-Y from (E) nan
+   eps 1e-09: unresolved | V-v_* (grid) -0.0002 | V-Y from (E) nan
+two pulses, shell N=1601 s0 0.8865360056 V 6.49983 | below s0: min(1-mu), v<=V: 0.460; outflow/(2d+d log 1/d) max 0.113; S in [-0.29,3.57]; lambda_c(V) 1.08e-03
+   eps 1e-02: trapped at V-y 1.1821, (v-V)/(V-y) -0.34, r 1.35e-01 | V-v_* (grid) 0.8374 | V-Y from (E) 2.01e-01
+   eps 1e-03: trapped at V-y 0.7435, (v-V)/(V-y) -0.01, r 4.97e-02 | V-v_* (grid) 0.3416 | V-Y from (E) 4.52e-03
+   eps 1e-04: trapped at V-y 0.3455, (v-V)/(V-y) -0.00, r 1.62e-02 | V-v_* (grid) 0.1190 | V-Y from (E) nan
+   eps 1e-05: trapped at V-y 0.0929, (v-V)/(V-y) -0.00, r 1.57e-03 | V-v_* (grid) 0.0275 | V-Y from (E) nan
+   eps 1e-06: trapped at V-y 0.0134, (v-V)/(V-y) +0.01, r 6.73e-05 | V-v_* (grid) 0.0035 | V-Y from (E) nan
+   eps 1e-07: trapped at V-y 0.0012, (v-V)/(V-y) +0.15, r 2.00e-06 | V-v_* (grid) 0.0003 | V-Y from (E) nan
+   eps 1e-08: unresolved | V-v_* (grid) 0.0000 | V-Y from (E) nan
+   eps 1e-09: unresolved | V-v_* (grid) -0.0001 | V-Y from (E) nan
+two pulses, core N=801 s0 1.0000000357 V 2.60423 | below s0: min(1-mu), v<=V: 0.467; outflow/(2d+d log 1/d) max 0.102; S in [-0.95,6.14]; lambda_c(V) 2.61e-03
+   eps 1e-02: trapped at V-y 1.2938, (v-V)/(V-y) -0.43, r 8.76e-02 | V-v_* (grid) 1.1073 | V-Y from (E) 2.64e-01
+   eps 1e-03: trapped at V-y 0.9920, (v-V)/(V-y) -0.34, r 5.17e-02 | V-v_* (grid) 0.6923 | V-Y from (E) nan
+   eps 1e-04: trapped at V-y 0.6923, (v-V)/(V-y) -0.15, r 1.92e-02 | V-v_* (grid) 0.5146 | V-Y from (E) nan
+   eps 1e-05: trapped at V-y 0.4484, (v-V)/(V-y) -0.23, r 9.88e-03 | V-v_* (grid) 0.2731 | V-Y from (E) nan
+   eps 1e-06: trapped at V-y 0.2731, (v-V)/(V-y) -0.18, r 3.11e-03 | V-v_* (grid) 0.1930 | V-Y from (E) nan
+   eps 1e-07: trapped at V-y 0.1638, (v-V)/(V-y) -0.24, r 1.65e-03 | V-v_* (grid) 0.0933 | V-Y from (E) nan
+   eps 1e-08: trapped at V-y 0.0953, (v-V)/(V-y) -0.14, r 5.45e-04 | V-v_* (grid) 0.0620 | V-Y from (E) nan
+   eps 1e-09: trapped at V-y 0.0558, (v-V)/(V-y) +0.00, r 3.52e-04 | V-v_* (grid) 0.0304 | V-Y from (E) nan
+two pulses, core N=1601 s0 1.0000000012 V 2.60423 | below s0: min(1-mu), v<=V: 0.467; outflow/(2d+d log 1/d) max 0.116; S in [-0.95,6.18]; lambda_c(V) 2.05e-03
+   eps 1e-02: trapped at V-y 1.3101, (v-V)/(V-y) -0.10, r 1.25e-01 | V-v_* (grid) 1.0778 | V-Y from (E) 2.64e-01
+   eps 1e-03: trapped at V-y 1.0060, (v-V)/(V-y) -0.15, r 6.16e-02 | V-v_* (grid) 0.6814 | V-Y from (E) 2.67e-03
+   eps 1e-04: trapped at V-y 0.6923, (v-V)/(V-y) -0.15, r 1.92e-02 | V-v_* (grid) 0.4974 | V-Y from (E) nan
+   eps 1e-05: trapped at V-y 0.4484, (v-V)/(V-y) -0.23, r 9.89e-03 | V-v_* (grid) 0.2683 | V-Y from (E) nan
+   eps 1e-06: trapped at V-y 0.2731, (v-V)/(V-y) -0.18, r 3.11e-03 | V-v_* (grid) 0.1867 | V-Y from (E) nan
+   eps 1e-07: trapped at V-y 0.1664, (v-V)/(V-y) -0.17, r 1.84e-03 | V-v_* (grid) 0.0914 | V-Y from (E) nan
+   eps 1e-08: trapped at V-y 0.0964, (v-V)/(V-y) -0.06, r 6.26e-04 | V-v_* (grid) 0.0616 | V-Y from (E) nan
+   eps 1e-09: trapped at V-y 0.0560, (v-V)/(V-y) +0.26, r 3.59e-04 | V-v_* (grid) 0.0285 | V-Y from (E) nan
+$PY above.py  148.01s user 1.13s system 48% cpu 5:09.10 total

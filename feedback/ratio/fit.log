@@ -1,0 +1,40 @@
+ker_0.05_1_1.5 ray 2.2
+  eps 1e-02 rho 0.40735 0.40683 0.40667 P 0.1512 kappa 0.0897 1-kappa/P 0.406612 Kmax 1.352
+  eps 1e-03 rho 0.76911 0.76899 0.76894 P 0.5309 kappa 0.1227 1-kappa/P 0.768918 Kmax 2.184
+  eps 1e-04 rho 0.92131 0.92179 0.92189 P 2.038 kappa 0.1591 1-kappa/P 0.921925 Kmax 2.527
+  eps 1e-05 rho 0.97498 0.97552 0.97565 P 8.457 kappa 0.2056 1-kappa/P 0.975692 Kmax 3.252
+  eps 1e-06 rho 0.98934 0.99159 0.99212 P 35.21 kappa 0.2715 1-kappa/P 0.992290 Kmax 3.579
+  eps 1e-07 rho 0.99589 0.99710 0.99742 P 150.2 kappa 0.3721 1-kappa/P 0.997523 Kmax 4.055
+  eps 1e-08 rho 0.99322 0.99765 0.99879 P 629.4 kappa 0.5199 1-kappa/P 0.999174 Kmax 4.373
+  eps 1e-09 rho 0.99732 0.99885 0.99947 P 2678 kappa 0.8654 1-kappa/P 0.999677 Kmax 4.765
+  slope of log P: 0.625; of log kappa: 0.153; of log(1-rho): -0.472; d log(1-rho)/d Kmax: -2.84 (eps<=1e-5)
+dbl3_-0.001 ray 11.0
+  eps 1e-02 rho 0.31884 0.31862 0.31856 P 0.6045 kappa 0.4119 1-kappa/P 0.318533 Kmax 1.370
+  eps 1e-03 rho 0.68755 0.68754 0.68750 P 2.444 kappa 0.7637 1-kappa/P 0.687487 Kmax 2.201
+  eps 1e-04 rho 0.86675 0.86773 0.86794 P 9.936 kappa 1.311 1-kappa/P 0.868013 Kmax 2.536
+  eps 1e-05 rho 0.94624 0.94710 0.94730 P 42.09 kappa 2.215 1-kappa/P 0.947365 Kmax 3.272
+  eps 1e-06 rho 0.97323 0.97718 0.97812 P 176.1 kappa 3.799 1-kappa/P 0.978427 Kmax 3.593
+  eps 1e-07 rho 0.98827 0.99046 0.99104 P 756.9 kappa 6.638 1-kappa/P 0.991230 Kmax 4.074
+  eps 1e-08 rho 0.98642 0.99377 0.99569 P 3161 kappa 11.62 1-kappa/P 0.996324 Kmax 4.387
+  eps 1e-09 rho 0.99423 0.99707 0.99810 P 1.353e+04 kappa 21.21 1-kappa/P 0.998433 Kmax 4.784
+  slope of log P: 0.627; of log kappa: 0.245; of log(1-rho): -0.382; d log(1-rho)/d Kmax: -2.30 (eps<=1e-5)
+far_9_0.4_0.1 ray 10.0
+  eps 1e-02 rho 0.06343 0.06336 0.06334 P 0.05065 kappa 0.04744 1-kappa/P 0.063338 Kmax 1.370
+  eps 1e-03 rho 0.21277 0.21252 0.21245 P 0.1319 kappa 0.1038 1-kappa/P 0.212429 Kmax 2.204
+  eps 1e-04 rho 0.36333 0.36306 0.36296 P 0.3265 kappa 0.208 1-kappa/P 0.362929 Kmax 2.545
+  eps 1e-05 rho 0.58817 0.58717 0.58689 P 0.953 kappa 0.3938 1-kappa/P 0.586797 Kmax 3.279
+  eps 1e-06 rho 0.76225 0.76300 0.76312 P 3.084 kappa 0.7305 1-kappa/P 0.763157 Kmax 3.599
+  eps 1e-07 rho 0.88514 0.88532 0.88535 P 11.5 kappa 1.319 1-kappa/P 0.885357 Kmax 4.079
+  eps 1e-08 rho 0.94039 0.94530 0.94648 P 44.94 kappa 2.388 1-kappa/P 0.946872 Kmax 4.392
+  eps 1e-09 rho 0.97427 0.97617 0.97682 P 186.7 kappa 4.287 1-kappa/P 0.977038 Kmax 4.789
+  slope of log P: 0.575; of log kappa: 0.259; of log(1-rho): -0.316; d log(1-rho)/d Kmax: -1.90 (eps<=1e-5)
+inner ray 1.6
+  eps 1e-02 rho 0.18921 0.18928 0.18927 P 1.739 kappa 1.41 1-kappa/P 0.189267 Kmax 1.444
+  eps 1e-03 rho 0.50011 0.50018 0.50019 P 5.73 kappa 2.864 1-kappa/P 0.500194 Kmax 2.267
+  eps 1e-04 rho 0.75081 0.75138 0.75167 P 24.82 kappa 6.161 1-kappa/P 0.751771 Kmax 2.624
+  eps 1e-05 rho 0.87916 0.87957 0.87961 P 104.2 kappa 12.54 1-kappa/P 0.879630 Kmax 3.293
+  eps 1e-06 rho 0.93849 0.94050 0.94095 P 402.2 kappa 23.69 1-kappa/P 0.941095 Kmax 3.642
+  eps 1e-07 rho 0.97218 0.97346 0.97378 P 1646 kappa 42.99 1-kappa/P 0.973891 Kmax 4.096
+  eps 1e-08 rho 0.98236 0.98715 0.98831 P 6934 kappa 78.38 1-kappa/P 0.988696 Kmax 4.439
+  eps 1e-09 rho 0.99230 0.99442 0.99501 P 2.946e+04 kappa 141.4 1-kappa/P 0.995202 Kmax 4.809
+  slope of log P: 0.614; of log kappa: 0.262; of log(1-rho): -0.352; d log(1-rho)/d Kmax: -2.11 (eps<=1e-5)

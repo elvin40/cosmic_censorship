@@ -1,0 +1,96 @@
+one 0.5 Y=0.75 V=0.75 min/max 0.0e+00 negshare -0.000 at y=0.00 w=0.79 | V=1.88 min/max -8.6e-04 negshare 0.000 at y=0.00 w=0.04 | V=3.00 min/max -2.8e-02 negshare 0.000 at y=0.00 w=0.04
+one 0.5 Y=1.50 V=1.50 min/max 0.0e+00 negshare -0.000 at y=0.00 w=1.54 | V=2.25 min/max -1.0e-02 negshare 0.000 at y=0.00 w=0.04 | V=3.00 min/max -4.7e-02 negshare 0.000 at y=0.00 w=0.04
+one 0.5 Y=2.25 V=2.25 min/max -6.1e-05 negshare 0.000 at y=0.00 w=0.04 | V=2.62 min/max -4.4e-03 negshare 0.000 at y=0.00 w=0.04 | V=3.00 min/max -1.6e-02 negshare 0.000 at y=0.00 w=0.04
+one 0.5 Y=3.00 V=3.00 min/max -7.2e-05 negshare 0.000 at y=0.00 w=0.04
+one 0.9 Y=0.75 V=0.75 min/max 0.0e+00 negshare -0.000 at y=0.00 w=0.79 | V=1.88 min/max -8.8e-02 negshare 0.005 at y=0.00 w=0.04 | V=3.00 min/max -9.4e-02 negshare 0.006 at y=0.00 w=0.04
+one 0.9 Y=1.50 V=1.50 min/max -3.0e-03 negshare 0.003 at y=0.00 w=0.04 | V=2.25 min/max -2.7e-01 negshare 0.007 at y=1.12 w=1.16 | V=3.00 min/max -4.5e-01 negshare 0.010 at y=1.09 w=1.12
+one 0.9 Y=2.25 V=2.25 min/max -6.1e-03 negshare 0.005 at y=1.12 w=1.16 | V=2.62 min/max -3.0e-01 negshare 0.007 at y=1.09 w=1.12 | V=3.00 min/max -4.6e-01 negshare 0.008 at y=1.09 w=1.12
+one 0.9 Y=3.00 V=3.00 min/max -3.5e-03 negshare 0.005 at y=1.09 w=1.12
+one 0.99 Y=0.75 V=0.75 min/max 0.0e+00 negshare -0.000 at y=0.00 w=0.79 | V=1.88 min/max -9.2e-02 negshare 0.007 at y=0.00 w=0.04 | V=3.00 min/max -9.4e-02 negshare 0.008 at y=0.00 w=0.04
+one 0.99 Y=1.50 V=1.50 min/max -5.4e-03 negshare 0.005 at y=0.00 w=0.04 | V=2.25 min/max -2.4e-01 negshare 0.008 at y=0.00 w=0.04 | V=3.00 min/max -2.7e-01 negshare 0.009 at y=1.12 w=1.16
+one 0.99 Y=2.25 V=2.25 min/max -6.6e-02 negshare 0.008 at y=0.00 w=0.04 | V=2.62 min/max -2.5e-01 negshare 0.008 at y=0.00 w=0.04 | V=3.00 min/max -2.5e-01 negshare 0.009 at y=0.00 w=0.04
+one 0.99 Y=3.00 V=3.00 min/max -2.8e-02 negshare 0.008 at y=1.12 w=1.16
+one 0.999 Y=0.75 V=0.75 min/max 0.0e+00 negshare -0.000 at y=0.00 w=0.79 | V=1.88 min/max -9.3e-02 negshare 0.007 at y=0.00 w=0.04 | V=3.00 min/max -9.4e-02 negshare 0.008 at y=0.00 w=0.04
+one 0.999 Y=1.50 V=1.50 min/max -5.8e-03 negshare 0.005 at y=0.00 w=0.04 | V=2.25 min/max -2.4e-01 negshare 0.008 at y=0.00 w=0.04 | V=3.00 min/max -2.6e-01 negshare 0.009 at y=0.00 w=0.04
+one 0.999 Y=2.25 V=2.25 min/max -2.4e-01 negshare 0.009 at y=0.00 w=0.04 | V=2.62 min/max -2.4e-01 negshare 0.009 at y=0.00 w=0.04 | V=3.00 min/max -2.4e-01 negshare 0.008 at y=0.00 w=0.04
+one 0.999 Y=3.00 V=3.00 min/max -2.4e-01 negshare 0.008 at y=0.00 w=0.04
+two 0.5 Y=0.75 V=0.75 min/max 0.0e+00 negshare -0.000 at y=0.00 w=0.79 | V=1.88 min/max 0.0e+00 negshare -0.000 at y=0.00 w=1.91 | V=3.00 min/max -2.8e-02 negshare 0.000 at y=0.00 w=0.04
+two 0.5 Y=1.50 V=1.50 min/max 0.0e+00 negshare -0.000 at y=0.00 w=1.54 | V=2.25 min/max -1.7e-02 negshare 0.000 at y=0.00 w=0.04 | V=3.00 min/max -3.7e-02 negshare 0.000 at y=0.00 w=0.04
+two 0.5 Y=2.25 V=2.25 min/max -1.0e-04 negshare 0.000 at y=0.00 w=0.04 | V=2.62 min/max -5.5e-03 negshare 0.000 at y=0.00 w=0.04 | V=3.00 min/max -1.6e-02 negshare 0.000 at y=0.00 w=0.04
+two 0.5 Y=3.00 V=3.00 min/max -7.4e-05 negshare 0.000 at y=0.00 w=0.04
+two 0.9 Y=0.75 V=0.75 min/max 0.0e+00 negshare -0.000 at y=0.00 w=0.79 | V=1.88 min/max -4.9e-02 negshare 0.001 at y=0.00 w=0.04 | V=3.00 min/max -9.2e-02 negshare 0.006 at y=0.00 w=0.04
+two 0.9 Y=1.50 V=1.50 min/max -7.5e-04 negshare 0.000 at y=0.00 w=0.04 | V=2.25 min/max -4.2e-01 negshare 0.013 at y=0.82 w=0.86 | V=3.00 min/max -4.0e-01 negshare 0.011 at y=0.82 w=0.86
+two 0.9 Y=2.25 V=2.25 min/max -9.2e-03 negshare 0.008 at y=0.82 w=0.86 | V=2.62 min/max -4.4e-01 negshare 0.009 at y=0.82 w=0.86 | V=3.00 min/max -8.0e-01 negshare 0.009 at y=0.82 w=0.86
+two 0.9 Y=3.00 V=3.00 min/max -5.1e-03 negshare 0.006 at y=0.82 w=0.86
+two 0.99 Y=0.75 V=0.75 min/max 0.0e+00 negshare -0.000 at y=0.00 w=0.79 | V=1.88 min/max -5.6e-02 negshare 0.002 at y=0.00 w=0.04 | V=3.00 min/max -9.3e-02 negshare 0.007 at y=0.00 w=0.04
+two 0.99 Y=1.50 V=1.50 min/max -1.5e-03 negshare 0.000 at y=0.00 w=0.04 | V=2.25 min/max -5.3e-01 negshare 0.015 at y=0.86 w=0.90 | V=3.00 min/max -4.6e-01 negshare 0.013 at y=0.82 w=0.86
+two 0.99 Y=2.25 V=2.25 min/max -3.5e-02 negshare 0.012 at y=0.86 w=0.90 | V=2.62 min/max -7.7e-01 negshare 0.012 at y=0.86 w=0.90 | V=3.00 min/max -8.0e-01 negshare 0.012 at y=0.82 w=0.86
+two 0.99 Y=3.00 V=3.00 min/max -7.0e-02 negshare 0.012 at y=0.82 w=0.86
+two 0.999 Y=0.75 V=0.75 min/max 0.0e+00 negshare -0.000 at y=0.00 w=0.79 | V=1.88 min/max -5.7e-02 negshare 0.002 at y=0.00 w=0.04 | V=3.00 min/max -9.3e-02 negshare 0.007 at y=0.00 w=0.04
+two 0.999 Y=1.50 V=1.50 min/max -1.6e-03 negshare 0.000 at y=0.00 w=0.04 | V=2.25 min/max -5.4e-01 negshare 0.015 at y=0.86 w=0.90 | V=3.00 min/max -4.6e-01 negshare 0.013 at y=0.82 w=0.86
+two 0.999 Y=2.25 V=2.25 min/max -4.5e-02 negshare 0.012 at y=0.86 w=0.90 | V=2.62 min/max -7.6e-01 negshare 0.013 at y=0.86 w=0.90 | V=3.00 min/max -8.0e-01 negshare 0.013 at y=0.86 w=0.90
+two 0.999 Y=3.00 V=3.00 min/max -7.7e-01 negshare 0.013 at y=0.86 w=0.90
+core 0.5 Y=0.75 V=0.75 min/max 0.0e+00 negshare -0.000 at y=0.00 w=0.79 | V=1.88 min/max 0.0e+00 negshare -0.000 at y=0.00 w=1.91 | V=3.00 min/max 0.0e+00 negshare -0.000 at y=0.79 w=0.82
+core 0.5 Y=1.50 V=1.50 min/max 0.0e+00 negshare -0.000 at y=0.00 w=1.54 | V=2.25 min/max 0.0e+00 negshare -0.000 at y=0.00 w=2.29 | V=3.00 min/max 0.0e+00 negshare -0.000 at y=1.54 w=1.57
+core 0.5 Y=2.25 V=2.25 min/max 0.0e+00 negshare -0.000 at y=0.00 w=2.29 | V=2.62 min/max 0.0e+00 negshare -0.000 at y=0.00 w=2.66 | V=3.00 min/max 0.0e+00 negshare -0.000 at y=2.29 w=2.32
+core 0.5 Y=3.00 V=3.00 min/max 6.7e-05 negshare -0.000 at y=0.00 w=0.04
+core 0.9 Y=0.75 V=0.75 min/max 0.0e+00 negshare -0.000 at y=0.00 w=0.79 | V=1.88 min/max -3.6e-02 negshare 0.000 at y=0.00 w=0.04 | V=3.00 min/max -6.1e-02 negshare 0.000 at y=0.00 w=0.04
+core 0.9 Y=1.50 V=1.50 min/max -3.6e-04 negshare 0.000 at y=0.00 w=0.04 | V=2.25 min/max -4.5e-02 negshare 0.000 at y=0.00 w=0.04 | V=3.00 min/max -6.2e-02 negshare 0.000 at y=0.00 w=0.04
+core 0.9 Y=2.25 V=2.25 min/max -3.2e-04 negshare 0.000 at y=0.00 w=0.04 | V=2.62 min/max -1.5e-02 negshare 0.000 at y=0.00 w=0.04 | V=3.00 min/max -4.3e-02 negshare 0.000 at y=0.00 w=0.04
+core 0.9 Y=3.00 V=3.00 min/max -2.0e-04 negshare 0.000 at y=0.00 w=0.04
+core 0.99 Y=0.75 V=0.75 min/max 0.0e+00 negshare -0.000 at y=0.00 w=0.79 | V=1.88 min/max 0.0e+00 negshare -0.000 at y=0.00 w=1.91 | V=3.00 min/max -6.2e-03 negshare 0.000 at y=0.00 w=0.04
+core 0.99 Y=1.50 V=1.50 min/max 0.0e+00 negshare -0.000 at y=0.00 w=1.54 | V=2.25 min/max -2.7e-03 negshare 0.000 at y=0.00 w=0.04 | V=3.00 min/max -1.0e-02 negshare 0.000 at y=0.00 w=0.04
+core 0.99 Y=2.25 V=2.25 min/max -1.4e-04 negshare 0.000 at y=0.00 w=0.04 | V=2.62 min/max -6.6e-03 negshare 0.000 at y=0.00 w=0.04 | V=3.00 min/max -1.0e-02 negshare 0.000 at y=0.00 w=0.04
+core 0.99 Y=3.00 V=3.00 min/max -1.8e-04 negshare 0.000 at y=0.00 w=0.04
+core 0.999 Y=0.75 V=0.75 min/max 0.0e+00 negshare -0.000 at y=0.00 w=0.79 | V=1.88 min/max 0.0e+00 negshare -0.000 at y=0.00 w=1.91 | V=3.00 min/max 0.0e+00 negshare -0.000 at y=0.79 w=0.82
+core 0.999 Y=1.50 V=1.50 min/max 0.0e+00 negshare -0.000 at y=0.00 w=1.54 | V=2.25 min/max 0.0e+00 negshare -0.000 at y=0.00 w=2.29 | V=3.00 min/max 0.0e+00 negshare -0.000 at y=1.54 w=1.57
+core 0.999 Y=2.25 V=2.25 min/max 0.0e+00 negshare -0.000 at y=0.00 w=2.29 | V=2.62 min/max 0.0e+00 negshare -0.000 at y=0.00 w=2.66 | V=3.00 min/max 0.0e+00 negshare -0.000 at y=2.29 w=2.32
+core 0.999 Y=3.00 V=3.00 min/max 9.6e-06 negshare -0.000 at y=0.90 w=0.94
+ker 0.5 Y=0.75 V=0.75 min/max 0.0e+00 negshare -0.000 at y=0.00 w=0.79 | V=1.88 min/max -1.6e-01 negshare 0.001 at y=0.00 w=0.04 | V=3.00 min/max -1.7e-01 negshare 0.001 at y=0.00 w=0.04
+ker 0.5 Y=1.50 V=1.50 min/max -2.9e-04 negshare 0.000 at y=0.00 w=0.04 | V=2.25 min/max -1.0e-01 negshare 0.000 at y=0.00 w=0.04 | V=3.00 min/max -9.4e-02 negshare 0.001 at y=0.00 w=0.04
+ker 0.5 Y=2.25 V=2.25 min/max -5.4e-04 negshare 0.000 at y=0.00 w=0.04 | V=2.62 min/max -2.5e-02 negshare 0.000 at y=0.00 w=0.04 | V=3.00 min/max -7.5e-02 negshare 0.000 at y=0.00 w=0.04
+ker 0.5 Y=3.00 V=3.00 min/max -4.4e-04 negshare 0.000 at y=0.00 w=0.04
+ker 0.9 Y=0.75 V=0.75 min/max 0.0e+00 negshare -0.000 at y=0.00 w=0.79 | V=1.88 min/max -5.7e-01 negshare 0.009 at y=0.00 w=0.04 | V=3.00 min/max -3.6e-01 negshare 0.010 at y=0.00 w=0.04
+ker 0.9 Y=1.50 V=1.50 min/max -3.8e-03 negshare 0.001 at y=0.00 w=0.04 | V=2.25 min/max -5.5e-01 negshare 0.007 at y=0.00 w=0.04 | V=3.00 min/max -2.8e-01 negshare 0.013 at y=0.00 w=0.04
+ker 0.9 Y=2.25 V=2.25 min/max -5.3e-03 negshare 0.003 at y=0.00 w=0.04 | V=2.62 min/max -2.6e-01 negshare 0.009 at y=0.00 w=0.04 | V=3.00 min/max -6.2e-01 negshare 0.019 at y=0.00 w=0.04
+ker 0.9 Y=3.00 V=3.00 min/max -1.3e-02 negshare 0.014 at y=0.00 w=0.04
+ker 0.99 Y=0.75 V=0.75 min/max 0.0e+00 negshare -0.000 at y=0.00 w=0.79 | V=1.88 min/max -6.6e-01 negshare 0.011 at y=0.00 w=0.04 | V=3.00 min/max -4.0e-01 negshare 0.012 at y=0.00 w=0.04
+ker 0.99 Y=1.50 V=1.50 min/max -5.5e-03 negshare 0.002 at y=0.00 w=0.04 | V=2.25 min/max -7.2e-01 negshare 0.010 at y=0.00 w=0.04 | V=3.00 min/max -3.5e-01 negshare 0.016 at y=0.00 w=0.04
+ker 0.99 Y=2.25 V=2.25 min/max -9.0e-03 negshare 0.005 at y=0.00 w=0.04 | V=2.62 min/max -4.3e-01 negshare 0.013 at y=0.00 w=0.04 | V=3.00 min/max -8.2e-01 negshare 0.021 at y=0.00 w=0.04
+ker 0.99 Y=3.00 V=3.00 min/max -2.0e-01 negshare 0.022 at y=0.00 w=0.04
+ker 0.999 Y=0.75 V=0.75 min/max 0.0e+00 negshare -0.000 at y=0.00 w=0.79 | V=1.88 min/max -6.6e-01 negshare 0.012 at y=0.00 w=0.04 | V=3.00 min/max -4.1e-01 negshare 0.012 at y=0.00 w=0.04
+ker 0.999 Y=1.50 V=1.50 min/max -5.7e-03 negshare 0.002 at y=0.00 w=0.04 | V=2.25 min/max -7.4e-01 negshare 0.010 at y=0.00 w=0.04 | V=3.00 min/max -3.6e-01 negshare 0.016 at y=0.00 w=0.04
+ker 0.999 Y=2.25 V=2.25 min/max -9.6e-03 negshare 0.005 at y=0.00 w=0.04 | V=2.62 min/max -4.5e-01 negshare 0.013 at y=0.00 w=0.04 | V=3.00 min/max -8.2e-01 negshare 0.021 at y=0.00 w=0.04
+ker 0.999 Y=3.00 V=3.00 min/max -8.2e-01 negshare 0.023 at y=0.00 w=0.04
+lin 0.5 Y=0.75 V=0.75 min/max 0.0e+00 negshare -0.000 at y=0.00 w=0.79 | V=1.88 min/max -2.8e-02 negshare 0.000 at y=0.00 w=0.04 | V=3.00 min/max -2.7e-01 negshare 0.008 at y=0.04 w=0.07
+lin 0.5 Y=1.50 V=1.50 min/max 0.0e+00 negshare -0.000 at y=0.00 w=1.54 | V=2.25 min/max -7.3e-02 negshare 0.001 at y=0.00 w=0.04 | V=3.00 min/max -3.4e-01 negshare 0.008 at y=0.04 w=0.07
+lin 0.5 Y=2.25 V=2.25 min/max -4.1e-04 negshare 0.000 at y=0.00 w=0.04 | V=2.62 min/max -4.0e-02 negshare 0.002 at y=0.04 w=0.07 | V=3.00 min/max -1.9e-01 negshare 0.005 at y=0.04 w=0.07
+lin 0.5 Y=3.00 V=3.00 min/max -1.1e-03 negshare 0.002 at y=0.04 w=0.07
+lin 0.9 Y=0.75 V=0.75 min/max 0.0e+00 negshare -0.000 at y=0.00 w=0.79 | V=1.88 min/max -2.4e-01 negshare 0.006 at y=0.00 w=0.04 | V=3.00 min/max -4.7e-01 negshare 0.028 at y=0.04 w=0.07
+lin 0.9 Y=1.50 V=1.50 min/max -8.6e-04 negshare 0.000 at y=0.00 w=0.04 | V=2.25 min/max -4.2e-01 negshare 0.013 at y=0.04 w=0.07 | V=3.00 min/max -8.0e-01 negshare 0.036 at y=0.04 w=0.07
+lin 0.9 Y=2.25 V=2.25 min/max -4.0e-03 negshare 0.006 at y=0.04 w=0.07 | V=2.62 min/max -3.5e-01 negshare 0.019 at y=0.04 w=0.07 | V=3.00 min/max -1.0e+00 negshare 0.035 at y=0.04 w=0.07
+lin 0.9 Y=3.00 V=3.00 min/max -2.0e-02 negshare 0.025 at y=0.04 w=0.07
+lin 0.99 Y=0.75 V=0.75 min/max 0.0e+00 negshare -0.000 at y=0.00 w=0.79 | V=1.88 min/max -2.8e-01 negshare 0.009 at y=0.00 w=0.04 | V=3.00 min/max -5.0e-01 negshare 0.031 at y=0.04 w=0.07
+lin 0.99 Y=1.50 V=1.50 min/max -1.3e-03 negshare 0.000 at y=0.00 w=0.04 | V=2.25 min/max -5.3e-01 negshare 0.018 at y=0.04 w=0.07 | V=3.00 min/max -8.8e-01 negshare 0.042 at y=0.04 w=0.07
+lin 0.99 Y=2.25 V=2.25 min/max -6.3e-03 negshare 0.009 at y=0.04 w=0.07 | V=2.62 min/max -5.4e-01 negshare 0.027 at y=0.04 w=0.07 | V=3.00 min/max -1.2e+00 negshare 0.044 at y=0.04 w=0.07
+lin 0.99 Y=3.00 V=3.00 min/max -2.0e-01 negshare 0.046 at y=0.04 w=0.07
+lin 0.999 Y=0.75 V=0.75 min/max 0.0e+00 negshare -0.000 at y=0.00 w=0.79 | V=1.88 min/max -2.8e-01 negshare 0.009 at y=0.00 w=0.04 | V=3.00 min/max -5.0e-01 negshare 0.031 at y=0.04 w=0.07
+lin 0.999 Y=1.50 V=1.50 min/max -1.3e-03 negshare 0.001 at y=0.00 w=0.04 | V=2.25 min/max -5.4e-01 negshare 0.018 at y=0.04 w=0.07 | V=3.00 min/max -8.9e-01 negshare 0.042 at y=0.04 w=0.07
+lin 0.999 Y=2.25 V=2.25 min/max -6.6e-03 negshare 0.009 at y=0.04 w=0.07 | V=2.62 min/max -5.6e-01 negshare 0.027 at y=0.04 w=0.07 | V=3.00 min/max -1.2e+00 negshare 0.045 at y=0.04 w=0.07
+lin 0.999 Y=3.00 V=3.00 min/max -1.2e+00 negshare 0.049 at y=0.04 w=0.07
+steps 0.5 Y=0.75 V=0.75 min/max 0.0e+00 negshare -0.000 at y=0.00 w=0.79 | V=1.88 min/max 0.0e+00 negshare -0.000 at y=0.00 w=1.91 | V=3.00 min/max 0.0e+00 negshare -0.000 at y=0.79 w=0.82
+steps 0.5 Y=1.50 V=1.50 min/max 0.0e+00 negshare -0.000 at y=0.00 w=1.54 | V=2.25 min/max 0.0e+00 negshare -0.000 at y=0.00 w=2.29 | V=3.00 min/max 0.0e+00 negshare -0.000 at y=1.54 w=1.57
+steps 0.5 Y=2.25 V=2.25 min/max 0.0e+00 negshare -0.000 at y=0.00 w=2.29 | V=2.62 min/max 0.0e+00 negshare -0.000 at y=0.00 w=2.66 | V=3.00 min/max 0.0e+00 negshare -0.000 at y=2.29 w=2.32
+steps 0.5 Y=3.00 V=3.00 min/max 5.1e-05 negshare -0.000 at y=0.00 w=0.04
+steps 0.9 Y=0.75 V=0.75 min/max 0.0e+00 negshare -0.000 at y=0.00 w=0.79 | V=1.88 min/max -3.5e-02 negshare 0.000 at y=0.00 w=0.04 | V=3.00 min/max -5.4e-02 negshare 0.001 at y=0.00 w=0.04
+steps 0.9 Y=1.50 V=1.50 min/max -3.3e-04 negshare 0.000 at y=0.00 w=0.04 | V=2.25 min/max -2.9e-02 negshare 0.000 at y=1.05 w=1.09 | V=3.00 min/max -6.1e-02 negshare 0.001 at y=1.05 w=1.09
+steps 0.9 Y=2.25 V=2.25 min/max -8.5e-04 negshare 0.000 at y=1.05 w=1.09 | V=2.62 min/max -4.5e-02 negshare 0.000 at y=1.05 w=1.09 | V=3.00 min/max -6.8e-02 negshare 0.001 at y=1.05 w=1.09
+steps 0.9 Y=3.00 V=3.00 min/max -5.3e-04 negshare 0.000 at y=1.05 w=1.09
+steps 0.99 Y=0.75 V=0.75 min/max 0.0e+00 negshare -0.000 at y=0.00 w=0.79 | V=1.88 min/max -3.7e-02 negshare 0.001 at y=0.00 w=0.04 | V=3.00 min/max -5.5e-02 negshare 0.002 at y=0.00 w=0.04
+steps 0.99 Y=1.50 V=1.50 min/max 0.0e+00 negshare -0.000 at y=0.00 w=1.54 | V=2.25 min/max -7.7e-03 negshare 0.000 at y=1.05 w=1.09 | V=3.00 min/max -1.1e-02 negshare 0.000 at y=1.05 w=1.09
+steps 0.99 Y=2.25 V=2.25 min/max -4.2e-03 negshare 0.000 at y=1.05 w=1.09 | V=2.62 min/max -1.0e-02 negshare 0.000 at y=1.05 w=1.09 | V=3.00 min/max -1.1e-02 negshare 0.000 at y=1.05 w=1.09
+steps 0.99 Y=3.00 V=3.00 min/max -1.3e-03 negshare 0.000 at y=1.05 w=1.09
+steps 0.999 Y=0.75 V=0.75 min/max 0.0e+00 negshare -0.000 at y=0.00 w=0.79 | V=1.88 min/max -3.7e-02 negshare 0.001 at y=0.00 w=0.04 | V=3.00 min/max -5.5e-02 negshare 0.002 at y=0.00 w=0.04
+steps 0.999 Y=1.50 V=1.50 min/max -1.4e-03 negshare 0.001 at y=0.67 w=1.39 | V=2.25 min/max -2.5e-04 negshare 0.000 at y=1.09 w=1.12 | V=3.00 min/max -4.9e-04 negshare 0.000 at y=1.09 w=1.12
+steps 0.999 Y=2.25 V=2.25 min/max -2.2e-04 negshare 0.000 at y=1.09 w=1.12 | V=2.62 min/max -6.5e-04 negshare 0.000 at y=1.09 w=1.12 | V=3.00 min/max -8.0e-04 negshare 0.000 at y=1.09 w=1.12
+steps 0.999 Y=3.00 V=3.00 min/max -7.4e-04 negshare 0.000 at y=1.09 w=1.12

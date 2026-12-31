@@ -1,0 +1,5 @@
+A 21 16 0.33 True stall 4 c 7.17e-03 r 1.1e-04 P 6.053742 a 0.630842 kap 0.507268 osc 3.795 ym used 0.106 sv 1.4e-03
+A 21 16 0.33 False maxit 60 c 4.62e-03 r 6.4e-05 P 6.393741 a 0.641765 kap 0.506486 osc 4.030 ym used 0.108 sv 2.1e-05
+A 21 16 0.2 True stall 1 c 4.62e-03 r 6.4e-05 P 6.393741 a 0.641765 kap 0.506486 osc 4.030 ym used 0.108 sv 1.5e-03
+A 21 16 0.2 False stall 4 c 4.63e-03 r 6.4e-05 P 6.407566 a 0.642177 kap 0.506455 osc 4.032 ym used 0.109 sv 2.1e-05
+A 21 24 0.2 True stall 2 c 4.65e-03 r 6.4e-05 P 6.406078 a 0.642006 kap 0.506325 osc 4.030 ym used 0.109 sv 6.4e-04

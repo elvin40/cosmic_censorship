@@ -1,0 +1,36 @@
+U0 0.5 R 1.9 max mu 0.23 zeros phi_u at r/R [0.53] zeros A [0.403]
+  eps 1e-03 r/R 0.02-0.20: residual 1.1e-05 | controls r^1 1.5e-01 r^3 1.5e-01 | singular curve inside: False
+  eps 1e-03 r/R 0.30-0.50: residual 7.9e-01 | controls r^1 7.9e-01 r^3 7.9e-01 | singular curve inside: True
+  eps 1e-03 r/R 0.55-0.75: residual 5.3e-06 | controls r^1 2.5e-02 r^3 2.5e-02 | singular curve inside: False
+  eps 1e-03 r/R 0.80-0.98: residual 2.6e-06 | controls r^1 1.3e-01 r^3 1.4e-01 | singular curve inside: False
+  eps 1e-04 r/R 0.02-0.20: residual 2.9e-05 | controls r^1 1.5e-01 r^3 1.5e-01 | singular curve inside: False
+  eps 1e-04 r/R 0.30-0.50: residual 7.6e-01 | controls r^1 7.6e-01 r^3 7.6e-01 | singular curve inside: True
+  eps 1e-04 r/R 0.55-0.75: residual 4.9e-06 | controls r^1 2.5e-02 r^3 2.5e-02 | singular curve inside: False
+  eps 1e-04 r/R 0.80-0.98: residual 2.3e-06 | controls r^1 1.3e-01 r^3 1.4e-01 | singular curve inside: False
+U0 0.9 R 1.654 max mu 0.269 zeros phi_u at r/R [0.466] zeros A [0.289 0.951]
+  eps 1e-03 r/R 0.02-0.20: residual 1.5e-06 | controls r^1 1.8e-01 r^3 1.8e-01 | singular curve inside: False
+  eps 1e-03 r/R 0.30-0.50: residual 1.0e+00 | controls r^1 1.0e+00 r^3 1.0e+00 | singular curve inside: True
+  eps 1e-03 r/R 0.55-0.75: residual 6.3e-07 | controls r^1 1.1e-01 r^3 8.1e-02 | singular curve inside: False
+  eps 1e-03 r/R 0.80-0.98: residual 2.2e+00 | controls r^1 2.2e+00 r^3 2.2e+00 | singular curve inside: True
+  eps 1e-04 r/R 0.02-0.20: residual 1.4e-05 | controls r^1 1.8e-01 r^3 1.8e-01 | singular curve inside: False
+  eps 1e-04 r/R 0.30-0.50: residual 1.0e+00 | controls r^1 1.0e+00 r^3 1.0e+00 | singular curve inside: True
+  eps 1e-04 r/R 0.55-0.75: residual 3.6e-08 | controls r^1 1.1e-01 r^3 8.1e-02 | singular curve inside: False
+  eps 1e-04 r/R 0.80-0.98: residual 2.0e+00 | controls r^1 1.9e+00 r^3 2.0e+00 | singular curve inside: True
+U0 0.5 R 1.938 max mu 0.04 zeros phi_u at r/R [0.526] zeros A [0.394]
+  eps 1e-03 r/R 0.02-0.20: residual 4.0e-06 | controls r^1 1.6e-01 r^3 1.6e-01 | singular curve inside: False
+  eps 1e-03 r/R 0.30-0.50: residual 9.7e-01 | controls r^1 9.7e-01 r^3 9.7e-01 | singular curve inside: True
+  eps 1e-03 r/R 0.55-0.75: residual 2.0e-06 | controls r^1 2.9e-02 r^3 2.9e-02 | singular curve inside: False
+  eps 1e-03 r/R 0.80-0.98: residual 7.1e-07 | controls r^1 1.3e-01 r^3 1.3e-01 | singular curve inside: False
+  eps 1e-04 r/R 0.02-0.20: residual 2.4e-05 | controls r^1 1.6e-01 r^3 1.6e-01 | singular curve inside: False
+  eps 1e-04 r/R 0.30-0.50: residual 9.8e-01 | controls r^1 9.8e-01 r^3 9.8e-01 | singular curve inside: True
+  eps 1e-04 r/R 0.55-0.75: residual 1.6e-06 | controls r^1 2.9e-02 r^3 2.9e-02 | singular curve inside: False
+  eps 1e-04 r/R 0.80-0.98: residual 1.2e-07 | controls r^1 1.3e-01 r^3 1.3e-01 | singular curve inside: False
+U0 0.9 R 1.732 max mu 0.046 zeros phi_u at r/R [0.458] zeros A [0.273 0.958]
+  eps 1e-03 r/R 0.02-0.20: residual 8.8e-07 | controls r^1 1.9e-01 r^3 1.9e-01 | singular curve inside: False
+  eps 1e-03 r/R 0.30-0.50: residual 1.0e+00 | controls r^1 1.0e+00 r^3 1.0e+00 | singular curve inside: True
+  eps 1e-03 r/R 0.55-0.75: residual 5.7e-07 | controls r^1 1.2e-01 r^3 8.4e-02 | singular curve inside: False
+  eps 1e-03 r/R 0.80-0.98: residual 1.5e+00 | controls r^1 1.6e+00 r^3 1.5e+00 | singular curve inside: True
+  eps 1e-04 r/R 0.02-0.20: residual 2.8e-06 | controls r^1 1.9e-01 r^3 1.9e-01 | singular curve inside: False
+  eps 1e-04 r/R 0.30-0.50: residual 1.0e+00 | controls r^1 1.0e+00 r^3 1.0e+00 | singular curve inside: True
+  eps 1e-04 r/R 0.55-0.75: residual 7.0e-08 | controls r^1 1.2e-01 r^3 8.4e-02 | singular curve inside: False
+  eps 1e-04 r/R 0.80-0.98: residual 1.6e+00 | controls r^1 1.6e+00 r^3 1.6e+00 | singular curve inside: True

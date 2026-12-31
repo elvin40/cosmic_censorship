@@ -1,0 +1,42 @@
+T 4.245 lam 99.9 | cos(x0,mode) 0.6026 angle 52.9 deg | cos(l,left vector) 0.8051 angle 36.4 deg | cos(mode,left vector) 0.478
+   |P0| 209.5, |P0 restricted to ker(left vector)| 10.2
+   explicit (x0,l): margin -0.309 g 4.97 t 144; exact eigenvectors (r,e): margin 0.139 g 1.40 t 1610; (r,l) -0.310; (x0,e) 0.103; (e,e) 0.141; (l,l) -1.290; (x0,x0) -0.875
+T 4.502 lam 100.0 | cos(x0,mode) 0.1165 angle 83.3 deg | cos(l,left vector) 0.8581 angle 30.9 deg | cos(mode,left vector) 0.644
+   |P0| 154.6, |P0 restricted to ker(left vector)| 9.1
+   explicit (x0,l): margin -0.151 g 4.24 t 144; exact eigenvectors (r,e): margin 0.350 g 1.40 t 1610; (r,l) -0.151; (x0,e) 0.352; (e,e) 0.350; (l,l) -0.151; (x0,x0) -1.272
+T 4.755 lam 100.1 | cos(x0,mode) 0.8925 angle 26.8 deg | cos(l,left vector) 0.9027 angle 25.5 deg | cos(mode,left vector) 0.742
+   |P0| 133.4, |P0 restricted to ker(left vector)| 10.8
+   explicit (x0,l): margin 0.393 g 1.64 t 538; exact eigenvectors (r,e): margin 0.520 g 1.40 t 2004; (r,l) 0.386; (x0,e) 0.507; (e,e) 0.508; (l,l) 0.383; (x0,x0) 0.303
+   random (x,l) with the same two angles, spectral decay None: works 78 %, margin quartiles [0.015 0.075 0.176]
+   random (x,l) with the same two angles, spectral decay 1.0: works 55 %, margin quartiles [-0.142  0.092  0.41 ]
+   random (x,l) with the same two angles, spectral decay 2.0: works 42 %, margin quartiles [-0.199 -0.143  0.348]
+   both tilted by 5 deg (decay 1): works 100 %, median margin 0.474
+   both tilted by 15 deg (decay 1): works 100 %, median margin 0.391
+   both tilted by 25 deg (decay 1): works 52 %, median margin 0.084
+   both tilted by 35 deg (decay 1): works 20 %, median margin -0.175
+   both tilted by 45 deg (decay 1): works 3 %, median margin -0.485
+   both tilted by 55 deg (decay 1): works 0 %, median margin -0.709
+   other axes with l=V(.45): {'x0: x': np.float64(-0.118), 'x^2': np.float64(-0.175), 'x^3': np.float64(-0.183), 'cos pi x': np.float64(-0.147), '1/(1+4x^2)': np.float64(-0.085)}
+   other functionals with x0=h:  {'f(0)': np.float64(-1.0), 'f(1)': np.float64(-0.937), 'dphi(0.45)': np.float64(-0.999), 'dphi(0)': np.float64(-1.0), 'int x f': np.float64(-0.97), 'V(.35)': np.float64(-0.266), 'V(.6)': np.float64(-0.059), 'V(1)': np.float64(0.127)}
+T 4.860 lam 100.0 | cos(x0,mode) 0.9391 angle 20.1 deg | cos(l,left vector) 0.9082 angle 24.7 deg | cos(mode,left vector) 0.715
+   |P0| 137.9, |P0 restricted to ker(left vector)| 12.9
+   explicit (x0,l): margin 0.336 g 1.20 t 1038; exact eigenvectors (r,e): margin 0.420 g 1.40 t 2004; (r,l) 0.329; (x0,e) 0.415; (e,e) 0.417; (l,l) 0.339; (x0,x0) 0.204
+   random (x,l) with the same two angles, spectral decay None: works 62 %, margin quartiles [-0.021  0.023  0.102]
+   random (x,l) with the same two angles, spectral decay 1.0: works 46 %, margin quartiles [-0.162 -0.036  0.238]
+   random (x,l) with the same two angles, spectral decay 2.0: works 55 %, margin quartiles [-0.18   0.107  0.409]
+   both tilted by 5 deg (decay 1): works 100 %, median margin 0.361
+   both tilted by 15 deg (decay 1): works 98 %, median margin 0.216
+   both tilted by 25 deg (decay 1): works 45 %, median margin -0.025
+   both tilted by 35 deg (decay 1): works 20 %, median margin -0.283
+   both tilted by 45 deg (decay 1): works 2 %, median margin -0.476
+   both tilted by 55 deg (decay 1): works 0 %, median margin -0.713
+   other axes with l=V(.45): {'x0: x': np.float64(-0.133), 'x^2': np.float64(-0.17), 'x^3': np.float64(-0.173), 'cos pi x': np.float64(-0.154), '1/(1+4x^2)': np.float64(-0.109)}
+   other functionals with x0=h:  {'f(0)': np.float64(-1.0), 'f(1)': np.float64(-0.938), 'dphi(0.45)': np.float64(-0.993), 'dphi(0)': np.float64(-1.0), 'int x f': np.float64(-0.988), 'V(.35)': np.float64(-0.366), 'V(.6)': np.float64(-0.162), 'V(1)': np.float64(0.321)}
+T 5.201 lam 99.7 | cos(x0,mode) 0.3171 angle 71.5 deg | cos(l,left vector) 0.8108 angle 35.8 deg | cos(mode,left vector) 0.889
+   |P0| 110.1, |P0 restricted to ker(left vector)| 41.5
+   explicit (x0,l): margin -0.341 g 8.00 t 347; exact eigenvectors (r,e): margin 0.506 g 1.64 t 4819; (r,l) -0.219; (x0,e) 0.007; (e,e) 0.497; (l,l) -0.219; (x0,x0) -0.937
+T 5.601 lam 99.3 | cos(x0,mode) 0.8792 angle 28.5 deg | cos(l,left vector) 0.7113 angle 44.7 deg | cos(mode,left vector) 0.362
+   |P0| 280.3, |P0 restricted to ker(left vector)| 22.5
+   explicit (x0,l): margin -0.481 g 8.00 t 224; exact eigenvectors (r,e): margin 0.035 g 2.64 t 3870; (r,l) -0.483; (x0,e) 0.007; (e,e) -0.998; (l,l) -1.665; (x0,x0) -0.227
+T 4.755 g 1.50: largest absolute margin 383.1 at t 1095, |Q| 1.321, admissible |dP| 1.082; admissible relative |dQ| at fixed P 0.0153; signature bound: rest of spectrum <= sqrt(t_min)=17.5
+T 4.860 g 1.24: largest absolute margin 585.9 at t 1641, |Q| 1.460, admissible |dP| 1.448; admissible relative |dQ| at fixed P 0.0194; signature bound: rest of spectrum <= sqrt(t_min)=18.5

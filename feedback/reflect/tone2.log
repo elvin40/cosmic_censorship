@@ -1,0 +1,10 @@
+A 1.00 omega_U 0.4559 n 459: slope min 0.0129 mean 0.0852 max 0.1573, a_C in [0.021,0.150] mean 0.0852
+A 1.00 omega_U 0.4559 n 919: slope min 0.0129 mean 0.0852 max 0.1574, a_C in [0.021,0.150] mean 0.0852
+A 0.80 omega_U 1.0000 n 209: slope min 0.0311 mean 0.1525 max 0.2737, a_C in [0.079,0.226] mean 0.1525
+A 0.80 omega_U 1.0000 n 419: slope min 0.0310 mean 0.1525 max 0.2738, a_C in [0.079,0.226] mean 0.1525
+A 1.00 omega_U 1.0000 n 209: slope min 0.0425 mean 0.2307 max 0.4186, a_C in [0.117,0.345] mean 0.2307
+A 1.00 omega_U 1.0000 n 419: slope min 0.0425 mean 0.2307 max 0.4187, a_C in [0.117,0.345] mean 0.2307
+A 1.00 omega_U 1.4000 n 150: slope min 0.0139 mean 0.2784 max 0.5429, a_C in [0.172,0.384] mean 0.2783
+A 1.00 omega_U 1.4000 n 299: slope min 0.0137 mean 0.2784 max 0.5433, a_C in [0.172,0.385] mean 0.2783
+A 1.20 omega_U 0.6000 n 349: slope min 0.0344 mean 0.1845 max 0.3340, a_C in [0.061,0.310] mean 0.1845
+A 1.20 omega_U 0.6000 n 698: slope min 0.0344 mean 0.1845 max 0.3341, a_C in [0.061,0.310] mean 0.1845

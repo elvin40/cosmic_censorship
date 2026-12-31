@@ -1,0 +1,23 @@
+rough 9      X=46 <a>=0.1539 chi=0.1539 outside: eps0 0 eps1 0 | rates 0.0588(angle 1.00) 0.0308(angle 1.00) 0.0308(angle 1.00) 0.0271(angle 0.98) | second/<a> 0.20
+rough 4      X=46 <a>=0.1515 chi=0.1515 outside: eps0 0 eps1 1 | rates 0.4416(angle 0.00) 0.0685(angle 0.98) 0.0685(angle 0.98) 0.0342(angle 0.93) | second/<a> 0.45
+rough 3      X=50 <a>=0.0730 chi=0Process SpawnPoolWorker-7:
+Traceback (most recent call last):
+  File "<python>", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "<python> 14     X=50 <a>=0.0719 chi=0.0719 outside: eps0 0 eps1 1 | rates 0.1574(angle 0.00) 0.0244(angle 0.98) 0.0244(angle 0.98) 0.0144(angle 1.00) | second/<a> 0.34
+rough 2      X=50 <a>=0.0785 chi=0.0785 outside: eps0 0 eps1 1 | rates 0.1798(angle 0.00) 0.0534(angle 1.00) 0.0262(angle 0.91) 0.0262(angle 0.91) | second/<a> 0.68
+rough 16     X=42 <a>=0.1668 chi=0.1668 outside: eps0 0 eps1 1 | rates 0.4510(angle 0.00) 0.0862(angle 1.00) 0.0639(angle 0.95) 0.0639(angle 0.95) | second/<a> 0.52
+rough 15     X=50 <a>=0.0733 chi=0.0733 outside: eps0 0 eps1 1 | rates 0.1605(angle 0.00) 0.0534(angle 0.99) 0.0534(angle 0.99) 0.0233(angle 0.96) | second/<a> 0.73
+rough 18     X=50 <a>=0.1254 chi=0.1254 outside: eps0 0 eps1 1 | rates 0.2361(angle 0.00) 0.0604(angle 1.00) 0.0338(angle 0.98) 0.0338(angle 0.98) | second/<a> 0.48
+rough 25     X=50 <a>=0.0521 chi=0.0521 outside: eps0 0 eps1 2 | rates 0.1091(angle 0.00) 0.0560(angle 1.00) 0.0327(angle 0.95) 0.0327(angle 0.95) | second/<a> 1.07
+rough 27     X=50 <a>=0.0721 chi=0.0721 outside: eps0 0 eps1 1 | rates 0.1069(angle 0.00) 0.0442(angle 0.99) 0.0442(angle 0.99) 0.0144(angle 1.00) | second/<a> 0.61
+rough 33     X=44 <a>=0.1654 chi=0.1655 outside: eps0 0 eps1 0 | rates 0.1040(angle 0.06) 0.1040(angle 0.06) 0.0675(angle 0.99) 0.0675(angle 0.99) | second/<a> 0.63
+rough 30     X=50 <a>=0.1252 chi=0.1252 outside: eps0 0 eps1 1 | rates 0.2686(angle 0.00) 0.0587(angle 1.00) 0.0310(angle 0.98) 0.0310(angle 0.98) | second/<a> 0.47
+rough 26     X=50 <a>=0.0495 chi=0.0495 outside: eps0 0 eps1 1 | rates 0.0983(angle 0.00) 0.0273(angle 1.00) 0.0099(angle 1.00) 0.0099(angle 1.00) | second/<a> 0.55
+path 0.2     X=50 <a>=0.0517 chi=0.0517 outside: eps0 0 eps1 1 | rates 0.1082(angle 0.00) 0.0170(angle 0.99) 0.0170(angle 0.99) 0.0103(angle 1.00) | second/<a> 0.33
+long 3 1 0   X=50 <a>=0.1320 chi=0.1320 outside: eps0 0 eps1 1 | rates 0.2541(angle 0.00) 0.0499(angle 0.95) 0.0499(angle 0.95) 0.0264(angle 1.00) | second/<a> 0.38
+path 0.3     X=50 <a>=0.1117 chi=0.1117 outside: eps0 0 eps1 1 | rates 0.2509(angle 0.00) 0.0431(angle 1.00) 0.0223(angle 1.00) 0.0223(angle 1.00) | second/<a> 0.39
+long 4 1 0   X=50 <a>=0.0852 chi=0.0852 outside: eps0 0 eps1 1 | rates 0.1676(angle 0.00) 0.0398(angle 1.00) 0.0170(angle 1.00) 0.0170(angle 1.00) | second/<a> 0.47
+long 6 1.4 0 X=50 <a>=0.0824 chi=0.0824 outside: eps0 0 eps1 1 | rates 0.1659(angle 0.00) 0.0403(angle 0.89) 0.0403(angle 0.89) 0.0165(angle 1.00) | second/<a> 0.49
+long 6 1 0   X=50 <a>=0.0422 chi=0.0422 outside: eps0 0 eps1 1 | rates 0.0839(angle 0.00) 0.0259(angle 0.90) 0.0259(angle 0.90) 0.0084(angle 1.00) | second/<a> 0.61

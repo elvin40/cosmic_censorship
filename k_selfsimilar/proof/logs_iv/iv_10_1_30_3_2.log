@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "<repo>/k_selfsimilar/proof/cert_iv.py", line 368, in <module>
+    else: run(sys.argv[1], sys.argv[2], sys.argv[3], int(sys.argv[4]) if len(sys.argv) > 4 else 6, float(sys.argv[5]) if len(sys.argv) > 5 else -20.0)
+          ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/k_selfsimilar/proof/cert_iv.py", line 309, in run
+    p, U, cinfo = start(mid, w, tau, d)
+                  ~~~~~^^^^^^^^^^^^^^^^
+  File "<repo>/k_selfsimilar/proof/cert_iv.py", line 190, in start
+    err, Lip = lemma_C(k2iv.sqrt(), 1 - k2iv, tau*k2iv - 1, [[c.iv() for c in col] for col in co])
+               ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/k_selfsimilar/proof/cert_iv.py", line 179, in lemma_C
+    assert Lip < P_ORD, 'Lemma C: contraction fails'
+           ^^^^^^^^^^^
+AssertionError: Lemma C: contraction fails

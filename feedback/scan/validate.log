@@ -1,0 +1,6 @@
+0.35 600 uniform 0.2277901 rel err 5.57e-05 | clustered at 2.2500: 0.227804252 rel err 1.18e-04  pk 0.533  s 0.3 0.4
+0.35 1200 uniform 0.2277807 rel err 1.45e-05 | clustered at 2.2525: 0.227784953 rel err 3.30e-05  pk 0.533  s 1.0 1.4
+0.35 2400 uniform 0.2277783 rel err 3.81e-06 | clustered at 2.1975: 0.227779390 rel err 8.61e-06  pk 0.533  s 4.0 5.0
+0.6 600 uniform 0.2745775 rel err 3.28e-05 | clustered at 3.0858: 0.274588767 rel err 7.40e-05  pk 0.533  s 0.2 0.3
+0.6 1200 uniform 0.2745708 rel err 8.39e-06 | clustered at 3.0975: 0.274573973 rel err 2.01e-05  pk 0.533  s 1.0 1.2
+0.6 2400 uniform 0.2745689 rel err 1.53e-06 | clustered at 3.1952: 0.274569899 rel err 5.26e-06  pk 0.533  s 3.8 5.3

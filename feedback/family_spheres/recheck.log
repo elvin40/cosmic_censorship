@@ -1,0 +1,9 @@
+N1 stored paths evaluated by hom.py: samples 4000 violations 0 smallest value of (2.2)/(X w) 0.0145
+N2 stored paths evaluated by hom.py: samples 4000 violations 0 smallest value of (2.2)/(X w) 0.0434
+random parameters not in a verified cell: {'N2': 0, 'C2': 0, 'S2': 0, 'N1': 0, 'C1': 0, 'S1': 0}
+N1 stored paths evaluated by hom.py: samples 4000 violations 0 smallest value of (2.2)/(X w) 0.0157
+N2 stored paths evaluated by hom.py: samples 4000 violations 0 smallest value of (2.2)/(X w) 0.0456
+random parameters not in a verified cell: {'S1': 0, 'N2': 0, 'C2': 0, 'N1': 0, 'C1': 0, 'S2': 0}
+N1 stored paths evaluated by hom.py: samples 4000 violations 0 smallest value of (2.2)/(X w) 0.0141
+N2 stored paths evaluated by hom.py: samples 4000 violations 0 smallest value of (2.2)/(X w) 0.0445
+random parameters not in a verified cell: {'N1': 0, 'C1': 0, 'S2': 0, 'S1': 0, 'N2': 0, 'C2': 0}

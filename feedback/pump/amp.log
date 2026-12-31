@@ -1,0 +1,4 @@
+s4r poly nx 24 m 100 L0h-N 1e-13 | 2m/r on C: min 0.2502 max 0.4997 mean 0.4423, relative amplitude (max-min)/(2 mean) 0.2820
+s51_81 poly nx 24 m 100 L0h-N 5e-13 | 2m/r on C: min 0.1964 max 0.5153 mean 0.4301, relative amplitude (max-min)/(2 mean) 0.3708
+s61_81 poly nx 24 m 100 L0h-N 1e-12 | 2m/r on C: min 0.2101 max 0.5143 mean 0.4421, relative amplitude (max-min)/(2 mean) 0.3440
+D2_34_113 poly nx 24 m 100 L0h-N 5e-13 | 2m/r on C: min 0.2211 max 0.4973 mean 0.4082, relative amplitude (max-min)/(2 mean) 0.3383

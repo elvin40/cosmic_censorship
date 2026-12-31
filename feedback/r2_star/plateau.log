@@ -1,0 +1,6 @@
+1-K=1e-02 a_C=0.990000 length{a>1/2}=0.840 length{a>.9}=0.555  max a=0.9900
+1-K=1e-03 a_C=0.999000 length{a>1/2}=1.401 length{a>.9}=1.123  max a=0.9990
+1-K=1e-04 a_C=0.999900 length{a>1/2}=1.979 length{a>.9}=1.699  max a=0.9999
+1-K=1e-06 a_C=0.999999 length{a>1/2}=3.130 length{a>.9}=2.850  max a=1.0000
+1-K=1e-08 a_C=1.000000 length{a>1/2}=4.198 length{a>.9}=3.918  max a=1.0000
+a at ends 1.0000 middle 0.3333; int(1-a)dt on a ray = 1.316958, log(2+sqrt3)=1.316958

@@ -1,0 +1,4 @@
+T^2+2P=0: True  (rate/T)^2=2D/(1+u)^2: True  at u=1: 3/2  limit: 2
+W=32/243 at u = 14.5033165882462 vacuum rate 0.128433457084960  scalar (7,1,1)/9 rate -2/9
+twist term * u = divergence: True
+Greenhill threshold P=1-M^2/4: True

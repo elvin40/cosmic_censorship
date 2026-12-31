@@ -1,0 +1,12 @@
+pulse 0.5 401 int Q ds 0.75628 + tail 3.4e-03 | D2K 0.75959 | min Q 0.006764 max Q 0.9908
+pulse 0.5 801 int Q ds 0.75628 + tail 3.4e-03 | D2K 0.75958 | min Q 0.006764 max Q 0.9908
+pulse 0.9 401 int Q ds 3.02953 + tail 3.5e-03 | D2K 3.03289 | min Q -0.3856 max Q 5.254
+pulse 0.9 801 int Q ds 3.02952 + tail 3.5e-03 | D2K 3.03288 | min Q -0.3856 max Q 5.254
+pair 0.5 401 int Q ds 1.50516 + tail 8.4e-03 | D2K 1.51426 | min Q 0.01678 max Q 1.513
+pair 0.5 801 int Q ds 1.50516 + tail 8.4e-03 | D2K 1.51422 | min Q 0.01678 max Q 1.513
+pair 0.9 401 int Q ds 7.32215 + tail 2.1e-02 | D2K 7.34354 | min Q 0.04275 max Q 6.922
+pair 0.9 801 int Q ds 7.32211 + tail 2.1e-02 | D2K 7.34341 | min Q 0.04275 max Q 6.922
+v 0.5 401 int Q ds 0.95947 + tail 5.5e-03 | D2K 0.96504 | min Q 0.011 max Q 1.936
+v 0.5 801 int Q ds 0.96018 + tail 5.5e-03 | D2K 0.96574 | min Q 0.01101 max Q 1.939
+v 0.9 401 int Q ds 5.91126 + tail 4.8e-02 | D2K 5.97493 | min Q 0.09552 max Q 17.76
+v 0.9 801 int Q ds 5.95366 + tail 4.8e-02 | D2K 6.01700 | min Q 0.09619 max Q 17.9

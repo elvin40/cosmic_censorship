@@ -1,0 +1,20 @@
+s3a () nx 127 m 100 H 5.66249 kappa 0.7677 1-kappa 0.2323
+ eps=0: +0.5278(0.96pi) +0.5278(-0.96pi) +0.1563(+) +0.0691(+) -0.0000(-) -0.1144(0.62pi) -0.1144(-0.62pi) -0.3969(-)
+ eps=1: +2.9261(-) +2.4494(-) +1.4798(-) +1.2715(-) +0.6340(-) +0.3120(-) -0.0504(-) -0.1256(0.75pi)
+ phi multiplier: d rate/d eps by difference quotient 4.1855; two smallest singular values of S0-(-1): 7.8e-13 1.7e-06
+ phi multiplier no. 5 at eps=0, -0.9999827; slope 4.1859, range of l0(D)/l0(h) over a period [-7.48,8.91], variation of l0(h) 3.4e-05
+ path eta +0.00 (largest matched jump 0.538 in the log per unit time): +0.5278(0.96pi) -> +0.3120(-)  +0.5278(-0.96pi) -> +0.6340(-)  +0.1563(+) -> -0.2580(0.75pi)  +0.0691(+) -> -0.3254(0.22pi)  -0.0000(-) -> -0.5152(0.51pi)  -0.1144(0.62pi) -> -0.1256(0.75pi) | phi -> -0.5152(0.51pi)
+ path eta +0.15 (largest matched jump 0.555 in the log per unit time): +0.5278(0.96pi) -> -0.3481(0.80pi)  +0.5278(-0.96pi) -> +0.6340(-)  +0.1563(+) -> -0.5507(-0.18pi)  +0.0691(+) -> -0.3827(-0.27pi)  -0.0000(-) -> -0.0508(-)  -0.1144(0.62pi) -> -0.1256(0.75pi) | phi -> -0.0508(-)
+ path eta -0.15 (largest matched jump 0.555 in the log per unit time): +0.5278(0.96pi) -> +0.6340(-)  +0.5278(-0.96pi) -> -0.3481(-0.80pi)  +0.1563(+) -> -0.3481(0.80pi)  +0.0691(+) -> -0.3827(-0.27pi)  -0.0000(-) -> -0.0508(-)  -0.1144(0.62pi) -> -0.1256(0.75pi) | phi -> -0.0508(-)
+ generator of the time-averaged FULL operator: [2.3561+1.2935j 2.3561-1.2935j 1.5013+0.j     1.1348+0.j
+ 0.6562+0.j     0.2779+0.j    ] pi/H 0.5548
+  full operator, oscillating part x 0.00: +2.3561(0.33pi) +2.3561(-0.33pi) +1.5013(+) +1.1348(+) +0.6562(+) +0.2779(+)
+  full operator, oscillating part x 0.25: +2.3606(0.13pi) +2.3606(-0.13pi) +1.5198(+) +1.1247(+) +0.6464(+) +0.2899(+)
+  full operator, oscillating part x 0.50: +2.4024(0.07pi) +2.4024(-0.07pi) +1.5799(+) +1.1073(+) +0.6324(+) +0.2754(+)
+  full operator, oscillating part x 0.75: +2.6929(-) +2.3655(-) +1.6110(+) +1.0528(+) +0.6375(+) +0.0865(0.47pi)
+  full operator, oscillating part x 1.00: +2.9261(-) +2.4494(-) +1.4798(-) +1.2715(-) +0.6340(-) +0.3120(-)
+rss MB 263
+
+real	0m2.536s
+user	0m2.462s
+sys	0m0.070s

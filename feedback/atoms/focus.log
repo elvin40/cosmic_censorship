@@ -1,0 +1,76 @@
+log 401 pairs 80 skipped 0 midpoint collapses 0 largest sup mu 0.107, largest K(V,V) 0.03
+  -r                 worst local violation 0.0e+00 (seed 79, share of max 0.0e+00, y 0.317 v 0.364) 2nd 0.0e+00, pairs>1e-4: 0
+  (v-y-r)^.5         worst local violation 0.0e+00 (seed 79, share of max 0.0e+00, y 2.69e-05 v 4.17e-05) 2nd 0.0e+00, pairs>1e-4: 0
+  (v-r)^.5           worst local violation 0.0e+00 (seed 79, share of max 0.0e+00, y 0.326 v 0.374) 2nd 0.0e+00, pairs>1e-4: 0
+  -log(r-M)          worst local violation 0.0e+00 (seed 79, share of max 0.0e+00, y 0.248 v 0.354) 2nd 0.0e+00, pairs>1e-4: 0
+  -(r^2-M^2)^.5      worst local violation 0.0e+00 (seed 79, share of max 0.0e+00, y 0.317 v 0.364) 2nd 0.0e+00, pairs>1e-4: 0
+  -r+2M ^.5          worst local violation 0.0e+00 (seed 79, share of max 0.0e+00, y 0.262 v 0.344) 2nd 0.0e+00, pairs>1e-4: 0
+  K                  worst local violation 0.0e+00 (seed 79, share of max 0.0e+00, y 0.3 v 0.344) 2nd 0.0e+00, pairs>1e-4: 0
+  -lam               worst local violation 0.0e+00 (seed 79, share of max 0.0e+00, y 0.309 v 0.354) 2nd 0.0e+00, pairs>1e-4: 0
+  log((v-y)/r)       worst local violation 0.0e+00 (seed 79, share of max 0.0e+00, y 0.317 v 0.364) 2nd 0.0e+00, pairs>1e-4: 0
+  (1-lam)^.5         worst local violation 0.0e+00 (seed 79, share of max 0.0e+00, y 1.79e-05 v 2.05e-05) 2nd 0.0e+00, pairs>1e-4: 0
+  K-log om           worst local violation 1.0e+00 (seed 25, share of max 6.9e-03, y 0.000405 v 0.262) 2nd 2.2e-01, pairs>1e-4: 3
+  K+L                worst local violation 1.0e+00 (seed 25, share of max 5.2e-03, y 0.00123 v 0.0117) 2nd 3.5e-04, pairs>1e-4: 3
+  Kc                 worst local violation 0.0e+00 (seed 79, share of max 0.0e+00, y 0.344 v 0.344) 2nd 0.0e+00, pairs>1e-4: 0
+  (1-lamc)^.5        worst local violation 0.0e+00 (seed 79, share of max 0.0e+00, y 2.05e-05 v 2.05e-05) 2nd 0.0e+00, pairs>1e-4: 0
+  Kc^.5              worst local violation 0.0e+00 (seed 79, share of max 0.0e+00, y 2.05e-05 v 2.05e-05) 2nd 0.0e+00, pairs>1e-4: 0
+  (1-lamc^1.5)^.5    worst local violation 0.0e+00 (seed 79, share of max 0.0e+00, y 2.05e-05 v 2.05e-05) 2nd 0.0e+00, pairs>1e-4: 0
+  (1-lamc^2)^.5      worst local violation 0.0e+00 (seed 79, share of max 0.0e+00, y 2.05e-05 v 2.05e-05) 2nd 0.0e+00, pairs>1e-4: 0
+  sup mu (quasi)     worst local violation 0.0e+00 (seed 79, share of max 0.0e+00, y 0 v 0) 2nd 0.0e+00, pairs>1e-4: 0
+near 401 pairs 120 skipped 0 midpoint collapses 0 largest sup mu 0.537, largest K(V,V) 1506527994243271309754755452928568150883573538493613892925971052108289059291995937301511600097824972927262383648176206757726865247519446784365004969946839676740021343623247456876518914916352.00
+  -r                 worst local violation 0.0e+00 (seed 119, share of max 0.0e+00, y 0.0127 v 0.0379) 2nd 0.0e+00, pairs>1e-4: 0
+  (v-y-r)^.5         worst local violation 0.0e+00 (seed 119, share of max 0.0e+00, y 0.00846 v 0.0379) 2nd 0.0e+00, pairs>1e-4: 0
+  (v-r)^.5           worst local violation 0.0e+00 (seed 119, share of max 0.0e+00, y 0.00423 v 0.0253) 2nd 0.0e+00, pairs>1e-4: 0
+  -log(r-M)          worst local violation 0.0e+00 (seed 119, share of max 0.0e+00, y 0 v 0.423) 2nd 0.0e+00, pairs>1e-4: 0
+  -(r^2-M^2)^.5      worst local violation 0.0e+00 (seed 119, share of max 0.0e+00, y 0.0169 v 0.0379) 2nd 0.0e+00, pairs>1e-4: 0
+  -r+2M ^.5          worst local violation 1.0e+00 (seed 99, share of max 1.0e+00, y 0.549 v 0.974) 2nd 1.0e+00, pairs>1e-4: 3
+  K                  worst local violation 0.0e+00 (seed 119, share of max 0.0e+00, y 0.00423 v 0.0295) 2nd 0.0e+00, pairs>1e-4: 0
+  -lam               worst local violation 0.0e+00 (seed 119, share of max 0.0e+00, y 0.00423 v 0.0253) 2nd 0.0e+00, pairs>1e-4: 0
+  log((v-y)/r)       worst local violation 0.0e+00 (seed 119, share of max 0.0e+00, y 0.0211 v 0.0421) 2nd 0.0e+00, pairs>1e-4: 0
+  (1-lam)^.5         worst local violation 0.0e+00 (seed 119, share of max 0.0e+00, y 0.00423 v 0.0295) 2nd 0.0e+00, pairs>1e-4: 0
+  K-log om           worst local violation 1.0e+00 (seed 71, share of max 6.6e-03, y 0.478 v 0.932) 2nd 5.6e-02, pairs>1e-4: 2
+  K+L                worst local violation 1.0e+00 (seed 71, share of max 1.2e-02, y 0.529 v 1) 2nd 0.0e+00, pairs>1e-4: 1
+  Kc                 worst local violation 0.0e+00 (seed 119, share of max 0.0e+00, y 0.0211 v 0.0211) 2nd 0.0e+00, pairs>1e-4: 0
+  (1-lamc)^.5        worst local violation 0.0e+00 (seed 119, share of max 0.0e+00, y 0.0253 v 0.0253) 2nd 0.0e+00, pairs>1e-4: 0
+  Kc^.5              worst local violation 0.0e+00 (seed 119, share of max 0.0e+00, y 0.0253 v 0.0253) 2nd 0.0e+00, pairs>1e-4: 0
+  (1-lamc^1.5)^.5    worst local violation 0.0e+00 (seed 119, share of max 0.0e+00, y 0.0253 v 0.0253) 2nd 0.0e+00, pairs>1e-4: 0
+  (1-lamc^2)^.5      worst local violation 8.6e-02 (seed 19, share of max 1.0e+00, y 1 v 1) 2nd 6.4e-02, pairs>1e-4: 41
+  sup mu (quasi)     worst local violation 2.2e-16 (seed 59, share of max 0.0e+00, y 0 v 0) 2nd 2.2e-16, pairs>1e-4: 0
+log 801 pairs 144 skipped 0 midpoint collapses 0 largest sup mu 0.107, largest K(V,V) 0.03
+  -r                 worst local violation 0.0e+00 (seed 79, share of max 0.0e+00, y 0.335 v 0.359) 2nd 0.0e+00, pairs>1e-4: 0
+  (v-y-r)^.5         worst local violation 0.0e+00 (seed 79, share of max 0.0e+00, y 2.77e-05 v 4.22e-05) 2nd 0.0e+00, pairs>1e-4: 0
+  (v-r)^.5           worst local violation 0.0e+00 (seed 79, share of max 0.0e+00, y 0.335 v 0.359) 2nd 0.0e+00, pairs>1e-4: 0
+  -log(r-M)          worst local violation 0.0e+00 (seed 79, share of max 0.0e+00, y 0.248 v 0.354) 2nd 0.0e+00, pairs>1e-4: 0
+  -(r^2-M^2)^.5      worst local violation 0.0e+00 (seed 79, share of max 0.0e+00, y 0.335 v 0.359) 2nd 0.0e+00, pairs>1e-4: 0
+  -r+2M ^.5          worst local violation 0.0e+00 (seed 79, share of max 0.0e+00, y 0.258 v 0.349) 2nd 0.0e+00, pairs>1e-4: 0
+  K                  worst local violation 0.0e+00 (seed 79, share of max 0.0e+00, y 0.317 v 0.344) 2nd 0.0e+00, pairs>1e-4: 0
+  -lam               worst local violation 0.0e+00 (seed 79, share of max 0.0e+00, y 0.322 v 0.344) 2nd 0.0e+00, pairs>1e-4: 0
+  log((v-y)/r)       worst local violation 0.0e+00 (seed 79, share of max 0.0e+00, y 0.331 v 0.354) 2nd 0.0e+00, pairs>1e-4: 0
+  (1-lam)^.5         worst local violation 0.0e+00 (seed 79, share of max 0.0e+00, y 1.84e-05 v 2.02e-05) 2nd 0.0e+00, pairs>1e-4: 0
+  K-log om           worst local violation 1.0e+00 (seed 25, share of max 6.9e-03, y 0.000405 v 0.249) 2nd 1.0e+00, pairs>1e-4: 6
+  K+L                worst local violation 1.0e+00 (seed 25, share of max 5.2e-03, y 0.00103 v 0.0393) 2nd 1.0e+00, pairs>1e-4: 6
+  Kc                 worst local violation 0.0e+00 (seed 79, share of max 0.0e+00, y 0.34 v 0.34) 2nd 0.0e+00, pairs>1e-4: 0
+  (1-lamc)^.5        worst local violation 0.0e+00 (seed 79, share of max 0.0e+00, y 2.02e-05 v 2.02e-05) 2nd 0.0e+00, pairs>1e-4: 0
+  Kc^.5              worst local violation 0.0e+00 (seed 79, share of max 0.0e+00, y 2.02e-05 v 2.02e-05) 2nd 0.0e+00, pairs>1e-4: 0
+  (1-lamc^1.5)^.5    worst local violation 0.0e+00 (seed 79, share of max 0.0e+00, y 2.02e-05 v 2.02e-05) 2nd 0.0e+00, pairs>1e-4: 0
+  (1-lamc^2)^.5      worst local violation 0.0e+00 (seed 79, share of max 0.0e+00, y 2.02e-05 v 2.02e-05) 2nd 0.0e+00, pairs>1e-4: 0
+  sup mu (quasi)     worst local violation 0.0e+00 (seed 79, share of max 0.0e+00, y 0 v 0) 2nd 0.0e+00, pairs>1e-4: 0
+near 801 pairs 120 skipped 0 midpoint collapses 0 largest sup mu 0.537, largest K(V,V) 841273886640332175466664557754732368635896118943784695140505429181554925689765926968611344204517030889837908522434560.00
+  -r                 worst local violation 0.0e+00 (seed 119, share of max 0.0e+00, y 0.0169 v 0.0337) 2nd 0.0e+00, pairs>1e-4: 0
+  (v-y-r)^.5         worst local violation 0.0e+00 (seed 119, share of max 0.0e+00, y 0.0148 v 0.0358) 2nd 0.0e+00, pairs>1e-4: 0
+  (v-r)^.5           worst local violation 0.0e+00 (seed 119, share of max 0.0e+00, y 0.00635 v 0.0232) 2nd 0.0e+00, pairs>1e-4: 0
+  -log(r-M)          worst local violation 0.0e+00 (seed 119, share of max 0.0e+00, y 0 v 0.422) 2nd 0.0e+00, pairs>1e-4: 0
+  -(r^2-M^2)^.5      worst local violation 0.0e+00 (seed 119, share of max 0.0e+00, y 0.0232 v 0.0337) 2nd 0.0e+00, pairs>1e-4: 0
+  -r+2M ^.5          worst local violation 1.0e+00 (seed 99, share of max 1.0e+00, y 0.549 v 0.974) 2nd 1.0e+00, pairs>1e-4: 3
+  K                  worst local violation 0.0e+00 (seed 119, share of max 0.0e+00, y 0.0106 v 0.0211) 2nd 0.0e+00, pairs>1e-4: 0
+  -lam               worst local violation 0.0e+00 (seed 119, share of max 0.0e+00, y 0.00635 v 0.0169) 2nd 0.0e+00, pairs>1e-4: 0
+  log((v-y)/r)       worst local violation 0.0e+00 (seed 119, share of max 0.0e+00, y 0.0232 v 0.0358) 2nd 0.0e+00, pairs>1e-4: 0
+  (1-lam)^.5         worst local violation 0.0e+00 (seed 119, share of max 0.0e+00, y 0.0106 v 0.0253) 2nd 0.0e+00, pairs>1e-4: 0
+  K-log om           worst local violation 1.0e+00 (seed 71, share of max 6.6e-03, y 0.475 v 1) 2nd 5.6e-02, pairs>1e-4: 2
+  K+L                worst local violation 1.0e+00 (seed 71, share of max 1.2e-02, y 0.529 v 0.983) 2nd 0.0e+00, pairs>1e-4: 1
+  Kc                 worst local violation 0.0e+00 (seed 119, share of max 0.0e+00, y 0.019 v 0.019) 2nd 0.0e+00, pairs>1e-4: 0
+  (1-lamc)^.5        worst local violation 0.0e+00 (seed 119, share of max 0.0e+00, y 0.0253 v 0.0253) 2nd 0.0e+00, pairs>1e-4: 0
+  Kc^.5              worst local violation 0.0e+00 (seed 119, share of max 0.0e+00, y 0.0253 v 0.0253) 2nd 0.0e+00, pairs>1e-4: 0
+  (1-lamc^1.5)^.5    worst local violation 0.0e+00 (seed 119, share of max 0.0e+00, y 0.0232 v 0.0232) 2nd 0.0e+00, pairs>1e-4: 0
+  (1-lamc^2)^.5      worst local violation 8.7e-02 (seed 19, share of max 1.0e+00, y 1 v 1) 2nd 6.5e-02, pairs>1e-4: 41
+  sup mu (quasi)     worst local violation 2.2e-16 (seed 71, share of max 0.0e+00, y 0 v 0) 2nd 2.2e-16, pairs>1e-4: 0

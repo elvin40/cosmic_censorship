@@ -1,0 +1,11 @@
+pairs 3006 errors 1 {''}
+threshold factor of midpoint, smallest [(1.0000574319068845, 2949, 300, ['late', 'late']), (1.0017551094907011, 260, 300, ['late', 'late']), (1.0020195125306606, 1017, 300, ['late', 'late']), (1.002891303598652, 999, 300, ['echo1', 'echo1']), (1.0031718363179654, 2425, 300, ['late', 'late']), (1.003792863674505, 2756, 300, ['rough', 'rough'])]
+midpoints 24048 collapsing midpoints 1
+far 0.6 0.6 3006 min gapK/gapK2 1.0000 (1284, 300, ['shells', 'osc']) | min conc 1.0000 (1284, 300, ['shells', 'osc']) | below 1: 0, below 0: 0, conc below 0: 0
+far 0.99 0.99 3006 min gapK/gapK2 1.0000 (1284, 300, ['shells', 'osc']) | min conc 1.0000 (1284, 300, ['shells', 'osc']) | below 1: 0, below 0: 0, conc below 0: 0
+far 0.9999 0.5 3006 min gapK/gapK2 1.0000 (2619, 300, ['pulses', 'pulses']) | min conc 1.0000 (2619, 300, ['pulses', 'pulses']) | below 1: 0, below 0: 0, conc below 0: 0
+far 0.9999 0.9999 3006 min gapK/gapK2 1.0000 (1284, 300, ['shells', 'osc']) | min conc 1.0000 (1284, 300, ['shells', 'osc']) | below 1: 0, below 0: 0, conc below 0: 0
+near 0.9 3006 min gapK/gapK2 1.0000 (552, 300, ['pulses', 'shells']) | min conc 1.0000 (2871, 300, ['osc', 'pulses']) | below 1: 0, below 0: 0, conc below 0: 0
+near 0.99 3006 min gapK/gapK2 1.0000 (552, 300, ['pulses', 'shells']) | min conc 1.0000 (2438, 300, ['logV', 'osc']) | below 1: 0, below 0: 0, conc below 0: 0
+near 0.999 3005 min gapK/gapK2 1.0000 (1206, 300, ['osc', 'osc']) | min conc -84.8811 (387, 300, ['zigzag', 'zigzag']) | below 1: 39, below 0: 0, conc below 0: 4
+near 0.9999 3006 min gapK/gapK2 0.9880 (2949, 300, ['late', 'late']) | min conc -4302.8349 (635, 300, ['logV', 'echo2']) | below 1: 163, below 0: 0, conc below 0: 6

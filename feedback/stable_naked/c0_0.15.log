@@ -1,0 +1,40 @@
+  4 lam 0.935754 (lam* 0.120482) X 10.19 b 1.34343 A_C 0.7193 cons 1e-08 trapped N 0 wind 1.0000 rates [-0.5328  1.    ]
+  8 lam 0.845957 (lam* 0.120482) X 10.97 b 1.12386 A_C 0.7462 cons 3e-09 trapped N 0 wind 1.0000 rates [-0.52  1.  ]
+ 12 lam 0.758525 (lam* 0.120482) X 11.89 b 0.92606 A_C 0.7724 cons 3e-09 trapped N 0 wind 1.0000 rates [-0.5052  1.    ]
+ 16 lam 0.674507 (lam* 0.120482) X 12.98 b 0.74979 A_C 0.7976 cons 2e-09 naked N 0 wind 1.0000 rates [-0.4881  1.    ]
+ 20 lam 0.595298 (lam* 0.120482) X 14.27 b 0.59541 A_C 0.8214 cons 2e-09 naked N 0 wind 1.0000 rates [-0.4688  1.    ]
+ 24 lam 0.522531 (lam* 0.120482) X 15.78 b 0.46348 A_C 0.8432 cons 6e-10 naked N 0 wind 1.0000 rates [-0.4474  1.    ]
+ 28 lam 0.457703 (lam* 0.120482) X 17.51 b 0.35413 A_C 0.8627 cons 1e-10 naked N 0 wind 1.0000 rates [-0.4247  1.    ]
+ 32 lam 0.401683 (lam* 0.120482) X 19.44 b 0.26629 A_C 0.8795 cons 2e-10 naked N 0 wind 1.0000 rates [-0.4014  1.    ]
+ 36 lam 0.354439 (lam* 0.120482) X 21.54 b 0.19761 A_C 0.8937 cons 4e-12 naked N 0 wind 1.0000 rates [-0.3787  1.    ]
+ 40 lam 0.315182 (lam* 0.120482) X 23.76 b 0.14494 A_C 0.9054 cons 1e-11 naked N 0 wind 1.0000 rates [-0.3571  1.    ]
+ 44 lam 0.282749 (lam* 0.120482) X 26.08 b 0.10507 A_C 0.9152 cons 4e-12 naked N 0 wind 1.0000 rates [-0.337  1.   ]
+ 48 lam 0.255939 (lam* 0.120482) X 28.47 b 0.07515 A_C 0.9232 cons 2e-12 naked N 0 wind 1.0000 rates [-0.3187  1.    ]
+ 52 lam 0.233684 (lam* 0.120482) X 30.92 b 0.05288 A_C 0.9299 cons 5e-13 naked N 0 wind 1.0000 rates [-0.3022  1.    ]
+ 56 lam 0.215110 (lam* 0.120482) X 33.41 b 0.03646 A_C 0.9355 cons 1e-13 naked N 0 wind 1.0000 rates [-0.2874  1.    ]
+ 60 lam 0.199522 (lam* 0.120482) X 35.92 b 0.02452 A_C 0.9401 cons 6e-14 naked N 0 wind 1.0000 rates [-0.2741  1.    ]
+ 64 lam 0.186382 (lam* 0.120482) X 38.47 b 0.01599 A_C 0.9441 cons 2e-14 naked N 0 wind 1.0000 rates [-0.2622  1.    ]
+ 68 lam 0.175275 (lam* 0.120482) X 41.04 b 0.01005 A_C 0.9474 cons 2e-14 naked N 0 wind 1.0000 rates [-0.2517  1.    ]
+ 72 lam 0.165878 (lam* 0.120482) X 43.62 b 0.00604 A_C 0.9502 cons 2e-14 naked N 0 wind 1.0000 rates [-0.2425  1.    ]
+ 76 lam 0.157941 (lam* 0.120482) X 46.22 b 0.00345 A_C 0.9526 cons 8e-15 naked N 0 wind 1.0000 rates [-0.2343  1.    ]
+ 80 lam 0.151265 (lam* 0.120482) X 48.84 b 0.00185 A_C 0.9546 cons 2e-14 naked N 0 wind 1.0000 rates [-0.2273  1.    ]
+ 84 lam 0.145689 (lam* 0.120482) X 51.47 b 0.00093 A_C 0.9563 cons 7e-15 naked N 0 wind 1.0000 rates [-0.2213  1.    ]
+ 88 lam 0.141071 (lam* 0.120482) X 54.10 b 0.00044 A_C 0.9577 cons 8e-15 naked N 0 wind 1.0000 rates [-0.2162  1.    ]
+ 92 lam 0.137288 (lam* 0.120482) X 56.75 b 0.00019 A_C 0.9588 cons 1e-15 naked N 0 wind 1.0000 rates [-0.2119  1.    ]
+ 96 lam 0.134219 (lam* 0.120482) X 59.40 b 0.00008 A_C 0.9597 cons 5e-15 naked N 0 wind 1.0000 rates [-0.2084  1.    ]
+100 lam 0.131751 (lam* 0.120482) X 62.07 b 0.00003 A_C 0.9605 cons 6e-15 naked N 0 wind 1.0000 rates [-0.2056  1.    ]
+104 lam 0.129779 (lam* 0.120482) X 64.73 b 0.00001 A_C 0.9611 cons 1e-15 naked N 0 wind 1.0000 rates [-0.2033  1.    ]
+108 lam 0.128207 (lam* 0.120482) X 67.41 b 0.00000 A_C 0.9615 cons 1e-14 naked N 0 wind 1.0000 rates [-0.2014  1.    ]
+112 lam 0.126954 (lam* 0.120482) X 70.09 b 0.00000 A_C 0.9619 cons 3e-15 naked N 1 wind 2.0000 rates [-0.1999  1.    ]
+116 lam 0.125951 (lam* 0.120482) X 72.77 b 0.00000 A_C 0.9622 cons 3e-15 naked N 1 wind 2.0000 rates [-0.1987  1.    ]
+120 lam 0.125144 (lam* 0.120482) X 75.46 b 0.00000 A_C 0.9625 cons 1e-14 naked N 1 wind 2.0000 rates [-0.1978  1.    ]
+Traceback (most recent call last):
+  File "<repo>/feedback/stable_naked/cont.py", line 46, in <module>
+    main()
+    ~~~~^^
+  File "<repo>/feedback/stable_naked/cont.py", line 28, in main
+    sgn=None if t is None else t[-1]; dX=None if t is None else t[-2]; v=newton(g2,regrid(G,v,g2),al,lam); G=g2; tt=(dX,sgn) if t is not None else None; t=None
+                                                                         ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/feedback/stable_naked/hom.py", line 45, in newton
+    raise RuntimeError('newton %.1e'%abs(d).max())
+RuntimeError: newton 5.1e-09

@@ -1,0 +1,52 @@
+['s5t', '800', '13', '12', '.015', '40'] nx 144 H 9.36586 kappa 0.8594 1-kappa 0.1406 residual 3e-12
+eps 0.000 rate -0.1053 (COMPLEX) | +0.6373(0.54pi) +0.6373(-0.54pi) +0.3894(0.43pi) +0.3894(-0.43pi) +0.3109(0.03pi) +0.3109(-0.03pi) +0.1807(0.40pi)
+eps 0.025 rate -0.1058 (COMPLEX) | +0.6590(0.37pi) +0.6590(-0.37pi) +0.4224(0.57pi) +0.4224(-0.57pi) +0.3106(0.03pi) +0.3106(-0.03pi) +0.2624(0.34pi)
+eps 0.050 rate -0.1061 (COMPLEX) | +0.6848(0.16pi) +0.6848(-0.16pi) +0.4480(0.74pi) +0.4480(-0.74pi) +0.3108(0.29pi) +0.3108(-0.29pi) +0.3100(0.04pi)
+eps 0.075 rate -0.1064 (COMPLEX) | +0.7503(+) +0.6776(+) +0.5013(-) +0.4274(-) +0.3477(0.24pi) +0.3477(-0.24pi) +0.3168(0.80pi)
+eps 0.100 rate -0.1069 (COMPLEX) | +0.7461(0.30pi) +0.7461(-0.30pi) +0.5176(-) +0.4225(-) +0.3734(0.19pi) +0.3734(-0.19pi) +0.3527(0.81pi)
+   warning: overlap ratio 0.71 at eps 0.11776
+   warning: overlap ratio 0.93 at eps 0.11787
+   warning: overlap ratio 0.74 at eps 0.11798
+   warning: overlap ratio 0.96 at eps 0.11809
+   warning: overlap ratio 1.00 at eps 0.11862
+   warning: overlap ratio 0.55 at eps 0.11882
+   warning: overlap ratio 0.85 at eps 0.11901
+   warning: overlap ratio 0.92 at eps 0.11920
+   warning: overlap ratio 1.00 at eps 0.11938
+   warning: overlap ratio 0.86 at eps 0.11956
+   warning: overlap ratio 1.00 at eps 0.11973
+   warning: overlap ratio 0.82 at eps 0.11989
+   warning: overlap ratio 0.53 at eps 0.12005
+   warning: overlap ratio 0.62 at eps 0.12036
+   warning: overlap ratio 0.72 at eps 0.12050
+   warning: overlap ratio 0.86 at eps 0.12064
+   warning: overlap ratio 1.00 at eps 0.12078
+   warning: overlap ratio 0.91 at eps 0.12091
+   warning: overlap ratio 0.96 at eps 0.12104
+   warning: overlap ratio 0.67 at eps 0.12116
+   warning: overlap ratio 0.68 at eps 0.12128
+   warning: overlap ratio 0.63 at eps 0.12140
+   warning: overlap ratio 1.00 at eps 0.12151
+   warning: overlap ratio 0.57 at eps 0.12162
+   warning: overlap ratio 0.96 at eps 0.12173
+   warning: overlap ratio 0.93 at eps 0.12183
+   warning: overlap ratio 0.95 at eps 0.12203
+   warning: overlap ratio 1.00 at eps 0.12221
+   warning: overlap ratio 0.82 at eps 0.12239
+   warning: overlap ratio 0.95 at eps 0.12255
+   warning: overlap ratio 0.83 at eps 0.12270
+   warning: overlap ratio 1.00 at eps 0.12312
+   warning: overlap ratio 1.00 at eps 0.12323
+   warning: overlap ratio 0.90 at eps 0.12334
+   warning: overlap ratio 0.99 at eps 0.12345
+   warning: overlap ratio 0.88 at eps 0.12364
+   warning: overlap ratio 0.88 at eps 0.12381
+   warning: overlap ratio 1.00 at eps 0.12396
+   warning: overlap ratio 0.99 at eps 0.12409
+   warning: overlap ratio 1.00 at eps 0.12420
+   warning: overlap ratio 0.87 at eps 0.12440
+   warning: overlap ratio 0.76 at eps 0.12455
+   warning: overlap ratio 1.00 at eps 0.12466
+   warning: overlap ratio 0.98 at eps 0.12483
+   warning: overlap ratio 0.97 at eps 0.12500
+eps 0.125 rate -3.2333 (real, sign +1, no. 141) slope 110.507 integrand [-8115.97,37761.51] min q -0.139 gap 0.046 | +0.7787(0.66pi) +0.7787(-0.66pi) +0.4733(0.71pi) +0.4733(-0.71pi) +0.3866(0.92pi) +0.3866(-0.92pi) +0.3859(0.11pi)

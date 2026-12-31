@@ -1,0 +1,9 @@
+R 1.2 N 201 threshold ref 1.484039974 dn 1.482412285 rel -1.1e-03 | dn just below its threshold: K(last ray) inf max mu 0.500; just above: code 9 | dn at 1.02 x ref threshold: code 9
+R 1.2 N 401 threshold ref 1.484339208 dn 1.483535111 rel -5.4e-04 | dn just below its threshold: K(last ray) inf max mu 0.500; just above: code 9 | dn at 1.02 x ref threshold: code 1
+R 1.2 N 801 threshold ref 1.484492184 dn 1.484093324 rel -2.7e-04 | dn just below its threshold: K(last ray) inf max mu 0.500; just above: code 9 | dn at 1.02 x ref threshold: code 1
+R 1.6 N 201 threshold ref 1.241461367 dn 1.240693765 rel -6.2e-04 | dn just below its threshold: K(last ray) inf max mu 0.500; just above: code 9 | dn at 1.02 x ref threshold: code 9
+R 1.6 N 401 threshold ref 1.241622032 dn 1.241224678 rel -3.2e-04 | dn just below its threshold: K(last ray) inf max mu 0.500; just above: code 9 | dn at 1.02 x ref threshold: code 1
+R 1.6 N 801 threshold ref 1.241703013 dn 1.241500979 rel -1.6e-04 | dn just below its threshold: K(last ray) inf max mu 0.500; just above: code 9 | dn at 1.02 x ref threshold: code 9
+R 2.0 N 201 threshold ref 1.132886144 dn 1.132978573 rel 8.2e-05 | dn just below its threshold: K(last ray) inf max mu 0.519; just above: code 9 | dn at 1.02 x ref threshold: code 9
+R 2.0 N 401 threshold ref 1.132888908 dn 1.132909236 rel 1.8e-05 | dn just below its threshold: K(last ray) inf max mu 0.519; just above: code 9 | dn at 1.02 x ref threshold: code 1
+R 2.0 N 801 threshold ref 1.132890546 dn 1.132893781 rel 2.9e-06 | dn just below its threshold: K(last ray) inf max mu 0.519; just above: code 9 | dn at 1.02 x ref threshold: code 1

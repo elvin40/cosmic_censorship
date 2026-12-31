@@ -1,0 +1,84 @@
+path 0.3         <a> 0.112 supmu 0.15 M 0.66 CE 0.56 | r1 0.217 lamQ 0.253 | r1/lamQ 0.857  r1(1+<a>)/lamQ 0.952 | lamQ-(1-a^2) -0.734 | r1-CE -0.348
+long 3 2.4 0.4   <a> 0.715 supmu 0.53 M 3.31 CE 0.97 | r1 1.711 lamQ 2.834 | r1/lamQ 0.604  r1(1+<a>)/lamQ 1.035 | lamQ-(1-a^2) +2.346 | r1-CE +0.743
+rough 25         <a> 0.052 supmu 0.09 M 0.41 CE 0.56 | r1 0.120 lamQ 0.121 | r1/lamQ 0.992  r1(1+<a>)/lamQ 1.044 | lamQ-(1-a^2) -0.876 | r1-CE -0.435
+rough 1          <a> 0.049 supmu 0.08 M 0.50 CE 0.54 | r1 0.107 lamQ 0.107 | r1/lamQ 0.995  r1(1+<a>)/lamQ 1.044 | lamQ-(1-a^2) -0.890 | r1-CE -0.430
+long 4 4 0       <a> 0.800 supmu 0.53 M 4.00 CE 0.97 | r1 1.787 lamQ 3.071 | r1/lamQ 0.582  r1(1+<a>)/lamQ 1.047 | lamQ-(1-a^2) +2.710 | r1-CE +0.816
+rough 13         <a> 0.046 supmu 0.05 M 0.33 CE 0.53 | r1 0.096 lamQ 0.095 | r1/lamQ 1.008  r1(1+<a>)/lamQ 1.054 | lamQ-(1-a^2) -0.903 | r1-CE -0.435
+long 4 3 0.4     <a> 0.779 supmu 0.54 M 4.14 CE 0.99 | r1 1.803 lamQ 3.020 | r1/lamQ 0.597  r1(1+<a>)/lamQ 1.062 | lamQ-(1-a^2) +2.628 | r1-CE +0.815
+rough 14         <a> 0.072 supmu 0.11 M 0.67 CE 0.55 | r1 0.158 lamQ 0.158 | r1/lamQ 0.996  r1(1+<a>)/lamQ 1.067 | lamQ-(1-a^2) -0.836 | r1-CE -0.390
+long 3 3 0       <a> 0.729 supmu 0.52 M 3.00 CE 0.94 | r1 1.656 lamQ 2.679 | r1/lamQ 0.618  r1(1+<a>)/lamQ 1.069 | lamQ-(1-a^2) +2.211 | r1-CE +0.714
+long 2 2 0.4     <a> 0.617 supmu 0.53 M 2.76 CE 1.00 | r1 1.961 lamQ 2.962 | r1/lamQ 0.662  r1(1+<a>)/lamQ 1.071 | lamQ-(1-a^2) +2.343 | r1-CE +0.956
+rough 2          <a> 0.079 supmu 0.11 M 0.53 CE 0.56 | r1 0.180 lamQ 0.181 | r1/lamQ 0.997  r1(1+<a>)/lamQ 1.076 | lamQ-(1-a^2) -0.813 | r1-CE -0.378
+long 1 1.6 0     <a> 0.395 supmu 0.48 M 1.60 CE 0.95 | r1 1.949 lamQ 2.527 | r1/lamQ 0.771  r1(1+<a>)/lamQ 1.076 | lamQ-(1-a^2) +1.683 | r1-CE +0.999
+rough 3          <a> 0.073 supmu 0.09 M 0.44 CE 0.56 | r1 0.174 lamQ 0.174 | r1/lamQ 1.003  r1(1+<a>)/lamQ 1.076 | lamQ-(1-a^2) -0.821 | r1-CE -0.389
+long 2 2.4 0     <a> 0.629 supmu 0.52 M 2.40 CE 0.97 | r1 1.860 lamQ 2.812 | r1/lamQ 0.662  r1(1+<a>)/lamQ 1.078 | lamQ-(1-a^2) +2.207 | r1-CE +0.885
+path 0.9         <a> 0.394 supmu 0.52 M 1.97 CE 0.99 | r1 2.236 lamQ 2.881 | r1/lamQ 0.776  r1(1+<a>)/lamQ 1.082 | lamQ-(1-a^2) +2.036 | r1-CE +1.242
+long 2.5 3 0     <a> 0.699 supmu 0.53 M 3.00 CE 1.01 | r1 2.019 lamQ 3.157 | r1/lamQ 0.640  r1(1+<a>)/lamQ 1.087 | lamQ-(1-a^2) +2.646 | r1-CE +1.009
+rough 26         <a> 0.050 supmu 0.08 M 0.50 CE 0.53 | r1 0.099 lamQ 0.096 | r1/lamQ 1.036  r1(1+<a>)/lamQ 1.087 | lamQ-(1-a^2) -0.902 | r1-CE -0.428
+path 0.8         <a> 0.394 supmu 0.49 M 1.75 CE 0.91 | r1 1.824 lamQ 2.330 | r1/lamQ 0.783  r1(1+<a>)/lamQ 1.092 | lamQ-(1-a^2) +1.485 | r1-CE +0.911
+rough 15         <a> 0.073 supmu 0.10 M 0.53 CE 0.57 | r1 0.176 lamQ 0.173 | r1/lamQ 1.019  r1(1+<a>)/lamQ 1.093 | lamQ-(1-a^2) -0.822 | r1-CE -0.394
+path 0.95        <a> 0.390 supmu 0.53 M 2.08 CE 1.03 | r1 2.444 lamQ 3.098 | r1/lamQ 0.789  r1(1+<a>)/lamQ 1.097 | lamQ-(1-a^2) +2.250 | r1-CE +1.410
+long 2 2.4 0.2   <a> 0.631 supmu 0.53 M 2.84 CE 1.04 | r1 2.162 lamQ 3.202 | r1/lamQ 0.675  r1(1+<a>)/lamQ 1.101 | lamQ-(1-a^2) +2.600 | r1-CE +1.124
+long 3 2 0.6     <a> 0.649 supmu 0.52 M 3.15 CE 0.96 | r1 1.651 lamQ 2.446 | r1/lamQ 0.675  r1(1+<a>)/lamQ 1.113 | lamQ-(1-a^2) +1.866 | r1-CE +0.694
+long 2 2 0       <a> 0.590 supmu 0.49 M 2.00 CE 0.87 | r1 1.404 lamQ 2.004 | r1/lamQ 0.701  r1(1+<a>)/lamQ 1.114 | lamQ-(1-a^2) +1.351 | r1-CE +0.529
+css n=14         <a> 0.934 supmu nan M nan CE 0.97 | r1 1.566 lamQ 2.702 | r1/lamQ 0.580  r1(1+<a>)/lamQ 1.121 | lamQ-(1-a^2) +2.575 | r1-CE +0.599
+path 1           <a> 0.386 supmu 0.53 M 2.19 CE 1.07 | r1 2.649 lamQ 3.257 | r1/lamQ 0.813  r1(1+<a>)/lamQ 1.127 | lamQ-(1-a^2) +2.406 | r1-CE +1.581
+path 0.7         <a> 0.375 supmu 0.45 M 1.53 CE 0.83 | r1 1.426 lamQ 1.739 | r1/lamQ 0.820  r1(1+<a>)/lamQ 1.128 | lamQ-(1-a^2) +0.880 | r1-CE +0.595
+path 0.4         <a> 0.186 supmu 0.23 M 0.87 CE 0.61 | r1 0.453 lamQ 0.476 | r1/lamQ 0.953  r1(1+<a>)/lamQ 1.131 | lamQ-(1-a^2) -0.490 | r1-CE -0.161
+rough 28         <a> 0.165 supmu 0.20 M 0.72 CE 0.64 | r1 0.402 lamQ 0.414 | r1/lamQ 0.972  r1(1+<a>)/lamQ 1.133 | lamQ-(1-a^2) -0.559 | r1-CE -0.235
+rough 10         <a> 0.358 supmu 0.38 M 1.46 CE 0.88 | r1 1.393 lamQ 1.669 | r1/lamQ 0.834  r1(1+<a>)/lamQ 1.133 | lamQ-(1-a^2) +0.797 | r1-CE +0.510
+rough 5          <a> 0.181 supmu 0.27 M 0.92 CE 0.61 | r1 0.363 lamQ 0.378 | r1/lamQ 0.961  r1(1+<a>)/lamQ 1.135 | lamQ-(1-a^2) -0.589 | r1-CE -0.244
+long 4 2.4 0.6   <a> 0.686 supmu 0.52 M 3.79 CE 0.94 | r1 1.628 lamQ 2.413 | r1/lamQ 0.675  r1(1+<a>)/lamQ 1.138 | lamQ-(1-a^2) +1.884 | r1-CE +0.684
+rough 17         <a> 0.208 supmu 0.30 M 1.19 CE 0.67 | r1 0.478 lamQ 0.507 | r1/lamQ 0.942  r1(1+<a>)/lamQ 1.138 | lamQ-(1-a^2) -0.450 | r1-CE -0.190
+rough 29         <a> 0.189 supmu 0.29 M 1.17 CE 0.61 | r1 0.390 lamQ 0.408 | r1/lamQ 0.957  r1(1+<a>)/lamQ 1.139 | lamQ-(1-a^2) -0.556 | r1-CE -0.218
+rough 35         <a> 0.527 supmu 0.48 M 2.48 CE 0.93 | r1 1.479 lamQ 1.979 | r1/lamQ 0.747  r1(1+<a>)/lamQ 1.141 | lamQ-(1-a^2) +1.257 | r1-CE +0.549
+long 1 2 0       <a> 0.383 supmu 0.51 M 2.00 CE 1.09 | r1 2.768 lamQ 3.322 | r1/lamQ 0.833  r1(1+<a>)/lamQ 1.152 | lamQ-(1-a^2) +2.469 | r1-CE +1.675
+long 2 1.8 0.6   <a> 0.593 supmu 0.51 M 2.84 CE 1.05 | r1 2.074 lamQ 2.863 | r1/lamQ 0.724  r1(1+<a>)/lamQ 1.154 | lamQ-(1-a^2) +2.214 | r1-CE +1.021
+long 1.5 2 0.3   <a> 0.527 supmu 0.53 M 2.56 CE 1.06 | r1 2.363 lamQ 3.118 | r1/lamQ 0.758  r1(1+<a>)/lamQ 1.157 | lamQ-(1-a^2) +2.396 | r1-CE +1.308
+rough 8          <a> 0.364 supmu 0.36 M 1.69 CE 0.75 | r1 0.802 lamQ 0.945 | r1/lamQ 0.849  r1(1+<a>)/lamQ 1.159 | lamQ-(1-a^2) +0.078 | r1-CE +0.052
+path 0.6         <a> 0.331 supmu 0.39 M 1.31 CE 0.75 | r1 1.056 lamQ 1.211 | r1/lamQ 0.872  r1(1+<a>)/lamQ 1.161 | lamQ-(1-a^2) +0.320 | r1-CE +0.306
+rough 22         <a> 0.352 supmu 0.42 M 1.77 CE 0.93 | r1 1.542 lamQ 1.791 | r1/lamQ 0.861  r1(1+<a>)/lamQ 1.164 | lamQ-(1-a^2) +0.915 | r1-CE +0.614
+path 0.5         <a> 0.264 supmu 0.32 M 1.09 CE 0.68 | r1 0.729 lamQ 0.789 | r1/lamQ 0.924  r1(1+<a>)/lamQ 1.167 | lamQ-(1-a^2) -0.141 | r1-CE +0.052
+rough 20         <a> 0.359 supmu 0.44 M 1.81 CE 0.75 | r1 0.874 lamQ 1.012 | r1/lamQ 0.864  r1(1+<a>)/lamQ 1.174 | lamQ-(1-a^2) +0.141 | r1-CE +0.127
+css 0.2          <a> 0.200 supmu 0.17 M nan CE 0.60 | r1 0.420 lamQ 0.428 | r1/lamQ 0.981  r1(1+<a>)/lamQ 1.177 | lamQ-(1-a^2) -0.532 | r1-CE -0.180
+rough 11         <a> 0.483 supmu 0.50 M 2.25 CE 0.85 | r1 1.283 lamQ 1.603 | r1/lamQ 0.800  r1(1+<a>)/lamQ 1.187 | lamQ-(1-a^2) +0.836 | r1-CE +0.435
+rough 32         <a> 0.364 supmu 0.40 M 1.83 CE 0.77 | r1 0.855 lamQ 0.982 | r1/lamQ 0.871  r1(1+<a>)/lamQ 1.188 | lamQ-(1-a^2) +0.114 | r1-CE +0.086
+long 2 1.6 0     <a> 0.467 supmu 0.43 M 1.60 CE 0.76 | r1 0.970 lamQ 1.195 | r1/lamQ 0.811  r1(1+<a>)/lamQ 1.190 | lamQ-(1-a^2) +0.413 | r1-CE +0.207
+long 6 2.4 0.6   <a> 0.536 supmu 0.50 M 3.79 CE 0.79 | r1 1.063 lamQ 1.371 | r1/lamQ 0.775  r1(1+<a>)/lamQ 1.191 | lamQ-(1-a^2) +0.658 | r1-CE +0.270
+rough 19         <a> 0.273 supmu 0.33 M 1.26 CE 0.82 | r1 0.877 lamQ 0.936 | r1/lamQ 0.938  r1(1+<a>)/lamQ 1.194 | lamQ-(1-a^2) +0.010 | r1-CE +0.057
+long 3 2.4 0     <a> 0.614 supmu 0.49 M 2.40 CE 0.83 | r1 1.179 lamQ 1.591 | r1/lamQ 0.741  r1(1+<a>)/lamQ 1.195 | lamQ-(1-a^2) +0.969 | r1-CE +0.350
+long 1.5 2.4 0   <a> 0.527 supmu 0.52 M 2.40 CE 1.07 | r1 2.476 lamQ 3.162 | r1/lamQ 0.783  r1(1+<a>)/lamQ 1.195 | lamQ-(1-a^2) +2.439 | r1-CE +1.409
+rough 16         <a> 0.167 supmu 0.25 M 1.16 CE 0.70 | r1 0.497 lamQ 0.483 | r1/lamQ 1.028  r1(1+<a>)/lamQ 1.199 | lamQ-(1-a^2) -0.489 | r1-CE -0.205
+long 4 2.4 0.3   <a> 0.578 supmu 0.46 M 3.07 CE 0.81 | r1 1.079 lamQ 1.414 | r1/lamQ 0.763  r1(1+<a>)/lamQ 1.204 | lamQ-(1-a^2) +0.749 | r1-CE +0.266
+rough 30         <a> 0.126 supmu 0.17 M 0.64 CE 0.70 | r1 0.376 lamQ 0.351 | r1/lamQ 1.071  r1(1+<a>)/lamQ 1.206 | lamQ-(1-a^2) -0.633 | r1-CE -0.329
+long 4 2 0.8     <a> 0.619 supmu 0.52 M 3.55 CE 0.94 | r1 1.695 lamQ 2.259 | r1/lamQ 0.750  r1(1+<a>)/lamQ 1.215 | lamQ-(1-a^2) +1.641 | r1-CE +0.758
+css n=8          <a> 0.891 supmu nan M nan CE 0.95 | r1 1.510 lamQ 2.346 | r1/lamQ 0.644  r1(1+<a>)/lamQ 1.218 | lamQ-(1-a^2) +2.140 | r1-CE +0.564
+long 4 3 0       <a> 0.641 supmu 0.50 M 3.00 CE 0.83 | r1 1.175 lamQ 1.570 | r1/lamQ 0.748  r1(1+<a>)/lamQ 1.228 | lamQ-(1-a^2) +0.981 | r1-CE +0.345
+rough 6          <a> 0.127 supmu 0.19 M 0.82 CE 0.70 | r1 0.398 lamQ 0.364 | r1/lamQ 1.093  r1(1+<a>)/lamQ 1.232 | lamQ-(1-a^2) -0.620 | r1-CE -0.306
+css 0.3          <a> 0.300 supmu 0.23 M nan CE 0.65 | r1 0.607 lamQ 0.638 | r1/lamQ 0.951  r1(1+<a>)/lamQ 1.237 | lamQ-(1-a^2) -0.272 | r1-CE -0.043
+css n=7          <a> 0.878 supmu nan M nan CE 0.94 | r1 1.492 lamQ 2.259 | r1/lamQ 0.661  r1(1+<a>)/lamQ 1.241 | lamQ-(1-a^2) +2.030 | r1-CE +0.553
+rough 18         <a> 0.126 supmu 0.18 M 0.92 CE 0.74 | r1 0.400 lamQ 0.362 | r1/lamQ 1.104  r1(1+<a>)/lamQ 1.243 | lamQ-(1-a^2) -0.622 | r1-CE -0.335
+rough 4          <a> 0.152 supmu 0.29 M 0.99 CE 0.73 | r1 0.505 lamQ 0.464 | r1/lamQ 1.087  r1(1+<a>)/lamQ 1.253 | lamQ-(1-a^2) -0.513 | r1-CE -0.230
+long 6 3 0.3     <a> 0.504 supmu 0.48 M 3.84 CE 0.76 | r1 0.919 lamQ 1.100 | r1/lamQ 0.835  r1(1+<a>)/lamQ 1.256 | lamQ-(1-a^2) +0.354 | r1-CE +0.159
+css 0.3333333333 <a> 0.333 supmu 0.25 M nan CE 0.67 | r1 0.667 lamQ 0.706 | r1/lamQ 0.944  r1(1+<a>)/lamQ 1.258 | lamQ-(1-a^2) -0.183 | r1-CE +0.000
+long 2 3 0       <a> 0.627 supmu 0.53 M 3.00 CE 1.08 | r1 2.533 lamQ 3.271 | r1/lamQ 0.774  r1(1+<a>)/lamQ 1.260 | lamQ-(1-a^2) +2.664 | r1-CE +1.453
+css n=6          <a> 0.862 supmu nan M nan CE 0.93 | r1 1.470 lamQ 2.160 | r1/lamQ 0.681  r1(1+<a>)/lamQ 1.267 | lamQ-(1-a^2) +1.902 | r1-CE +0.539
+long 6 3 0       <a> 0.367 supmu 0.40 M 3.00 CE 0.68 | r1 0.676 lamQ 0.718 | r1/lamQ 0.940  r1(1+<a>)/lamQ 1.285 | lamQ-(1-a^2) -0.147 | r1-CE -0.008
+css n=5          <a> 0.840 supmu nan M nan CE 0.92 | r1 1.440 lamQ 2.044 | r1/lamQ 0.705  r1(1+<a>)/lamQ 1.296 | lamQ-(1-a^2) +1.749 | r1-CE +0.521
+css n=4          <a> 0.809 supmu nan M nan CE 0.90 | r1 1.399 lamQ 1.907 | r1/lamQ 0.734  r1(1+<a>)/lamQ 1.328 | lamQ-(1-a^2) +1.562 | r1-CE +0.495
+css 0.76559      <a> 0.766 supmu 0.43 M nan CE 0.88 | r1 1.339 lamQ 1.739 | r1/lamQ 0.770  r1(1+<a>)/lamQ 1.360 | lamQ-(1-a^2) +1.325 | r1-CE +0.456
+css 0.57613      <a> 0.576 supmu 0.37 M nan CE 0.79 | r1 1.064 lamQ 1.217 | r1/lamQ 0.874  r1(1+<a>)/lamQ 1.378 | lamQ-(1-a^2) +0.549 | r1-CE +0.276
+css 0.69688      <a> 0.697 supmu 0.41 M nan CE 0.85 | r1 1.242 lamQ 1.522 | r1/lamQ 0.816  r1(1+<a>)/lamQ 1.385 | lamQ-(1-a^2) +1.008 | r1-CE +0.394
+rough 21         <a> 0.168 supmu 0.25 M 1.09 CE 0.85 | r1 0.781 lamQ 0.617 | r1/lamQ 1.267  r1(1+<a>)/lamQ 1.480 | lamQ-(1-a^2) -0.355 | r1-CE -0.072
+rough 31         <a> 0.224 supmu 0.40 M 1.19 CE 0.87 | r1 1.109 lamQ 0.909 | r1/lamQ 1.220  r1(1+<a>)/lamQ 1.493 | lamQ-(1-a^2) -0.040 | r1-CE +0.235
+long 1 2.4 0     <a> 0.373 supmu 0.53 M 2.40 CE 1.20 | r1 3.590 lamQ 3.298 | r1/lamQ 1.088  r1(1+<a>)/lamQ 1.494 | lamQ-(1-a^2) +2.437 | r1-CE +2.390
+rough 34         <a> 0.295 supmu 0.45 M 1.64 CE 1.02 | r1 1.868 lamQ 1.559 | r1/lamQ 1.198  r1(1+<a>)/lamQ 1.552 | lamQ-(1-a^2) +0.646 | r1-CE +0.848
+rough 23         <a> 0.317 supmu 0.50 M 2.33 CE 1.13 | r1 2.856 lamQ 2.223 | r1/lamQ 1.285  r1(1+<a>)/lamQ 1.691 | lamQ-(1-a^2) +1.323 | r1-CE +1.724
+long 0.5 2 0     <a> 0.195 supmu 0.52 M 2.00 CE 1.41 | r1 5.073 lamQ 3.274 | r1/lamQ 1.550  r1(1+<a>)/lamQ 1.852 | lamQ-(1-a^2) +2.312 | r1-CE +3.659
+rough 7          <a> 0.195 supmu 0.33 M 0.98 CE 0.95 | r1 1.438 lamQ 0.860 | r1/lamQ 1.672  r1(1+<a>)/lamQ 1.999 | lamQ-(1-a^2) -0.102 | r1-CE +0.492
+unresolved ['rough 0', 'rough 9', 'rough 12', 'rough 24', 'rough 27', 'rough 33', 'long 0.5 1.6 0', 'long 0.5 2 0.4', 'long 0.5 2.4 0', 'long 0.5 2.4 -0.4', 'long 0.5 3 0.2', 'long 0.5 4 0', 'long 1 2 0.4', 'long 1 2.4 -0.4', 'long 1 3 0.2', 'long 1 4 0', 'long 2 2.4 -0.4', 'long 2 3 0.2', 'long 2 4 0', 'long 0.5 3 0', 'long 1 3 0', 'long 3 4 0', 'long 3 2.8 0.4', 'long 3 2.4 0.6', 'long 3 2.4 0.8', 'long 2.5 2 0.6', 'long 2.5 2.4 0.4']
+66 alternating; Spearman with r1: {'a': np.float64(0.719), 'supmu': np.float64(0.911), 'M': np.float64(0.716), 'CE': np.float64(0.983)} lamQ 0.968
+78 all; Spearman with r1: a 0.674 CE 0.981 lamQ 0.970
+lamQ/(1+a)>max(CE,1-a) agrees with r1>max(CE,1-a) in 70 of 78 false positive 0
+lamQ>max(CE,1-a) agrees with r1>max(CE,1-a) in 74 of 78 false positive 3
+a>1/3 agrees with r1>max(CE,1-a) in 70 of 78 false positive 1

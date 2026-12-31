@@ -1,0 +1,36 @@
+pulse 0.3 400 errors (4.1) 4.0e-06, d(4.1) 4.6e-06, (4.2) -1.3e-06, shift -2.7e-08 | kappa 0.0249 a/k 1.578 b/k 0.098 c/k -0.676 sum 0.9999 neg.share 0.000
+pulse 0.3 800 errors (4.1) 9.9e-07, d(4.1) 1.1e-06, (4.2) -3.3e-07, shift -6.7e-09 | kappa 0.0249 a/k 1.578 b/k 0.098 c/k -0.676 sum 1.0000 neg.share 0.000
+pulse 0.3 1600 errors (4.1) 2.5e-07, d(4.1) 2.9e-07, (4.2) -8.3e-08, shift -1.7e-09 | kappa 0.0249 a/k 1.578 b/k 0.098 c/k -0.676 sum 1.0000 neg.share 0.000
+pulse 0.8 400 errors (4.1) 1.7e-05, d(4.1) -3.5e-05, (4.2) 3.0e-07, shift -4.0e-07 | kappa 0.5043 a/k 1.286 b/k -0.049 c/k -0.238 sum 1.0001 neg.share 0.197
+pulse 0.8 800 errors (4.1) 4.1e-06, d(4.1) -7.8e-06, (4.2) -4.7e-08, shift -1.0e-07 | kappa 0.5043 a/k 1.286 b/k -0.049 c/k -0.238 sum 1.0000 neg.share 0.197
+pulse 0.8 1600 errors (4.1) 9.8e-07, d(4.1) -2.1e-07, (4.2) -1.5e-07, shift -2.5e-08 | kappa 0.5042 a/k 1.286 b/k -0.049 c/k -0.238 sum 1.0000 neg.share 0.197
+pulse 0.99 400 errors (4.1) -3.8e-05, d(4.1) -3.2e-03, (4.2) 8.0e-06, shift -1.2e-06 | kappa 14.9240 a/k 1.040 b/k -0.027 c/k -0.012 sum 1.0002 neg.share 0.357
+pulse 0.99 800 errors (4.1) -1.1e-05, d(4.1) -7.9e-04, (4.2) 1.5e-06, shift -2.9e-07 | kappa 14.9235 a/k 1.039 b/k -0.027 c/k -0.012 sum 1.0001 neg.share 0.357
+pulse 0.99 1600 errors (4.1) -3.3e-06, d(4.1) -1.2e-04, (4.2) -3.4e-07, shift -7.3e-08 | kappa 14.9233 a/k 1.039 b/k -0.027 c/k -0.012 sum 1.0000 neg.share 0.357
+osc 0.3 400 errors (4.1) 4.4e-06, d(4.1) 6.3e-06, (4.2) -9.0e-07, shift -1.3e-07 | kappa 0.0544 a/k 1.355 b/k 0.054 c/k -0.409 sum 0.9999 neg.share 0.000
+osc 0.3 800 errors (4.1) 1.1e-06, d(4.1) 1.6e-06, (4.2) -2.3e-07, shift -3.4e-08 | kappa 0.0544 a/k 1.355 b/k 0.054 c/k -0.409 sum 1.0000 neg.share 0.000
+osc 0.3 1600 errors (4.1) 2.8e-07, d(4.1) 4.1e-07, (4.2) -5.6e-08, shift -8.4e-09 | kappa 0.0544 a/k 1.355 b/k 0.054 c/k -0.409 sum 1.0000 neg.share 0.000
+osc 0.8 400 errors (4.1) 3.1e-05, d(4.1) 2.9e-05, (4.2) -2.6e-06, shift -1.3e-06 | kappa 1.2136 a/k 1.139 b/k -0.009 c/k -0.131 sum 1.0000 neg.share 0.055
+osc 0.8 800 errors (4.1) 7.7e-06, d(4.1) 7.3e-06, (4.2) -6.6e-07, shift -3.2e-07 | kappa 1.2140 a/k 1.139 b/k -0.009 c/k -0.131 sum 1.0000 neg.share 0.055
+osc 0.8 1600 errors (4.1) 1.9e-06, d(4.1) 2.8e-06, (4.2) -1.9e-07, shift -7.9e-08 | kappa 1.2142 a/k 1.139 b/k -0.009 c/k -0.131 sum 1.0000 neg.share 0.055
+osc 0.99 400 errors (4.1) 1.2e-05, d(4.1) 1.5e-02, (4.2) 1.5e-05, shift -2.3e-06 | kappa 48.3275 a/k 1.007 b/k -0.002 c/k -0.005 sum 0.9997 neg.share 0.051
+osc 0.99 800 errors (4.1) 3.1e-06, d(4.1) 4.0e-03, (4.2) 3.8e-06, shift -5.8e-07 | kappa 48.5729 a/k 1.007 b/k -0.002 c/k -0.005 sum 0.9999 neg.share 0.051
+osc 0.99 1600 errors (4.1) 8.1e-07, d(4.1) 1.2e-03, (4.2) 9.6e-07, shift -1.4e-07 | kappa 48.7017 a/k 1.007 b/k -0.002 c/k -0.005 sum 1.0000 neg.share 0.051
+2 pulses 0.3 400 errors (4.1) 5.2e-06, d(4.1) 6.5e-06, (4.2) -1.5e-06, shift 1.2e-08 | kappa 0.0398 a/k 1.449 b/k 0.092 c/k -0.541 sum 0.9999 neg.share 0.000
+2 pulses 0.3 800 errors (4.1) 1.3e-06, d(4.1) 1.6e-06, (4.2) -3.7e-07, shift 3.1e-09 | kappa 0.0398 a/k 1.449 b/k 0.092 c/k -0.541 sum 1.0000 neg.share 0.000
+2 pulses 0.3 1600 errors (4.1) 3.2e-07, d(4.1) 4.1e-07, (4.2) -9.3e-08, shift 7.8e-10 | kappa 0.0398 a/k 1.449 b/k 0.092 c/k -0.541 sum 1.0000 neg.share 0.000
+2 pulses 0.8 400 errors (4.1) 3.2e-05, d(4.1) 6.3e-06, (4.2) -2.4e-06, shift 4.3e-07 | kappa 0.9004 a/k 1.190 b/k -0.020 c/k -0.170 sum 1.0000 neg.share 0.153
+2 pulses 0.8 800 errors (4.1) 7.7e-06, d(4.1) 1.8e-06, (4.2) -6.4e-07, shift 1.1e-07 | kappa 0.9003 a/k 1.190 b/k -0.020 c/k -0.170 sum 1.0000 neg.share 0.153
+2 pulses 0.8 1600 errors (4.1) 1.9e-06, d(4.1) 1.8e-06, (4.2) -2.2e-07, shift 2.7e-08 | kappa 0.9003 a/k 1.190 b/k -0.020 c/k -0.170 sum 1.0000 neg.share 0.153
+2 pulses 0.99 400 errors (4.1) -1.8e-05, d(4.1) -4.2e-03, (4.2) 1.6e-05, shift 1.1e-06 | kappa 43.7667 a/k 1.010 b/k -0.005 c/k -0.005 sum 1.0001 neg.share 0.147
+2 pulses 0.99 800 errors (4.1) -6.9e-06, d(4.1) -1.0e-03, (4.2) 4.3e-06, shift 2.6e-07 | kappa 43.7835 a/k 1.010 b/k -0.005 c/k -0.005 sum 1.0000 neg.share 0.147
+2 pulses 0.99 1600 errors (4.1) -2.3e-06, d(4.1) -1.9e-04, (4.2) 1.1e-06, shift 6.6e-08 | kappa 43.7927 a/k 1.010 b/k -0.005 c/k -0.005 sum 1.0000 neg.share 0.147
+far 0.3 400 errors (4.1) 7.5e-06, d(4.1) 8.7e-06, (4.2) -3.4e-06, shift -2.4e-08 | kappa 0.0044 a/k 1.778 b/k 0.156 c/k -0.936 sum 0.9994 neg.share 0.000
+far 0.3 800 errors (4.1) 1.9e-06, d(4.1) 2.2e-06, (4.2) -8.6e-07, shift -5.9e-09 | kappa 0.0044 a/k 1.779 b/k 0.156 c/k -0.935 sum 0.9999 neg.share 0.000
+far 0.3 1600 errors (4.1) 4.7e-07, d(4.1) 5.4e-07, (4.2) -2.1e-07, shift -1.5e-09 | kappa 0.0044 a/k 1.779 b/k 0.156 c/k -0.935 sum 1.0000 neg.share 0.000
+far 0.8 400 errors (4.1) 3.1e-05, d(4.1) -3.9e-05, (4.2) 7.3e-06, shift -2.4e-07 | kappa 0.0661 a/k 1.599 b/k -0.160 c/k -0.438 sum 1.0003 neg.share 0.307
+far 0.8 800 errors (4.1) 7.7e-06, d(4.1) -9.7e-06, (4.2) 1.7e-06, shift -6.2e-08 | kappa 0.0661 a/k 1.599 b/k -0.160 c/k -0.438 sum 1.0001 neg.share 0.307
+far 0.8 1600 errors (4.1) 1.9e-06, d(4.1) -1.6e-06, (4.2) 2.1e-07, shift -1.6e-08 | kappa 0.0661 a/k 1.599 b/k -0.160 c/k -0.438 sum 1.0000 neg.share 0.307
+far 0.99 400 errors (4.1) -1.8e-06, d(4.1) -8.2e-04, (4.2) 6.5e-05, shift -8.3e-07 | kappa 0.5467 a/k 1.353 b/k -0.271 c/k -0.081 sum 1.0012 neg.share 0.471
+far 0.99 800 errors (4.1) -1.5e-06, d(4.1) -2.0e-04, (4.2) 1.4e-05, shift -2.1e-07 | kappa 0.5467 a/k 1.352 b/k -0.271 c/k -0.081 sum 1.0003 neg.share 0.471
+far 0.99 1600 errors (4.1) -6.3e-07, d(4.1) -3.0e-05, (4.2) 4.2e-07, shift -5.4e-08 | kappa 0.5467 a/k 1.352 b/k -0.271 c/k -0.081 sum 1.0001 neg.share 0.471

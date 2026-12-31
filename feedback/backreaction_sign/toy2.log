@@ -1,0 +1,8 @@
+admissible 1953
+F0 not >0 orientation -1 n 106 no growth at eps=1: 37 min second rate -18.939
+   example [-18.9388, 0.0, 0.0, -1.0, -0.4882, -0.0822, -0.0498, 2.3746, 2.4635, 75.4222, 13.1512, 2.4095]
+F0 not >0 orientation 1 n 1143 no growth at eps=1: 3 min second rate -340.847
+   example [-340.8469, 0.0, 0.0, 1.0, 1.3056, -0.0114, -0.1917, 2.6217, 2.5176, 13.7766, 5.8852, 2.9906]
+F0>0 orientation -1 n 704 no growth at eps=1: 152 min second rate -535.46
+   example [-535.4596, 1.0, 0.0, -1.0, -0.497, 0.1714, 0.2102, 0.7255, 2.7908, 7.6708, -3.0832, 5.2638]
+F0>0 orientation 1 n 0 no growth at eps=1: 0 min second rate None

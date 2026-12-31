@@ -1,0 +1,6 @@
+F(H)=4 pi/2: al=0.0418279 b=-1.1091269 cutoff 1e-05 | exterior min A=0.7935, max 2m/r=0.2065, 2m/r at N=0.0837, at H=0.0000; F_w(H)=-2.70426
+F(H)=4 pi/2: al=0.0418279 b=-1.1091269 cutoff 3e-06 | exterior min A=0.7935, max 2m/r=0.2065, 2m/r at N=0.0837, at H=0.0000; F_w(H)=-2.70426
+F(H)=5 pi/2: al=0.0603770 b=-1.1641267 cutoff 1e-05 | exterior min A=0.6418, max 2m/r=0.3582, 2m/r at N=0.1208, at H=0.1208; F_w(H)=-1.16413
+F(H)=5 pi/2: al=0.0603770 b=-1.1641267 cutoff 3e-06 | exterior min A=0.6418, max 2m/r=0.3582, 2m/r at N=0.1208, at H=0.1208; F_w(H)=-1.16413
+al=0.060377 F_w at 1+w=1e-2..1e-8: [np.float64(-1.18138), np.float64(-1.1643), np.float64(-1.16413), np.float64(-1.16413)]  log slope expected -2.5330059450073542e-09
+al=0.030000 F_w at 1+w=1e-2..1e-8: [np.float64(-3.34024), np.float64(-5.56244), np.float64(-7.81319), np.float64(-10.06577)]  log slope expected -0.4891528207378012

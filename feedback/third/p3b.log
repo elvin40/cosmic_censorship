@@ -1,0 +1,9 @@
+   it  0 res 3.701e-03 lin 4.4e-06 step 1.67e-03 lam 0.5 P 11.32495217 smin 5.5e-03 steps 151
+   it  1 res 1.534e-03 lin 1.7e-06 step 8.40e-04 lam 0.5 P 11.32492082 smin 5.2e-03 steps 151
+   it  2 res 1.071e-03 lin 2.0e-06 step 4.19e-04 lam 1 P 11.32493920 smin 5.2e-03 steps 151
+   it  3 res 6.366e-04 lin 2.1e-06 step 3.16e-05 lam 1 P 11.32496598 smin 5.2e-03 steps 151
+   it  4 res 2.813e-06 lin 2.1e-06 step 7.89e-06 lam 0.000977 P 11.32497122 smin 5.2e-03 steps 151
+RESULT P3b K 48 False res 2.81e-06 {'P': 11.324971222, 'a': 0.76768216504, 'amin': 0.33392080082, 'amax': 0.99154849246, 'mu': 0.54829132001, 'swing': 11.777172762, 'tail0': 8.0263688152e-06, 'tail1': 1.897746019e-08}
+   it  0 res 4.560e-03 lin 5.9e-06 step 2.17e-04 lam 1 P 11.32497122 smin 6.1e-03 steps 177
+   it  1 res 5.750e-04 lin 2.3e-07 step 1.44e-04 lam 1 P 11.32486426 smin 5.2e-03 steps 199
+   it  2 res 1.856e-05 lin 2.1e-07 step 3.71e-06 lam 1 P 11.32497110 smin 5.2e-03 steps 195

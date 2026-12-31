@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "<repo>/feedback/stable_naked/beta.py", line 7, in <module>
+    try: G2=Grid(max(8,int(np.ceil(v[-1]/1.6))),12); w=newton(G2,regrid(G,v,G2),n,lam); G,v,a=G2,w,n; q=min(q*1.3,.1)
+                                                       ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/feedback/stable_naked/hom.py", line 45, in newton
+    raise RuntimeError('newton %.1e'%abs(d).max())
+RuntimeError: newton 1.3e+00

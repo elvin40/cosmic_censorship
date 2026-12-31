@@ -1,0 +1,5 @@
+mu 1/2 c1 2/5 c2 1/10 margin -3.41e-02 exact den None
+mu 1/2 c1 2/5 c2 1/5 margin -4.74e-02 exact den None
+mu 1/2 c1 2/5 c2 3/10 margin -6.11e-02 exact den None
+mu 1/2 c1 1/2 c2 1/10 margin -4.17e-02 exact den None
+mu 1/2 c1 9/20 c2 1/5 margin -5.10e-02 exact den None

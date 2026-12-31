@@ -1,0 +1,7 @@
+trace 0
+div (0 on constraint): -Derivative(f(r), r)
+rr eigenvalue mu at a rational (p,q) = -2.5833333333333333333  expected s(s+n) at s=-1 (gauge solution fixes the constant): -2.5833333333333333333 ; roots of s(s+n)=1-n: -1 and -31/12
+rr eigenvalue mu at a rational (p,q) = -2.5833333333333333333  expected s(s+n) at s=-1 (gauge solution fixes the constant): -2.5833333333333333333 ; roots of s(s+n)=1-n: -1 and -31/12
+u_tt-Lap u-e^{2u}= 0
+shift 1/T: 0  log partner log(T^2-x^2)/T: 0  1/T-term of log T/T alone: -3/T**3
+Kasner sums 1 1  rate 2/(D - 1)  (1-p1)/(1-p2)= 2*(D - 2)/(D - 3)

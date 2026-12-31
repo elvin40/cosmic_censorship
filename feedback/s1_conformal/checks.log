@@ -1,0 +1,9 @@
+u on hyperboloid: a**2*x/2 - a**4*x**3/8 + O(x**4)
+radial system regular from scri; Psi4 absent from every radial source
+n 0 scaled size v^ -3  allowed growth of B_n: v^ 3
+n 1 scaled size v^ -5/2  allowed growth of B_n: v^ 5/2
+n 2 scaled size v^ -2  allowed growth of B_n: v^ 2
+n 3 scaled size v^ -3/2  allowed growth of B_n: v^ 3/2
+n 4 scaled size v^ -1  allowed growth of B_n: v^ 1
+worst linear L2 factor M^ -1/2
+curvature in rest frame ~ e^ 0 ; r_Bondi^3|Psi2| ~ e^ 3 ; cell size^2*curv at fixed d ~ v

@@ -1,0 +1,4 @@
+b_reg=b+ at k^2 = 0.18667602539062497
+|B+_reg| = 0.0013832507164514508
+center side: e^{2lam} < 1+k^2 always: True
+exterior: dth/ds>0 on th=1/k: True

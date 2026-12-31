@@ -1,0 +1,10 @@
+1a Ric+Lambda g=0 : ok
+1b r^2 box(C t*+f0) = d/dr[-r^2 mu f0' + r^2 (mu F) C] : ok; mu F = +-1 at the horizons with opposite signs, so C=0
+2  delta_g G_g(2 dphi dphi) = 2 (Box_g phi) dphi : ok
+3  coefficient of r^-1 from u_00 : -4*(F_x1*U_x1 + F_x1x1*U)
+3  coefficient of r^-1 from u_01 : 0
+3  coefficient of r^-1 from u_11 : 0
+3  coefficient of r^-1 from u_02 : 0
+3  coefficient of r^-1 from u_12 : 0
+3  coefficient of r^-1 from u_22 : -F_x1*U_x0
+4  R_vv = -(2 Om^2/r) d_v(r_v/Om^2);  R_thth = 1+(4/Om^2) d_v(r r_u) : ok, so d_v(r r_u) = -(Om^2/4)(1-Lambda r^2) and d_v(r_v/Om^2) = -(r/Om^2) phi_v^2

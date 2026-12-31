@@ -1,0 +1,15 @@
+eps 1e-02 N 801 s_R 0.44881 K2max 2.401 Z 0.484 max mu 0.270 | W/s^2 min rel step 2.138e-09 at s/sR 0.030 1-v=9.37e-01 K=0.000 | min dlogK/dlogs 2.0000 at s/sR 0.030 1-v=9.4e-01 K=2.28e-10
+eps 1e-02 N 1601 s_R 0.44887 K2max 2.401 Z 0.484 max mu 0.271 | W/s^2 min rel step 2.108e-09 at s/sR 0.030 1-v=9.37e-01 K=0.000 | min dlogK/dlogs 2.0000 at s/sR 0.030 1-v=9.4e-01 K=2.26e-10
+eps 1e-02 N 3201 s_R 0.44891 K2max 2.401 Z 0.484 max mu 0.271 | W/s^2 min rel step 2.099e-09 at s/sR 0.030 1-v=9.37e-01 K=0.000 | min dlogK/dlogs 2.0000 at s/sR 0.030 1-v=9.4e-01 K=2.25e-10
+eps 1e-04 N 801 s_R 0.26331 K2max 6.906 Z 0.479 max mu 0.259 | W/s^2 min rel step 1.556e-09 at s/sR 0.030 1-v=9.24e-01 K=0.000 | min dlogK/dlogs 2.0000 at s/sR 0.030 1-v=9.2e-01 K=1.66e-10
+eps 1e-04 N 1601 s_R 0.26334 K2max 6.906 Z 0.479 max mu 0.260 | W/s^2 min rel step 1.533e-09 at s/sR 0.030 1-v=9.24e-01 K=0.000 | min dlogK/dlogs 2.0000 at s/sR 0.030 1-v=9.2e-01 K=1.64e-10
+eps 1e-04 N 3201 s_R 0.26336 K2max 6.906 Z 0.479 max mu 0.260 | W/s^2 min rel step 1.527e-09 at s/sR 0.030 1-v=9.24e-01 K=0.000 | min dlogK/dlogs 2.0000 at s/sR 0.030 1-v=9.2e-01 K=1.64e-10
+eps 1e-06 N 801 s_R 0.20368 K2max 11.512 Z 0.478 max mu 0.252 | W/s^2 min rel step 1.276e-09 at s/sR 0.030 1-v=9.18e-01 K=0.000 | min dlogK/dlogs 2.0000 at s/sR 0.030 1-v=9.2e-01 K=1.36e-10
+eps 1e-06 N 1601 s_R 0.20371 K2max 11.511 Z 0.478 max mu 0.253 | W/s^2 min rel step 1.257e-09 at s/sR 0.030 1-v=9.18e-01 K=0.000 | min dlogK/dlogs 2.0000 at s/sR 0.030 1-v=9.2e-01 K=1.35e-10
+eps 1e-06 N 3201 s_R 0.20373 K2max 11.511 Z 0.478 max mu 0.254 | W/s^2 min rel step 1.252e-09 at s/sR 0.030 1-v=9.18e-01 K=0.000 | min dlogK/dlogs 2.0000 at s/sR 0.030 1-v=9.2e-01 K=1.34e-10
+eps 1e-08 N 801 s_R 0.17237 K2max 16.121 Z 0.479 max mu 0.247 | W/s^2 min rel step 1.088e-09 at s/sR 0.030 1-v=9.14e-01 K=0.000 | min dlogK/dlogs 2.0000 at s/sR 0.030 1-v=9.1e-01 K=1.16e-10
+eps 1e-08 N 1601 s_R 0.17240 K2max 16.119 Z 0.479 max mu 0.248 | W/s^2 min rel step 1.072e-09 at s/sR 0.030 1-v=9.14e-01 K=0.000 | min dlogK/dlogs 2.0000 at s/sR 0.030 1-v=9.1e-01 K=1.15e-10
+eps 1e-08 N 3201 s_R 0.17241 K2max 16.118 Z 0.479 max mu 0.249 | W/s^2 min rel step 1.068e-09 at s/sR 0.030 1-v=9.14e-01 K=0.000 | min dlogK/dlogs 2.0000 at s/sR 0.030 1-v=9.1e-01 K=1.14e-10
+eps 1e-10 N 801 s_R 0.15227 K2max 20.731 Z 0.481 max mu 0.242 | W/s^2 min rel step 9.485e-10 at s/sR 0.030 1-v=9.12e-01 K=0.000 | min dlogK/dlogs 2.0000 at s/sR 0.030 1-v=9.1e-01 K=1.01e-10
+eps 1e-10 N 1601 s_R 0.15230 K2max 20.727 Z 0.481 max mu 0.243 | W/s^2 min rel step 9.348e-10 at s/sR 0.030 1-v=9.12e-01 K=0.000 | min dlogK/dlogs 2.0000 at s/sR 0.030 1-v=9.1e-01 K=1.00e-10
+eps 1e-10 N 3201 s_R 0.15232 K2max 20.726 Z 0.481 max mu 0.244 | W/s^2 min rel step 9.309e-10 at s/sR 0.030 1-v=9.12e-01 K=0.000 | min dlogK/dlogs 2.0000 at s/sR 0.030 1-v=9.1e-01 K=9.98e-11

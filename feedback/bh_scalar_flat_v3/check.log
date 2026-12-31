@@ -1,0 +1,9 @@
+1 weights ok
+2 multiplier ok (needs s>1)
+3 commutators ok
+4 imag 1.8291044801331484e-16  sup on y<0 1.0063429871567621e-11  sup 2.1682121248217876
+   |psihat-1| at 0.001 6.15e-12
+   |psihat-1| at 0.0001 1.35e-33
+5 Kerr trapped spheres ok
+8 index sets ok
+all ok

@@ -1,0 +1,38 @@
+✔ [18505/18511] Built Interior.TheoremA (12s)
+⚠ [18507/18511] Built Interior.Example2 (9.0s)
+warning: Interior/Example2.lean:141:0: Definition `main_example` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+warning: Interior/Example2.lean:144:0: Definition `hyps_example` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+warning: Interior/Example2.lean:265:0: Definition `theoremA_example` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+ℹ [18509/18511] Built Interior.Audit (91s)
+info: Interior/Audit.lean:7:0: 'Interior.brouwer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Interior/Audit.lean:8:0: 'Interior.selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Interior/Audit.lean:9:0: 'Interior.Hyp.bootstrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Interior/Audit.lean:10:0: 'Interior.existence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Interior/Audit.lean:11:0: 'Interior.lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Interior/Audit.lean:12:0: 'Interior.graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Interior/Audit.lean:13:0: 'Interior.Example.graph_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Interior/Audit.lean:15:0: 'Interior.chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Interior/Audit.lean:16:0: 'Interior.tangent_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Interior/Audit.lean:17:0: 'Interior.Split.intertwine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Interior/Audit.lean:18:0: 'Interior.exists_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Interior/Audit.lean:19:0: 'Interior.Reduced.hyp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Interior/Audit.lean:20:0: 'Interior.reduced_hyps' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Interior/Audit.lean:21:0: 'Interior.reduced_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Interior/Audit.lean:22:0: 'Interior.two_orbits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Interior/Audit.lean:23:0: 'Interior.theoremA' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Interior/Audit.lean:24:0: 'Interior.theoremA_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Interior/Audit.lean:25:0: 'Interior.LineThin.shy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Interior/Audit.lean:26:0: 'Interior.LineThin.random' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Interior/Audit.lean:27:0: 'Interior.selection_param' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Interior/Audit.lean:28:0: 'Interior.theorem4' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Interior/Audit.lean:29:0: 'Interior.Example2.main_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Interior/Audit.lean:30:0: 'Interior.Example2.theoremA_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (18511 jobs).
+
+[exited with code 0]

@@ -1,0 +1,8 @@
+n 1 H 1.722726 <a> 0.386145 beta 0.6290 log-period of |p| 1.0575 check: T shift per period 1.722727, K shift 0.665188 (exact 0.665222)
+diagonal p=q: S=|p|dK_c/dp min -1.0403 max 2.2462 mean 0.6271 (beta) share of period with S<0: 0.360
+diagonal: p^2 F''/F max 16.5568 min -5.9466 (concavity needs <=0)
+interior: min S -3.7862 at t/H 0.943 |q|/|p| 0.325 x 0.377;  max S 2.809; share of (p,q) with S<0 0.514
+n 1 H 1.722726 <a> 0.386145 beta 0.6290 log-period of |p| 1.0575 check: T shift per period 1.722726, K shift 0.665225 (exact 0.665222)
+diagonal p=q: S=|p|dK_c/dp min -1.0407 max 2.2465 mean 0.6279 (beta) share of period with S<0: 0.355
+diagonal: p^2 F''/F max 16.5666 min -5.9477 (concavity needs <=0)
+interior: min S -3.8237 at t/H 0.893 |q|/|p| 0.268 x 0.445;  max S 2.809; share of (p,q) with S<0 0.563

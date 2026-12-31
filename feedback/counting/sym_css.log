@@ -1,0 +1,7 @@
+S' on S=0: -K*(K*p - p - 1)*(4*K*p**2 - 4*p**2 - 4*p - 1)/(2*K*p - 2*p - 1)**3
+(zeta+theta)/(zeta-theta) + S/(w+K) = 0
+A^2/(A^2-NB) null form: (f_u*r_v + f_v*r_u)**2/(f_u*r_v - f_v*r_u)**2
+G'/G numerator: -2*K**4*p**2*w - K**4*p - 4*K**3*p**2*w**3 + 4*K**3*p**2*w - 6*K**3*p*w**2 + 4*K**3*p*w + K**3*p - 2*K**3*w + 2*K**3 - 2*K**2*p**2*w**4 + 8*K**2*p**2*w**3 - 2*K**2*p**2*w - 2*K**2*p*w**3 + 7*K**2*p*w**2 - 4*K**2*p*w + 4*K*p**2*w**4 - 4*K*p**2*w**3 + 2*K*p*w**3 - K*p*w**2 - 2*p**2*w**4
+denominator: K*(K - 1)*(K + w)*(2*K*p*w + K - 2*p*w - w)
+ODE form check: 0
+numerator in region (tau): -K**2*(w - 1)*(K**2*tau**2*w - K**2*tau**2 + K**2*tau*w + K**2*tau + 2*K*tau**2*w**3 - 2*K*tau**2*w**2 + 6*K*tau*w**3 + 2*K*tau*w**2 - 4*K*tau*w + 4*K*w**3 + 8*K*w**2 + 4*K*w + tau**2*w**4 - tau**2*w**3 + 2*tau*w**4 + tau*w**3 - tau*w**2)/(2*w*(w + 1)**2)

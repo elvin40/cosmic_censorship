@@ -1,0 +1,10 @@
+model: variables 10213 rows 31573 nonzeros 7.36e+06 footprint 0.52 GB
+status Solved iterations 32 footprint 1.60 GB
+joint 0 theta -0.0012577957023210812 134s
+model: variables 10213 rows 31573 nonzeros 7.27e+06 footprint 1.60 GB
+status Solved iterations 35 footprint 1.62 GB
+joint 1 theta 0.006421625400776107 247s
+model: variables 10213 rows 31573 nonzeros 7.22e+06 footprint 1.71 GB
+status Solved iterations 33 footprint 1.63 GB
+joint 2 theta -0.0006874873459334731 355s
+model: variables 10213 rows 31573 nonzeros 7.22e+06 footprint 1.63 GB

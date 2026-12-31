@@ -1,0 +1,18 @@
+background Ric-2dphi dphi = [[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]]
+mu = r**2/(4*eta**2)
+R01 = -2*Derivative(Z(eta, r), eta, r) + Derivative(n(eta, r), r)/eta
+R01 with n=2 eta Z_eta : 0
+E00,E11,E22 in terms of D:
+   2*eta*Derivative(Z(eta, r), eta, (r, 2)) + 4*eta*Derivative(Z(eta, r), eta, r)/r + Derivative(D(eta, r), eta) + D(eta, r)/(2*eta) + 3*Derivative(Z(eta, r), eta)/(2*eta)
+   (-2*eta*r*(2*eta*Derivative(Z(eta, r), eta, (r, 2)) + Derivative(D(eta, r), eta) + 2*Derivative(Z(eta, r), (r, 2))) + 4*eta*(-Derivative(Z(eta, r), r) + Derivative(b(eta, r), eta)) - 3*r*D(eta, r) + 3*r*Derivative(Z(eta, r), eta) + 4*b(eta, r))/(2*eta*r)
+   r*(-2*eta*(2*eta*Derivative(Z(eta, r), eta, r) + r*Derivative(Z(eta, r), (r, 2)) + 3*Derivative(Z(eta, r), r) + Derivative(b(eta, r), eta)) - r*D(eta, r) + 3*r*Derivative(Z(eta, r), eta) - 2*b(eta, r))/(2*eta)
+Hamiltonian: -4*Derivative(Z(eta, r), (r, 2)) - 8*Derivative(Z(eta, r), r)/r - 2*D(eta, r)/eta + 6*Derivative(Z(eta, r), eta)/eta
+D = [-2*eta*Derivative(Z(eta, r), (r, 2)) - 4*eta*Derivative(Z(eta, r), r)/r + 3*Derivative(Z(eta, r), eta)]
+E00 = 3*(eta*r*Derivative(Z(eta, r), (eta, 2)) - eta*r*Derivative(Z(eta, r), (r, 2)) - 2*eta*Derivative(Z(eta, r), r) + r*Derivative(Z(eta, r), eta))/(eta*r)
+E11 = -(-4*eta**2*Derivative(Z(eta, r), eta, r) + 3*eta*r*Derivative(Z(eta, r), (eta, 2)) - 3*eta*r*Derivative(Z(eta, r), (r, 2)) - 8*eta*Derivative(Z(eta, r), r) - 2*eta*Derivative(b(eta, r), eta) + 3*r*Derivative(Z(eta, r), eta) - 2*b(eta, r))/(eta*r)
+E22 = -r*(2*eta**2*Derivative(Z(eta, r), eta, r) + eta*Derivative(Z(eta, r), r) + eta*Derivative(b(eta, r), eta) + b(eta, r))/eta
+h_R-claimed 0  h_RR-claimed 0
+at cone h_R,h_RR (x sqrt3/2): 36*sqrt(2) 2288  poles only at s=2/3 (trapped sphere: r=2|eta|)
+I' on I=0 minus claimed: 0
+w(s) = -s/(3*s - 2)
+FRW solves system: 0  p(s)= (2*s - 1)*(3*s - 2)/(4*s*(1 - s))

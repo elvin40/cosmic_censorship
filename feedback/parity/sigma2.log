@@ -1,0 +1,16 @@
+n=2 N=70 alpha=0.0000 central slope 234.29444 res 1e-06 rho_c 1.00000 F_c-pi/2 1.3e-09 b 0.093139 max(2m/r inside) 0.000 ('exterior', 'naked', np.float64(1.9999899999999993), np.float64(1.0)) rates [59.0701   +0.j      6.3041   +0.j      1.       +0.j
+ -0.5169   +0.j     -1.2422+1070.5361j -1.2422-1070.5361j]
+n=2 N=70 alpha=0.0500 central slope 177.19893 res 1e-05 rho_c 0.94894 F_c-pi/2 2.3e-09 b 0.119392 max(2m/r inside) 0.100 ('exterior', 'naked', np.float64(2.0229260044275894), np.float64(0.8984208707981324)) rates [48.1553   +0.j     17.817 +4542.9778j 17.817 -4542.9778j
+  5.879    +0.j      1.       +0.j     -0.5313   +0.j    ]
+n=2 N=70 alpha=0.1000 central slope 133.87993 res 1e-06 rho_c 0.89519 F_c-pi/2 3.9e-09 b 0.154835 max(2m/r inside) 0.201 ('exterior', 'naked', np.float64(2.090197646205984), np.float64(0.7947120707389959)) rates [41.0701+4547.402j 41.0701-4547.402j 39.275    +0.j     5.4908   +0.j
+  1.       +0.j    -0.547    +0.j   ]
+n=2 N=70 alpha=0.1500 central slope 101.03917 res 8e-07 rho_c 0.83835 F_c-pi/2 1.3e-08 b 0.204032 max(2m/r inside) 0.303 ('exterior', 'naked', np.float64(2.2620749305726306), np.float64(0.6852936718975188)) rates [62.6229+4551.3738j 62.6229-4551.3738j 32.0543   +0.j
+  5.1362   +0.j      1.       +0.j     -0.5641   +0.j    ]
+n=2 N=90 alpha=0.0000 central slope 234.37649 res 1e-05 rho_c 1.00000 F_c-pi/2 -1.4e-08 b 0.093171 max(2m/r inside) 0.000 ('exterior', 'naked', np.float64(1.9999899999999993), np.float64(1.0)) rates [59.0701   +0.j      6.3041   +0.j      1.       +0.j
+ -0.5169   +0.j     -1.2246+1345.1518j -1.2246-1345.1518j]
+n=2 N=90 alpha=0.0500 central slope 177.23046 res 4e-06 rho_c 0.94894 F_c-pi/2 -1.9e-09 b 0.119332 max(2m/r inside) 0.100 ('exterior', 'naked', np.float64(2.022907984300363), np.float64(0.8984215068734058)) rates [48.1553   +0.j     10.5881+5850.9189j 10.5881-5850.9189j
+  5.879    +0.j      1.       +0.j     -0.5313   +0.j    ]
+n=2 N=90 alpha=0.1000 central slope 133.89182 res 1e-05 rho_c 0.89519 F_c-pi/2 4.5e-09 b 0.154803 max(2m/r inside) 0.201 ('exterior', 'naked', np.float64(2.090172257603484), np.float64(0.7947375134166204)) rates [39.275    +0.j     29.2269+5853.4276j 29.2269-5853.4276j
+  5.4908   +0.j      1.       +0.j     -0.547    +0.j    ]
+n=2 N=90 alpha=0.1500 central slope 101.04353 res 4e-06 rho_c 0.83835 F_c-pi/2 7.1e-09 b 0.204087 max(2m/r inside) 0.303 ('exterior', 'naked', np.float64(2.262155842692257), np.float64(0.6853250600665337)) rates [46.5027+5856.037j 46.5027-5856.037j 32.0543   +0.j     5.1362   +0.j
+  1.       +0.j    -0.5641   +0.j   ]

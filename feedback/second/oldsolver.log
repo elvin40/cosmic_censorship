@@ -1,0 +1,2 @@
+old solver 32 72 converged False res 1.6e-02 {'P': 8.125392, 'a': 0.6786333, 'mu': 0.5514299, 'amp': 8.2726821, 'kap': 0.0, 'tail_t': 0.002846, 'tail_x': 1.94e-05}
+old solver 40 88 converged False res 6.1e-03 {'P': 8.0317915, 'a': 0.6748819, 'mu': 0.539367, 'amp': 8.0502359, 'kap': 0.0, 'tail_t': 0.0007198, 'tail_x': 4.7e-06}

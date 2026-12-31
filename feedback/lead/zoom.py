@@ -1,0 +1,30 @@
+"""Restart family on the slice u0: h = B + a*DA + b*DI' + c*DJ' (DI', DJ' = DI, DJ minus their projection on DA). Threshold in a on a fixed grid of rays; jump of u* in b at fixed c."""
+from ev2 import *; from scipy.interpolate import CubicSpline; import json,os
+from multiprocessing import get_context
+_z=np.load('slice_8000.npz'); _r=_z['r']; _D=_z['D'].copy(); K1=_D[1]@_D[0]/(_D[0]@_D[0]); K2=_D[2]@_D[0]/(_D[0]@_D[0]); _D[1]-=K1*_D[0]; _D[2]-=K2*_D[0]
+F=CubicSpline(_r,np.vstack([_z['B'],_D]).T); U0=float(_z['U0'])
+def rgrid(N,a=.3,b=1.5,R=1.94,frac=.8):
+    n=int(N*frac); n1=int((N-n)*.6); n2=N-n-n1; return np.r_[np.arange(1,n1+1)*a/n1,a+(b-a)*np.arange(1,n+1)/n,b+(R-b)*np.arange(1,n2+1)/n2]
+class Fam:
+    def __init__(s,r): s.r=r; s.M=F(r)
+    def h(s,a,b,c): return s.M@np.array([1.,a,b,c])
+    def f(s,a,b,c): return run(s.r,s.h(a,b,c),NS,.9,False)[0]
+    def tune(s,b,c,a0=0.,w=1e-5,tol=1e-17):
+        lo,hi=a0-w,a0+w
+        while s.f(lo,b,c)==1: hi=lo; lo-=w; w*=2
+        while s.f(hi,b,c)!=1: lo=hi; hi+=w; w*=2
+        while hi-lo>tol:
+            m=(lo+hi)/2
+            if m<=lo or m>=hi: break
+            if s.f(m,b,c)==1: hi=m
+            else: lo=m
+        o=run(s.r,s.h(hi,b,c),NS); return dict(a=hi,b=b,c=c,us=o[1],v=float(s.r[min(o[2],len(s.r)-1)]),o=o)
+def summ(q):
+    s=show(dict(b=q['o'],us=q['us'])); return ' '.join('(%s|%s|%s)'%tuple(x[1:]) for x in s[1:])
+def J(a):
+    b,c,N=a; q=Fam(rgrid(N)).tune(b,c); return b,c,q['a'],q['us'],q['v'],summ(q)
+if __name__=='__main__':
+    b0,b1,nb_,c0,c1,nc,N=map(float,sys.argv[1:8]); L=[(b,c,int(N)) for c in np.linspace(c0,c1,int(nc)) for b in np.linspace(b0,b1,int(nb_))]
+    print('K1 K2',K1,K2,abs(_D[1]).max(),abs(_D[2]).max())
+    with get_context('fork').Pool(8) as P:
+        for x in P.imap(J,L): print('b %.3e c %.3e a %.12f u*-u0 %.5f v %.4f %s'%x,flush=True)

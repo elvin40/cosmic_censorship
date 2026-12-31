@@ -1,0 +1,6 @@
+sol/second_K24.npz K 24 P 7.69630819
+ kernel test |M(0)k|/(|M(0)||k|) = 8.3e-07
+ E'(0): numerical/predicted = 1.00096872 sign E'(0) -1.0
+ <a> 0.661013, simple pole of E at 1+<a>
+ signs of E(z)(z-1-<a>): 0.10:+1 0.30:+1 0.36:-1 0.70:-1 1.00:-1 1.20:+1 1.60:+1 1.70:+1 1.80:-1 2.20:-1 2.80:-1 2.95:+1 4.00:+1 6.00:+1
+ sign changes on this list 4  (-1)^changes*sign(E at the right end) = sign E(0+): True

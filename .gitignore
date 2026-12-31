@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+lean/.lake/
+# copyrighted papers stay local
+papers/*.pdf
+nohup.out
+# third-party material and machine-specific files stay local
+feedback/*/lit/
+feedback/*/src/
+feedback/*/refs/
+feedback/rigor/ref/RefA.dat
+feedback/modes/refAB.pkl
+lean/Nontrap/Data.lean
+*.pdf
+*.so
+*.dylib
+*.nbc
+*.nbi

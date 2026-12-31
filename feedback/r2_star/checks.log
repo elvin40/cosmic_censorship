@@ -1,0 +1,14 @@
+identity II residual: 0
+identity II integrated: left -4.3724599314 right -4.3724599314
+Q(u2)-Q(u1)=1.34046 <= J(v1)=11.95792
+max over delta<=1/e of eta/(delta log 1/delta), mu0=1: 0.7311 (<1: criterion silent)
+static: max a=1.1912, a(60)=1.000000
+static: sup of excess int(a-1) over all pairs of spheres = 0.1849; length with |a-1|<.05 up to s=60: 57.78
+self-similar K=0.3333: a_C=0.3333, log-length of {a>1/2} inside C=0.00, max a=0.333, sup excess=0.000
+self-similar K=0.6000: a_C=0.6000, log-length of {a>1/2} inside C=0.04, max a=0.600, sup excess=0.000
+self-similar K=0.8000: a_C=0.8000, log-length of {a>1/2} inside C=0.17, max a=0.800, sup excess=0.000
+self-similar K=0.9000: a_C=0.9000, log-length of {a>1/2} inside C=0.32, max a=0.900, sup excess=0.000
+self-similar K=0.9500: a_C=0.9500, log-length of {a>1/2} inside C=0.46, max a=0.950, sup excess=0.000
+self-similar K=0.9800: a_C=0.9800, log-length of {a>1/2} inside C=0.67, max a=0.980, sup excess=0.000
+self-similar K=0.9900: a_C=0.9900, log-length of {a>1/2} inside C=0.84, max a=0.990, sup excess=0.000
+min eig of sym part of J (>=0): 2.25e-04

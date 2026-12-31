@@ -1,0 +1,8 @@
+20045 500 ray 0.0620 gap red -4.578e-06 core 9.179e-06 gap K2 2.783e-06 K red 0.136092 core 0.136846 | min ratio over rays red 2.672 core 3.532
+20045 1000 ray 0.0620 gap red 9.245e-06 core 9.139e-06 gap K2 2.776e-06 K red 0.136252 core 0.136472 | min ratio over rays red 3.930 core 3.406
+20045 2000 ray 0.0620 gap red 9.090e-06 core 9.128e-06 gap K2 2.774e-06 K red 0.136302 core 0.136364 | min ratio over rays red 3.369 core 3.404
+20285 500 ray 0.0760 gap red -5.568e-05 core 1.652e-05 gap K2 3.115e-06 K red 0.168179 core 0.168640 | min ratio over rays red -17.874 core 4.169
+20285 1000 ray 0.0760 gap red -2.693e-06 core 1.643e-05 gap K2 3.100e-06 K red 0.167722 core 0.168005 | min ratio over rays red -3.726 core 4.005
+20285 2000 ray 0.0760 gap red 1.254e-05 core 1.640e-05 gap K2 3.095e-06 K red 0.167681 core 0.167792 | min ratio over rays red 3.432 core 4.003
+20016 500 ray 0.3700 gap red 5.308e-06 core 5.308e-06 gap K2 5.229e-06 K red 0.002256 core 0.002255 | min ratio over rays red 1.015 core 1.015
+20016 1000 ray 0.3700 gap red 5.324e-06 core 5.324e-06 gap K2 5.245e-06 K red 0.002247 core 0.002247 | min ratio over rays red 1.015 core 1.015

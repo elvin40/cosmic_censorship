@@ -1,0 +1,13 @@
+background: a/eps^2 oscillates by factor 5.66666666455364
+eps^2=0.08 g=f                A(end)=0.550  err e^-2A /eps^2 3.599 | err(e^-2A dA)/eps^2 3.300 (size 0.951) | l(end)/l(0)/e^{2A}-1 = -0.8331, /eps^2 -10.41
+eps^2=0.08 g=cos(3tau)e^-tau  A(end)=0.550  err e^-2A /eps^2 3.599 | err(e^-2A dA)/eps^2 3.516 (size 0.520) | l(end)/l(0)/e^{2A}-1 = -0.8967, /eps^2 -11.21
+eps^2=0.08 g bump at tau=.5   A(end)=0.550  err e^-2A /eps^2 3.599 | err(e^-2A dA)/eps^2 1.406 (size 0.259) | l(end)/l(0)/e^{2A}-1 = -0.8281, /eps^2 -10.35
+eps^2=0.04 g=f                A(end)=0.843  err e^-2A /eps^2 3.453 | err(e^-2A dA)/eps^2 2.790 (size 0.951) | l(end)/l(0)/e^{2A}-1 = -0.7047, /eps^2 -17.62
+eps^2=0.04 g=cos(3tau)e^-tau  A(end)=0.843  err e^-2A /eps^2 3.453 | err(e^-2A dA)/eps^2 3.547 (size 0.520) | l(end)/l(0)/e^{2A}-1 = -0.7649, /eps^2 -19.12
+eps^2=0.04 g bump at tau=.5   A(end)=0.843  err e^-2A /eps^2 3.453 | err(e^-2A dA)/eps^2 1.591 (size 0.259) | l(end)/l(0)/e^{2A}-1 = -0.6916, /eps^2 -17.29
+eps^2=0.02 g=f                A(end)=1.098  err e^-2A /eps^2 3.144 | err(e^-2A dA)/eps^2 2.126 (size 0.951) | l(end)/l(0)/e^{2A}-1 = -0.5218, /eps^2 -26.09
+eps^2=0.02 g=cos(3tau)e^-tau  A(end)=1.098  err e^-2A /eps^2 3.144 | err(e^-2A dA)/eps^2 3.205 (size 0.520) | l(end)/l(0)/e^{2A}-1 = -0.5678, /eps^2 -28.39
+eps^2=0.02 g bump at tau=.5   A(end)=1.098  err e^-2A /eps^2 3.144 | err(e^-2A dA)/eps^2 1.578 (size 0.259) | l(end)/l(0)/e^{2A}-1 = -0.5115, /eps^2 -25.58
+eps^2=0.01 g=f                A(end)=1.276  err e^-2A /eps^2 2.919 | err(e^-2A dA)/eps^2 1.609 (size 0.951) | l(end)/l(0)/e^{2A}-1 = -0.3384, /eps^2 -33.84
+eps^2=0.01 g=cos(3tau)e^-tau  A(end)=1.276  err e^-2A /eps^2 2.919 | err(e^-2A dA)/eps^2 2.888 (size 0.520) | l(end)/l(0)/e^{2A}-1 = -0.3682, /eps^2 -36.82
+eps^2=0.01 g bump at tau=.5   A(end)=1.276  err e^-2A /eps^2 2.919 | err(e^-2A dA)/eps^2 1.693 (size 0.259) | l(end)/l(0)/e^{2A}-1 = -0.3315, /eps^2 -33.15

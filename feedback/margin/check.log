@@ -1,0 +1,20 @@
+Bianchi II, u=2: max |Ricci| at a point (30 digits): 0.e-166
+u=1.61803398874989484820458683437 b=1.0 t=0.0500000000000000027755575615629 R=2/m*1.25: m=0.318548 H=0.410345 m/H=0.776292 max theta=-0.229494 (bound -0.0637096) formula error=7.74e-30
+u=1.61803398874989484820458683437 b=1.0 t=1.0 R=2/m*1.25: m=0.135045 H=0.162866 m/H=0.82918 max theta=-0.0306378 (bound -0.0270091) formula error=1.77e-30
+u=1.61803398874989484820458683437 b=1.0 t=20.0 R=2/m*1.25: m=0.00943358 H=0.0162201 m/H=0.581597 max theta=-0.00227833 (bound -0.00188672) formula error=4.01e-32
+u=3 b=0.699999999999999955591079014994 t=1.0 R=2/m*1.25: m=0.0630178 H=0.231629 m/H=0.272063 max theta=-0.149784 (bound -0.0126036) formula error=1.31e-29
+u=1 b=1.0 t=1.0 R=2/m*1.25: m=0.235702 H=0.157135 m/H=1.5 max theta=-0.0471755 (bound -0.0471405) formula error=9.86e-31
+u=10 b=1.0 t=1.0 R=2/m*1.25: m=0.00637033 H=0.214468 m/H=0.029703 max theta=-0.0150718 (bound -0.00127407) formula error=1.01e-28
+u 1.2 ends 3(1-pmax): 0.82417582 0.096774194  min along transition 0.096774194
+u 1.618 ends 3(1-pmax): 0.57294902 0.57294902  min along transition 0.57294902
+u 2.5 ends 3(1-pmax): 0.30769231 0.63157895  min along transition 0.30769231
+u 10 ends 3(1-pmax): 0.027027027 0.032967033  min along transition 0.027027027
+u 1 1-p3 0.333333 round 2/(1-p3) 6.0  needed radius >= 3.13015  sufficient > 6.0  /u: 3.1302 6.0
+u 1.618 1-p3 0.190983 round 2/(1-p3) 10.4721  needed radius >= 4.27155  sufficient > 6.63311  /u: 2.64 4.0995
+u 2 1-p3 0.142857 round 2/(1-p3) 14.0  needed radius >= 5.03967  sufficient > 7.30368  /u: 2.5198 3.6518
+u 5 1-p3 0.0322581 round 2/(1-p3) 62.0  needed radius >= 11.6903  sufficient > 13.8838  /u: 2.3381 2.7768
+u 10 1-p3 0.00900901 round 2/(1-p3) 222.0  needed radius >= 23.427  sufficient > 25.686  /u: 2.3427 2.5686
+u 100 1-p3 9.90001e-5 round 2/(1-p3) 20202.0  needed radius >= 239.526  sufficient > 241.911  /u: 2.3953 2.4191
+u 1000 1-p3 9.99e-7 round 2/(1-p3) 2.002e+6  needed radius >= 2403.83  sufficient > 2406.23  /u: 2.4038 2.4062
+1/(2phi^2)= 0.1909830056  4phi^2= 10.472136
+violations of min(u_last,u_last next)<=phi: 0

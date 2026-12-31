@@ -1,0 +1,28 @@
+s51 b H 5.64663 kappa 0.80473 <zeta^2> 0.80473 residual 6.4e-02 rates [ 2.3154e+00  1.3089e+00  8.6910e-01  5.5820e-01  3.4580e-01  1.9350e-01
+  3.0000e-04 -0.0000e+00]
+  budget {'mass_in': [0.09810422522674465, 0.2576494063842382], 'passed_per_basic_time': 0.003529403751762982, 'radiated': 0.996470596248237, 'flux_check': 0.9964671203769806, 'loss_per_log': 1.0000000482783211}
+  mode {'rate': 2.3154, 'I2_rate': 2.3154, 'q_zeros': 0, 'marginal_loss': -0.5106, 'one_plus_kappa_minus_loss': 2.3153, 'I1_ratio': 2.3154, 'A_minmax': [0.6166, 1.8262], 'B_minmax': [1.3561, 6.3967], 'focus': 1.7494, 'source': 0.566, 'share_of_amplitude_dir': [1.0393, 2.2511, 6.5685], 'cos': [0.0432, 0.6841, 0.9547]}
+  mode {'rate': 1.3089, 'I2_rate': 1.3088, 'q_zeros': 0, 'marginal_loss': 0.4959, 'one_plus_kappa_minus_loss': 1.3088, 'I1_ratio': 1.3089, 'A_minmax': [-4.5331, 3.0292], 'B_minmax': [-13.1414, 6.5388], 'focus': 2.4639, 'source': -1.155, 'share_of_amplitude_dir': [0.0042, 1.1098, 1.9814], 'cos': [0.1685, 0.6155, 0.6436]}
+  mode {'rate': 0.8691, 'I2_rate': 0.8692, 'q_zeros': 2, 'marginal_loss': None, 'one_plus_kappa_minus_loss': None, 'I1_ratio': 0.8692, 'A_minmax': [-17.3283, 7.6128], 'B_minmax': [-47.442, 27.1292], 'focus': 5.3764, 'source': -4.5072, 'share_of_amplitude_dir': [0.0014, 0.3064, 2.3654], 'cos': [0.0, 0.2356, 0.404]}
+  mode {'rate': 0.5582, 'I2_rate': 0.5583, 'q_zeros': 2, 'marginal_loss': None, 'one_plus_kappa_minus_loss': None, 'I1_ratio': 0.5579, 'A_minmax': [-11.1676, 5.5657], 'B_minmax': [-31.628, 24.9305], 'focus': 2.9124, 'source': -2.3545, 'share_of_amplitude_dir': [0.0003, 0.2545, 4.8107], 'cos': [0.0002, 0.2217, 0.4354]}
+  mode {'rate': 0.3458, 'I2_rate': 0.3458, 'q_zeros': 2, 'marginal_loss': None, 'one_plus_kappa_minus_loss': None, 'I1_ratio': 0.3477, 'A_minmax': [-3.4575, 2.7831], 'B_minmax': [-11.5965, 11.4641], 'focus': 0.8683, 'source': -0.5206, 'share_of_amplitude_dir': [0.0068, 0.3343, 6.8662], 'cos': [0.0006, 0.2027, 0.3983]}
+  mode {'rate': 0.1935, 'I2_rate': 0.1936, 'q_zeros': 2, 'marginal_loss': None, 'one_plus_kappa_minus_loss': None, 'I1_ratio': 0.1932, 'A_minmax': [-1.1796, 1.9863], 'B_minmax': [-5.8868, 6.6368], 'focus': 0.3188, 'source': -0.1256, 'share_of_amplitude_dir': [0.0005, 0.0665, 0.3559], 'cos': [0.0003, 0.1371, 0.2407]}
+  phase, dlogE/ds, gain 1,2,3 (relative) ; e^{lambda H}=4.764e+05, coordinate 3.012
+    0 1.436 1.349e+05 4.754e+05 4.764e+05
+    0.125 1.163 1.009e+05 4.713e+05 4.764e+05
+    0.25 0.9847 5.461e+05 4.768e+05 4.764e+05
+    0.375 0.9899 8.006e+05 4.772e+05 4.764e+05
+    0.5 1.041 9.786e+05 4.773e+05 4.764e+05
+    0.625 1.108 1.166e+06 4.774e+05 4.764e+05
+    0.75 1.232 1.342e+06 4.773e+05 4.764e+05
+    0.875 1.502 1.203e+06 4.769e+05 4.764e+05
+  leading eigenvalue of the compression to 1,2,3 directions, by phase:
+[[ 103147.948   392424.4444  431377.6988]
+ [ 101138.6637  241485.8632  245519.1956]
+ [ 507348.0123  538582.3948  529021.6733]
+ [ 682989.1617  683394.2381  713130.6468]
+ [ 808140.4754  855873.9016  929162.2554]
+ [ 968404.4568 1068537.5203 1231950.7899]
+ [1145891.6659 1271430.203   641409.0712]
+ [1087098.3642 1119836.5081  484149.2404]]
+rss MB 283 2s

@@ -1,0 +1,21 @@
+static Q=0.001 mu=0.01: m=0 at r=0.0093, min F=3.77e-02
+static Q=0.001 mu=0.1: m=0 at r=0.0999, min F=3.24e-04
+static Q=0.001 mu=0.5: m=0 at r=0.5000, min F=4.00e-06
+static Q=0.01 mu=0.01: m=0 at r=0.0152, min F=7.94e-01
+static Q=0.01 mu=0.1: m=0 at r=0.0942, min F=3.13e-02
+static Q=0.01 mu=0.5: m=0 at r=0.4992, min F=4.00e-04
+static Q=0.1 mu=0.01: m=0 at r=0.5000, min F=9.90e-01
+static Q=0.1 mu=0.1: m=0 at r=0.1340, min F=7.32e-01
+static Q=0.1 mu=0.5: m=0 at r=0.4698, min F=3.77e-02
+static Q=0.5 mu=0.01: m=0 at r=0.9614, min F=9.90e-01
+static Q=0.5 mu=0.1: m=0 at r=0.7083, min F=9.00e-01
+static Q=0.5 mu=0.5: m=0 at r=0.4766, min F=3.90e-01
+beta  k^2=beta/(1+beta)  mu_C=beta/(1+2beta)  largest omega allowed by 3w(1+b)<b
+0.01 0.0099 0.0098 0.0033
+0.05 0.0476 0.0455 0.0159
+0.1 0.0909 0.0833 0.0303
+0.25 0.2 0.1667 0.0667
+0.49 0.3289 0.2475 0.1096
+phase shift 0.3 P_u(B(0)-B(t))= 0.04466351087439402 = O(|D|^2), but (2.5) with eps=0 says 0
+phase shift 0.1 P_u(B(0)-B(t))= 0.0049958347219741794 = O(|D|^2), but (2.5) with eps=0 says 0
+phase shift 0.03 P_u(B(0)-B(t))= 0.0004499662510124569 = O(|D|^2), but (2.5) with eps=0 says 0

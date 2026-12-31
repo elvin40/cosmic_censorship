@@ -1,0 +1,7 @@
+line tails 8.628287583258624e-09 0.0001639386869867234 H 5.660000186319123 a 0.7675777571666955
+   it  0 res 1.088e-04 lin 1.2e-06 step 7.02e-02 lam 0.0312 P 11.32000037 smin 8.6e-06 steps 153
+   it  1 res 1.059e-04 lin 8.6e-07 step 5.29e-02 lam 0.0625 P 11.32004284 smin 2.3e-05 steps 151
+   it  2 res 1.005e-04 lin 8.1e-07 step 4.90e-02 lam 0.0625 P 11.32012484 smin 2.2e-05 steps 150
+   it  3 res 9.634e-05 lin 7.6e-07 step 4.59e-02 lam 0.0625 P 11.32022989 smin 2.2e-05 steps 148
+   it  4 res 9.305e-05 lin 7.0e-07 step 4.34e-02 lam 0.0625 P 11.32035032 smin 2.2e-05 steps 146
+   it  5 res 9.029e-05 lin 6.5e-07 step 4.11e-02 lam 0.0625 P 11.32048196 smin 2.2e-05 steps 144

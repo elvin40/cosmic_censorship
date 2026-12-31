@@ -1,0 +1,18 @@
+<repo>/feedback/uniform/lyap.py:41: RuntimeWarning: All-NaN axis encountered
+  return float(np.nanmin(r))
+a d 0.0125 r [2.6709, 0.6037, 0.3204] a 0.3864 gap windows 1.72 3.45 6.9 [1.71, 1.84, nan] e^xi|w| at 3, 6: 0.32 0.267 min,max a on C 0.270 0.504
+b d 0.0125 r [2.8471, 1.7916, 1.0862] a 0.6612 gap windows 1.72 3.45 6.9 [0.44, 0.93, 0.94] e^xi|w| at 3, 6: 1.58 1.43 min,max a on C 0.334 0.915
+ab d 0.0125 r [2.7785, 1.4109, 0.6434] a 0.5917 gap windows 1.72 3.45 6.9 [0.49, 0.82, 1.05] e^xi|w| at 3, 6: 2.52 1.5 min,max a on C 0.206 0.939
+<repo>/feedback/uniform/lyap.py:41: RuntimeWarning: All-NaN axis encountered
+  return float(np.nanmin(r))
+a d 0.01 r [2.6727, 0.4427, 0.4834] a 0.3863 gap windows 1.72 3.45 6.9 [1.86, 1.96, nan] e^xi|w| at 3, 6: 0.32 0.267 min,max a on C 0.270 0.504
+b d 0.01 r [2.8614, 1.7785, 1.0988] a 0.6612 gap windows 1.72 3.45 6.9 [0.46, 0.94, 0.97] e^xi|w| at 3, 6: 1.58 1.43 min,max a on C 0.334 0.914
+ab d 0.01 r [2.7849, 1.4054, 0.6455] a 0.5916 gap windows 1.72 3.45 6.9 [0.48, 0.83, 1.05] e^xi|w| at 3, 6: 2.52 1.5 min,max a on C 0.206 0.940
+aabb d 0.0125 r [2.7865, 1.4177, 0.7245] a 0.5856 gap windows 1.72 3.45 6.9 [0.41, 0.77, 0.88] e^xi|w| at 3, 6: 4.23 4.45 min,max a on C 0.208 0.942
+2f 1.5 8/5 d 0.04 r [2.1591, 0.3253, 0.076] a 0.3844 gap windows 1.72 3.45 6.9 [1.03, 1.4, 1.65] e^xi|w| at 3, 6: 17.2 48.7 min,max a on C 0.175 0.632
+slow 2.2 f=4 d 0.04 r [0.71, 0.1412, 0.1402] a 0.3897 gap windows 1.72 3.45 6.9 [-0.02, 0.24, 0.54] e^xi|w| at 3, 6: 24.2 46.3 min,max a on C 0.090 0.671
+2f .8 8/5 d 0.04 r [0.6923, 0.1651, 0.075] a 0.2363 gap windows 1.72 3.45 6.9 [0.11, 0.34, 0.44] e^xi|w| at 3, 6: 49.3 314 min,max a on C 0.076 0.444
+abaab d 0.0125 r [2.7644, 1.304, 0.611] a 0.5641 gap windows 1.72 3.45 6.9 [0.49, 0.81, 1.01] e^xi|w| at 3, 6: 4.04 4.58 min,max a on C 0.206 0.942
+window 2 n=8 d 0.04 r [0.5462, 0.134, 0.0662] a 0.255 gap windows 1.72 3.45 6.9 [-0.09, 0.13, 0.14] e^xi|w| at 3, 6: 45.3 656 min,max a on C 0.055 0.726
+aabb d 0.01 r [2.7946, 1.4105, 0.7304] a 0.5856 gap windows 1.72 3.45 6.9 [0.4, 0.79, 0.91] e^xi|w| at 3, 6: 4.23 4.45 min,max a on C 0.208 0.942
+abaab d 0.01 r [2.77, 1.2992, 0.6144] a 0.564 gap windows 1.72 3.45 6.9 [0.44, 0.83, 1.01] e^xi|w| at 3, 6: 4.04 4.58 min,max a on C 0.206 0.942

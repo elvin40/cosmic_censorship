@@ -1,0 +1,10 @@
+Ric_00 - 2 phi_a phi_b = 0: True
+Ric_01 - 2 phi_a phi_b = 0: True
+Ric_11 - 2 phi_a phi_b = 0: True
+Ric_22 - 2 phi_a phi_b = 0: True
+A^2-NB = phi_u^2/g^2: True
+mass gradient m_u=r^2 A phi_u: True  m_r=r^2(A phi_r-B/2): True
+residual of div(Z grad X), exact rational jets (residual, size of one term): [(0, 19.502007106435787), (0, -67.66444046971782), (0, -10.638265569521101)]
+control Z/r: [-0.433314008296163, -3.08319094741724, -4.2611237644087945]
+control X=dphi: [21.778681220625586, 4.531529846203347, -173642.48633809044]
+gauge u->u+a(u): X/a = 0

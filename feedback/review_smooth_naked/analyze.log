@@ -1,0 +1,76 @@
+sets 8025 outcomes {np.str_('trapped'): 4502, np.str_('naked'): 3523} <a> <1/2: 4919  max|zeta|>1: 4654
+cross table rays x march {(np.str_('trapped'), np.str_('trapped')): 1219, (np.str_('trapped'), np.str_('naked')): 0, (np.str_('trapped'), np.str_('w1')): 3283, (np.str_('naked'), np.str_('trapped')): 9, (np.str_('naked'), np.str_('naked')): 3050, (np.str_('naked'), np.str_('w1')): 464}
+(H), <a><1/2: 793 naked 0 {np.str_('trapped'): 793, np.str_('naked'): 0} max|zeta|>1 among them 62 by H [(2, 267), (3, 243), (5, 283)]
+(H), <a>>=1/2: 108 naked 0
+theta0>=1, B0<0 somewhere, <a><1/2: 147 naked 0 | theta0>=1, <a>>=1/2: 125 naked 0
+q0>=0 everywhere, <a><1/2: 1188 naked 0 ; <a>>1/2: 1946 naked 124
+<a><1/2 naked 2837 max ratio 1.0824 max mean 0.4798 max max|theta0| 1.3911 max min|..| 0.9758 max <a> 0.4996 max|zeta| naked 1.892
+   harmonics 2 n 963 max ratio 1.0600 max mean 0.4449 max|th0| 1.3082
+   harmonics 3 n 908 max ratio 1.0824 max mean 0.4798 max|th0| 1.3600
+   harmonics 5 n 966 max ratio 1.0751 max mean 0.4606 max|th0| 1.3911
+   P/P0 0.25 naked 634 of 974 max ratio 1.0048 max mean 0.4265 max<a> 0.500 max|th0| 1.092; trapped: min ratio 0.185 min max|th0| 0.315
+   P/P0 0.5 naked 638 of 1021 max ratio 1.0147 max mean 0.4798 max<a> 0.499 max|th0| 1.172; trapped: min ratio 0.341 min max|th0| 0.537
+   P/P0 1 naked 621 of 965 max ratio 1.0732 max mean 0.4476 max<a> 0.499 max|th0| 1.283; trapped: min ratio 0.147 min max|th0| 0.542
+   P/P0 2 naked 571 of 977 max ratio 1.0824 max mean 0.4396 max<a> 0.499 max|th0| 1.360; trapped: min ratio 0.017 min max|th0| 0.707
+   P/P0 4 naked 373 of 982 max ratio 0.9650 max mean 0.2657 max<a> 0.492 max|th0| 1.391; trapped: min ratio 0.000 min max|th0| 0.726
+<a>>=1/2 naked 686 max ratio 0.7532 max mean 0.5166 max max|theta0| 1.1927 max min|..| 0.6845 max <a> 0.9079 max|zeta| naked 2.184
+   harmonics 2 n 232 max ratio 0.6609 max mean 0.4247 max|th0| 1.1927
+   harmonics 3 n 250 max ratio 0.7532 max mean 0.5166 max|th0| 1.0044
+   harmonics 5 n 204 max ratio 0.6657 max mean 0.4351 max|th0| 1.1204
+   P/P0 0.25 naked 172 of 624 max ratio 0.7532 max mean 0.5166 max<a> 0.905 max|th0| 0.815; trapped: min ratio 0.067 min max|th0| 0.221
+   P/P0 0.5 naked 163 of 598 max ratio 0.6609 max mean 0.4247 max<a> 0.901 max|th0| 0.812; trapped: min ratio 0.054 min max|th0| 0.283
+   P/P0 1 naked 192 of 663 max ratio 0.7267 max mean 0.4667 max<a> 0.908 max|th0| 0.966; trapped: min ratio 0.048 min max|th0| 0.339
+   P/P0 2 naked 133 of 610 max ratio 0.5292 max mean 0.3254 max<a> 0.897 max|th0| 1.193; trapped: min ratio 0.059 min max|th0| 0.457
+   P/P0 4 naked 26 of 611 max ratio 0.0000 max mean 0.0000 max<a> 0.896 max|th0| 1.160; trapped: min ratio 0.000 min max|th0| 0.607
+boundary: per <a> bin, smallest trapped ratio, largest naked ratio, smallest trapped max|th0|, largest naked max|th0| (P<=P0 | P>P0)
+0.00-0.05  0.995 1.004 1.042 1.097 (380/597) | 0.627 0.977 1.114 1.134 (237/383)
+0.05-0.10  1.008 0.994 1.062 1.097 (201/341) | 0.596 0.987 1.180 1.200 (115/212)
+0.10-0.15  1.003 0.975 1.100 1.170 (149/229) | 0.611 0.944 1.157 1.306 (95/173)
+0.15-0.20  1.017 1.046 1.090 1.171 (125/183) | 0.678 0.987 1.098 1.288 (79/137)
+0.20-0.25  1.006 1.012 1.086 1.214 (169/247) | 0.000 0.990 0.956 1.391 (103/173)
+0.25-0.30  1.018 1.073 1.084 1.216 (209/283) | 0.000 1.075 0.869 1.325 (90/172)
+0.30-0.35  1.006 1.060 1.092 1.221 (197/271) | 0.000 1.082 0.813 1.360 (83/164)
+0.35-0.40  1.009 1.026 1.074 1.283 (201/281) | 0.000 1.046 0.809 1.302 (70/175)
+0.40-0.45  0.554 1.034 0.691 1.282 (197/267) | 0.000 0.988 0.707 1.350 (41/185)
+0.45-0.50  0.147 1.005 0.315 1.172 (65/261) | 0.000 0.583 0.712 1.293 (31/185)
+0.50-0.55  0.054 0.246 0.273 0.551 (54/316) | 0.000 0.350 0.511 1.163 (20/204)
+0.55-0.60  0.364 0.439 0.492 0.883 (95/288) | 0.000 0.448 0.746 1.193 (26/172)
+0.60-0.65  0.463 0.727 0.592 0.966 (97/242) | 0.000 0.529 0.743 1.089 (30/159)
+0.65-0.70  0.067 0.753 0.221 0.815 (50/243) | 0.000 0.123 0.457 0.946 (15/162)
+0.70-0.75  0.063 0.577 0.373 0.822 (66/224) | 0.000 0.101 0.742 0.847 (18/157)
+0.75-0.80  0.302 0.396 0.466 0.760 (62/189) | 0.000 0.223 0.672 1.160 (21/112)
+0.80-0.85  0.048 0.317 0.311 0.674 (52/165) | 0.000 0.097 0.607 0.913 (15/125)
+0.85-0.90  0.260 0.140 0.340 0.646 (48/165) | 0.000 0.170 0.650 1.153 (14/99)
+0.90-0.95  0.114 0.229 0.283 0.505 (3/53) | 0.115  -    0.769  -    (0/31)
+best single thresholds, <a><.4: misclassified fraction
+   ratio P<=P0 cut 1.004 error 0.0070 base 0.329
+   ratio P>P0 cut 0.894 error 0.1252 base 0.451
+   ratio all cut 0.998 error 0.0662 base 0.378
+   max|th0| P<=P0 cut 1.090 error 0.0374 base 0.329
+   max|th0| P>P0 cut 1.172 error 0.0868 base 0.451
+   max|th0| all cut 1.157 error 0.0644 base 0.378
+   min P<=P0 cut 0.902 error 0.0461 base 0.329
+   min P>P0 cut 0.163 error 0.2140 base 0.451
+   min all cut 0.892 error 0.1430 base 0.378
+   mean|th0| P<=P0 cut 0.993 error 0.0066 base 0.329
+   mean|th0| P>P0 cut 0.769 error 0.1385 base 0.451
+   mean|th0| all cut 0.973 error 0.0826 base 0.378
+   <|zeta|>^2..mean P<=P0 cut 0.299 error 0.2475 base 0.329
+   <|zeta|>^2..mean P>P0 cut 0.001 error 0.1731 base 0.451
+   <|zeta|>^2..mean all cut 0.001 error 0.2624 base 0.378
+largest ratios, naked, <a><1/2: seed H P fam <a> m ratio max th0
+   8230 3 2.0 0 0.3067 0.3319 1.0824 1.304 w1
+   1271 5 2.0 0 0.2833 0.3046 1.0751 1.279 w1
+   6413 5 1.0 3 0.2943 0.3159 1.0732 1.216 naked
+   4915 3 2.0 3 0.2659 0.2833 1.0656 1.240 trapped
+   4626 2 1.0 0 0.3091 0.3277 1.0600 1.221 naked
+   4508 5 1.0 0 0.1914 0.2003 1.0462 1.171 naked
+   5696 5 2.0 3 0.3921 0.4101 1.0458 1.208 w1
+   2801 5 2.0 2 0.2819 0.2945 1.0448 1.252 w1
+largest means
+   5926 3 0.25 0.6858 0.5166 w1
+   8449 3 0.5 0.4772 0.4798 naked
+   2152 3 1.0 0.6422 0.4667 w1
+   4295 5 0.5 0.4639 0.4606 naked
+   3409 3 0.5 0.4565 0.4579 naked
+   8690 5 0.5 0.4589 0.4535 naked

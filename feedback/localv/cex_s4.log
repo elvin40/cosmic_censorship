@@ -1,0 +1,12 @@
+P s4 N 601 code -1 y/eps 1.03 (V) rel at v=1 -0.01609
+P s4 N 601 code -1 y/eps 114 (V) rel at v=1 -0.00539
+P s4 N 1201 code -1 y/eps 1.03 (V) rel at v=1 -0.01607
+P s4 N 1201 code -1 y/eps 90.8 (V) rel at v=1 -0.00619
+P ref, finite differences, step 0.004 0.002954753323559681
+P ref, finite differences, step 0.002 -0.011291521926076986
+Q s4 N 601 code -1 y/eps 1.18 (V) rel at v=1 -0.02900
+Q s4 N 601 code -1 y/eps 74.6 (V) rel at v=1 -0.02809
+Q s4 N 1201 code -1 y/eps 1.18 (V) rel at v=1 -0.02883
+Q s4 N 1201 code -1 y/eps 123 (V) rel at v=1 -0.02735
+Q ref, finite differences, step 0.004 0.09216503465229327
+Q ref, finite differences, step 0.002 0.002409321073201957

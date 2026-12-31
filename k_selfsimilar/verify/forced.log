@@ -1,0 +1,14 @@
+k2=0.01 sigma*=-0.979810107
+  sigma=sigma*+1e-01: coefficients of the two Dirichlet solutions [-0.34689769 -0.09395869], |c|*|d|=0.03594, m_p^0 at cone=-2.833e-02
+  sigma=sigma*+1e-02: coefficients of the two Dirichlet solutions [-5.21590976 18.44963328], |c|*|d|=0.19173, m_p^0 at cone=-2.833e-02
+  sigma=sigma*+1e-03: coefficients of the two Dirichlet solutions [-54.2377202  272.51028613], |c|*|d|=0.27786, m_p^0 at cone=-2.833e-02
+  sigma=sigma*+1e-04: coefficients of the two Dirichlet solutions [-544.49386326 2853.2374543 ], |c|*|d|=0.29047, m_p^0 at cone=-2.833e-02
+  sigma=sigma*-1e-04: coefficients of the two Dirichlet solutions [  544.96518701 -2883.19903195], |c|*|d|=0.29343, m_p^0 at cone=-2.833e-02
+  sigma=sigma*-1e-03: coefficients of the two Dirichlet solutions [  54.70904388 -302.5414704 ], |c|*|d|=0.30745, m_p^0 at cone=-2.833e-02
+k2=0.1 sigma*=-0.789627701
+  sigma=sigma*+1e-01: coefficients of the two Dirichlet solutions [-0.57988115  0.85585379], |c|*|d|=0.10338, m_p^0 at cone=-8.910e-02
+  sigma=sigma*+1e-02: coefficients of the two Dirichlet solutions [-9.8311085  22.88639729], |c|*|d|=0.24909, m_p^0 at cone=-8.910e-02
+  sigma=sigma*+1e-03: coefficients of the two Dirichlet solutions [-103.13583872  249.06839323], |c|*|d|=0.26958, m_p^0 at cone=-8.910e-02
+  sigma=sigma*+1e-04: coefficients of the two Dirichlet solutions [-1036.27417324  2511.70282719], |c|*|d|=0.27171, m_p^0 at cone=-8.910e-02
+  sigma=sigma*-1e-04: coefficients of the two Dirichlet solutions [ 1037.36885416 -2516.39462917], |c|*|d|=0.27218, m_p^0 at cone=-8.910e-02
+  sigma=sigma*-1e-03: coefficients of the two Dirichlet solutions [ 104.23052055 -253.76026674], |c|*|d|=0.27433, m_p^0 at cone=-8.910e-02

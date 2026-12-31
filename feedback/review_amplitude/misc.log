@@ -1,0 +1,15 @@
+(a) source formula, 200 random profiles: max rel error 1.3e-10, min mdot/x 0.0e+00
+(b) n 0 M 48 deg 16: a1 -0.533 beta 0.292 |l| 1.644 tau 0.133 | a1-beta-2sqrt(|l|tau) -1.759
+(b) n 0 M 64 deg 28: a1 -0.533 beta 0.322 |l| 1.649 tau 0.133 | a1-beta-2sqrt(|l|tau) -1.790
+(b) n 0 M 96 deg 40: a1 -0.533 beta 0.332 |l| 1.650 tau 0.133 | a1-beta-2sqrt(|l|tau) -1.801
+(b) n 1 M 48 deg 16: a1 1.155 beta 0.567 |l| 0.373 tau 1.122 | a1-beta-2sqrt(|l|tau) -0.705
+(b) n 1 M 64 deg 28: a1 1.155 beta 0.575 |l| 0.374 tau 1.122 | a1-beta-2sqrt(|l|tau) -0.716
+(b) n 1 M 96 deg 40: a1 1.155 beta 0.578 |l| 0.375 tau 1.122 | a1-beta-2sqrt(|l|tau) -0.719
+(b) n 2 M 48 deg 16: a1 1.423 beta 0.766 |l| 0.765 tau 1.144 | a1-beta-2sqrt(|l|tau) -1.214
+(b) n 2 M 64 deg 28: a1 1.423 beta 0.766 |l| 0.767 tau 1.144 | a1-beta-2sqrt(|l|tau) -1.217
+(b) n 2 M 96 deg 40: a1 1.423 beta 0.766 |l| 0.768 tau 1.144 | a1-beta-2sqrt(|l|tau) -1.218
+(b) n 3 M 48 deg 16: a1 1.534 beta 0.903 |l| 0.991 tau 1.194 | a1-beta-2sqrt(|l|tau) -1.545
+(b) n 3 M 64 deg 28: a1 1.534 beta 0.903 |l| 0.994 tau 1.194 | a1-beta-2sqrt(|l|tau) -1.548
+(b) n 3 M 96 deg 40: a1 1.534 beta 0.903 |l| 0.995 tau 1.194 | a1-beta-2sqrt(|l|tau) -1.549
+(c) N+uQ = u**2*(4 + 5/K) + u*(6 + 4/K) + 1 + 2*u**3/K + 1/K
+(d) 1/s bulk coefficient: 0

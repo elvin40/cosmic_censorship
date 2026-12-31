@@ -1,0 +1,8 @@
+start P1a 2.6341536735462685 tails (np.float64(9.078748821975604e-05), np.float64(3.518942199758361e-06))
+   reject ['2e-02', '5e-01'] lin 5e-05
+   reject ['4e-02', '3e-01'] lin 4e-06
+   reject ['2e-02', '1e-02'] lin 1e-06
+   reject ['1e-01'] lin 8e-06
+   reject ['2e-03', '8e-02'] lin 3e-06
+   reject ['6e-04', '3e-03'] lin 6e-07
+0 s 0.99896 ds 2.0e-04 P 18.7315652 it 1 ds/dl 1.76e+00  470s

@@ -1,0 +1,6 @@
+tree identity: 0
+max relative deviation of |C3| formula, 300 samples: 0.0005115835428746163
+axis: rho (1.0, 3.0, np.float64(0.4039)) D [np.float64(0.4597), np.float64(0.1819), np.float64(0.6416)] signs (1, 1, -1) mean C3 (n=16,24): [np.complex128(0.033502j), np.complex128(0.033657j)]
+axis: rho (1.0, 3.0, np.float64(0.1749)) D [np.float64(0.4597), np.float64(0.1819), np.float64(0.2778)] signs (1, -1, -1) mean C3 (n=16,24): [np.complex128(-0.009949j), np.complex128(-0.00173j)]
+axis: rho (1.0, 10.0, np.float64(1.1721)) D [np.float64(0.6376), np.float64(1.2242), np.float64(1.8618)] signs (1, 1, -1) mean C3 (n=16,24): [np.complex128(0.048272j), np.complex128(0.048272j)]
+axis: rho (0.1, 2.0, np.float64(0.2489)) D [np.float64(0.046), np.float64(0.3493), np.float64(0.3953)] signs (1, 1, -1) mean C3 (n=16,24): [np.complex128(0.041451j), np.complex128(0.04146j)]

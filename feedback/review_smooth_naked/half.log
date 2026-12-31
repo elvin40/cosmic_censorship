@@ -1,0 +1,84 @@
+0.25 0.45 amax 0.495 cone mu 0.3310 author: naked march: naked 0.3000 ['n0.3000', 'n0.3000', 'n0.3000', 'n0.3201', 'n0.3000', 'n0.3000', 'n0.3000', 'n0.3000']
+0.25 0.5 amax 0.552 cone mu 0.3555 author: naked march: naked 0.3222 ['n0.3319', 'n0.3319', 'n0.3319', 'n0.3472', 'n0.3222', 'n0.3223', 'n0.3223', 'n0.3319']
+0.25 0.55 amax 0.609 cone mu 0.3784 author: naked march: naked 0.3429 ['n0.3532', 'n0.3532', 'n0.3532', 'n0.3658', 'n0.3429', 'n0.3429', 'n0.3429', 'n0.3429']
+0.25 0.6 amax 0.666 cone mu 0.3998 author: naked march: naked 0.3623 ['n0.3732', 'n0.3732', 'n0.3732', 'n0.3865', 'n0.3624', 'n0.3624', 'n0.3624', 'n0.3624']
+0.25 0.65 amax 0.724 cone mu 0.4199 author: naked march: naked 0.3806 ['n0.3920', 'n0.3920', 'n0.3920', 'n0.4101', 'n0.3806', 'n0.3806', 'n0.3806', 'n0.3806']
+0.25 0.7 amax 0.782 cone mu 0.4388 author: naked march: naked 0.3977 ['n0.4096', 'n0.4097', 'n0.4097', 'n0.4286', 'n0.3977', 'n0.3978', 'n0.3978', 'n0.3978']
+0.25 0.75 amax 0.840 cone mu 0.4567 author: fail march: naked 0.4460 ['n0.4492', 'n0.4492', 'n0.4492', 'n0.4541', 'n0.4415', 'n0.4415', 'n0.4415', 'n0.4460']
+0.25 0.8 amax 0.899 cone mu 0.4735 author: fail march: naked 0.4657 ['n0.4680', 'n0.4680', 'n0.4680', 'n0.4716', 'n0.4624', 'n0.4624', 'n0.4624', 'n0.4680']
+0.5 0.45 amax 0.539 cone mu 0.3502 author: naked march: naked 0.3189 ['n0.3189', 'n0.3189', 'n0.3189', 'n0.3392', 'n0.3189', 'n0.3189', 'n0.3189', 'n0.3189']
+0.5 0.5 amax 0.602 cone mu 0.3758 author: naked march: naked 0.3522 ['n0.3591', 'n0.3591', 'n0.3591', 'n0.3701', 'n0.3426', 'n0.3426', 'n0.3426', 'n0.3522']
+0.5 0.55 amax 0.666 cone mu 0.3998 author: naked march: naked 0.3641 ['n0.3745', 'n0.3745', 'n0.3745', 'n0.3872', 'n0.3641', 'n0.3641', 'n0.3641', 'n0.3641']
+0.5 0.6 amax 0.731 cone mu 0.4223 author: naked march: naked 0.3845 ['n0.3955', 'n0.3955', 'n0.3955', 'n0.4129', 'n0.3845', 'n0.3845', 'n0.3845', 'n0.3845']
+0.5 0.65 amax 0.796 cone mu 0.4433 author: w>=1 march: naked 0.4036 ['n0.4152', 'n0.4152', 'n0.4152', 'n0.4335', 'n0.4037', 'n0.4037', 'n0.4037', 'n0.4152']
+0.5 0.7 amax 0.862 cone mu 0.4630 author: fail march: naked 0.4216 ['n0.4337', 'n0.4337', 'n0.4337', 'n0.4528', 'n0.4217', 'n0.4217', 'n0.4217', 'n0.4337']
+0.5 0.75 amax 0.929 cone mu 0.4816 author: fail march: naked 0.4709 ['n0.4741', 'n0.4741', 'n0.4741', 'n0.4790', 'n0.4664', 'n0.4664', 'n0.4664', 'n0.4709']
+0.5 0.8 amax 0.996 cone mu 0.4991 author: fail march: w1 0.8643 ['n0.4937', 'n0.4937', 'n0.4937', 'n0.4972', 'n0.4880', 'n0.4880', 'n0.4880', 'n0.4913']
+1 0.45 amax 0.621 cone mu 0.3830 author: naked march: naked 0.3535 ['n0.3535', 'n0.3535', 'n0.3535', 'n0.3727', 'n0.3535', 'n0.3535', 'n0.3535', 'n0.3535']
+1 0.5 amax 0.696 cone mu 0.4103 author: naked march: naked 0.3793 ['n0.3947', 'n0.3948', 'n0.3948', 'n0.4026', 'n0.3793', 'n0.3793', 'n0.3793', 'n0.3883']
+1 0.55 amax 0.772 cone mu 0.4356 author: naked march: naked 0.4020 ['n0.4120', 'n0.4120', 'n0.4120', 'n0.4274', 'n0.4022', 'n0.4022', 'n0.4022', 'n0.4120']
+1 0.6 amax 0.849 cone mu 0.4592 author: trapped (mu->1) march: naked 0.4238 ['n0.4343', 'n0.4343', 'n0.4343', 'n0.4506', 'n0.4239', 'n0.4239', 'n0.4239', 'n0.4343']
+1 0.65 amax 0.927 cone mu 0.4811 author: trapped (mu->1) march: naked 0.4551 ['n0.4628', 'n0.4628', 'n0.4628', 'n0.4721', 'n0.4442', 'n0.4442', 'n0.4442', 'n0.4551']
+1 0.7 amax 1.006 cone mu 0.5016 author: trapped (mu->1) march: naked 0.4745 ['n0.4825', 'n0.4825', 'n0.4825', 'n0.4923', 'n0.4631', 'n0.4631', 'n0.4631', 'n0.4825']
+1 0.75 amax 1.087 cone mu 0.5209 author: trapped (mu->1) march: w1 0.0000 ['n0.5111', 'n0.5111', 'n0.5111', 'n0.5176', 'n0.5010', 'n0.5010', 'n0.5010', 'n0.5111']
+1 0.8 amax 1.169 cone mu 0.5389 author: trapped (mu->1) march: w1 0.0000 ['n0.5318', 'n0.5318', 'n0.5318', 'n0.5365', 'n0.5244', 'n0.5244', 'n0.5244', 'n0.5318']
+2 0.45 amax 0.740 cone mu 0.4254 author: naked march: naked 0.4055 ['n0.4117', 'n0.4117', 'n0.4117', 'n0.4209', 'n0.4056', 'n0.4056', 'n0.4056', 'n0.4117']
+2 0.5 amax 0.830 cone mu 0.4536 author: trapped (mu->1) march: naked 0.4386 ['n0.4433', 'n0.4433', 'n0.4433', 'n0.4502', 'n0.4320', 'n0.4320', 'n0.4320', 'n0.4387']
+2 0.55 amax 0.922 cone mu 0.4796 author: trapped (mu->1) march: naked 0.4630 ['n0.4681', 'n0.4681', 'n0.4681', 'n0.4758', 'n0.4556', 'n0.4556', 'n0.4556', 'n0.4630']
+2 0.6 amax 1.014 cone mu 0.5035 author: trapped (mu->1) march: trapped 0.9999 ['n0.4909', 'n0.4909', 'n0.4909', 'n0.4992', 'n0.4774', 'n0.4775', 'n0.4775', 'n0.4909']
+2 0.65 amax 1.107 cone mu 0.5255 author: trapped (mu->1) march: w1 0.0000 ['n0.5118', 'n0.5118', 'n0.5118', 'n0.5208', 'n0.4974', 'n0.4974', 'n0.4974', 'n0.5118']
+2 0.7 amax 1.202 cone mu 0.5458 author: trapped (mu->1) march: w1 0.0000 ['n0.5310', 'n0.5310', 'n0.5310', 'n0.5407', 'n0.5157', 'n0.5157', 'n0.5157', 'n0.5310']
+2 0.75 amax 1.297 cone mu 0.5646 author: trapped (mu->1) march: w1 0.0000 ['n0.5568', 'n0.5568', 'n0.5568', 'n0.5619', 'n0.5487', 'n0.5487', 'n0.5487', 'n0.5568']
+2 0.8 amax 1.392 cone mu 0.5819 author: trapped (mu->1) march: w1 0.0000 ['n0.5762', 'n0.5762', 'n0.5762', 'n0.5792', 'n0.5701', 'n0.5701', 'n0.5701', 'n0.5737']
+short-period map: columns m=.01...; N naked, t trapped, w w=1
+0.4113 NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNttttttttttttttttttttttt
+0.4213 NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNtttttttttttttttttttttt
+0.4313 NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNtttttttttttttttttttttt
+0.4413 NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNtttttttttttttttttttttt
+0.4513 NNNNNNNNNNNNNNNNNNNNNNtttttttttttttttttttNNNNtttttttttttttttttttttt
+0.4613 NNNNNNNNNNNNNNNNttttttttttttttttttttttttttttNNttttttttttttttttttttt
+0.4713 NNNNNNNNNNNtttttttttttttttttttttttttttttttttttNttttttttttttttttttttt
+0.4813 NNNNNNNttttttttttttttttttttttttttttttttttttttttNttttttttttttttttttttt
+0.4913 NNNtttttttttttttttttttttttttttttttttttttttttttttNttttttttttttttttttttt
+0.5013 tttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt
+0.5113 NNNNttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt
+0.5213 NNNNNNNttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt
+0.5313 NNNNNNNNNNtttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt
+0.5413 NNNNNNNNNNNNNtttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt
+0.5513 NNNNNNNNNNNNNNNNtttttttttttttttttttttttttttttttttttttttttttttttttttttttttt
+0.5613 NNNNNNNNNNNNNNNNNNNttttttttttttttttttttttttttttttttttttttttttttttttttttttt
+0.5713 NNNNNNNNNNNNNNNNNNNNNNttttttttttttttttttttttttttttttttttttttttttttttttttttt
+0.5813 NNNNNNNNNNNNNNNNNNNNNNNNNttttttttttttttttttttttttttttttttttttttttttttttttttt
+0.5913 NNNNNNNNNNNNNNNNNNNNNNNNNNNNtttttttttttttttttttttttttttttttttttttttttttttttt
+0.6013 NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNtttttttttttttttttttttttttttttttttttttttttttttt
+0.6113 NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNttttttttttttttttttttttttttttttttttttttttttttt
+0.6213 NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNtttttttttttttttttttttttttttttttttttttttttt
+0.6313 NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNttttttttttttttttttttttttttttttttttttttttt
+0.6413 NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNttttttttttttttttttttttttttttttttttttttt
+0.6513 NNNNNNNNNNNNNNtttttttttttttttttttttttttttNNttttttttttttttttttttttttttttttttttttt
+0.6613 NNNNttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt
+0.6713 NNNtttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt
+0.6813 NNNNNNNNNNtttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt
+0.6913 NNNNNNNNNNNNNNNNNtttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt
+0.7013 NNNNNNNNNNNNNNNNNNNNNNNtttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt
+0.7113 NNNNNNNNNNNNNNNNNNNNNNNNNNNNtttttttttttttttttttttttttttttttttttttttttttttttttttttttt
+0.7213 NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNttttttttttttttttttttttttttttttttttttttttttttttttttt
+0.7313 NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNttttttttttttttttttttttttttttttttttttttttttttttt
+0.7413 NNNNNNNNNNNNNNNtttttttttttttttttttttttttNNtttttttttttttttttttttttttttttttttttttttttttt
+0.7513 Nttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt
+0.7613 NNNNNNNNNNNNNNttttttttttttttttttttttttttttttttttttNtttttttttttttttttttttttttttttttttttt
+0.7713 NNNNNNNNNNNNNNNNNNNNNNNNttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt
+0.7813 NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNtttttttttttttttttttttttttttttttttttttttttttttttttttttttt
+0.7913 NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNtttttttttttttttttttttttttttttttttttttttttttttttt
+0.8013 NNttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt
+0.8113 NNNNNNNNNNNNNNNNNNNNttttttttttttttttttttttttttttttttNttttttttttttttttttttttttttttttttttttt
+0.8213 NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNttttttttttttttttttttttttttttttttttttttttttttttttttttttttt
+0.8313 NNNNNNNttttttttttttttttttttttttttttttttttttNttttttttttttttttttttttttttttttttttttttttttttttt
+0.8413 NNNNNNNNNNNNNNNNNNNNttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt
+0.8513 NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNttttttttttttttttttttttttttttttttttttttttttttttttttttttt
+0.8613 NNNNNNNNNNNNNNtttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt
+0.8713 NNNNNNNNNNNNNNNNNNNNNNNNNNNNttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt
+0.8813 NNNNNtttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt
+0.8913 tttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt
+0.9013 tttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt
+largest m naked (np.float64(0.53), np.float64(0.8113000000000002)) largest theta0 naked (np.float64(0.9973539588845918), np.float64(0.49), np.float64(0.49130000000000007)) for a>1/2 (np.float64(0.6699067384736633), np.float64(0.51), np.float64(0.7613000000000002)) (np.float64(0.53), np.float64(0.8113000000000002))

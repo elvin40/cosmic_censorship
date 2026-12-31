@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "<repo>/feedback/third/var.py", line 5, in <module>
+    if l!='old': ns,nk,dn=l.split(':'); H,x,B,*_=reference(np.load(dn)['u']); x=np.maximum.accumulate(x,0); ln=lines(lambda i,X:np.interp(X,x[:,i],B[:,i]),H,ns=int(ns),nk=int(nk))
+                 ^^^^^^^^
+ValueError: too many values to unpack (expected 3)

@@ -1,0 +1,8 @@
+P=3.940 N 2 STOP max mu 0.62243 min mu 0.251 | theta*sign(kappa) on C: 0.41 to 1.08, mean 0.773 | at the end of the march: 1.51 to 3.28, mean 2.15, fraction positive 1.00
+P=3.940 N 2 STOP max mu 0.62241 min mu 0.251 | theta*sign(kappa) on C: 0.41 to 1.08, mean 0.773 | at the end of the march: 1.51 to 3.28, mean 2.15, fraction positive 1.00
+P=4.580 N 3 STOP max mu 0.62007 min mu 0.327 | theta*sign(kappa) on C: 0.58 to 1.14, mean 0.895 | at the end of the march: -3.57 to -1.51, mean -2.45, fraction positive 0.00
+P=4.580 N 3 STOP max mu 0.62016 min mu 0.327 | theta*sign(kappa) on C: 0.58 to 1.14, mean 0.895 | at the end of the march: -3.57 to -1.51, mean -2.45, fraction positive 0.00
+P=5.153 N 4 STOP max mu 0.57451 min mu 0.258 | theta*sign(kappa) on C: 0.66 to 1.17, mean 0.946 | at the end of the march: 1.50 to 2.82, mean 2.07, fraction positive 1.00
+P=5.153 N 4 STOP max mu 0.57448 min mu 0.258 | theta*sign(kappa) on C: 0.66 to 1.17, mean 0.946 | at the end of the march: 1.50 to 2.82, mean 2.07, fraction positive 1.00
+P=9.227 N 4 STOP max mu 0.63472 min mu 0.182 | theta*sign(kappa) on C: -0.51 to 1.00, mean 0.460 | at the end of the march: 0.18 to 3.17, mean 1.33, fraction positive 1.00
+P=9.227 N 4 STOP max mu 0.63493 min mu 0.182 | theta*sign(kappa) on C: -0.51 to 1.00, mean 0.460 | at the end of the march: 0.18 to 3.17, mean 1.33, fraction positive 1.00

@@ -1,0 +1,8 @@
+N=   8: best constant   53.177 
+N=  16: best constant   77.444 increase per octave 24.267
+N=  32: best constant  102.562 increase per octave 25.119
+N=  64: best constant  128.186 increase per octave 25.623
+N= 128: best constant  154.138 increase per octave 25.953
+N= 256: best constant  180.322 increase per octave 26.184
+N= 512: best constant  206.677 increase per octave 26.354
+theorem: loss (1+ell)^2 ; gain of high frequencies: sum over nu=2^j>=M of nu^{-1/250} is finite, and with |V| only (no gain) the sum over nu<=N grows like log N

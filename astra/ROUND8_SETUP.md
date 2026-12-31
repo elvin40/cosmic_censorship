@@ -1,0 +1,29 @@
+# 77.0 Data and targets
+
+Fix any connected smooth second countable three-manifold without boundary with finitely many specified Euclidean ends and compact core. Use all smooth complete vacuum data $(h,k)$, cosmological constant zero,
+\[
+ R_h+(\operatorname{tr}_h k)^2-|k|_h^2=0,\qquad
+ \operatorname{div}_h(k-h\operatorname{tr}_h k)=0.
+\]
+No symmetry, smallness, time symmetry, exact exterior or proximity to a solution is assumed. For asymptotically flat data take at least one end. In fixed charts take $h-\delta=o(r^{-q})$, $k=o(r^{-1-q})$ with all derivatives gaining one inverse power each, $1/2<q<1$ fixed. Use weighted sup seminorms of every order plus smooth convergence on compacta. For strong censorship also allow closed slices. Let $X$ denote this constraint space. Generic means comeagre for each fixed choice.
+
+**PROVED.** These spaces are separable Baire spaces. Before imposing positivity and constraints the tensor pairs form an affine complete metrizable space by summing the seminorm distances truncated at one with weights $2^{-j}$. A Cauchy sequence converges smoothly on compacta, and weighted uniform convergence preserves little-oh. Compactly supported differences are dense by scaling cutoffs with bounded weighted derivatives. A countable atlas with compact subcharts, fixed partitions on a compact exhaustion and rational polynomial approximation in finite derivative norms give separability. For that approximation convolve compactly supported smooth functions with narrow Gaussians and approximate the resulting entire functions by Taylor polynomials on compact sets. Positivity is open by uniform control at infinity and compactness elsewhere. Completeness of $h$ follows by comparison with Euclidean space at infinity. The constraints are relatively closed by local smooth convergence. On the open set add the distance between reciprocal distances to its complement to the complete metric, omitting this for empty complement. This makes it complete with unchanged topology, as is its relatively closed constraint subset. Nested closed balls of shrinking radii inside successive dense opens prove the Baire property.
+
+**CITED, opened in earlier work.** Use the vacuum maximal globally hyperbolic development (MGHD) and finite Cauchy stability as in [62.1](ROUND6_EXTERIOR.md), Sbierski [Theorem 2.8 and Corollary 3.2](https://arxiv.org/pdf/1309.7591), Ringström, *The Cauchy Problem in General Relativity*, Proposition 9.17 and proofs of Theorems 15.10 and 16.6. Compact regular experiments in a fixed development persist smoothly under convergence of data. Use compact causal shadows on the Cauchy slice, a slightly enlarged domain and finite-time wave estimates as in 62.1. This gives embeddings on neighborhoods of any compact exhaustion with pulled-back metrics converging smoothly. For a sequence use successively larger compact sets by diagonal choice. Moving anchors converging in these identifications may be aligned by translations times a cutoff in a small chart tending smoothly to the identity. Finite regular geodesic and parallel transport experiments therefore depend continuously on the data. Global hyperbolicity gives strong causality and compact causal diamonds.
+
+## 77.1 Strong target
+
+**CONJECTURE S.** Generically the MGHD has no proper isometric extension to a connected four-manifold with locally Lipschitz nondegenerate Lorentzian metric. Use $C^{1,1}_{loc}$ atlases and isometric embeddings of this same differentiability (local diffeomorphisms). Also consider the $C^{1,1}_{loc}$ metric version with $C^{2,1}_{loc}$ charts and embeddings. Either would imply the usual $C^2$ obstruction with smooth isometric embedding. Neither implies inextendibility for merely continuous metrics with locally square-integrable connection. No field equation or causality hypothesis in the extension.
+
+## 77.2 Weak target
+
+**CITED definition, opened at p. 383.** [Shlapentokh-Rothman, Weak cosmic censorship, trapped surfaces, and naked singularities for the Einstein vacuum equations](https://comptes-rendus.academie-sciences.fr/mecanique/item/10.5802/crmeca.284.pdf#page=6), Definition 1.2 and Conjecture 5. We use its transverse affine-lifetime notion of completeness, with the early cone input explicit.
+
+**CONJECTURE E.** On a dense open subset of $X$ there are local choices on countably many open patches of a smooth outgoing null cone $C(s,\omega)$ on each end, $1\le s<\infty$, $\omega\in S^2$, approaching a standard flat cone. Choices vary continuously on compact regular experiments including derivatives. Here $L=C_s$ is future affinely geodesic. Take smooth future transverse null $X_-$ parallel along $L$, $g(L,X_-)=-1$. For specificity require embedded outgoing cones issuing toward the given end from a large sphere, $s^{-2}g_{AB}$ tending smoothly in angles to a round metric up to a smooth positive conformal factor, outgoing expansion $2/s+o(1/s)$ uniformly. No estimate on the inward development is included. If initial sphere and null normals are prescribed continuously, dependence at finite $s$ is automatic. We leave E as input in this topology.
+
+**CONJECTURE W.** For generic data with these early cones, for each end and every generator,
+\[
+ A(s,\omega)=\sup\{t:\exp_{C(s,\omega)}(tX_-)\text{ exists along the ray through }t\}
+                  \ \longrightarrow\ \infty\quad(s\to\infty).
+\]
+Require this for the selected cones without claiming equivalence for arbitrary choices. Use whole affine lifetimes, even after caustics. A finite union over ends and countable union over patches of exceptional relatively meagre sets are meagre in $X$, since a relatively nowhere dense subset of an open set is nowhere dense in the whole space. The complement of the early dense open set is nowhere dense. Thus E and the local generic limits give generic completeness in this formulation.

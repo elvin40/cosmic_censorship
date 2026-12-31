@@ -1,0 +1,30 @@
+  it 0 residual 3.03e-02 step 2.61e-02 P 5.664281787 kap 0.831919656
+  it 1 residual 9.75e-03 step 7.22e-03 P 5.745687626 kap 0.837111230
+  it 2 residual 1.19e-03 step 9.22e-04 P 5.770814672 kap 0.838270453
+  it 3 residual 1.90e-05 step 1.14e-05 P 5.774225927 kap 0.838312919
+  it 4 residual 2.72e-09 step 1.22e-09 P 5.774276717 kap 0.838313219
+  it 5 residual 3.60e-14 step 1.54e-12 P 5.774276724 kap 0.838313219
+index/sol/s51.json nt 97 nx 81 P 5.774277 k 0.838313 <a> 0.811700 e 4.3107 shift rate 0.18830 20s
+  shift 0.10: 0.88671 +0.00000i  time tail 4e-03 x tail 3e-03
+  shift 0.10: 0.57933 +0.00000i  time tail 5e-03 x tail 3e-03
+  shift 0.10: 0.35509 +0.00000i  time tail 5e-03 x tail 3e-03
+  shift 0.10: 0.21138 +0.00000i  time tail 4e-03 x tail 3e-03
+  shift 0.10: -0.00000 +0.00000i  time tail 2e-08 x tail 1e-08
+  shift 0.10: -0.00001 +0.00000i  time tail 4e-03 x tail 2e-03
+  shift 0.10: -0.43609 -0.41447i  time tail 5e-03 x tail 5e-03
+  shift 0.10: -0.43609 +0.41447i  time tail 5e-03 x tail 5e-03
+  shift 0.10: -0.60879 -0.54407i  time tail 3e-03 x tail 2e-03
+  shift 0.10: -0.60879 +0.54407i  time tail 3e-03 x tail 2e-03
+  shift 0.10: -0.90263 +0.00000i  time tail 2e-03 x tail 3e-03
+  shift 0.30: 1.31854 +0.00000i  time tail 4e-03 x tail 3e-03
+  shift 0.30: 0.88671 +0.00000i  time tail 4e-03 x tail 3e-03
+  shift 0.30: 0.57933 +0.00000i  time tail 5e-03 x tail 3e-03
+  shift 0.30: 0.35509 +0.00000i  time tail 5e-03 x tail 3e-03
+  shift 0.30: 0.21138 +0.00000i  time tail 4e-03 x tail 3e-03
+  shift 0.30: 0.00000 +0.00000i  time tail 4e-08 x tail 3e-08
+  shift 0.30: -0.00001 +0.00000i  time tail 4e-03 x tail 2e-03
+  shift 0.30: -0.43609 -0.41447i  time tail 5e-03 x tail 5e-03
+  shift 0.30: -0.43609 +0.41447i  time tail 5e-03 x tail 5e-03
+  shift 0.30: -0.60879 -0.54407i  time tail 3e-03 x tail 2e-03
+  shift 0.30: -0.60879 +0.54407i  time tail 3e-03 x tail 2e-03
+done 32s

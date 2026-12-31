@@ -1,0 +1,12 @@
+1 ok: d_r det = 8 M^3 sin^2 at the extremal horizon; 4r(r^2+a^2)-2(r-M)a^2 sin^2 > 0 for r>=M
+2 area gain over 8 pi M_ADM^2: 8*pi*epsilon*sqrt(2*alpha - 2*beta)
+3 eps=0.1 Delta/eps^2=-1.7875 (A-8piM^2)/eps=9.4770
+3 eps=0.01 Delta/eps^2=-1.7549 (A-8piM^2)/eps=12.2574
+3 eps=0.001 Delta/eps^2=-1.7505 (A-8piM^2)/eps=12.5354
+3 eps=0.0001 Delta/eps^2=-1.7500 (A-8piM^2)/eps=12.5628
+4 kappa=0.1 sup|phi_k-phi_0|=0.04768
+4 kappa=0.01 sup|phi_k-phi_0|=0.01457
+4 kappa=0.001 sup|phi_k-phi_0|=0.00315
+4 kappa=0.0001 sup|phi_k-phi_0|=0.00041
+5 eps 0.1 focusing time after the pulse 199.99999999999997
+5 eps 0.03 focusing time after the pulse 2222.222222222222

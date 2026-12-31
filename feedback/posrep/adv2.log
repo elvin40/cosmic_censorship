@@ -1,0 +1,8 @@
+2 last c3 [(np.float64(0.5967), np.float64(0.081), np.float64(0.9985)), (np.float64(0.5878), np.float64(0.0406), np.float64(0.9974)), (np.float64(0.5829), np.float64(0.0203), np.float64(0.9966))]
+2 last c4 [(np.float64(0.2645), np.float64(0.081), np.float64(0.9945)), (np.float64(0.254), np.float64(0.0406), np.float64(0.9925)), (np.float64(0.2476), np.float64(0.0203), np.float64(0.9911))]
+2 cos c3 [(np.float64(0.567), np.float64(0.0375), np.float64(0.9812)), (np.float64(0.559), np.float64(0.0188), np.float64(0.975)), (np.float64(0.5554), np.float64(0.0094), np.float64(0.9703))]
+2 cos c4 [(np.float64(0.2471), np.float64(0.0375), np.float64(0.7375)), (np.float64(0.2361), np.float64(0.0188), np.float64(0.725)), (np.float64(0.2299), np.float64(0.0094), np.float64(0.7188))]
+2 two c3 [(np.float64(0.547), np.float64(0.0101), np.float64(0.9196)), (np.float64(0.542), np.float64(0.005), np.float64(0.9151)), (np.float64(0.5395), np.float64(0.0025), np.float64(0.9129))]
+2 two c4 [(np.float64(0.218), np.float64(0.0101), np.float64(0.8401)), (np.float64(0.2114), np.float64(0.005), np.float64(0.8226)), (np.float64(0.208), np.float64(0.0025), np.float64(0.8139))]
+2 step c3 [(np.float64(-0.7264), np.float64(0.0001), np.float64(0.002)), (np.float64(0.3727), np.float64(0.0003), np.float64(0.0019)), (np.float64(0.5504), np.float64(0.0), np.float64(0.9918))]
+2 step c4 [(np.float64(0.1738), np.float64(0.0001), np.float64(0.9672)), (np.float64(0.173), np.float64(0.0001), np.float64(0.9836)), (np.float64(0.1727), np.float64(0.0), np.float64(0.9795))]

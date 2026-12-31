@@ -1,0 +1,30 @@
+n 8 points with |Ric|>0.1: 989 of 28960 |y| range [0.881 1.   ] z range [-1.     0.342] rho max 1.0
+  worst 107.17442038845405 at rho 0.999 z -0.035 V 0.011 det -9.646e-03 eig [-0.02606215  0.08563288  0.75375866  5.73391553] wrong signature points 0 det range -11.1395312000991 -0.00911666318248522
+  |y| in 0 0.3 max|Ric| 1.1e-02 median 5.4e-03; curvature max 0.25; V max -0.46
+  |y| in 0.3 0.5 max|Ric| 1.2e-02 median 6.6e-03; curvature max 0.31; V max -0.25
+  |y| in 0.5 0.7 max|Ric| 3.6e-02 median 6.8e-03; curvature max 0.5; V max -0.041
+  |y| in 0.7 0.85 max|Ric| 9.5e-02 median 7.2e-03; curvature max 1; V max 0.14
+  |y| in 0.85 1.01 max|Ric| 1.1e+02 median 2.6e-02; curvature max 28; V max 0.55
+  axis V [ 0.19   0.034 -0.148 -0.358 -0.555 -0.705 -0.778 -0.739 -0.53  -0.097
+  0.553] 
+  axis curvature [0.094 0.173 0.221 0.242 0.232 0.197 0.15  0.108 0.075 0.053 0.039]
+n 10 points with |Ric|>0.1: 736 of 28960 |y| range [0.881 1.   ] z range [-1.  1.] rho max 1.0
+  worst 116.50986470291451 at rho 0.999 z -0.035 V 0.009 det -4.028e-03 eig [-0.02087572  0.06357261  0.60898309  4.98435691] wrong signature points 0 det range -11.417239219904651 -0.004028338507017999
+  |y| in 0 0.3 max|Ric| 6.9e-03 median 2.7e-03; curvature max 0.27; V max -0.44
+  |y| in 0.3 0.5 max|Ric| 7.3e-03 median 1.8e-03; curvature max 0.34; V max -0.28
+  |y| in 0.5 0.7 max|Ric| 2.2e-02 median 2.2e-03; curvature max 0.56; V max -0.075
+  |y| in 0.7 0.85 max|Ric| 6.3e-02 median 3.1e-03; curvature max 1.2; V max 0.11
+  |y| in 0.85 1.01 max|Ric| 1.2e+02 median 2.0e-02; curvature max 38; V max 0.36
+  axis V [ 0.15  -0.019 -0.188 -0.359 -0.512 -0.646 -0.754 -0.779 -0.624 -0.231
+  0.358] 
+  axis curvature [0.08  0.128 0.189 0.236 0.251 0.217 0.158 0.105 0.07  0.048 0.035]
+n 12 points with |Ric|>0.1: 548 of 28960 |y| range [0.906 1.   ] z range [-1.  1.] rho max 1.0
+  worst 126.69054014794929 at rho 1.000 z -0.017 V 0.006 det -1.672e-03 eig [-0.01714774  0.04860321  0.4770163   4.20465329] wrong signature points 0 det range -7.941455813719106 -0.0015436195162643934
+  |y| in 0 0.3 max|Ric| 3.4e-03 median 1.3e-03; curvature max 0.31; V max -0.4
+  |y| in 0.3 0.5 max|Ric| 3.1e-03 median 1.0e-03; curvature max 0.4; V max -0.28
+  |y| in 0.5 0.7 max|Ric| 5.9e-03 median 9.9e-04; curvature max 0.65; V max -0.095
+  |y| in 0.7 0.85 max|Ric| 2.4e-02 median 1.5e-03; curvature max 1.4; V max 0.077
+  |y| in 0.85 1.01 max|Ric| 1.3e+02 median 1.2e-02; curvature max 54; V max 0.36
+  axis V [ 0.094 -0.065 -0.22  -0.349 -0.451 -0.557 -0.67  -0.723 -0.599 -0.222
+  0.361] 
+  axis curvature [0.056 0.106 0.172 0.241 0.282 0.252 0.178 0.113 0.073 0.047 0.029]

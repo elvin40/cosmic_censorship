@@ -1,0 +1,6 @@
+1600 A*=0.3020 1/A*^2=10.964 F*=0.0456 slope 1.341
+3200 A*=0.2911 1/A*^2=11.804 F*=0.0424 slope 1.211
+F=0.12 [(12.5, 'regular'), (25, 'regular'), (50, 'collapse'), (100, 'collapse'), (200, 'collapse'), (400, 'collapse')]
+F=0.09 [(12.5, 'regular'), (25, 'regular'), (50, 'regular'), (100, 'collapse'), (200, 'collapse'), (400, 'collapse')]
+F=0.07 [(12.5, 'regular'), (25, 'regular'), (50, 'regular'), (100, 'regular'), (200, 'collapse'), (400, 'collapse')]
+F=0.06 [(12.5, 'regular'), (25, 'regular'), (50, 'regular'), (100, 'regular'), (200, 'regular'), (400, 'collapse')]

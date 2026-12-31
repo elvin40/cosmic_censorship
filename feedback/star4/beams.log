@@ -1,0 +1,4 @@
+deflection shift at s=1: 80.1 E
+b_c = 3.2 s^2E: collision traps for s^2 in [0.962 1.041] ; beams 1,2 stay apart (d>b_c s^2E) up to s^2 = 12.0
+b_c = 5.0 s^2E: collision traps for s^2 in [0.941 1.066] ; beams 1,2 stay apart (d>b_c s^2E) up to s^2 = 12.0
+b_c = 8.0 s^2E: collision traps for s^2 in [0.909 1.11 ] ; beams 1,2 stay apart (d>b_c s^2E) up to s^2 = 12.0

@@ -1,0 +1,4 @@
+from newt import *
+for n,(f,alt) in {'1':('../rising/st/ref_CT_37.json',True),'2':('../rising/st/ref_L_21.json',True),'3':('../rising/st/ref_HT_22.json',True),'P=3.940':('../rising/st/ref_E_28.json',False),'P=9.227':('sol/D2_34.json',False),'P=4.580':('sol/D3_4.json',False)}.items():
+    u=np.array(json.load(open(f))[-1]['u']); k=(len(u)-2)//2; T=np.exp(u[-1]); w=np.pi*np.arange(1,2*k,2) if alt else 2*np.pi*np.arange(1,k+1); P=T*(2 if alt else 1); U=np.linspace(0,P,20001); d=(-np.sin(np.outer(U/T,w))*w@u[:k]+np.cos(np.outer(U/T,w))*w@u[k:2*k])/T+u[-2]; h=U[1]
+    up=d>0; print(n,'P %.4f rise %.3f in U-time %.3f, fall %.3f in %.3f; max dphi %.3f min %.3f; sign changes %d; local extrema of dphi/dU %d'%(P,d[up].sum()*h,up.sum()*h,-d[~up].sum()*h,(~up).sum()*h,d.max(),d.min(),np.sum(d[1:]*d[:-1]<0),np.sum(np.diff(d)[1:]*np.diff(d)[:-1]<0)))

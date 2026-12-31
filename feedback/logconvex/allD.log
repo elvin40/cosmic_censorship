@@ -1,0 +1,16 @@
+3.5 limit value -1.25 delta=.25+: -1.25
+4 limit value -0.7777777777777777 delta=.25+: -0.7777777777777777
+5 limit value -0.43999999999999995 delta=.25+: -0.43999999999999995
+7 limit value -0.23456790123456805 delta=.25+: -0.23456790123456783
+20 limit value -0.057959183673469195 delta=.25+: -0.057959183673469195
+polynomial, D = 13/4 exact sign of q'(0): 1
+polynomial, D = 7/2 exact sign of q'(0): 1
+polynomial, D = 4 exact sign of q'(0): -1
+polynomial, D = 9/2 exact sign of q'(0): -1
+polynomial, D = 5 exact sign of q'(0): -1
+polynomial, D = 6 exact sign of q'(0): -1
+polynomial, D = 7 exact sign of q'(0): -1
+polynomial, D = 8 exact sign of q'(0): -1
+polynomial, D = 12 exact sign of q'(0): -1
+polynomial, D = 20 exact sign of q'(0): -1
+polynomial, D = 100 exact sign of q'(0): -1

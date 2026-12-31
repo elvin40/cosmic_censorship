@@ -1,0 +1,6 @@
+e = 1.8571428571428574
+background trapped in sigma<=0.05 before t=30: None
+amplitude 1 p=0.5 rate 0.475: trapped 20 of 20, times (3.6, 6.2, 7.8); max|Y/F-1| for .001<sigma<.01: 0.031 with e^gamma F up to 2.8
+amplitude 1 p=1.0 rate 0.300: trapped 20 of 20, times (10.7, 13.5, 18.9); max|Y/F-1| for .001<sigma<.01: 0.029 with e^gamma F up to 0.54
+amplitude 20 p=1.5 rate 0.125: trapped 18 of 20, times (13.1, 22.0, 29.6); max|Y/F-1| for .001<sigma<.01: 0.027 with e^gamma F up to 0.11
+amplitude 20 p=2.5 rate -0.225: trapped 0 of 20, times None; max|Y/F-1| for .001<sigma<.01: 0.023 with e^gamma F up to 0.00019

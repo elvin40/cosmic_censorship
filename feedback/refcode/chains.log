@@ -1,0 +1,24 @@
+<repo>/feedback/review_four/c_E.py:17: RuntimeWarning: invalid value encountered in divide
+  r=np.where(g,KK[:,1]/(2*np.expm1(KK[:,0])),1e3);k=np.unravel_index(r.argmin(),r.shape);return (float(r[k]),float(v[2*k[0]]),float(v[k[1]]),float(KK[k[0],0,k[1]]),float(np.nanmax(Kc[0]))) if full else float(r[k])
+<repo>/feedback/review_four/c_E.py:17: RuntimeWarning: invalid value encountered in divide
+  r=np.where(g,KK[:,1]/(2*np.expm1(KK[:,0])),1e3);k=np.unravel_index(r.argmin(),r.shape);return (float(r[k]),float(v[2*k[0]]),float(v[k[1]]),float(KK[k[0],0,k[1]]),float(np.nanmax(Kc[0]))) if full else float(r[k])
+<repo>/feedback/review_four/c_E.py:17: RuntimeWarning: overflow encountered in expm1
+  r=np.where(g,KK[:,1]/(2*np.expm1(KK[:,0])),1e3);k=np.unravel_index(r.argmin(),r.shape);return (float(r[k]),float(v[2*k[0]]),float(v[k[1]]),float(KK[k[0],0,k[1]]),float(np.nanmax(Kc[0]))) if full else float(r[k])
+<repo>/feedback/review_four/c_E.py:17: RuntimeWarning: invalid value encountered in divide
+  r=np.where(g,KK[:,1]/(2*np.expm1(KK[:,0])),1e3);k=np.unravel_index(r.argmin(),r.shape);return (float(r[k]),float(v[2*k[0]]),float(v[k[1]]),float(KK[k[0],0,k[1]]),float(np.nanmax(Kc[0]))) if full else float(r[k])
+<repo>/feedback/review_four/c_E.py:17: RuntimeWarning: invalid value encountered in divide
+  r=np.where(g,KK[:,1]/(2*np.expm1(KK[:,0])),1e3);k=np.unravel_index(r.argmin(),r.shape);return (float(r[k]),float(v[2*k[0]]),float(v[k[1]]),float(KK[k[0],0,k[1]]),float(np.nanmax(Kc[0]))) if full else float(r[k])
+('cos', 0.9, 0.02, 1) 1.0092304670471575
+<repo>/feedback/review_four/c_E.py:17: RuntimeWarning: overflow encountered in expm1
+  r=np.where(g,KK[:,1]/(2*np.expm1(KK[:,0])),1e3);k=np.unravel_index(r.argmin(),r.shape);return (float(r[k]),float(v[2*k[0]]),float(v[k[1]]),float(KK[k[0],0,k[1]]),float(np.nanmax(Kc[0]))) if full else float(r[k])
+('e36', 0.9, 0.02, 0) 1.0053663477474548
+('e30', 0.9, 0.02, 1) 1.008333605975074
+<repo>/feedback/review_four/c_E.py:17: RuntimeWarning: overflow encountered in expm1
+  r=np.where(g,KK[:,1]/(2*np.expm1(KK[:,0])),1e3);k=np.unravel_index(r.argmin(),r.shape);return (float(r[k]),float(v[2*k[0]]),float(v[k[1]]),float(KK[k[0],0,k[1]]),float(np.nanmax(Kc[0]))) if full else float(r[k])
+('e20', 0.9, 0.3, 0) 1.0904901358579557
+<repo>/feedback/review_four/c_E.py:17: RuntimeWarning: overflow encountered in expm1
+  r=np.where(g,KK[:,1]/(2*np.expm1(KK[:,0])),1e3);k=np.unravel_index(r.argmin(),r.shape);return (float(r[k]),float(v[2*k[0]]),float(v[k[1]]),float(KK[k[0],0,k[1]]),float(np.nanmax(Kc[0]))) if full else float(r[k])
+('two', 0.999, 0.02, 0) 1.0074871527404665
+('e30', 0.999, 0.02, 0) 1.0096037017499078
+('two', 0.999, 0.3, 0) 1.0975146555308706
+('e36', 0.999, 0.02, 0) 1.0098432847287722

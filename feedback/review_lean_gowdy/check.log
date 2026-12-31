@@ -1,0 +1,19 @@
+metric t^-1/2 e^(+1 L/2), L_t = +1 t(P_t^2+P_th^2): Ricci zero = True 
+metric t^-1/2 e^(+1 L/2), L_t = -1 t(P_t^2+P_th^2): Ricci zero = False [-Derivative(P(t, theta), t)**2, -Derivative(P(t, theta), t)*Derivative(P(t, theta), theta), -Derivative(P(t, theta), theta)**2, 0]
+metric t^-1/2 e^(-1 L/2), L_t = +1 t(P_t^2+P_th^2): Ricci zero = False [-Derivative(P(t, theta), t)**2, -Derivative(P(t, theta), t)*Derivative(P(t, theta), theta), -Derivative(P(t, theta), theta)**2, 0]
+metric t^-1/2 e^(-1 L/2), L_t = -1 t(P_t^2+P_th^2): Ricci zero = True 
+e^{-lam/2} Kasner Ricci zero: True 0
+e^{+lam/2} Kasner Ricci zero: False -v**2/t**2
+Kasner exponents [(v**2 - 1)/(v**2 + 3), 2*(1 - v)/(v**2 + 3), 2*(v + 1)/(v**2 + 3)] sum = sum of squares = 1
+1 - (p_j - p_0) = (v + 1)**2/4
+1 - (p_j - p_0) = (v - 1)**2/4
+1 norm 1.4880 inverse norm 1.4880 det -1.0000
+10 norm 3.0672 inverse norm 3.0672 det -1.0000
+100 norm 32.366 inverse norm 32.366 det -1.0000
+1000 norm 71.202 inverse norm 71.202 det -1.0000
+explicit member: v in [ -0.136619772367581 , 1.13661977236758 ], so v = 1 occurs with v' != 0
+mean of P_theta P_tau: 0.0
+tau 2 sup|u|,|u_theta|,|w| / (tau e^{-2tau}): 0.28925 0.28895 0.49826  sup|lam - v^2 tau|: 2.00332
+tau 5 sup|u|,|u_theta|,|w| / (tau e^{-2tau}): 0.21134 0.21112 0.39085  sup|lam - v^2 tau|: 1.98326
+tau 10 sup|u|,|u_theta|,|w| / (tau e^{-2tau}): 0.18525 0.18506 0.35458  sup|lam - v^2 tau|: 1.98307
+tau 15 sup|u|,|u_theta|,|w| / (tau e^{-2tau}): 0.18081 0.17844 0.34233  sup|lam - v^2 tau|: 1.98307

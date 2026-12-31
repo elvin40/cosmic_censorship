@@ -1,0 +1,6 @@
+N 1000 s 0.7 | theta-dot: err 2.4e-05 size 0.89 | f_y: err 4.3e-05 size 1.3 | kappa_y: err 2.0e-04 size 1.4, min kappa_y -0.000145
+N 2000 s 0.7 | theta-dot: err 5.9e-06 size 0.89 | f_y: err 1.2e-05 size 1.3 | kappa_y: err 5.2e-05 size 1.4, min kappa_y -0.000145
+N 4000 s 0.7 | theta-dot: err 1.5e-06 size 0.89 | f_y: err 4.4e-06 size 1.3 | kappa_y: err 1.3e-05 size 1.4, min kappa_y -0.000145
+N 1000 s 0.95 | theta-dot: err 2.8e-04 size 4.4 | f_y: err 1.8e-03 size 17 | kappa_y: err 3.5e-03 size 14, min kappa_y -0.0422
+N 2000 s 0.95 | theta-dot: err 7.1e-05 size 4.4 | f_y: err 1.5e-03 size 17 | kappa_y: err 2.2e-03 size 14, min kappa_y -0.0423
+N 4000 s 0.95 | theta-dot: err 6.7e-05 size 4.4 | f_y: err 1.4e-03 size 17 | kappa_y: err 2.0e-03 size 14, min kappa_y -0.0424

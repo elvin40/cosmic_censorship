@@ -1,0 +1,7 @@
+k2 0.05000 a 0.05000 beta 0.0526  S(diagonal) 0.0528  min S 0.05305 at |q|/|p| 0.992, max 1.519  max q^2F''/F on diagonals [-0.0027, -0.0038, -0.007, -0.0149, -0.0354]
+k2 0.10000 a 0.10000 beta 0.1111  S(diagonal) 0.1116  min S 0.11200 at |q|/|p| 0.992, max 2.514  max q^2F''/F on diagonals [-0.0039, -0.0056, -0.0111, -0.0256, -0.0676]
+k2 0.20000 a 0.20000 beta 0.2500  S(diagonal) 0.2510  min S 0.25201 at |q|/|p| 0.992, max 3.279  max q^2F''/F on diagonals [-0.0031, -0.0049, -0.0114, -0.033, -0.1159]
+k2 0.30000 a 0.30000 beta 0.4286  S(diagonal) 0.4303  min S 0.43201 at |q|/|p| 0.992, max 3.105  max q^2F''/F on diagonals [-0.0009, -0.0016, -0.005, -0.0215, -0.1265]
+k2 0.33333 a 0.33333 beta 0.5000  S(diagonal) 0.5020  min S 0.50401 at |q|/|p| 0.992, max 2.972  closed form: max diff 5.8e-04  max q^2F''/F on diagonals [-0.0003, -0.0006, -0.0024, -0.0143, -0.1168]
+k2 0.40000 a 0.40000 beta 0.6667  S(diagonal) 0.6693  min S 0.67202 at |q|/|p| 0.992, max 2.771  max q^2F''/F on diagonals [0.0031, 0.0031, 0.0031, 0.0026, -0.0691]
+k2 0.57613 a 0.57613 beta 1.3592  S(diagonal) 1.3647  min S 1.37012 at |q|/|p| 0.992, max 3.051  max q^2F''/F on diagonals [0.4034, 0.4404, 0.4853, 0.4937, 0.4937]

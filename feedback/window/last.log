@@ -1,0 +1,19 @@
+two_5_0.15 dn 800 non-finite 106 largest distance 5.1e-04 with peak mu<0.9: 75 largest distance 5.5e-05
+two_5_0.15 dn 1600 non-finite 101 largest distance 3.4e-04 with peak mu<0.9: 63 largest distance 2.1e-05
+two_5_0.15 ev 800 non-finite 88 largest distance 5.1e-04 with peak mu<0.9: 0 largest distance 0.0e+00
+two_5_0.15 ev 1600 non-finite 70 largest distance 1.2e-05 with peak mu<0.9: 0 largest distance 0.0e+00
+two_6.5_0.6 dn 800 non-finite 93 largest distance 2.8e-04 with peak mu<0.9: 58 largest distance 1.1e-05
+two_6.5_0.6 dn 1600 non-finite 83 largest distance 2.1e-04 with peak mu<0.9: 51 largest distance 7.2e-06
+two_6.5_0.6 ev 800 non-finite 66 largest distance 9.6e-06 with peak mu<0.9: 0 largest distance 0.0e+00
+two_6.5_0.6 ev 1600 non-finite 55 largest distance 3.0e-06 with peak mu<0.9: 0 largest distance 0.0e+00
+two_6.5_0.15 dn 800 non-finite 54 largest distance 2.7e-06 with peak mu<0.9: 50 largest distance 1.1e-06
+two_6.5_0.15 dn 1600 non-finite 94 largest distance 9.8e-05 with peak mu<0.9: 66 largest distance 3.4e-05
+two_6.5_0.15 ev 800 non-finite 76 largest distance 2.5e-05 with peak mu<0.9: 0 largest distance 0.0e+00
+two_6.5_0.15 ev 1600 non-finite 71 largest distance 1.3e-05 with peak mu<0.9: 0 largest distance 0.0e+00
+lines 41 not dispersing [] threshold change min/max -0.001163334083556955 6.94633483886431e-05
+in_0.3_1.5_0.5 0.4643 s* 400 1.118923, larger domain 1.117621 outcomes at .9,.99,.999,.9999 of s*: [0, 0, 0, 0] -0.001163334083556955
+three_8 2.3627 s* 400 1.310612, larger domain 1.309588 outcomes at .9,.99,.999,.9999 of s*: [0, 0, 0, 0] -0.0007813961029053962
+two_5_0.15 1.9006 s* 400 1.054569, larger domain 1.053781 outcomes at .9,.99,.999,.9999 of s*: [0, 0, 0, 0] -0.0007468933105468922
+two_6.5_0.6 0.7073 s* 400 1.314559, larger domain 1.313792 outcomes at .9,.99,.999,.9999 of s*: [0, 0, 0, 0] -0.0005830877304078275
+osc_5_9_0 2.7554 s* 400 1.079447, larger domain 1.078860 outcomes at .9,.99,.999,.9999 of s*: [0, 0, 0, 0] -0.0005438699722291052
+two_4_0.15 1.8398 s* 400 1.034827, larger domain 1.034290 outcomes at .9,.99,.999,.9999 of s*: [0, 0, 0, 0] -0.0005187953948971868

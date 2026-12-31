@@ -1,0 +1,16 @@
+critical ray 0.11961108067165788
+eps 1e-02 N 801 thr 0.519233297440 last 800 max|c| 4.5e-05 largest M/P 0.41982 at y 0.174 v 1.391 P 0.1435
+eps 1e-02 N 1601 thr 0.519233285953 last 1600 max|c| 2.8e-06 largest M/P 0.41987 at y 0.173 v 1.391 P 0.1435
+eps 1e-02 N 3201 thr 0.519233288824 last 3200 max|c| 1.8e-07 largest M/P 0.41988 at y 0.173 v 1.390 P 0.1432
+eps 1e-04 N 801 thr 0.519233446398 last 800 max|c| 1.7e-04 largest M/P 0.92193 at y 0.280 v 2.250 P 1.945
+eps 1e-04 N 1601 thr 0.519233281220 last 1600 max|c| 1.1e-05 largest M/P 0.92193 at y 0.280 v 2.250 P 1.945
+eps 1e-04 N 3201 thr 0.519233288228 last 3200 max|c| 6.8e-07 largest M/P 0.92193 at y 0.280 v 2.248 P 1.95
+eps 1e-06 N 801 thr 0.519234166386 last 800 max|c| 4.3e-04 largest M/P 0.99228 at y 0.421 v 2.259 P 33.36
+eps 1e-06 N 1601 thr 0.519233282929 last 1600 max|c| 2.7e-05 largest M/P 0.99228 at y 0.416 v 2.259 P 33.36
+eps 1e-06 N 3201 thr 0.519233287415 last 3200 max|c| 1.7e-06 largest M/P 0.99228 at y 0.419 v 2.259 P 33.36
+eps 1e-08 N 801 thr 0.519236054181 last 800 max|c| 8.5e-04 largest M/P 0.99915 at y 0.651 v 2.228 P 612.5
+eps 1e-08 N 1601 thr 0.519233303803 last 1600 max|c| 5.4e-05 largest M/P 0.99915 at y 0.643 v 2.233 P 609.8
+eps 1e-08 N 3201 thr 0.519233286629 last 3200 max|c| 3.4e-06 largest M/P 0.99915 at y 0.643 v 2.231 P 611.4
+eps 1e-09 N 801 thr 0.519237664085 last 800 max|c| 1.1e-03 largest M/P 0.99968 at y 0.728 v 2.155 P 2777
+eps 1e-09 N 1601 thr 0.519233327074 last 1600 max|c| 7.3e-05 largest M/P 0.99970 at y 0.793 v 2.204 P 2675
+eps 1e-09 N 3201 thr 0.519233286377 last 3200 max|c| 4.5e-06 largest M/P 0.99970 at y 0.801 v 2.206 P 2670

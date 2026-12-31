@@ -1,0 +1,20 @@
+s3a () nx 127 m 400 H 5.66249 kappa 0.7677 1-kappa 0.2323
+ eps=0: +0.5278(0.96pi) +0.5278(-0.96pi) +0.1564(+) +0.0691(+) +0.0000(-) -0.1144(0.62pi) -0.1144(-0.62pi) -0.3970(-)
+ eps=1: +3.0923(-) +2.1911(-) +1.6790(-) +1.1277(-) +0.7125(-) +0.2325(-) -0.0012(-) -0.1256(0.75pi)
+ phi multiplier: d rate/d eps by difference quotient 4.1862; two smallest singular values of S0-(-1): 7.8e-13 1.7e-06
+ phi multiplier no. 5 at eps=0, -1.0000000; slope 4.1860, range of l0(D)/l0(h) over a period [-7.48,8.91], variation of l0(h) 4.2e-08
+ path eta +0.00 (largest matched jump 0.250 in the log per unit time): +0.5278(0.96pi) -> +1.6790(-)  +0.5278(-0.96pi) -> +2.1911(-)  +0.1564(+) -> -0.0012(-)  +0.0691(+) -> +1.1277(-)  +0.0000(-) -> +3.0923(-)  -0.1144(0.62pi) -> -0.1256(0.75pi) | phi -> +3.0923(-)
+ path eta +0.15 (largest matched jump 0.164 in the log per unit time): +0.5278(0.96pi) -> +3.0923(-)  +0.5278(-0.96pi) -> -0.2660(-0.54pi)  +0.1564(+) -> +1.6790(-)  +0.0691(+) -> +0.7125(-)  +0.0000(-) -> +2.1911(-)  -0.1144(0.62pi) -> -0.1256(0.75pi) | phi -> +2.1911(-)
+ path eta -0.15 (largest matched jump 0.164 in the log per unit time): +0.5278(0.96pi) -> -0.2660(0.54pi)  +0.5278(-0.96pi) -> +3.0923(-)  +0.1564(+) -> +1.6790(-)  +0.0691(+) -> +0.7125(-)  +0.0000(-) -> +2.1911(-)  -0.1144(0.62pi) -> -0.1256(0.75pi) | phi -> +2.1911(-)
+ generator of the time-averaged FULL operator: [2.3561-1.2935j 2.3561+1.2935j 1.5013+0.j     1.1348+0.j
+ 0.6562+0.j     0.2779+0.j    ] pi/H 0.5548
+  full operator, oscillating part x 0.00: +2.3561(0.33pi) +2.3561(-0.33pi) +1.5013(+) +1.1348(+) +0.6562(+) +0.2779(+)
+  full operator, oscillating part x 0.25: +2.3606(0.13pi) +2.3606(-0.13pi) +1.5198(+) +1.1247(+) +0.6464(+) +0.2899(+)
+  full operator, oscillating part x 0.50: +2.4022(0.08pi) +2.4022(-0.08pi) +1.5804(+) +1.1070(+) +0.6322(+) +0.2746(+)
+  full operator, oscillating part x 0.75: +2.6875(-) +2.3681(-) +1.6124(+) +1.0500(+) +0.6364(+) +0.0963(0.49pi)
+  full operator, oscillating part x 1.00: +3.0923(-) +2.1911(-) +1.6790(-) +1.1277(-) +0.7125(-) +0.2325(-)
+rss MB 886
+
+real	2m21.353s
+user	2m20.494s
+sys	0m0.843s

@@ -1,0 +1,21 @@
+n 128 min Dmax 0.20053 at psi 1.350
+  R 0.170 mu 0.07338 max thb R/2 -0.8470 at psi 4.737  min th R/2 0.8146
+  R 0.180 mu 0.14456 max thb R/2 -0.8400 at psi 1.792  min th R/2 0.6118
+  R 0.185 mu 0.20710 max thb R/2 -0.8022 at psi 4.442  min th R/2 0.4375
+  R 0.190 mu 0.30257 max thb R/2 -0.6113 at psi 4.982  min th R/2 0.2160
+  R 0.193 mu 0.38630 max thb R/2 -0.0084 at psi 4.982  min th R/2 0.1005
+  R 0.195 mu 0.44926 max thb R/2 1.6526 at psi 4.982  min th R/2 0.0669
+n 256 min Dmax 0.20274 at psi 1.411
+  R 0.170 mu 0.07338 max thb R/2 -0.8468 at psi 4.725  min th R/2 0.8143
+  R 0.180 mu 0.14456 max thb R/2 -0.8397 at psi 4.921  min th R/2 0.6112
+  R 0.185 mu 0.20710 max thb R/2 -0.8018 at psi 4.430  min th R/2 0.4366
+  R 0.190 mu 0.30257 max thb R/2 -0.6074 at psi 1.853  min th R/2 0.2150
+  R 0.193 mu 0.38630 max thb R/2 -0.0113 at psi 4.970  min th R/2 0.0999
+  R 0.195 mu 0.44922 max thb R/2 1.4716 at psi 4.970  min th R/2 0.0669
+n 512 min Dmax 0.20467 at psi 1.466
+  R 0.170 mu 0.07338 max thb R/2 -0.8468 at psi 1.565  min th R/2 0.8142
+  R 0.180 mu 0.14456 max thb R/2 -0.8396 at psi 4.915  min th R/2 0.6110
+  R 0.185 mu 0.20710 max thb R/2 -0.8019 at psi 4.989  min th R/2 0.4363
+  R 0.190 mu 0.30257 max thb R/2 -0.6067 at psi 4.424  min th R/2 0.2147
+  R 0.193 mu 0.38630 max thb R/2 -0.0117 at psi 4.449  min th R/2 0.0998
+  R 0.195 mu 0.44922 max thb R/2 1.4664 at psi 4.449  min th R/2 0.0669

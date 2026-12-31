@@ -1,0 +1,6 @@
+N 1200 q 1.03: s_out 0.94581, b 1.00000, inner critical ray V 2.120; at s=b(1-1e-4): max mu on rays v>2.9 over cones y<=V: 0.148; first mu>=.995 on cone y=5.031
+N 1200 q 1.08: s_out 0.90582, b 1.00000, inner critical ray V 2.120; at s=b(1-1e-4): max mu on rays v>2.9 over cones y<=V: 0.148; first mu>=.995 on cone y=4.906
+N 1200 q 1.20: s_out 0.82022, b 1.00000, inner critical ray V 2.120; at s=b(1-1e-4): max mu on rays v>2.9 over cones y<=V: 0.167; first mu>=.995 on cone y=4.695
+N 2400 q 1.03: s_out 0.94581, b 1.00000, inner critical ray V 2.122; at s=b(1-1e-4): max mu on rays v>2.9 over cones y<=V: 0.148; first mu>=.995 on cone y=5.026
+N 2400 q 1.08: s_out 0.90582, b 1.00000, inner critical ray V 2.122; at s=b(1-1e-4): max mu on rays v>2.9 over cones y<=V: 0.148; first mu>=.995 on cone y=4.901
+N 2400 q 1.20: s_out 0.82022, b 1.00000, inner critical ray V 2.122; at s=b(1-1e-4): max mu on rays v>2.9 over cones y<=V: 0.167; first mu>=.995 on cone y=4.693

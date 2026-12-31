@@ -1,0 +1,40 @@
+V E L m/s gamma s cover/V core max|u| sum s^2
+16 0.0312 2.05e+03 0.1 32 4.77e-06 40 1.5 0.00411 2.38e-06
+64 0.00781 3.28e+04 0.1 128 1.86e-08 40 1.48 0.00097 9.31e-09
+256 0.00195 5.24e+05 0.1 512 7.28e-11 40 1.49 0.000243 3.64e-11
+1.02e+03 0.000488 8.39e+06 0.1 2.05e+03 2.84e-13 40 1.49 6.09e-05 1.42e-13
+p_- >= m/(2 gamma): ok
+E,W,d 0.01 1 1 focal 13.165 bound 13.5 max ratio lab 0.0067
+E,W,d 0.01 0.3 1 focal 1.77 bound 2.125 max ratio lab 0.0067
+E,W,d 0.1 0.5 2 focal 1.242 bound 2.312 max ratio lab 0.0333
+E,W,d 0.001 0.05 1 focal 0.878 bound 1.312 max ratio lab 0.0007
+alpha rate 5 r^4|beta| -> [0.   0.9  0.99 1.   1.   1.   1.  ]
+alpha rate 4 r^4|beta| -> [ 0.    2.3   4.61  6.91  9.21 11.51 13.82]
+6 a eta b du-exponent -1 dv-exponent None ok
+6 a chih r du-exponent 0 dv-exponent None ok
+6 a omb a du-exponent -1 dv-exponent None ok
+6 b etab a du-exponent -1 dv-exponent None ok
+6 b chih b du-exponent 0 dv-exponent -2 ok
+6 b om b du-exponent -1 dv-exponent -3 ok
+6 b osc b du-exponent 0 dv-exponent -2 ok
+4 b eta r du-exponent -1 dv-exponent -3 ok
+4 b chih bb du-exponent 0 dv-exponent -2 ok
+4 b chibh b du-exponent -1 dv-exponent -3 ok
+4 b omb b du-exponent -1 dv-exponent -3 ok
+4 r etab b du-exponent -1 dv-exponent -3 ok
+4 r chibh a du-exponent -1 dv-exponent None ok
+4 r osc r du-exponent 0 dv-exponent -2 ok
+2 r eta bb du-exponent -1 dv-exponent -3 ok
+2 r chih ab du-exponent None dv-exponent -2 ok
+2 bb etab r du-exponent -1 dv-exponent -3 ok
+2 bb chibh b du-exponent -1 dv-exponent -3 ok
+2 bb chih bb du-exponent 0 dv-exponent -2 ok
+2 bb om bb du-exponent -1 dv-exponent -3 ok
+2 bb osc bb du-exponent 0 dv-exponent -2 ok
+0 bb eta ab du-exponent None dv-exponent -3 ok
+0 bb chibh bb du-exponent -1 dv-exponent -3 ok
+0 bb omb bb du-exponent -1 dv-exponent -3 ok
+0 ab etab bb du-exponent None dv-exponent -3 ok
+0 ab chibh r du-exponent None dv-exponent -3 ok
+0 ab om ab du-exponent None dv-exponent -3 ok
+0 ab osc ab du-exponent None dv-exponent -2 ok

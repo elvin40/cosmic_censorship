@@ -1,0 +1,6 @@
+  it 0 res 1.519e-04 step 7.174e-05 P 15.011527838 lin 1e-09 3
+  it 1 res 1.769e-07 step 2.625e-05 P 15.011497721 lin 4e-07 3
+  it 2 res 2.722e-08 step 1.053e-05 P 15.011501012 lin 1e-06 3
+  it 3 res 1.222e-09 step 1.959e-06 P 15.011490887 lin 7e-06 3
+  stall
+s4r False P 15.0114908866 <a> 0.8245053684 P(1-a) 2.6344360628 flux 2.2e-07 tails 4.8e-06 2.7e-07 amax 0.99869800 mumax 0.547542  84s

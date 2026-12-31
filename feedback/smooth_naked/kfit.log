@@ -1,0 +1,8 @@
+k^2=0.0500 kappa=0.053 coefficient of |y|^kappa in 1-k theta: ODE limit 1.04649, fit degree 6, 10: 1.04848 1.04738
+k^2=0.1000 kappa=0.111 coefficient of |y|^kappa in 1-k theta: ODE limit 1.08036, fit degree 6, 10: 1.08407 1.08180
+k^2=0.2000 kappa=0.250 coefficient of |y|^kappa in 1-k theta: ODE limit 1.04158, fit degree 6, 10: 1.04371 1.04216
+k^2=0.3000 kappa=0.429 coefficient of |y|^kappa in 1-k theta: ODE limit 0.50708, fit degree 6, 10: 0.47910 0.50388
+k^2=0.3300 kappa=0.493 coefficient of |y|^kappa in 1-k theta: ODE limit 0.06474, fit degree 6, 10: 0.01434 0.06191
+k^2=0.3333 kappa=0.500 coefficient of |y|^kappa in 1-k theta: ODE limit -0.00000, fit degree 6, 10: -0.05339 -0.00261
+k^2=0.4000 kappa=0.667 coefficient of |y|^kappa in 1-k theta: ODE limit -2.65302, fit degree 6, 10: -2.75959 -2.62752
+k^2=0.4500 kappa=0.818 coefficient of |y|^kappa in 1-k theta: ODE limit -10.33494, fit degree 6, 10: -10.00247 -10.18370

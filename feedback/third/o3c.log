@@ -1,0 +1,4 @@
+tails 1.48147243308409e-17 6.388398141701229e-05 2.6501288855325654e-13
+   it  0 res 1.433e-04 lin 4.3e-06 step 4.13e-02 lam 0.0625 P 11.32000037 smin 1.9e-03 steps 129
+   it  1 res 1.383e-04 lin 4.3e-06 step 3.87e-02 lam 0.0625 P 11.32004187 smin 1.9e-03 steps 128
+   it  2 res 1.344e-04 lin 4.5e-06 step 3.64e-02 lam 0.0625 P 11.32011340 smin 1.9e-03 steps 126

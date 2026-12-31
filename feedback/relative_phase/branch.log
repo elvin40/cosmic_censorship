@@ -1,0 +1,58 @@
+multipliers near -1 [-0.99242064+0.j -1.00857887+0.j]
+residual of the line solution 0.02505545709987178
+eps 0.020 kappa 0.0761945 H 1.721742 alpha 3.141111 rot.rate (al+2pi k0)/H -1.82494 | center |F| min 0.0246 max 1.9539 | part outside one harmonic 0.7061 res 1.4e-13 tail 5.6e-04
+eps 0.050 kappa 0.0761996 H 1.721677 alpha 3.140390 rot.rate (al+2pi k0)/H -1.82543 | center |F| min 0.0516 max 1.9527 | part outside one harmonic 0.6939 res 1.1e-11 tail 6.1e-04
+eps 0.100 kappa 0.0761898 H 1.721444 alpha 3.139189 rot.rate (al+2pi k0)/H -1.82637 | center |F| min 0.1005 max 1.9484 | part outside one harmonic 0.6732 res 1.3e-13 tail 6.9e-04
+eps 0.200 kappa 0.0761440 H 1.720529 alpha 3.136795 rot.rate (al+2pi k0)/H -1.82873 | center |F| min 0.2002 max 1.9308 | part outside one harmonic 0.6297 res 1.1e-12 tail 7.3e-04
+eps 0.300 kappa 0.0760742 H 1.719085 alpha 3.134423 rot.rate (al+2pi k0)/H -1.83165 | center |F| min 0.3010 max 1.9016 | part outside one harmonic 0.5833 res 1.1e-11 tail 5.5e-04
+eps 0.400 kappa 0.0759954 H 1.717225 alpha 3.132105 rot.rate (al+2pi k0)/H -1.83498 | center |F| min 0.4027 max 1.8612 | part outside one harmonic 0.5334 res 1.7e-11 tail 2.9e-04
+eps 0.500 kappa 0.0759257 H 1.715069 alpha 3.129887 rot.rate (al+2pi k0)/H -1.83858 | center |F| min 0.5053 max 1.8102 | part outside one harmonic 0.4797 res 3.7e-11 tail 1.0e-04
+eps 0.600 kappa 0.0758748 H 1.712730 alpha 3.127825 rot.rate (al+2pi k0)/H -1.84230 | center |F| min 0.6092 max 1.7491 | part outside one harmonic 0.4216 res 8.6e-11 tail 2.2e-05
+eps 0.700 kappa 0.0758376 H 1.710319 alpha 3.125960 rot.rate (al+2pi k0)/H -1.84599 | center |F| min 0.7149 max 1.6780 | part outside one harmonic 0.3587 res 1.4e-10 tail 2.5e-06
+eps 0.800 kappa 0.0758046 H 1.707982 alpha 3.124327 rot.rate (al+2pi k0)/H -1.84947 | center |F| min 0.8231 max 1.5971 | part outside one harmonic 0.2903 res 2.1e-10 tail 1.2e-07
+eps 0.900 kappa 0.0757737 H 1.705912 alpha 3.122976 rot.rate (al+2pi k0)/H -1.85250 | center |F| min 0.9344 max 1.5064 | part outside one harmonic 0.2160 res 2.8e-10 tail 1.4e-09
+eps 0.950 kappa 0.0757603 H 1.705045 alpha 3.122429 rot.rate (al+2pi k0)/H -1.85377 | center |F| min 0.9914 max 1.4571 | part outside one harmonic 0.1764 res 2.0e-13 tail 6.9e-11
+eps 1.000 kappa 0.0757490 H 1.704326 alpha 3.121982 rot.rate (al+2pi k0)/H -1.85481 | center |F| min 1.0496 max 1.4052 | part outside one harmonic 0.1352 res 1.4e-13 tail 1.6e-12
+eps 1.050 kappa 0.0757405 H 1.703780 alpha 3.121646 rot.rate (al+2pi k0)/H -1.85560 | center |F| min 1.1086 max 1.3503 | part outside one harmonic 0.0923 res 1.6e-13 tail 2.0e-14
+eps 1.100 kappa 0.0757351 H 1.703433 alpha 3.121433 rot.rate (al+2pi k0)/H -1.85611 | center |F| min 1.1680 max 1.2939 | part outside one harmonic 0.0480 res 6.4e-13 tail 5.6e-15
+eps 1.150 kappa 0.0757332 H 1.703313 alpha 3.121360 rot.rate (al+2pi k0)/H -1.85628 | center |F| min 1.2156 max 1.2473 | part outside one harmonic 0.0121 res 1.6e-13 tail 2.0e-14
+eps 1.200 kappa 0.0757364 H 1.703515 alpha 3.121483 rot.rate (al+2pi k0)/H -1.85599 | center |F| min 1.1501 max 1.3111 | part outside one harmonic 0.0615 res 1.5e-12 tail 2.1e-14
+eps 1.250 kappa 0.0757454 H 1.704094 alpha 3.121839 rot.rate (al+2pi k0)/H -1.85515 | center |F| min 1.0717 max 1.3847 | part outside one harmonic 0.1188 res 5.9e-12 tail 2.7e-13
+eps 1.300 kappa 0.0757614 H 1.705119 alpha 3.122476 rot.rate (al+2pi k0)/H -1.85366 | center |F| min 0.9860 max 1.4618 | part outside one harmonic 0.1801 res 9.1e-12 tail 1.0e-10
+eps 1.350 kappa 0.0757854 H 1.706674 alpha 3.123465 rot.rate (al+2pi k0)/H -1.85139 | center |F| min 0.8908 max 1.5429 | part outside one harmonic 0.2457 res 3.2e-11 tail 7.6e-09
+eps 1.400 kappa 0.0758169 H 1.708847 alpha 3.124915 rot.rate (al+2pi k0)/H -1.84819 | center |F| min 0.7827 max 1.6289 | part outside one harmonic 0.3169 res 1.9e-10 tail 2.5e-07
+eps 1.500 kappa 0.0759381 H 1.715514 alpha 3.130316 rot.rate (al+2pi k0)/H -1.83786 | center |F| min 0.4886 max 1.8217 | part outside one harmonic 0.4906 res 1.3e-09 tail 8.9e-05
+<repo>/feedback/relative_phase/branch.py:10: RuntimeWarning: overflow encountered in exp
+  g=np.exp((x*(br*br+bi*bi)/rho**2)@o.J.T); gb=g@o.Am.T; g1=gb[:,-1:]; m=g@o.B2.T; c=gb/g1
+<repo>/feedback/relative_phase/branch.py:10: RuntimeWarning: invalid value encountered in divide
+  g=np.exp((x*(br*br+bi*bi)/rho**2)@o.J.T); gb=g@o.Am.T; g1=gb[:,-1:]; m=g@o.B2.T; c=gb/g1
+<repo>/feedback/relative_phase/branch.py:12: RuntimeWarning: invalid value encountered in divide
+  return tr-((c-x)*(hr@o.D.T)+m*x*br/g1+k*(fr*Sr+fi*Si)), ti-((c-x)*(hi@o.D.T)+m*x*bi/g1+k*(fr*Si-fi*Sr))
+<repo>/feedback/relative_phase/branch.py:11: RuntimeWarning: invalid value encountered in divide
+  cr,ci=ptr+x*br,pti+x*bi; Sr=c*(br*br-bi*bi)-(cr*br-ci*bi); Si=2*c*br*bi-(cr*bi+ci*br); k=2*ka*x/rho   # S; times conj F
+eps 1.6 no convergence nan
+multipliers near -1 [-1.00000049+0.00058249j -1.00000049-0.00058249j]
+residual of the line solution 0.002787124081896186
+eps 0.020 kappa 0.0760183 H 1.722728 alpha 3.140929 rot.rate (al+2pi k0)/H -1.82400 | center |F| min 0.0510 max 1.9547 | part outside one harmonic 0.7033 res 7.1e-10 tail 2.1e-05
+eps 0.050 kappa 0.0760166 H 1.722598 alpha 3.139934 rot.rate (al+2pi k0)/H -1.82472 | center |F| min 0.0804 max 1.9524 | part outside one harmonic 0.6867 res 2.6e-13 tail 1.9e-05
+eps 0.100 kappa 0.0760105 H 1.722138 alpha 3.138284 rot.rate (al+2pi k0)/H -1.82616 | center |F| min 0.1425 max 1.9442 | part outside one harmonic 0.6581 res 2.3e-13 tail 1.4e-05
+eps 0.200 kappa 0.0759867 H 1.720374 alpha 3.135036 rot.rate (al+2pi k0)/H -1.82992 | center |F| min 0.2754 max 1.9116 | part outside one harmonic 0.5969 res 9.2e-11 tail 4.0e-06
+eps 0.300 kappa 0.0759497 H 1.717688 alpha 3.131913 rot.rate (al+2pi k0)/H -1.83460 | center |F| min 0.4118 max 1.8583 | part outside one harmonic 0.5297 res 1.0e-09 tail 6.1e-07
+eps 0.400 kappa 0.0759034 H 1.714411 alpha 3.128990 rot.rate (al+2pi k0)/H -1.83981 | center |F| min 0.5506 max 1.7854 | part outside one harmonic 0.4553 res 1.9e-09 tail 1.1e-07
+eps 0.500 kappa 0.0758520 H 1.710935 alpha 3.126355 rot.rate (al+2pi k0)/H -1.84509 | center |F| min 0.6926 max 1.6939 | part outside one harmonic 0.3725 res 4.1e-09 tail 5.2e-09
+eps 0.600 kappa 0.0758021 H 1.707672 alpha 3.124120 rot.rate (al+2pi k0)/H -1.84992 | center |F| min 0.8391 max 1.5845 | part outside one harmonic 0.2799 res 2.5e-13 tail 2.7e-11
+eps 0.700 kappa 0.0757608 H 1.705044 alpha 3.122429 rot.rate (al+2pi k0)/H -1.85377 | center |F| min 0.9916 max 1.4568 | part outside one harmonic 0.1761 res 2.2e-13 tail 2.4e-14
+eps 0.800 kappa 0.0757362 H 1.703507 alpha 3.121472 rot.rate (al+2pi k0)/H -1.85600 | center |F| min 1.1523 max 1.3091 | part outside one harmonic 0.0597 res 3.1e-13 tail 2.0e-14
+eps 0.900 kappa 0.0757375 H 1.703591 alpha 3.121523 rot.rate (al+2pi k0)/H -1.85588 | center |F| min 1.1369 max 1.3237 | part outside one harmonic 0.0711 res 2.7e-11 tail 2.2e-14
+eps 0.950 kappa 0.0757512 H 1.704444 alpha 3.122053 rot.rate (al+2pi k0)/H -1.85464 | center |F| min 1.0390 max 1.4146 | part outside one harmonic 0.1425 res 1.2e-09 tail 2.9e-14
+eps 1.000 kappa 0.0757756 H 1.705977 alpha 3.123021 rot.rate (al+2pi k0)/H -1.85241 | center |F| min 0.9305 max 1.5095 | part outside one harmonic 0.2185 res 2.3e-10 tail 1.9e-13
+eps 1.050 kappa 0.0758121 H 1.708323 alpha 3.124553 rot.rate (al+2pi k0)/H -1.84897 | center |F| min 0.8076 max 1.6091 | part outside one harmonic 0.3004 res 1.0e-09 tail 9.2e-11
+eps 1.100 kappa 0.0758627 H 1.711648 alpha 3.126869 rot.rate (al+2pi k0)/H -1.84402 | center |F| min 0.6629 max 1.7142 | part outside one harmonic 0.3903 res 2.2e-13 tail 9.6e-09
+eps 1.150 kappa 0.0759285 H 1.716170 alpha 3.130485 rot.rate (al+2pi k0)/H -1.83706 | center |F| min 0.4776 max 1.8257 | part outside one harmonic 0.4951 res 2.3e-13 tail 2.5e-07
+eps 1.200 kappa 0.0760109 H 1.722173 alpha 3.138381 rot.rate (al+2pi k0)/H -1.82607 | center |F| min 0.1377 max 1.9448 | part outside one harmonic 0.6598 res 3.8e-13 tail 1.8e-05
+eps 1.250 kappa 0.0188664 H 1.722754 alpha 3.141593 rot.rate (al+2pi k0)/H -1.82359 | center |F| min 0.0460 max 2.1231 | part outside one harmonic 0.7153 res 5.4e-11 tail 1.2e-05
+eps 1.300 kappa -0.0361989 H 1.722757 alpha 3.141593 rot.rate (al+2pi k0)/H -1.82358 | center |F| min 0.0518 max 2.3223 | part outside one harmonic 0.7171 res 4.7e-13 tail 1.7e-05
+eps 1.350 kappa -0.0846934 H 1.722759 alpha 3.141593 rot.rate (al+2pi k0)/H -1.82358 | center |F| min 0.0573 max 2.5393 | part outside one harmonic 0.7193 res 8.0e-10 tail 4.1e-05
+eps 1.400 kappa -0.1275081 H 1.722761 alpha 3.141593 rot.rate (al+2pi k0)/H -1.82358 | center |F| min 0.0622 max 2.7754 | part outside one harmonic 0.7220 res 2.2e-10 tail 6.3e-05
+eps 1.500 kappa -0.1989663 H 1.722765 alpha 3.141593 rot.rate (al+2pi k0)/H -1.82358 | center |F| min 0.0526 max 3.3102 | part outside one harmonic 0.7284 res 2.7e-13 tail 8.5e-05
+eps 1.600 kappa -0.2552771 H 1.722769 alpha 3.141593 rot.rate (al+2pi k0)/H -1.82357 | center |F| min 0.0441 max 3.9362 | part outside one harmonic 0.7360 res 3.9e-13 tail 7.5e-05

@@ -1,0 +1,13 @@
+401 eps 0.0 threshold s: regular up to 0.848491, trapped from 0.849051
+401 eps 0.1 threshold s: regular up to 0.848533, trapped from 0.849093
+401 eps 0.2 threshold s: regular up to 0.848663, trapped from 0.849224
+401 eps 0.4 threshold s: regular up to 0.849222, trapped from 0.849782
+401 eps 0.6 threshold s: regular up to 0.850318, trapped from 0.850879
+801 eps 0.0 threshold s: regular up to 0.848494, trapped from 0.848780
+801 eps 0.1 threshold s: regular up to 0.848537, trapped from 0.848823
+801 eps 0.2 threshold s: regular up to 0.848667, trapped from 0.848953
+801 eps 0.4 threshold s: regular up to 0.849225, trapped from 0.849512
+801 eps 0.6 threshold s: regular up to 0.850320, trapped from 0.850608
+401 s=0.85: eps=0 -> T  eps=.6 -> R
+801 s=0.85: eps=0 -> T  eps=.6 -> R
+1601 s=0.85: eps=0 -> T  eps=.6 -> R

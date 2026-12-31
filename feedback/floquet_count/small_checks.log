@@ -1,0 +1,8 @@
+periodicity error of the alternating solution with chi: 1.9882318014197153e-11 chi amplitude scale [-0.68664882 -0.41828218]
+multipliers (reflection included) [ 6.47206e+01+0.j  1.00050e+00+0.j  9.99500e-01+0.j -1.00000e+00+0.j
+  1.55000e-02+0.j -1.55000e-02+0.j] e^H=64.721 rates [ 1.e+00  1.e-04 -1.e-04 -0.e+00 -1.e+00 -1.e+00]
+V/r^3 for r/R in (0.002,0.05): [ 9251.  9417.  9551.  9693.  9907. 10103. 10162. 10004.] linear extrapolation to r=0: 9371 predicted 9081
+static two-stream flow: L=ln(r/P), 2 L y, integral of a, needed gain L
+ y0 0.3 [(3, np.float64(0.606), np.float64(0.47)), (10, np.float64(0.755), np.float64(1.02)), (30, np.float64(0.875), np.float64(1.5)), (100, np.float64(0.948), np.float64(2.07)), (1000, np.float64(0.992), np.float64(3.2))]
+ y0 3.0 [(3, np.float64(0.431), np.float64(1.78)), (10, np.float64(0.641), np.float64(2.25)), (30, np.float64(0.822), np.float64(2.69)), (100, np.float64(0.929), np.float64(3.23)), (1000, np.float64(0.99), np.float64(4.35))]
+largest |theta_0|/(e^{<a>P} P sqrt<a>) over 60 random zero-mean cone data: 0.255 (bound: 1)

@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "<repo>/feedback/stable_naked/cont.py", line 46, in <module>
+    main()
+    ~~~~^^
+  File "<repo>/feedback/stable_naked/cont.py", line 22, in main
+    for a in np.linspace(0,al,max(2,int(al/.02)+1))[1:] if al>0 else []: v=newton(G,v,a,1.)
+                                                                           ~~~~~~^^^^^^^^^^
+  File "<repo>/feedback/stable_naked/hom.py", line 45, in newton
+    raise RuntimeError('newton %.1e'%abs(d).max())
+RuntimeError: newton 5.7e+00

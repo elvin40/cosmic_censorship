@@ -1,0 +1,11 @@
+1a. Ric5_mn = Ric4 - 2 dphi dphi - g4 box(phi)/sqrt3 : True
+1b. Ric5_yy = (2/sqrt3) e^{-6phi/sqrt3} box(phi) : True
+2a. Ric6_mn = Ric4 - (dp dp + e^{2p} dq dq)/2 : True  mixed 0: True
+2b. Ric6_ab = -(1/2)*(wave-map equations of H^2) : True
+4a. SL(2,R)/SO(2): G=(dP^2+e^{2P}dQ^2)/4 : True  K(G) = -4 since dP^2+e^{2P}dQ^2 has K=-1
+4b. SL(3,R)/SO(3) hedgehog: G=3/4 dP^2+sinh^2(3P/2)dOmega^2 : True
+4c. H^3 in SL(4,R)/SO(4): G=(dF^2+sinh^2F dOmega^2)/2 : True
+4d. H^2 from the irreducible SL(2) in SL(2): K = -4  kappa = 1
+4d. H^2 from the irreducible SL(2) in SL(3): K = -1  kappa = 1/4
+4d. H^2 from the irreducible SL(2) in SL(4): K = -2/5  kappa = 1/10
+4d. H^2 from the irreducible SL(2) in SL(5): K = -1/5  kappa = 1/20

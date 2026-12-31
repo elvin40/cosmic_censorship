@@ -1,0 +1,7 @@
+s 0.05 rates [ 0.007 -0.01 ] angle(top,w-w_xi) 2.62  angle(top,w) 72.93 | angle(second,ray shift) 82.37 deg (against w-w_xi 77.2)
+s 0.10 rates [ 0.027 -0.006] angle(top,w-w_xi) 1.33  angle(top,w) 72.90 | angle(second,ray shift) 88.86 deg (against w-w_xi 89.6)
+s 0.20 rates [ 0.109 -0.011] angle(top,w-w_xi) 1.23  angle(top,w) 72.77 | angle(second,ray shift) 80.16 deg (against w-w_xi 81.1)
+s 1.00 rates [2.673 0.617] angle(top,w-w_xi) 3.93  angle(top,w) 81.68 | angle(second,ray shift) 6.66 deg (against w-w_xi 14.3)
+s 0.05 <a> 0.003325 kappa 0.003325 sup|zeta|/sqrt 1.601 sup|theta|/sqrt 0.754 osc phi/sqrt 1.508 sup a/kappa 1.359 theta(end) vs periodic 1.8e+00
+s 0.10 <a> 0.013229 kappa 0.013228 sup|zeta|/sqrt 1.599 sup|theta|/sqrt 0.754 osc phi/sqrt 1.508 sup a/kappa 1.362 theta(end) vs periodic 1.5e+00
+s 0.20 <a> 0.051731 kappa 0.051729 sup|zeta|/sqrt 1.593 sup|theta|/sqrt 0.752 osc phi/sqrt 1.509 sup a/kappa 1.374 theta(end) vs periodic 8.2e-01

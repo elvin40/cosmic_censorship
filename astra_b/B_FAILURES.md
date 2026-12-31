@@ -1,0 +1,17 @@
+# B1 · Stop record
+
+**CITED.** Existing stops include extrapolating outward estimates along an uncontrolled incoming ray (round 9), a deleted regular future (round 10), and assuming local strict expansion from averaged expansion (rounds 13–14). They are excluded as solutions at the outset.
+
+**HEURISTIC — visibility stop.** What must hold for the argument in [B_VISIBILITY](B_VISIBILITY.md) is integrable backward drift, angular confinement and local control up to the missing sheet. What this would imply at all budgets is a fixed finite witness whenever W fails. Propagating the needed control solely from the early cone runs into the inward-estimate gap of ROUND9_FAILURES §9.2. I stop there. In particular one cannot identify a signal from a limiting timelike approach with a signal from an earlier endpoint of an inward ray at a jump.
+
+**HEURISTIC — stable failure stop.** The strict optical construction needs positive angular loss on regular segments arbitrarily close to the terminal region, densely in the same open. This implies a closed short-lifetime test throughout that open. Replacing the regular signal by the full loss merely reintroduces termination. Compact persistence of regular pieces cannot give the upper bound (ROUND9_FAILURES §9.2). A regular deletion has the same terminal sky collapse locally and fails maximality (ROUND10_FAILURES). I stopped without using either as a counterexample.
+
+**PROVED — exterior stop.** [B_EXTERIOR §§6–7](B_EXTERIOR.md) supplies E and an initial observation interval under Shen's existence theorem. In a draft I attributed V²/U to the middle bulk. Both contributing pairs give V after removal of common factors. Recomputing the powers gives the stated absorption with the smaller bulk. For W, one would need a single cone admitting every fixed budget in the limit. Separate choices with larger initial radius give no such quantifier exchange. Assuming arbitrarily long continuation on one cone in the argument would assume the target or more. I stop the exterior argument there.
+
+## B2 · Stops
+
+**PROVED — transversality.** A uniform data radius for all terminal tests makes B2 equivalent to finding a whole open of eventual uniform success at each specified budget in every open. This would imply more than W. Dropped before the attack. Shrinking radii plus small exceptional volumes alone give no category upgrade. The reduced proof explicitly assumes projection regularity.
+
+**PROVED — scalar cost.** To make (I) follow by averaging the clock energy one needs large integrated reciprocal mean crossing frequency. This would exclude a common cap. The independent flat counterexample in [B2_CLOCK](B2_CLOCK.md) and the arbitrary-development construction in [B2_OCCUPATION](B2_OCCUPATION.md) falsify the universal inequality. A small resistance gives an upper bound on the infimum cost that may be arbitrarily poor. No contradiction to (I) follows. Stopped the universal estimate here.
+
+**PROVED — reverse.** The integrated weak L¹ quasi-norm and even every integrated Lorentz L¹,q quasi-norm with q>1 can be made finite in *all* developments. The first moment is invariant. A bound on actual mean lifetimes on a sequence of late blocks throughout a data open already implies stable failure by Fatou. Replacing the missing control by that bound or the exact R3 tests assumes enough to resolve the reverse problem. Stopped without that inference.

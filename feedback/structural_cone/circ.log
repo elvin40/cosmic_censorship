@@ -1,0 +1,133 @@
+k2 0.3333 leading rates [ 1.    -0.    -1.327 -1.34  -2.443]
+   h_x^2                    margin -0.097 c 0.95 t 3.0
+   (1-x)h_x^2               margin -0.097 c 0.95 t 4.7
+   (1-x)^2 h_x^2            margin -0.097 c 0.95 t 13.1
+   theta^2                  margin -0.097 c 0.95 t 11.4
+   g theta^2                margin -0.097 c 0.95 t 11.4
+   ray-integrated theta^2   margin -0.096 c 0.95 t 3.5
+k2 0.5761 leading rates [ 1.064  1.     0.    -0.52  -1.266]
+   h_x^2                    margin +0.211 c 0.70 t 8.5 | INVARIANT c in [0.40,0.70], rate>=0.96
+   (1-x)h_x^2               margin -0.098 c 0.95 t 20000.0
+   (1-x)^2 h_x^2            margin -0.098 c 0.95 t 20000.0
+   theta^2                  margin -0.098 c 0.95 t 20000.0
+   g theta^2                margin -0.097 c 0.95 t 1430.2
+   ray-integrated theta^2   margin +0.139 c 0.80 t 11.4 | INVARIANT c in [0.60,0.80], rate>=0.92
+k2 0.6969 leading rates [ 1.242  1.     0.669  0.    -0.359]
+   h_x^2                    margin +0.007 c 0.40 t 20.4 | INVARIANT c in [0.40,0.40], rate>=0.92
+   (1-x)h_x^2               margin -0.082 c 0.60 t 13.1
+   (1-x)^2 h_x^2            margin -0.098 c 0.95 t 20000.0
+   theta^2                  margin +0.028 c 0.80 t 23.6 | INVARIANT c in [0.80,0.80], rate>=0.96
+   g theta^2                margin +0.060 c 0.80 t 23.6 | INVARIANT c in [0.70,0.90], rate>=1.00
+   ray-integrated theta^2   margin +0.080 c 0.80 t 20.4 | INVARIANT c in [0.70,0.80], rate>=1.05
+k2 0.7656 leading rates [ 1.339  1.     0.814  0.495 -0.   ]
+   h_x^2                    margin -0.016 c 0.40 t 31.7
+   (1-x)h_x^2               margin -0.060 c 0.50 t 17.6
+   (1-x)^2 h_x^2            margin -0.099 c 0.95 t 20000.0
+   theta^2                  margin +0.066 c 0.80 t 31.7 | INVARIANT c in [0.70,0.90], rate>=1.13
+   g theta^2                margin +0.069 c 0.80 t 31.7 | INVARIANT c in [0.70,0.90], rate>=1.13
+   ray-integrated theta^2   margin -0.032 c 0.70 t 31.7
+0.35_3.0 T 4.00
+   h_x^2                    margin +0.102 c 0.70 t 118.4 | INVARIANT c in [0.70,0.70], rate>=2.19
+   (1-x)h_x^2               margin +0.022 c 0.70 t 183.8 | INVARIANT c in [0.70,0.70], rate>=1.85
+   (1-x)^2 h_x^2            margin -0.061 c 0.70 t 285.3
+   theta^2                  margin -0.140 c 0.70 t 183.8
+   g theta^2                margin -0.180 c 0.95 t 20000.0
+   ray-integrated theta^2   margin -0.548 c 0.70 t 20000.0
+0.35_3.0 T 4.17
+   h_x^2                    margin +0.021 c 0.70 t 137.1 | INVARIANT c in [0.70,0.80], rate>=1.94
+   (1-x)h_x^2               margin -0.041 c 0.70 t 183.8
+   (1-x)^2 h_x^2            margin -0.103 c 0.70 t 285.3
+   theta^2                  margin -0.202 c 0.95 t 20000.0
+   g theta^2                margin -0.195 c 0.95 t 20000.0
+   ray-integrated theta^2   margin -0.512 c 0.60 t 285.3
+0.35_3.0 T 4.34
+   h_x^2                    margin +0.177 c 0.80 t 212.8 | INVARIANT c in [0.70,0.80], rate>=2.32
+   (1-x)h_x^2               margin +0.114 c 0.80 t 330.3 | INVARIANT c in [0.80,0.80], rate>=2.28
+   (1-x)^2 h_x^2            margin +0.046 c 0.80 t 512.7 | INVARIANT c in [0.80,0.80], rate>=2.15
+   theta^2                  margin -0.177 c 0.60 t 102.3
+   g theta^2                margin -0.213 c 0.95 t 20000.0
+   ray-integrated theta^2   margin -0.325 c 0.50 t 183.8
+0.35_3.0 T 4.51
+   h_x^2                    margin +0.315 c 0.80 t 137.1 | INVARIANT c in [0.60,0.80], rate>=2.49
+   (1-x)h_x^2               margin +0.250 c 0.80 t 212.8 | INVARIANT c in [0.70,0.80], rate>=2.53
+   (1-x)^2 h_x^2            margin +0.182 c 0.80 t 330.3 | INVARIANT c in [0.70,0.90], rate>=2.49
+   theta^2                  margin -0.118 c 0.60 t 88.3
+   g theta^2                margin -0.203 c 0.70 t 118.4
+   ray-integrated theta^2   margin -0.373 c 0.80 t 20000.0
+0.35_3.0 T 4.68
+   h_x^2                    margin +0.399 c 0.80 t 212.8 | INVARIANT c in [0.50,0.80], rate>=2.41
+   (1-x)h_x^2               margin +0.364 c 0.80 t 246.4 | INVARIANT c in [0.60,0.80], rate>=2.45
+   (1-x)^2 h_x^2            margin +0.299 c 0.80 t 285.3 | INVARIANT c in [0.60,0.90], rate>=2.45
+   theta^2                  margin +0.219 c 0.80 t 183.8 | INVARIANT c in [0.60,0.80], rate>=2.11
+   g theta^2                margin +0.211 c 0.80 t 88.3 | INVARIANT c in [0.70,0.80], rate>=2.32
+   ray-integrated theta^2   margin -0.181 c 0.90 t 593.6
+0.35_3.0 T 4.85
+   h_x^2                    margin +0.088 c 0.60 t 183.8 | INVARIANT c in [0.50,0.60], rate>=1.98
+   (1-x)h_x^2               margin +0.032 c 0.60 t 246.4 | INVARIANT c in [0.60,0.60], rate>=1.81
+   (1-x)^2 h_x^2            margin -0.035 c 0.60 t 330.3
+   theta^2                  margin +0.307 c 0.80 t 330.3 | INVARIANT c in [0.60,0.80], rate>=2.36
+   g theta^2                margin +0.346 c 0.90 t 285.3 | INVARIANT c in [0.60,0.90], rate>=2.49
+   ray-integrated theta^2   margin -0.170 c 0.90 t 246.4
+0.35_3.0 T 5.02
+   h_x^2                    margin +0.057 c 0.60 t 246.4 | INVARIANT c in [0.60,0.60], rate>=1.98
+   (1-x)h_x^2               margin -0.008 c 0.60 t 330.3
+   (1-x)^2 h_x^2            margin -0.120 c 0.60 t 442.8
+   theta^2                  margin +0.223 c 0.80 t 285.3 | INVARIANT c in [0.60,0.80], rate>=2.24
+   g theta^2                margin +0.303 c 0.80 t 212.8 | INVARIANT c in [0.60,0.80], rate>=2.41
+   ray-integrated theta^2   margin -0.172 c 0.90 t 285.3
+0.35_3.0 T 5.19
+   h_x^2                    margin +0.152 c 0.60 t 212.8 | INVARIANT c in [0.50,0.70], rate>=2.24
+   (1-x)h_x^2               margin +0.116 c 0.60 t 285.3 | INVARIANT c in [0.50,0.60], rate>=2.11
+   (1-x)^2 h_x^2            margin +0.017 c 0.60 t 382.4 | INVARIANT c in [0.60,0.60], rate>=1.81
+   theta^2                  margin +0.147 c 0.80 t 246.4 | INVARIANT c in [0.70,0.80], rate>=2.07
+   g theta^2                margin +0.208 c 0.80 t 158.7 | INVARIANT c in [0.70,0.80], rate>=2.24
+   ray-integrated theta^2   margin -0.329 c 0.80 t 512.7
+0.35_3.0 T 5.36
+   h_x^2                    margin +0.311 c 0.70 t 382.4 | INVARIANT c in [0.40,0.70], rate>=2.41
+   (1-x)h_x^2               margin +0.175 c 0.60 t 246.4 | INVARIANT c in [0.50,0.70], rate>=2.28
+   (1-x)^2 h_x^2            margin +0.078 c 0.60 t 285.3 | INVARIANT c in [0.60,0.60], rate>=2.07
+   theta^2                  margin +0.057 c 0.80 t 212.8 | INVARIANT c in [0.80,0.80], rate>=1.81
+   g theta^2                margin +0.090 c 0.80 t 137.1 | INVARIANT c in [0.80,0.80], rate>=1.81
+   ray-integrated theta^2   margin -0.414 c 0.80 t 20000.0
+0.35_3.0 T 5.53
+   h_x^2                    margin +0.283 c 0.70 t 246.4 | INVARIANT c in [0.50,0.70], rate>=2.36
+   (1-x)h_x^2               margin +0.177 c 0.70 t 330.3 | INVARIANT c in [0.60,0.70], rate>=2.19
+   (1-x)^2 h_x^2            margin +0.021 c 0.70 t 512.7 | INVARIANT c in [0.70,0.70], rate>=1.94
+   theta^2                  margin -0.061 c 0.70 t 102.3
+   g theta^2                margin -0.120 c 0.70 t 118.4
+   ray-integrated theta^2   margin -0.525 c 0.70 t 20000.0
+0.35_3.0 T 5.70
+   h_x^2                    margin +0.119 c 0.70 t 137.1 | INVARIANT c in [0.70,0.70], rate>=2.24
+   (1-x)h_x^2               margin +0.035 c 0.70 t 212.8 | INVARIANT c in [0.70,0.70], rate>=1.98
+   (1-x)^2 h_x^2            margin -0.054 c 0.70 t 330.3
+   theta^2                  margin -0.118 c 0.70 t 158.7
+   g theta^2                margin -0.181 c 0.95 t 20000.0
+   ray-integrated theta^2   margin -0.550 c 0.70 t 20000.0
+0.6_3.5 T 4.00
+   h_x^2                    margin +0.321 c 0.80 t 118.4 | INVARIANT c in [0.60,0.80], rate>=2.49
+   (1-x)h_x^2               margin +0.256 c 0.80 t 183.8 | INVARIANT c in [0.70,0.90], rate>=2.53
+   (1-x)^2 h_x^2            margin +0.187 c 0.80 t 285.3 | INVARIANT c in [0.70,0.90], rate>=2.49
+   theta^2                  margin -0.116 c 0.60 t 88.3
+   g theta^2                margin -0.205 c 0.70 t 137.1
+   ray-integrated theta^2   margin -0.373 c 0.80 t 20000.0
+0.6_3.5 T 4.36
+   h_x^2                    margin +0.069 c 0.60 t 183.8 | INVARIANT c in [0.60,0.60], rate>=1.94
+   (1-x)h_x^2               margin +0.006 c 0.60 t 246.4 | INVARIANT c in [0.60,0.60], rate>=1.68
+   (1-x)^2 h_x^2            margin -0.074 c 0.60 t 330.3
+   theta^2                  margin +0.300 c 0.80 t 330.3 | INVARIANT c in [0.60,0.80], rate>=2.36
+   g theta^2                margin +0.341 c 0.80 t 183.8 | INVARIANT c in [0.60,0.90], rate>=2.49
+   ray-integrated theta^2   margin -0.170 c 0.90 t 285.3
+0.6_3.5 T 4.80
+   h_x^2                    margin +0.270 c 0.70 t 382.4 | INVARIANT c in [0.40,0.70], rate>=2.36
+   (1-x)h_x^2               margin +0.177 c 0.60 t 212.8 | INVARIANT c in [0.50,0.70], rate>=2.24
+   (1-x)^2 h_x^2            margin +0.088 c 0.60 t 330.3 | INVARIANT c in [0.60,0.60], rate>=2.02
+   theta^2                  margin +0.091 c 0.80 t 212.8 | INVARIANT c in [0.70,0.80], rate>=1.90
+   g theta^2                margin +0.130 c 0.80 t 118.4 | INVARIANT c in [0.80,0.80], rate>=1.98
+   ray-integrated theta^2   margin -0.361 c 0.80 t 20000.0
+0.6_3.5 T 5.30
+   h_x^2                    margin +0.046 c 0.70 t 137.1 | INVARIANT c in [0.70,0.70], rate>=2.07
+   (1-x)h_x^2               margin -0.023 c 0.70 t 183.8
+   (1-x)^2 h_x^2            margin -0.093 c 0.70 t 285.3
+   theta^2                  margin -0.193 c 0.95 t 20000.0
+   g theta^2                margin -0.188 c 0.95 t 20000.0
+   ray-integrated theta^2   margin -0.554 c 0.70 t 20000.0

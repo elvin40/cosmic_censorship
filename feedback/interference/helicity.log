@@ -1,0 +1,7 @@
+N=2 physical helicities (1, 1) {'labels mixed': 'n=60 min 1.1e-03 median 5.0e-01 max 8.0e+00'}
+N=2 physical helicities (1, -1) {'all labels equal': 'n=60 min 1.3e-17 median 2.4e-16 max 1.0e-14'}
+N=3 physical helicities (1, 1, 1) {'labels mixed': 'n=60 min 3.7e-02 median 4.3e+00 max 5.1e+01'}
+N=3 physical helicities (1, 1, -1) {'labels mixed': 'n=27 min 1.1e-04 median 1.7e-01 max 6.9e+00', 'all labels equal': 'n=33 min 0.0e+00 median 5.2e-15 max 4.3e-14'}
+N=3 physical helicities (1, -1, 1) {'all labels equal': 'n=13 min 9.5e-16 median 2.8e-15 max 1.3e-14', 'labels mixed': 'n=47 min 7.7e-06 median 1.3e-01 max 3.7e+01'}
+N=3 physical helicities (1, -1, -1) {'labels mixed': 'n=49 min 1.7e-05 median 2.6e-01 max 3.5e+01', 'all labels equal': 'n=11 min 9.9e-16 median 3.7e-15 max 1.8e-14'}
+$P $s.py  2.43s user 0.02s system 97% cpu 2.511 total

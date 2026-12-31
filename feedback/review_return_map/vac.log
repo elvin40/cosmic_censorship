@@ -1,0 +1,27 @@
+N 120
+eps 0.0 eta=const  min trchi -11.979 (check against theta: 0e+00) mean trchi -1.575 mean trchib -2.002 | normalized |chi^|^2 110.0617 |chib^|^2 0.1281 | f_vac 54.9668
+eps 0.0 optimized  min trchi 0.890 (check against theta: 0e+00) mean trchi 0.974 mean trchib -2.014 | normalized |chi^|^2 16.1984 |chib^|^2 0.0666 | f_vac 8.0659
+eps 0.3 eta=const  min trchi -11.984 (check against theta: 4e-15) mean trchi -1.562 mean trchib -2.002 | normalized |chi^|^2 96.8380 |chib^|^2 0.1361 | f_vac 48.3509
+eps 0.3 optimized  min trchi 0.884 (check against theta: 4e-16) mean trchi 0.963 mean trchib -2.013 | normalized |chi^|^2 15.0686 |chib^|^2 0.0728 | f_vac 7.4979
+eps 1.0 eta=const  min trchi -12.285 (check against theta: 2e-15) mean trchi -1.441 mean trchib -2.001 | normalized |chi^|^2 44.4745 |chib^|^2 0.2013 | f_vac 22.1366
+eps 1.0 optimized  min trchi 0.819 (check against theta: 2e-16) mean trchi 0.872 mean trchib -2.006 | normalized |chi^|^2 10.2749 |chib^|^2 0.1371 | f_vac 5.0689
+eps 2.0 eta=const  min trchi -14.301 (check against theta: 2e-15) mean trchi -1.186 mean trchib -2.000 | normalized |chi^|^2 22.8086 |chib^|^2 0.3205 | f_vac 11.2440
+eps 2.0 optimized  min trchi 0.671 (check against theta: 1e-16) mean trchi 0.680 mean trchib -2.001 | normalized |chi^|^2 7.2399 |chib^|^2 0.3337 | f_vac 3.4531
+eps 3.0 eta=const  min trchi -16.699 (check against theta: 4e-15) mean trchi -0.972 mean trchib -1.999 | normalized |chi^|^2 21.3254 |chib^|^2 0.4139 | f_vac 10.4557
+eps 3.0 optimized  min trchi 0.502 (check against theta: 1e-16) mean trchi 0.519 mean trchib -1.999 | normalized |chi^|^2 6.4725 |chib^|^2 0.5992 | f_vac 2.9366
+eps 5.0 eta=const  min trchi -22.677 (check against theta: 4e-15) mean trchi -0.703 mean trchib -2.000 | normalized |chi^|^2 30.3407 |chib^|^2 0.5297 | f_vac 14.9055
+eps 5.0 optimized  min trchi 0.279 (check against theta: 2e-16) mean trchi 0.312 mean trchib -1.999 | normalized |chi^|^2 7.2868 |chib^|^2 1.1709 | f_vac 3.0580
+N 240
+eps 0.0 eta=const  min trchi -11.979 (check against theta: 0e+00) mean trchi -1.570 mean trchib -2.003 | normalized |chi^|^2 110.8753 |chib^|^2 0.1282 | f_vac 55.3736
+eps 0.0 optimized  min trchi 0.890 (check against theta: 0e+00) mean trchi 0.974 mean trchib -2.014 | normalized |chi^|^2 16.2036 |chib^|^2 0.0667 | f_vac 8.0685
+eps 0.3 eta=const  min trchi -11.984 (check against theta: 4e-15) mean trchi -1.557 mean trchib -2.002 | normalized |chi^|^2 97.5604 |chib^|^2 0.1362 | f_vac 48.7121
+eps 0.3 optimized  min trchi 0.884 (check against theta: 4e-16) mean trchi 0.963 mean trchib -2.013 | normalized |chi^|^2 15.0732 |chib^|^2 0.0728 | f_vac 7.5002
+eps 1.0 eta=const  min trchi -12.285 (check against theta: 2e-15) mean trchi -1.436 mean trchib -2.001 | normalized |chi^|^2 44.8185 |chib^|^2 0.2014 | f_vac 22.3085
+eps 1.0 optimized  min trchi 0.817 (check against theta: 2e-16) mean trchi 0.872 mean trchib -2.006 | normalized |chi^|^2 10.2767 |chib^|^2 0.1371 | f_vac 5.0698
+eps 2.0 eta=const  min trchi -14.301 (check against theta: 2e-15) mean trchi -1.182 mean trchib -2.000 | normalized |chi^|^2 22.9698 |chib^|^2 0.3205 | f_vac 11.3246
+eps 2.0 optimized  min trchi 0.671 (check against theta: 2e-16) mean trchi 0.680 mean trchib -2.001 | normalized |chi^|^2 7.2393 |chib^|^2 0.3336 | f_vac 3.4528
+eps 3.0 eta=const  min trchi -16.700 (check against theta: 4e-15) mean trchi -0.970 mean trchib -2.000 | normalized |chi^|^2 21.4469 |chib^|^2 0.4138 | f_vac 10.5166
+eps 3.0 optimized  min trchi 0.502 (check against theta: 2e-16) mean trchi 0.519 mean trchib -2.000 | normalized |chi^|^2 6.4710 |chib^|^2 0.5990 | f_vac 2.9360
+eps 5.0 eta=const  min trchi -22.677 (check against theta: 4e-15) mean trchi -0.702 mean trchib -2.000 | normalized |chi^|^2 30.4418 |chib^|^2 0.5297 | f_vac 14.9561
+eps 5.0 optimized  min trchi 0.279 (check against theta: 2e-16) mean trchi 0.312 mean trchib -2.000 | normalized |chi^|^2 7.2857 |chib^|^2 1.1705 | f_vac 3.0576
+rss MB 109

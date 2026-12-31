@@ -1,0 +1,12 @@
+Kasner (-1/3, 2/3, 2/3)
+ dI = 2 s i_K tau : s=+1 True True  s=-1 False True
+ d tau = c * i_K(Q vol), ratio sets (tau1 with *R.R , tau2 with R.R): [{'0'}, {1/4}]
+ R.R = 64/(27*t**4)  R.*R = 0  I1= -8*y**2/(81*t**(2/3)) - 8*z**2/(81*t**(2/3)) - 32*x**2/(81*t**(8/3))  I2= 0
+Kasner (-2/7, 3/7, 6/7)
+ dI = 2 s i_K tau : s=+1 True True  s=-1 False True
+ d tau = c * i_K(Q vol), ratio sets (tau1 with *R.R , tau2 with R.R): [{'0'}, {1/4}]
+ R.R = 576/(343*t**4)  R.*R = 0  I1= -72*z**2/(2401*t**(2/7)) - 288*y**2/(2401*t**(8/7)) - 648*x**2/(2401*t**(18/7))  I2= 0
+axisymmetric twisted family (rational form of MODULI 4.2)
+ dI = 2 s i_K tau : s=+1 True True  s=-1 False False
+ d tau = c * i_K(Q vol), ratio sets (tau1 with *R.R , tau2 with R.R): [{-1/4}, {1/4}]
+ R.R = 3072*(8*q**3 + 36*q**2*r**2 - 6*q*r**4 - 3*r**6)*(24*q**3 - 12*q**2*r**2 - 18*q*r**4 + r**6)/(4*q**2 + r**4)**6  R.*R = -12288*(4*q**3 - 12*q**2*r**2 - 3*q*r**4 + r**6)*(16*q**3 + 12*q**2*r**2 - 12*q*r**4 - r**6)/(4*q**2 + r**4)**6  I1= -8*(192*q**7*r**2 + 256*q**6*r**4 + 48*q**5*r**6 + 128*q**4*r**8 + 768*q**4*z**2 - 12*q**3*r**10 + 2048*q**3*r**2*z**2 + 16*q**2*r**12 - 1152*q**2*r**4*z**2 - 3*q*r**14 - 512*q*r**6*z**2 + 48*r**8*z**2)/(9*(4*q**2 + r**4)**4)  I2= 32*(64*q**7*r**2 - 48*q**6*r**4 + 16*q**5*r**6 - 24*q**4*r**8 + 256*q**4*z**2 - 4*q**3*r**10 - 384*q**3*r**2*z**2 - 3*q**2*r**12 - 384*q**2*r**4*z**2 - q*r**14 + 96*q*r**6*z**2 + 16*r**8*z**2)/(9*(4*q**2 + r**4)**4)

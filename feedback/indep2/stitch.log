@@ -1,0 +1,5 @@
+s2 u* 1.1321927237e-02 extrema [[8.409, -4.5]]
+s3 u* 4.5133043883e-04 extrema [[8.409, -4.507], [12.295, 3.604]]
+   overlap with the stage before: T 7.90-9.28 rms difference of h 0.0076, constant 0.0164
+s4 u* 9.8560221742e-06 extrema [[12.295, 3.626], [16.09, -4.454]]
+   overlap with the stage before: T 11.72-12.86 rms difference of h 0.0172, constant -0.0539

@@ -1,0 +1,4 @@
+1 1 0 | difference from formula: 0
+1 -1 -I*(s - 1)*(s + 1)/(w*(s - w)*(s*w - 1)) | difference from formula: 0
+-1 1 -I*w**3*(s - 1)*(s + 1)/((s - w)*(s*w - 1)) | difference from formula: 0
+-1 -1 0 | difference from formula: 0

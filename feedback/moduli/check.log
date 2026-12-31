@@ -1,0 +1,14 @@
+l 1 trace on N -1 coefficient of y log y -1 expected -1 | smooth-at-N solution at x=-1,1: 0 0
+l 2 trace on N 1 coefficient of y log y 3 expected 3 | smooth-at-N solution at x=-1,1: 0 0
+l 3 trace on N -1 coefficient of y log y -6 expected -6 | smooth-at-N solution at x=-1,1: 0 0
+l 4 trace on N 1 coefficient of y log y 10 expected 10 | smooth-at-N solution at x=-1,1: 0 0
+l 5 trace on N -1 coefficient of y log y -15 expected -15 | smooth-at-N solution at x=-1,1: 0 0
+Kasner twist mode n=y^2 (+z^2 part) : L_K h=2h, linearized Ric=0, d(*R.R) = 32*(-3*t**(14/3) + 2*t**4*y**2)/(3*t**(26/3))
+Kasner twist mode n=yz : L_K h=2h, linearized Ric=0, d(*R.R) = 64*y*z/(3*t**(14/3))
+Kasner twist mode n=z^2 : L_K h=2h, linearized Ric=0, d(*R.R) = 32*(-3*t**(14/3) + 2*t**4*z**2)/(3*t**(26/3))
+exponent mode: d(E22-E33) t^2 = -2/3 (nonzero => dPsi_0 != 0)
+family in (q,r,z,s): [[-q*(-ep**2*q*r**2 + 2*ep**2*r**4 + q**2)/(4*(ep**2*r**4 + q**2)), 0, -ep**2*r**2*(q - r**2)/(2*(ep**2*r**4 + q**2)), ep*r**2*(ep**2*r**6 + q**3)/(2*(ep**2*r**4 + q**2))], [0, ep**2*r**4 + q**2, 0, 0], [-ep**2*r**2*(q - r**2)/(2*(ep**2*r**4 + q**2)), 0, (ep**2*r**2 + q)/(ep**2*r**4 + q**2), -ep*q*r**2*(q - r**2)/(ep**2*r**4 + q**2)], [ep*r**2*(ep**2*r**6 + q**3)/(2*(ep**2*r**4 + q**2)), 0, -ep*q*r**2*(q - r**2)/(ep**2*r**4 + q**2), q*r**2*(ep**2*r**6 + q**3)/(ep**2*r**4 + q**2)]]
+det -r**2*(ep**2*r**4 + q**2)**2/4  at q=0: [[0, 0, 1/2, ep*r**4/2], [0, ep**2*r**4, 0, 0], [1/2, 0, r**(-2), 0], [ep*r**4/2, 0, 0, 0]]
+L_K g=2g: True
+Ric at rational point (exact): True
+Ric at rational point (exact): True

@@ -1,0 +1,85 @@
+== s1el nx 105 m 200
+(1) phase: q_h = growing physical + shift + phase mode + rest ; f, a-zeta^2
+   0.000: 0.4766 = +0.6950 -0.3779 +0.1330 +0.0265 ; -0.642 -0.221
+   0.125: 0.4008 = +0.6629 -0.3423 +0.1214 -0.0412 ; -0.634 -0.265
+   0.250: 0.3536 = +0.5161 -0.1493 +0.0112 -0.0244 ; -0.465 -0.199
+   0.375: 0.3640 = +0.3287 +0.0017 +0.0026 +0.0310 ; -0.155 +0.006
+   0.500: 0.4567 = +0.1864 -0.0503 +0.2502 +0.0705 ; +0.152 +0.274
+   0.625: 0.5818 = +0.1697 -0.0604 +0.3171 +0.1555 ; +0.158 +0.353
+   0.750: 0.6205 = +0.3304 +0.0056 +0.0434 +0.2412 ; -0.177 +0.142
+   0.875: 0.5621 = +0.5663 -0.1951 +0.0311 +0.1598 ; -0.494 -0.089
+(2) model: periodicity defect of p 1.1e-09, q(t0;t0)-q_h 4.4e-16, d/dt at the diagonal minus true value 5.4e-04, range of R [5.85e-01,1.39e+00]
+(3) max |q_psi-q_h| on [0,H/2] 1.8e-09 (q_h there <= 3.18); max |q_psi| on [H,3H] 1.1e-04, against 6.98e+05 for psi=h; |psi|_max 3.04e+03
+(4) programs without solution: 0. phase: (max |zeta| dzeta on the face da(1)=0)/(max on the cone); min/max of the later response over the cone {da(x)>=0 for all x}, time of the minimum
+   0.00: 0.17, -0.40 at 0.95; 0.12: 0.15, -0.98 at 0.78; 0.25: 1.00, -0.79 at 0.52; 0.38: 1.00, -0.18 at 1.72; 0.50: 0.92, -0.24 at 1.72; 0.62: 0.09, -0.19 at 1.64; 0.75: 0.05, -0.17 at 1.38; 0.88: 0.04, -0.24 at 1.21;
+rss MB 221
+== s1el nx 151 m 200
+(1) phase: q_h = growing physical + shift + phase mode + rest ; f, a-zeta^2
+   0.000: 0.4766 = +0.6950 -0.3779 +0.1330 +0.0265 ; -0.642 -0.221
+   0.125: 0.4008 = +0.6629 -0.3423 +0.1214 -0.0412 ; -0.634 -0.265
+   0.250: 0.3536 = +0.5161 -0.1493 +0.0112 -0.0244 ; -0.465 -0.199
+   0.375: 0.3640 = +0.3287 +0.0017 +0.0026 +0.0310 ; -0.155 +0.006
+   0.500: 0.4567 = +0.1864 -0.0503 +0.2501 +0.0705 ; +0.152 +0.274
+   0.625: 0.5818 = +0.1697 -0.0604 +0.3170 +0.1555 ; +0.158 +0.353
+   0.750: 0.6205 = +0.3304 +0.0056 +0.0433 +0.2412 ; -0.177 +0.142
+   0.875: 0.5621 = +0.5663 -0.1951 +0.0311 +0.1598 ; -0.494 -0.089
+(2) model: periodicity defect of p 6.6e-08, q(t0;t0)-q_h 4.4e-16, d/dt at the diagonal minus true value 5.4e-04, range of R [5.85e-01,1.39e+00]
+(3) max |q_psi-q_h| on [0,H/2] 5.0e-11 (q_h there <= 3.18); max |q_psi| on [H,3H] 1.2e-05, against 6.98e+05 for psi=h; |psi|_max 2.30e+02
+(4) programs without solution: 0. phase: (max |zeta| dzeta on the face da(1)=0)/(max on the cone); min/max of the later response over the cone {da(x)>=0 for all x}, time of the minimum
+   0.00: 0.17, -0.40 at 0.95; 0.12: 0.15, -0.98 at 0.78; 0.25: 1.00, -0.79 at 0.52; 0.38: 1.00, -0.18 at 1.72; 0.50: 0.92, -0.24 at 1.72; 0.62: 0.09, -0.19 at 1.64; 0.75: 0.05, -0.17 at 1.38; 0.88: 0.04, -0.24 at 1.21;
+rss MB 375
+== K13 nx 57 m 200
+(3) max |q_psi-q_h| on [0,H/2] 2.4e-07 (q_h there <= 0.77); max |q_psi| on [H,3H] 2.6e-07, against 1.13e+01 for psi=h; |psi|_max 3.49e+03
+(4) programs without solution: 0. phase: (max |zeta| dzeta on the face da(1)=0)/(max on the cone); min/max of the later response over the cone {da(x)>=0 for all x}, time of the minimum
+   0.00: 0.49, -0.38 at 1.64; 0.12: 0.49, -0.38 at 1.64; 0.25: 0.49, -0.38 at 1.64; 0.38: 0.49, -0.38 at 1.64; 0.50: 0.49, -0.38 at 1.64; 0.62: 0.49, -0.38 at 1.64; 0.75: 0.49, -0.38 at 1.64; 0.88: 0.49, -0.38 at 1.64;
+rss MB 80
+== K13 nx 99 m 200
+(3) max |q_psi-q_h| on [0,H/2] 6.2e-08 (q_h there <= 0.77); max |q_psi| on [H,3H] 3.9e-08, against 1.13e+01 for psi=h; |psi|_max 2.34e+04
+(4) programs without solution: 0. phase: (max |zeta| dzeta on the face da(1)=0)/(max on the cone); min/max of the later response over the cone {da(x)>=0 for all x}, time of the minimum
+   0.00: 0.49, -0.38 at 1.64; 0.12: 0.49, -0.38 at 1.64; 0.25: 0.49, -0.38 at 1.64; 0.38: 0.49, -0.38 at 1.64; 0.50: 0.49, -0.38 at 1.64; 0.62: 0.49, -0.38 at 1.64; 0.75: 0.49, -0.38 at 1.64; 0.88: 0.49, -0.38 at 1.64;
+rss MB 92
+== s2a nx 96 m 400
+(1) phase: q_h = growing physical + shift + phase mode + rest ; f, a-zeta^2
+   0.000: 0.6492 = +0.8204 -0.2476 +0.2757 -0.1994 ; -0.765 -0.219
+   0.125: 0.4779 = +0.6814 +0.0585 -0.0508 -0.2111 ; -0.678 -0.243
+   0.250: 0.3995 = +0.4290 +0.0452 -0.0776 +0.0029 ; -0.096 -0.037
+   0.375: 0.6716 = -0.0476 +0.0436 +0.6857 -0.0100 ; +0.685 +0.482
+   0.500: 0.9754 = +0.6212 +0.0953 -0.1369 +0.3959 ; +0.260 +0.247
+   0.625: 0.9423 = +0.9121 -0.0875 +0.0314 +0.0864 ; -0.151 -0.020
+   0.750: 0.8779 = +0.9415 -0.2144 +0.1432 +0.0076 ; -0.342 -0.076
+   0.875: 0.7877 = +0.9100 -0.3074 +0.2539 -0.0689 ; -0.573 -0.141
+(2) model: periodicity defect of p 4.8e-07, q(t0;t0)-q_h 1.1e-15, d/dt at the diagonal minus true value 7.4e-04, range of R [7.56e-01,3.21e+00]
+(3) max |q_psi-q_h| on [0,H/2] 5.7e-04 (q_h there <= 131.24); max |q_psi| on [H,3H] 7.1e+07, against 4.67e+14 for psi=h; |psi|_max 1.72e+06
+(4) programs without solution: 0. phase: (max |zeta| dzeta on the face da(1)=0)/(max on the cone); min/max of the later response over the cone {da(x)>=0 for all x}, time of the minimum
+   0.00: 0.14, -0.13 at 1.54; 0.12: 0.28, -0.37 at 0.96; 0.25: 0.97, -0.46 at 0.58; 0.38: 0.89, -0.16 at 3.85; 0.50: 0.14, -0.03 at 3.46; 0.62: -0.00, -0.01 at 2.89; 0.75: 0.06, -0.04 at 2.50; 0.88: 0.10, -0.07 at 1.92;
+rss MB 316
+== s2r nx 162 m 400
+(1) phase: q_h = growing physical + shift + phase mode + rest ; f, a-zeta^2
+   0.000: 0.6492 = +0.8204 -0.2476 +0.2757 -0.1993 ; -0.764 -0.219
+   0.125: 0.4779 = +0.6813 +0.0585 -0.0508 -0.2111 ; -0.678 -0.243
+   0.250: 0.3995 = +0.4290 +0.0452 -0.0776 +0.0029 ; -0.096 -0.037
+   0.375: 0.6716 = -0.0476 +0.0436 +0.6857 -0.0100 ; +0.685 +0.482
+   0.500: 0.9754 = +0.6212 +0.0953 -0.1369 +0.3959 ; +0.260 +0.247
+   0.625: 0.9423 = +0.9121 -0.0875 +0.0314 +0.0864 ; -0.151 -0.020
+   0.750: 0.8779 = +0.9415 -0.2144 +0.1432 +0.0076 ; -0.342 -0.076
+   0.875: 0.7877 = +0.9100 -0.3074 +0.2538 -0.0688 ; -0.573 -0.141
+(2) model: periodicity defect of p 1.2e-11, q(t0;t0)-q_h 8.9e-16, d/dt at the diagonal minus true value 7.4e-04, range of R [7.56e-01,3.21e+00]
+(3) max |q_psi-q_h| on [0,H/2] 2.5e-07 (q_h there <= 131.24); max |q_psi| on [H,3H] 1.2e+05, against 4.67e+14 for psi=h; |psi|_max 9.57e+02
+(4) programs without solution: 0. phase: (max |zeta| dzeta on the face da(1)=0)/(max on the cone); min/max of the later response over the cone {da(x)>=0 for all x}, time of the minimum
+   0.00: 0.14, -0.13 at 1.54; 0.12: 0.28, -0.37 at 0.96; 0.25: 0.96, -0.49 at 0.58; 0.38: 0.89, -0.16 at 3.85; 0.50: 0.14, -0.03 at 3.46; 0.62: -0.00, -0.01 at 2.89; 0.75: 0.06, -0.04 at 2.50; 0.88: 0.10, -0.07 at 1.92;
+rss MB 751
+== s3a nx 127 m 400
+(1) phase: q_h = growing physical + shift + phase mode + rest ; f, a-zeta^2
+   0.000: 0.6863 = +0.8360 +0.2321 +0.1107 -0.4925 ; -0.744 -0.206
+   0.125: 0.4277 = +0.8931 +0.2724 -0.9105 +0.1727 ; -0.573 -0.219
+   0.250: 0.5261 = -0.0541 +0.3892 +0.1685 +0.0226 ; +0.534 +0.329
+   0.375: 1.0065 = +0.6549 +0.1436 -0.2789 +0.4868 ; +0.273 +0.220
+   0.500: 0.9976 = +0.9859 -0.0105 +0.0013 +0.0209 ; -0.020 -0.001
+   0.625: 0.9836 = +0.9828 -0.0382 +0.0385 +0.0005 ; -0.069 -0.015
+   0.750: 0.9512 = +0.9482 -0.0870 +0.1152 -0.0252 ; -0.183 -0.042
+   0.875: 0.8683 = +0.8721 -0.1075 +0.2922 -0.1885 ; -0.430 -0.103
+(2) model: periodicity defect of p 1.4e-09, q(t0;t0)-q_h 1.3e-15, d/dt at the diagonal minus true value 1.6e-03, range of R [8.46e-01,4.38e+00]
+(3) max |q_psi-q_h| on [0,H/2] 2.5e-01 (q_h there <= 15349.45); max |q_psi| on [H,3H] 4.3e+16, against 2.19e+23 for psi=h; |psi|_max 4.87e+07
+(4) programs without solution: 0. phase: (max |zeta| dzeta on the face da(1)=0)/(max on the cone); min/max of the later response over the cone {da(x)>=0 for all x}, time of the minimum
+   0.00: 0.07, -0.07 at 1.70; 0.12: 0.55, -0.42 at 0.85; 0.25: 0.97, -0.09 at 5.66; 0.38: 0.14, -0.02 at 5.10; 0.50: -0.00, -0.01 at 0.28; 0.62: -0.00, -0.01 at 0.28; 0.75: 0.01, -0.02 at 3.11; 0.88: 0.06, -0.04 at 2.26;
+rss MB 491

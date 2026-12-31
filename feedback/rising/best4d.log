@@ -1,0 +1,10 @@
+new phase 0.00 data nt 96 cfl 1.2: xmax 1.23 trapped label 1.2283 t=1.22 err 1e-10 ; xmax 1.10 trapped label 1.1000 t=3.13 err 9e-11
+new phase 0.00 data nt 192 cfl 0.6: xmax 1.23 trapped label 1.2283 t=1.22 err 1e-10 ; xmax 1.10 trapped label 1.1000 t=3.13 err 9e-11
+new phase 0.50 data nt 96 cfl 1.2: xmax 1.16 trapped label 1.1602 t=1.13 err 8e-11 ; xmax 1.10 trapped label 1.1000 t=2.45 err 1e-10
+new phase 0.50 data nt 192 cfl 0.6: xmax 1.16 trapped label 1.1602 t=1.13 err 7e-11 ; xmax 1.10 trapped label 1.1000 t=2.45 err 1e-10
+HT_0 phase 0.75 data nt 48 cfl 1.2: xmax 1.50 trapped label 1.4994 t=4.26 err 4e-08 ; xmax 1.10 trapped label 1.0921 t=5.11 err 9e-09
+HT_0 phase 0.75 data nt 96 cfl 0.8: xmax 1.50 trapped label 1.3908 t=6.96 err 9e-08 ; xmax 1.10 trapped label 1.0992 t=7.58 err 3e-08
+HT_0 phase 0.75 data nt 160 cfl 0.5: xmax 1.50 trapped label 1.4988 t=8.34 err 2e-07 ; xmax 1.10 trapped label 1.0991 t=10.80 err 6e-08
+HT_25 phase 0.25 data nt 48 cfl 1.2: xmax 1.50 trapped label 1.4953 t=4.28 err 2e-07 ; xmax 1.10 trapped label 1.0813 t=4.44 err 2e-09
+HT_25 phase 0.25 data nt 96 cfl 0.8: xmax 1.50 trapped label 1.4920 t=6.03 err 1e-06 ; xmax 1.10 trapped label 1.0938 t=7.25 err 1e-07
+HT_25 phase 0.25 data nt 160 cfl 0.5: xmax 1.50 trapped label 1.4994 t=7.30 err 3e-05 ; xmax 1.10 trapped label 1.0943 t=8.57 err 2e-07

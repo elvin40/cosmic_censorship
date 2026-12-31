@@ -1,0 +1,14 @@
+s=0.005 W'/(8pi/45 s^4 |E|^2)=0.98025
+s=0.010 W'/(8pi/45 s^4 |E|^2)=0.96101
+s=0.020 W'/(8pi/45 s^4 |E|^2)=0.92395
+lam=     1.00 W/(8pi lam)=0.00013 W'/(8pi)=0.00044 <th^2 dA>/16pi=0.9990
+lam=     7.86 W/(8pi lam)=0.00272 W'/(8pi)=0.00478 <th^2 dA>/16pi=0.9819
+lam=    61.78 W/(8pi lam)=0.00643 W'/(8pi)=0.00779 <th^2 dA>/16pi=0.9556
+lam=   485.59 W/(8pi lam)=0.00866 W'/(8pi)=0.00955 <th^2 dA>/16pi=0.9438
+lam=  3816.78 W/(8pi lam)=9.63146 W'/(8pi)=0.09479 <th^2 dA>/16pi=0.9405
+lam= 30000.00 W/(8pi lam)=nan W'/(8pi)=nan <th^2 dA>/16pi=nan
+(-1,2,2)/3 axis 1 toward 2 exponent 4.0000  (1-p_i)/(1-p_j)=4.0000
+(-1,2,2)/3 axis 1 toward 3 exponent 4.0000  (1-p_i)/(1-p_j)=4.0000
+golden axis 1 toward 2 exponent 2.6193  (1-p_i)/(1-p_j)=2.6180
+golden axis 1 toward 3 exponent 6.8541  (1-p_i)/(1-p_j)=6.8541
+golden axis 2 toward 3 exponent 2.6188  (1-p_i)/(1-p_j)=2.6180

@@ -1,0 +1,6 @@
+a=0.1: min d theta/d theta_* over r in (r+,inf) = 0.9987;  axis value r+/sqrt(r+^2+a^2) = 0.9987
+a=0.5: min d theta/d theta_* over r in (r+,inf) = 0.9659;  axis value r+/sqrt(r+^2+a^2) = 0.9659
+a=0.9: min d theta/d theta_* over r in (r+,inf) = 0.8473;  axis value r+/sqrt(r+^2+a^2) = 0.8473
+a=0.99: min d theta/d theta_* over r in (r+,inf) = 0.7553;  axis value r+/sqrt(r+^2+a^2) = 0.7553
+a=0.999: min d theta/d theta_* over r in (r+,inf) = 0.7227;  axis value r+/sqrt(r+^2+a^2) = 0.7227
+no caustic: OK

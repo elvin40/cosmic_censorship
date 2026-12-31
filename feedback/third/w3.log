@@ -1,0 +1,10 @@
+['sol/T3_K24.npz', '32', '.3', '4', 'file:sol/lines3.npz', 'w3'] center amps [1.00000000e+00 4.61067356e-03 9.18146404e-04 2.12078389e-04
+ 9.68425038e-05 2.30759671e-04 0.00000000e+00 0.00000000e+00]
+   it  0 res 8.604e-01 lin 1.7e-02 step 2.80e+00 lam 0.0223 P 11.32517841 smin 3.9e-03 steps 847
+   it  1 res 8.846e-01 lin 1.6e-02 step 2.61e+00 lam 0.012 P 11.33793206 smin 4.2e-03 steps 861
+   it  2 res 9.608e-01 lin 2.0e-02 step 2.29e+00 lam 0.00682 P 11.34544182 smin 4.5e-03 steps 864
+   it  3 res 9.807e-01 lin 2.1e-02 step 2.34e+00 lam 0.0134 P 11.34986647 smin 4.8e-03 steps 868
+   it  4 res 1.010e+00 lin 2.4e-02 step 2.47e+00 lam 0.0253 P 11.35848573 smin 5.6e-03 steps 873
+   it  5 res 1.053e+00 lin 2.8e-02 step 2.20e+00 lam 0.0142 P 11.37568836 smin 6.2e-03 steps 876
+   it  6 res 1.073e+00 lin 2.8e-02 step 2.08e+00 lam 0.0301 P 11.38710757 smin 6.4e-03 steps 885
+   it  7 res 1.139e+00 lin 2.7e-02 step 1.99e+00 lam 0.0315 P 11.41283286 smin 7.1e-03 steps 889

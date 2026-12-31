@@ -1,0 +1,36 @@
+n 0 M 32 | test-field rates [-0.   +0.j    -1.333+0.016j -1.333-0.016j -2.578-0.26j  -2.578+0.26j ] | s +1.561 l(v) +6.605 | density min/max -0.285 at y=0.92 neg/pos 0.972
+n 0 M 48 | test-field rates [-0.   +0.j    -1.333-0.j    -1.333+0.j    -2.665-0.028j -2.665+0.028j] | s +1.561 l(v) +6.605 | density min/max -0.277 at y=0.92 neg/pos 0.927
+n 1 M 32 | test-field rates [ 0.326+0.j     0.   +0.j    -0.629+0.j    -1.254-0.276j -1.254+0.276j] | s +3.346 l(v) +11.330 | density min/max -1.000 at y=0.52 neg/pos 0.910
+n 1 M 48 | test-field rates [ 0.326+0.j     0.   +0.j    -0.627+0.j    -1.376-0.219j -1.376+0.219j] | s +3.346 l(v) +11.326 | density min/max -0.262 at y=0.52 neg/pos 0.555
+n 2 M 32 | test-field rates [ 0.464+0.j     0.276+0.j    -0.002+0.j    -0.386+0.j    -0.767-0.448j] | s +5.656 l(v) +16.339 | density min/max -0.988 at y=0.48 neg/pos 0.990
+n 2 M 48 | test-field rates [ 0.464+0.j  0.276+0.j -0.   +0.j -0.476+0.j -0.701+0.j] | s +5.637 l(v) +16.632 | density min/max -1.000 at y=0.48 neg/pos 0.959
+n 3 M 32 | test-field rates [ 0.533+0.j     0.428+0.j     0.228+0.j    -0.049-0.113j -0.049+0.113j] | s +7.911 l(v) +13.717 | density min/max -1.000 at y=0.52 neg/pos 0.999
+n 3 M 48 | test-field rates [ 0.533+0.j  0.428+0.j  0.223+0.j  0.001+0.j -0.364+0.j] | s +8.056 l(v) +22.321 | density min/max -0.995 at y=0.52 neg/pos 0.999
+n 4 M 32 | test-field rates [0.566+0.j    0.529+0.j    0.363+0.j    0.236+0.j    0.078-0.233j] | s +6.367 l(v) -11.816 | density min/max -1.000 at y=0.52 neg/pos 1.000
+n 4 M 48 | test-field rates [ 0.565+0.j     0.53 +0.j     0.362+0.j     0.184+0.j    -0.048-0.006j] | s +17.769 l(v) +8.403 | density min/max -1.000 at y=0.48 neg/pos 1.000
+T 4.00 M 48 | P0 multipliers [-1.494+0.812j -1.494-0.812j -1.   +0.j     0.999+0.j     0.57 +0.171j
+  0.57 -0.171j] | |l(1)| 6.6e-12 | s=l(S) +7.773 | l(v) -6.403 | density/max: min -1.000 at y=0.88, neg. part/pos. part 0.571
+T 4.29 M 48 | P0 multipliers [-1.497+0.813j -1.497-0.813j -1.   +0.j     1.   +0.j     0.571+0.173j
+  0.571-0.173j] | |l(1)| 8.0e-12 | s=l(S) +9.945 | l(v) -5.379 | density/max: min -1.000 at y=0.88, neg. part/pos. part 0.605
+T 4.57 M 48 | P0 multipliers [-1.499+0.81j  -1.499-0.81j  -1.   +0.j     0.999+0.j     0.573+0.172j
+  0.573-0.172j] | |l(1)| 3.6e-10 | s=l(S) +11.259 | l(v) -6.910 | density/max: min -0.958 at y=0.86, neg. part/pos. part 0.541
+T 4.86 M 48 | P0 multipliers [-1.505+0.793j -1.505-0.793j -1.   +0.j     0.997+0.j     0.574+0.168j
+  0.574-0.168j] | |l(1)| 4.4e-11 | s=l(S) +10.524 | l(v) -11.233 | density/max: min -0.332 at y=0.84, neg. part/pos. part 0.073
+T 5.15 M 48 | P0 multipliers [-1.511+0.781j -1.511-0.781j -1.   +0.j     0.995+0.j     0.576+0.166j
+  0.576-0.166j] | |l(1)| 2.8e-12 | s=l(S) +7.813 | l(v) -11.072 | density/max: min -1.000 at y=0.90, neg. part/pos. part 0.365
+T 5.43 M 48 | P0 multipliers [-1.511+0.781j -1.511-0.781j -1.   +0.j     0.995+0.j     0.578+0.165j
+  0.578-0.165j] | |l(1)| 4.7e-12 | s=l(S) +6.766 | l(v) -10.681 | density/max: min -1.000 at y=0.90, neg. part/pos. part 0.501
+mean s over phases (unit t) 9.01326325883794
+T 4.00 M 64 | P0 multipliers [ 1.273+1.12j   1.273-1.12j  -1.   +0.j     0.998+0.j     0.532+0.j
+ -0.278+0.327j] | |l(1)| 8.5e-09 | s=l(S) +7.809 | l(v) -6.739 | density/max: min -1.000 at y=0.88, neg. part/pos. part 0.573
+T 4.29 M 64 | P0 multipliers [ 1.273+1.122j  1.273-1.122j -1.   +0.j     0.998+0.j     0.533+0.j
+ -0.278+0.327j] | |l(1)| 5.8e-09 | s=l(S) +10.023 | l(v) -5.879 | density/max: min -1.000 at y=0.88, neg. part/pos. part 0.603
+T 4.57 M 64 | P0 multipliers [ 1.276+1.119j  1.276-1.119j -1.   +0.j     0.997+0.j     0.533+0.j
+ -0.279+0.327j] | |l(1)| 6.3e-09 | s=l(S) +11.265 | l(v) -6.927 | density/max: min -0.957 at y=0.86, neg. part/pos. part 0.540
+T 4.86 M 64 | P0 multipliers [ 1.292+1.102j  1.292-1.102j -1.   +0.j     0.995+0.j     0.533+0.j
+ -0.282+0.324j] | |l(1)| 1.8e-09 | s=l(S) +10.523 | l(v) -11.281 | density/max: min -0.337 at y=0.84, neg. part/pos. part 0.071
+T 5.15 M 64 | P0 multipliers [ 1.307+1.089j  1.307-1.089j -1.   +0.j     0.993+0.j     0.532+0.j
+ -0.285+0.323j] | |l(1)| 1.1e-09 | s=l(S) +7.823 | l(v) -10.919 | density/max: min -1.000 at y=0.90, neg. part/pos. part 0.366
+T 5.43 M 64 | P0 multipliers [ 1.303+1.088j  1.303-1.088j -1.   +0.j     0.993+0.j     0.531+0.j
+ -0.287+0.321j] | |l(1)| 5.2e-11 | s=l(S) +6.537 | l(v) -8.828 | density/max: min -1.000 at y=0.90, neg. part/pos. part 0.501
+mean s over phases (unit t) 8.996619642126381

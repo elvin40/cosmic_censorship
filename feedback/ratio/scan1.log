@@ -1,0 +1,13 @@
+<repo>/feedback/ratio/../review_scan/cma.py:18: RuntimeWarning: overflow encountered in exp
+  for c in np.linspace(-8,-.5,8): B.append(np.exp(-((l-c)/.8)**2)*(1/(1+np.exp(-side*d/1e-4))))
+<repo>/feedback/ratio/../review_scan/cma.py:18: RuntimeWarning: overflow encountered in exp
+  for c in np.linspace(-8,-.5,8): B.append(np.exp(-((l-c)/.8)**2)*(1/(1+np.exp(-side*d/1e-4))))
+<repo>/feedback/ratio/../review_scan/cma.py:18: RuntimeWarning: overflow encountered in exp
+  for c in np.linspace(-8,-.5,8): B.append(np.exp(-((l-c)/.8)**2)*(1/(1+np.exp(-side*d/1e-4))))
+<repo>/feedback/ratio/../review_scan/cma.py:18: RuntimeWarning: overflow encountered in exp
+  for c in np.linspace(-8,-.5,8): B.append(np.exp(-((l-c)/.8)**2)*(1/(1+np.exp(-side*d/1e-4))))
+<repo>/feedback/ratio/../review_scan/cma.py:18: RuntimeWarning: overflow encountered in exp
+  for c in np.linspace(-8,-.5,8): B.append(np.exp(-((l-c)/.8)**2)*(1/(1+np.exp(-side*d/1e-4))))
+<repo>/feedback/ratio/../review_scan/cma.py:18: RuntimeWarning: overflow encountered in exp
+  for c in np.linspace(-8,-.5,8): B.append(np.exp(-((l-c)/.8)**2)*(1/(1+np.exp(-side*d/1e-4))))
+nohup $PY scan.py 401,801 .5,.2,.05,.01  540.67s user 2.22s system 460% cpu 1:57.77 total

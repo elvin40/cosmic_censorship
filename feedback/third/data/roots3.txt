@@ -1,0 +1,5 @@
+sol/third_K32.npz K 32 P 11.324918 1-<a> 0.232319 start .235 root (0.232323+0j) step 7e-08 smin 9.2e-05 multiplier (3.727+0j)
+sol/third_K32.npz K 32 P 11.324918 1-<a> 0.232319 start .73 root (0.71268+0j) step 4e-04 smin 3.2e-04 multiplier (56.572+0j)
+sol/third_K32.npz K 32 P 11.324918 1-<a> 0.232319 start 1.15 root (1.128947+0j) step 2e-03 smin 4.5e-04 multiplier (597.417+0j)
+sol/third_K32.npz K 32 P 11.324918 1-<a> 0.232319 start 1.67 root (1.637681+0j) step 3e-03 smin 4.8e-03 multiplier (10649.831+0j)
+sol/third_K32.npz K 32 P 11.324918 1-<a> 0.232319 start 2.17 root (2.139168+0j) step 3e-03 smin 9.0e-03 multiplier (182216.975+0j)

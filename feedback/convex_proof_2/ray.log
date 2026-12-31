@@ -1,0 +1,16 @@
+control 0.6 301 K 0.02896 G(H)-K -1.0e-05 | involution max err 4.0e-04 (size 0.46) | int H diff 7.5e-08 | int r Theta sum -1.3e-06 (size -0.201) | K(H) 0.05975 G(h) 0.05980
+control 0.6 601 K 0.02895 G(H)-K -2.6e-06 | involution max err 1.0e-04 (size 0.46) | int H diff -2.8e-08 | int r Theta sum -3.5e-07 (size -0.201) | K(H) 0.05977 G(h) 0.05978
+control 0.6 1201 K 0.02895 G(H)-K -6.3e-07 | involution max err 2.5e-05 (size 0.46) | int H diff -4.5e-09 | int r Theta sum -8.7e-08 (size -0.201) | K(H) 0.05978 G(h) 0.05978
+control 0.6 Hess K min eig 1.618e-02; relative to Hess K: D2G[dH,dH] eigs 0.288..2.000, DG[d2H] -1.000..0.712
+control 0.95 301 K 0.13738 G(H)-K -4.6e-05 | involution max err 4.2e-03 (size 0.73) | int H diff -4.8e-07 | int r Theta sum -4.7e-05 (size -0.318) | K(H) 0.15279 G(h) 0.15316
+control 0.95 601 K 0.13735 G(H)-K -1.0e-05 | involution max err 1.1e-03 (size 0.73) | int H diff -9.9e-08 | int r Theta sum -1.2e-05 (size -0.318) | K(H) 0.15303 G(h) 0.15313
+control 0.95 1201 K 0.13735 G(H)-K -2.4e-06 | involution max err 2.7e-04 (size 0.73) | int H diff -2.3e-08 | int r Theta sum -2.9e-06 (size -0.318) | K(H) 0.15310 G(h) 0.15312
+control 0.95 Hess K min eig 2.587e-01; relative to Hess K: D2G[dH,dH] eigs -0.682..7.798, DG[d2H] -6.798..1.682
+rand1 0.95 301 K 0.39209 G(H)-K -1.4e-04 | involution max err 3.0e-03 (size 0.89) | int H diff -1.9e-06 | int r Theta sum -7.2e-05 (size -2.239) | K(H) 0.23994 G(h) 0.24029
+rand1 0.95 601 K 0.39204 G(H)-K -3.2e-05 | involution max err 7.7e-04 (size 0.89) | int H diff -5.4e-07 | int r Theta sum -1.8e-05 (size -2.239) | K(H) 0.24022 G(h) 0.24031
+rand1 0.95 1201 K 0.39202 G(H)-K -7.5e-06 | involution max err 2.0e-04 (size 0.89) | int H diff -1.3e-07 | int r Theta sum -4.5e-06 (size -2.239) | K(H) 0.24029 G(h) 0.24032
+rand1 0.95 Hess K min eig 6.244e-01; relative to Hess K: D2G[dH,dH] eigs -0.421..3.376, DG[d2H] -2.376..1.421
+pair 0.9 301 K 0.07736 G(H)-K -3.7e-05 | involution max err 9.0e-03 (size 0.71) | int H diff -1.3e-06 | int r Theta sum -1.1e-04 (size 0.245) | K(H) 0.24155 G(h) 0.24254
+pair 0.9 601 K 0.07732 G(H)-K -8.2e-06 | involution max err 2.2e-03 (size 0.71) | int H diff -1.5e-07 | int r Theta sum -2.8e-05 (size 0.245) | K(H) 0.24215 G(h) 0.24240
+pair 0.9 1201 K 0.07731 G(H)-K -1.8e-06 | involution max err 5.4e-04 (size 0.71) | int H diff -1.6e-08 | int r Theta sum -6.9e-06 (size 0.245) | K(H) 0.24230 G(h) 0.24236
+pair 0.9 Hess K min eig 1.605e-01; relative to Hess K: D2G[dH,dH] eigs 0.106..6.349, DG[d2H] -5.349..0.894

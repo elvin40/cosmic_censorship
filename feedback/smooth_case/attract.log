@@ -1,0 +1,21 @@
+gauss w=0.35 p/p*=1.001  outcome +1 k_eff at growth of |d_u phi_c| by 10^(2,3,4,5): [0.8911, 0.6369, 0.5838, 0.5778] final 0.57739 sign changes of d_u phi_c 3
+gauss w=0.35 p/p*=1.01   outcome +1 k_eff at growth of |d_u phi_c| by 10^(2,3,4,5): [0.7229, 0.5871, 0.578, 0.5774] final 0.57737 sign changes of d_u phi_c 3
+gauss w=0.35 p/p*=1.1    outcome +1 k_eff at growth of |d_u phi_c| by 10^(2,3,4,5): [0.619, 0.5809, 0.5776, 0.5774] final 0.57737 sign changes of d_u phi_c 2
+gauss w=0.35 p/p*=1.5    outcome +1 k_eff at growth of |d_u phi_c| by 10^(2,3,4,5): [0.6034, 0.5792, 0.5775, 0.5773] final 0.57738 sign changes of d_u phi_c 2
+gauss w=0.6 p/p*=1.001   outcome +1 k_eff at growth of |d_u phi_c| by 10^(2,3,4,5): [0.789, 0.6098, 0.5804, 0.5776] final 0.57740 sign changes of d_u phi_c 3
+gauss w=0.6 p/p*=1.01    outcome +1 k_eff at growth of |d_u phi_c| by 10^(2,3,4,5): [0.6563, 0.5828, 0.5777, 0.5774] final 0.57735 sign changes of d_u phi_c 3
+gauss w=0.6 p/p*=1.1     outcome +1 k_eff at growth of |d_u phi_c| by 10^(2,3,4,5): [0.6028, 0.5794, 0.5775, 0.5774] final 0.57737 sign changes of d_u phi_c 2
+gauss w=0.6 p/p*=1.5     outcome +1 k_eff at growth of |d_u phi_c| by 10^(2,3,4,5): [0.5924, 0.5784, 0.5774, 0.5774] final 0.57733 sign changes of d_u phi_c 2
+random 0 A=0.6           outcome +1 k_eff at growth of |d_u phi_c| by 10^(2,3,4,5): [0.6399, 0.5829, 0.5778, 0.5774] final 0.57736 sign changes of d_u phi_c 0
+random 0 A=1.2           outcome +1 k_eff at growth of |d_u phi_c| by 10^(2,3,4,5): [0.6143, 0.5803, 0.5776, 0.5774] final 0.57731 sign changes of d_u phi_c 0
+random 1 A=0.6           outcome +1 k_eff at growth of |d_u phi_c| by 10^(2,3,4,5): [0.5956, 0.5784, 0.5774, 0.5773] final 0.57736 sign changes of d_u phi_c 2
+random 1 A=1.2           outcome +1 k_eff at growth of |d_u phi_c| by 10^(2,3,4,5): [0.7023, 0.5852, 0.5778, 0.5774] final 0.57734 sign changes of d_u phi_c 2
+random 2 A=0.6           outcome +1 k_eff at growth of |d_u phi_c| by 10^(2,3,4,5): [0.601, 0.5792, 0.5775, 0.5774] final 0.57736 sign changes of d_u phi_c 2
+random 2 A=1.2           outcome +1 k_eff at growth of |d_u phi_c| by 10^(2,3,4,5): [0.6355, 0.5817, 0.5776, 0.5774] final 0.57738 sign changes of d_u phi_c 1
+random 3 A=0.6           outcome +1 k_eff at growth of |d_u phi_c| by 10^(2,3,4,5): [0.8489, 0.5931, 0.5784, 0.5774] final 0.57734 sign changes of d_u phi_c 3
+random 3 A=1.2           outcome +1 k_eff at growth of |d_u phi_c| by 10^(2,3,4,5): [0.6303, 0.5814, 0.5776, 0.5774] final 0.57736 sign changes of d_u phi_c 2
+random 4 A=0.6           outcome +1 k_eff at growth of |d_u phi_c| by 10^(2,3,4,5): [0.6754, 0.5862, 0.578, 0.5774] final 0.57737 sign changes of d_u phi_c 2
+random 4 A=1.2           outcome +1 k_eff at growth of |d_u phi_c| by 10^(2,3,4,5): [0.6487, 0.583, 0.5777, 0.5773] final 0.57736 sign changes of d_u phi_c 1
+random 5 A=0.6           outcome +1 k_eff at growth of |d_u phi_c| by 10^(2,3,4,5): [0.633, 0.5815, 0.5776, 0.5774] final 0.57738 sign changes of d_u phi_c 0
+random 5 A=1.2           outcome +1 k_eff at growth of |d_u phi_c| by 10^(2,3,4,5): [0.6293, 0.5813, 0.5776, 0.5773] final 0.57732 sign changes of d_u phi_c 0
+1/sqrt3 = 0.5773502691896257

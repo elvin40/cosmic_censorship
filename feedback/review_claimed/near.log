@@ -1,0 +1,5 @@
+time-function identity: True
+L_K g=2g: True
+linear system (3.4): True
+(3.2): True 0
+20000 parameters c<c*: failures of [A+- null, G>0, Re spec C+>1/2>Re spec C-, midpoint slice spacelike]: 0

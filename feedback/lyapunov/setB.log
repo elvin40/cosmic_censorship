@@ -1,0 +1,22 @@
+residuals: 0 0 0 0
+A0=0.00: largest mean of L' over normalized monotone polynomials 0.24286 1.000 y^1 S1^0 S2^2 + 1.000 y^2 S1^2 S2^0 + -1.000 y^2 S1^1 S2^0 + 1.000 y^2 S1^0 S2^2 + -1.000 y^2 S1^0 S2^0
+A0=0.05: largest mean of L' over normalized monotone polynomials -0.00000 
+A0=0.10: largest mean of L' over normalized monotone polynomials -0.00000 
+A0=0.20: largest mean of L' over normalized monotone polynomials -0.00000 
+A0=0.36: largest mean of L' over normalized monotone polynomials -0.00000 
+A0=0.60: largest mean of L' over normalized monotone polynomials -0.00000 
+A0=1.00: largest mean of L' over normalized monotone polynomials -0.00000 
+A0=3.00: largest mean of L' over normalized monotone polynomials -0.00000 
+b B + a R, (b,a)= (1, 0) min over (y,q) of derivative/(1+q):0.0000
+b B + a R, (b,a)= (0, 1) min over (y,q) of derivative/(1+q):0.0000
+b B + a R, (b,a)= (1, -0.01) min over (y,q) of derivative/(1+q):-0.0097
+b B + a R, (b,a)= (-0.01, 1) min over (y,q) of derivative/(1+q):-0.4985
+b B + a R, (b,a)= (1, 1) min over (y,q) of derivative/(1+q):0.0010
+Kasner, generic generator | toward vertex: min increment of B 3.9e-02 of R 3.9e-02 ; y at end 0.8997 ; slopes dB/dtau 0.1000 dR/dtau 0.1000
+Kasner, near the axis | toward vertex: min increment of B 2.6e-03 of R 8.3e-03 ; y at end 0.6636 ; slopes dB/dtau 0.1025 dR/dtau 0.1337
+Kasner, equator | toward vertex: min increment of B 3.9e-02 of R 3.9e-02 ; y at end 0.9000 ; slopes dB/dtau 0.1000 dR/dtau 0.1000
+Schwarzschild M=1, vertex r=0.05 l=0.02 | toward vertex: min increment of B -3.2e-13 of R -2.3e-13 ; y at end 1.0000 ; slopes dB/dtau -0.0000 dR/dtau -0.0000
+Schwarzschild M=1, vertex r=0.50 l=0.40 | toward vertex: min increment of B -5.7e-14 of R -1.3e-15 ; y at end 1.0000 ; slopes dB/dtau -0.0000 dR/dtau -0.0000
+Schwarzschild M=1, vertex r=3.50 l=2.00 | toward vertex: min increment of B -6.2e-14 of R -5.6e-16 ; y at end 1.0000 ; slopes dB/dtau -0.0000 dR/dtau -0.0000
+Schwarzschild M=1, vertex r=10.00 l=5.00 | toward vertex: min increment of B -2.7e-14 of R -8.9e-16 ; y at end 1.0000 ; slopes dB/dtau -0.0000 dR/dtau -0.0000
+Minkowski | toward vertex: min increment of B -2.2e-16 of R 0.0e+00 ; y at end 1.0000 ; slopes dB/dtau -0.0000 dR/dtau -0.0000

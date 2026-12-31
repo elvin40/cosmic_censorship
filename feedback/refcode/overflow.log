@@ -1,0 +1,25 @@
+control  N  401 above: code1 14 code9  9 (code9 at e: 3e-08 1e-08 3e-09 3e-10 1e-10 3e-11 1e-11 3e-12 1e-12) | returned 0: 23 runs, max mu there 0.578, largest K 5.7
+control  N 1601 above: code1 19 code9  4 (code9 at e: 3e-11 1e-11 3e-12 1e-12) | returned 0: 23 runs, max mu there 0.533, largest K 5.79
+pair     N  401 above: code1 12 code9 11 (code9 at e: 1e-07 3e-08 1e-08 3e-09 1e-09 3e-10 1e-10 3e-11 1e-11 3e-12 ) | returned 0: 23 runs, max mu there 0.563, largest K 6.48
+pair     N 1601 above: code1 18 code9  5 (code9 at e: 1e-09 3e-11 1e-11 3e-12 1e-12) | returned 0: 23 runs, max mu there 0.533, largest K 5.73
+far      N  401 above: code1 11 code9 12 (code9 at e: 3e-07 1e-07 3e-08 1e-08 3e-09 1e-09 3e-10 1e-10 3e-11 1e-11 ) | returned 0: 23 runs, max mu there 0.590, largest K 5.58
+far      N 1601 above: code1 16 code9  7 (code9 at e: 1e-08 3e-09 3e-10 1e-10 3e-11 3e-12 1e-12) | returned 0: 23 runs, max mu there 0.537, largest K 6.07
+ker      N  401 above: code1  4 code9 19 (code9 at e: 1e-03 3e-04 1e-04 3e-05 1e-05 3e-06 1e-06 3e-07 1e-07 3e-08 ) | returned 0: 23 runs, max mu there 0.500, largest K inf
+ker      N 1601 above: code1  6 code9 17 (code9 at e: 1e-03 3e-04 1e-05 3e-06 1e-06 3e-07 1e-07 3e-08 1e-08 3e-09 ) | returned 0: 23 runs, max mu there 0.500, largest K inf
+inner    N  401 above: code1  9 code9 14 (code9 at e: 3e-06 1e-06 3e-07 1e-07 3e-08 1e-08 3e-09 1e-09 3e-10 1e-10 ) | returned 0: 23 runs, max mu there 0.585, largest K 5.84
+inner    N 1601 above: code1 15 code9  8 (code9 at e: 3e-09 1e-09 3e-10 1e-10 3e-11 1e-11 3e-12 1e-12) | returned 0: 23 runs, max mu there 0.535, largest K 6.42
+rand0    N  401 above: code1 13 code9 10 (code9 at e: 1e-07 3e-08 1e-08 3e-09 3e-10 1e-10 3e-11 1e-11 3e-12 1e-12) | returned 0: 23 runs, max mu there 0.569, largest K 5.92
+rand0    N 1601 above: code1 17 code9  6 (code9 at e: 3e-09 1e-10 3e-11 1e-11 3e-12 1e-12) | returned 0: 23 runs, max mu there 0.534, largest K 5.77
+rand1    N  401 above: code1  8 code9 15 (code9 at e: 1e-05 3e-06 1e-06 3e-07 1e-07 3e-08 1e-08 3e-09 1e-09 3e-10 ) | returned 0: 23 runs, max mu there 0.531, largest K inf
+rand1    N 1601 above: code1 10 code9 13 (code9 at e: 3e-06 1e-06 1e-07 3e-08 1e-08 3e-09 1e-09 3e-10 1e-10 3e-11 ) | returned 0: 23 runs, max mu there 0.532, largest K inf
+rand2    N  401 above: code1 12 code9 11 (code9 at e: 1e-07 3e-08 1e-08 3e-09 1e-09 3e-10 1e-10 3e-11 1e-11 3e-12 ) | returned 0: 23 runs, max mu there 0.536, largest K inf
+rand2    N 1601 above: code1 14 code9  9 (code9 at e: 1e-08 3e-09 1e-09 3e-10 1e-10 3e-11 1e-11 3e-12 1e-12) | returned 0: 23 runs, max mu there 0.536, largest K 3.72e+294
+rand3    N  401 above: code1 14 code9  9 (code9 at e: 3e-08 3e-09 1e-09 3e-10 1e-10 3e-11 1e-11 3e-12 1e-12) | returned 0: 23 runs, max mu there 0.539, largest K 6.15
+rand3    N 1601 above: code1 17 code9  6 (code9 at e: 3e-10 1e-10 3e-11 1e-11 3e-12 1e-12) | returned 0: 23 runs, max mu there 0.539, largest K 5.66
+rand4    N  401 above: code1 13 code9 10 (code9 at e: 3e-08 1e-08 3e-09 1e-09 3e-10 1e-10 3e-11 1e-11 3e-12 1e-12) | returned 0: 23 runs, max mu there 0.606, largest K 6.84
+rand4    N 1601 above: code1 18 code9  5 (code9 at e: 3e-10 3e-11 1e-11 3e-12 1e-12) | returned 0: 23 runs, max mu there 0.535, largest K 6.34
+rand5    N  401 above: code1 12 code9 11 (code9 at e: 3e-07 3e-08 1e-08 3e-09 1e-09 3e-10 1e-10 3e-11 1e-11 3e-12 ) | returned 0: 23 runs, max mu there 0.583, largest K 6.08
+rand5    N 1601 above: code1 18 code9  5 (code9 at e: 1e-10 3e-11 1e-11 3e-12 1e-12) | returned 0: 23 runs, max mu there 0.536, largest K 5.66
+datum zero except the last ray, value 0.5: dn code 0 max mu 0.0283 K_c(last) 0.1
+datum zero except the last ray, value 5: dn code 9 max mu 0.9906 K_c(last) nan
+datum zero except the last ray, value 50: dn code 1 max mu 0.9955 K_c(last) nan

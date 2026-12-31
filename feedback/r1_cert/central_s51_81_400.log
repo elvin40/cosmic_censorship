@@ -1,0 +1,10 @@
+s51_81 basic time H=5.645163 sign +1 drift 4.6949 nx 161; residual of the background equation 2.3e-02
+zeros of phi_c' in one basic time: [0.22691 1.38334] max|phi_c'| 4.375
+leading rates (argument/pi): 2.3159(0.00) 1.3095(0.00) 0.8700(0.00) 0.5593(0.00) 0.3471(0.00) 0.1944(0.00) 0.0000(0.00) -0.0001(0.00) -0.2780(0.00) -0.4104(0.80) -0.4104(-0.80) -0.6942(0.00)
+central value of the leading eigenvector / its maximum on [0,1]: 0.1457
+amplitude: psi=h(t0)-h(t0,0)   chi_j: 0.000e+00 9.883e+04 4.702e+10 2.239e+16 1.066e+22 5.075e+27 2.416e+33 1.150e+39 5.477e+44 | rate of increments: 2.3157 2.3159 2.3159 2.3159 2.3159 2.3159 2.3159
+psi=x^2                        chi_j: 0.000e+00 6.770e+02 2.600e+08 1.237e+14 5.890e+19 2.804e+25 1.335e+31 6.357e+36 3.027e+42 | rate of increments: 2.2778 2.3157 2.3159 2.3159 2.3159 2.3159 2.3159
+psi=exp(-20(x-.5)^2)           chi_j: 6.738e-03 7.335e+03 3.446e+09 1.641e+15 7.812e+20 3.719e+26 1.771e+32 8.432e+37 4.014e+43 | rate of increments: 2.3135 2.3159 2.3159 2.3159 2.3159 2.3159 2.3159
+control psi=d_t h (phase)      chi_j: 3.147e-15 1.138e+00 5.369e+05 2.556e+11 1.217e+17 5.795e+22 2.759e+28 1.314e+34 6.255e+39 | rate of increments: 2.3143 2.3159 2.3159 2.3159 2.3159 2.3159 2.3159
+negative control, components on the 6 growing multipliers of the matrix removed: chi_j: -5.470e+00 -1.585e+01 -1.623e+01 -1.622e+01 -1.622e+01 -1.621e+01 -1.620e+01 -1.619e+01 -1.618e+01
+rss MB 77 1s

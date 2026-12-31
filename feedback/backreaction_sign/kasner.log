@@ -1,0 +1,26 @@
+N, equator | D^2(-trchibar)= 3*t**(8/3) | K= 8*t
+outgoing cone of (t=1,axis), equator | D^2(-trchibar)= -3*t**(8/3) + 18*t**(7/3)/7 + 3/7 | K= 2*(-4*t**(34/3) - 3*t**(32/3) - 7*t**(26/3) + 3*t**(25/3) + 7*t**11 + 4*t**9)/(-t**(31/3) - t**(23/3) + t**10 + t**8)
+   equator K: near vertex 1.9960, min over t in (0.001,1) -0.5000 at t=0.125; -trchibar>0 everywhere: True
+N (one t suffices by scaling: depends on q t). columns q t, K>0?, -trchibar*t
+   qt=  0.001 K +8.0000  D^2-weighted  -trchibar +2.3333  trchi 3.0000 (check 1e-08)
+   qt=  0.100 K +7.8723  D^2-weighted  -trchibar +2.3060  trchi 2.9925 (check 1e-08)
+   qt=  0.300 K +6.9077  D^2-weighted  -trchibar +2.1042  trchi 2.9360 (check 1e-08)
+   qt=  0.500 K +5.2327  D^2-weighted  -trchibar +1.7730  trchi 2.8397 (check 1e-08)
+   qt=  0.700 K +3.1831  D^2-weighted  -trchibar +1.4007  trchi 2.7251 (check 1e-08)
+   qt=  1.000 K -0.0454  D^2-weighted  -trchibar +0.8869  trchi 2.5536 (check 1e-08)
+   qt=  1.500 K -4.9652  D^2-weighted  -trchibar +0.2673  trchi 2.3186 (check 1e-08)
+   qt=  2.000 K -9.1009  D^2-weighted  -trchibar -0.1157  trchi 2.1509 (check 1e-08)
+   qt=  4.000 K -21.1887  D^2-weighted  -trchibar -0.7263  trchi 1.8227 (check 8e-09)
+   qt= 10.000 K -45.4018  D^2-weighted  -trchibar -1.0717  trchi 1.5751 (check 6e-09)
+   qt= 50.000 K -144.9649  D^2-weighted  -trchibar -1.2579  trchi 1.4079 (check 5e-09)
+   qt=300.000 K -494.9490  D^2-weighted  -trchibar -1.3117  trchi 1.3550 (check 6e-09)
+outgoing cone of axis point t=1: min of K over 0.002<t<0.995, and where trchi changes sign
+   q=   0.0 K(near vertex) 1.960 min K -0.5000 at t=0.126; first K<0 at t=0.421; min -trchibar +1.3634; trchi<0 from t=0.116
+   q=   0.2 K(near vertex) 1.965 min K -0.5421 at t=0.121; first K<0 at t=0.414; min -trchibar +1.3951; trchi<0 from t=0.114
+   q=   0.5 K(near vertex) 1.984 min K -0.7794 at t=0.106; first K<0 at t=0.386; min -trchibar +1.5544; trchi<0 from t=0.111
+   q=   1.0 K(near vertex) 2.020 min K -1.7942 at t=0.078; first K<0 at t=0.327; min -trchibar +2.0548; trchi<0 from t=0.101
+   q=   2.0 K(near vertex) 2.057 min K -7.2138 at t=0.050; first K<0 at t=0.235; min -trchibar +3.5796; trchi<0 from t=0.083
+   q=   5.0 K(near vertex) 2.077 min K -60.5511 at t=0.023; first K<0 at t=0.121; min -trchibar +10.0264; trchi<0 from t=0.053
+   q=  20.0 K(near vertex) 2.081 min K -1321.0165 at t=0.007; first K<0 at t=0.035; min -trchibar +11.6985; trchi<0 from t=0.022
+   q= 100.0 K(near vertex) 2.081 min K -36856.3285 at t=0.002; first K<0 at t=0.007; min -trchibar +11.7554; trchi<0 from t=0.005
+second variation of -log Z: difference quotient 0.048105, -Var+<delta^2(gam1-gam)> 0.048105; Var -0.000798

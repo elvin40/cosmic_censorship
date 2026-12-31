@@ -1,0 +1,4 @@
+w = -2 r^2 Psi_2 on 0.3<=xi<=1, all tau: w >= 0.0324
+on C: 1-2m/r >= 0.5669 ; q >= 0.2225
+slice tau=0: a cell with w >= 0.2494
+timeout 550 rigor/.venv/bin/python interior_proof/weyl.py  1.57s user 0.14s system 61% cpu 2.805 total

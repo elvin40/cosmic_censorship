@@ -1,0 +1,8 @@
+quartic minimum dn 600 ['K 0.00337: 1.5644', 'K 0.01364: 1.6187']
+quartic minimum red 600 ['K 0.00337: 1.5646', 'K 0.01363: 1.6189']
+quartic minimum dn 1200 ['K 0.00337: 1.5640', 'K 0.01363: 1.6183']
+quartic minimum red 1200 ['K 0.00337: 1.5639', 'K 0.01363: 1.6182']
+quartic minimum dn 2400 ['K 0.00337: 1.5639', 'K 0.01363: 1.6182']
+quartic minimum red 2400 ['K 0.00337: 1.5638', 'K 0.01363: 1.6181']
+quartic minimum dn 1200 ['K 0.00337: 1.6162', 'K 0.01363: 1.6314']
+quartic minimum red 1200 ['K 0.00337: 1.6162', 'K 0.01363: 1.6314']

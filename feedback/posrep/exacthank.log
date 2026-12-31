@@ -1,0 +1,10 @@
+v            n=14 sizes 7,7 arrival nonpositive minors: none | labels 120 violations: none | c1c3/c2^2 arrival 1.2106, 0.1s
+v^2          n=12 sizes 6,6 arrival nonpositive minors: none | labels 120 violations: none | c1c3/c2^2 arrival 1.2655, 0.1s
+v^3          n=12 sizes 6,6 arrival nonpositive minors: none | labels 120 violations: none | c1c3/c2^2 arrival 1.3450, 0.2s
+v^8          n=8 sizes 4,4 arrival nonpositive minors: none | labels 120 violations: none | c1c3/c2^2 arrival 1.6152, 0.3s
+1-(1-v)^3    n=12 sizes 6,6 arrival nonpositive minors: none | labels 120 violations: none | c1c3/c2^2 arrival 1.1239, 6.1s
+1-(1-v)^6    n=8 sizes 4,4 arrival nonpositive minors: none | labels 120 violations: none | c1c3/c2^2 arrival 1.1307, 13.9s
+1-(1-v)^12   n=6 sizes 3,3 arrival nonpositive minors: none | labels 120 violations: none | c1c3/c2^2 arrival 1.1393, 39.8s
+T3(2v-1)     n=12 sizes 6,6 arrival nonpositive minors: none | labels 120 violations: none | c1c3/c2^2 arrival 1.4997, 8.7s
+T5(2v-1)     n=9 sizes 5,4 arrival nonpositive minors: none | labels 120 violations: none | c1c3/c2^2 arrival 1.6038, 18.5s
+T8(2v-1)     n=7 sizes 4,3 arrival nonpositive minors: none | labels 120 violations: none | c1c3/c2^2 arrival 1.6953, 25.2s

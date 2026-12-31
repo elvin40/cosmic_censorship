@@ -1,0 +1,14 @@
+dbl_3.4_0.3_-1_1200.csv 48 max dq* -1.22e-05 max dlnb*/dlns -0.029 | exponent of |dq*| per x-interval at x=1,2,3,4,4.8: [1.02, 0.695, 0.656, 0.696, 0.77] max lnb slope at x=0.3
+dbl_3.4_0.3_-1_2400.csv 48 max dq* -1.32e-05 max dlnb*/dlns -0.029 | exponent of |dq*| per x-interval at x=1,2,3,4,4.8: [1.02, 0.695, 0.655, 0.683, 0.71] max lnb slope at x=0.3
+dbl_3.4_0.3_1_1200.csv 48 max dq* -1.20e-05 max dlnb*/dlns -0.034 | exponent of |dq*| per x-interval at x=1,2,3,4,4.8: [1.02, 0.726, 0.648, 0.684, 0.768] max lnb slope at x=0.3
+dbl_3.4_0.3_1_2400.csv 48 max dq* -1.30e-05 max dlnb*/dlns -0.034 | exponent of |dq*| per x-interval at x=1,2,3,4,4.8: [1.02, 0.726, 0.647, 0.671, 0.709] max lnb slope at x=0.3
+dbl_4.5_0.6_-1_1200.csv 48 max dq* -5.48e-06 max dlnb*/dlns -0.015 | exponent of |dq*| per x-interval at x=1,2,3,4,4.8: [1.106, 0.868, 0.799, 0.79, 0.85] max lnb slope at x=0.3
+dbl_4.5_0.6_-1_2400.csv 48 max dq* -6.08e-06 max dlnb*/dlns -0.015 | exponent of |dq*| per x-interval at x=1,2,3,4,4.8: [1.106, 0.868, 0.797, 0.773, 0.776] max lnb slope at x=0.3
+dbl_4.5_0.6_1_1200.csv 48 max dq* -5.40e-06 max dlnb*/dlns -0.018 | exponent of |dq*| per x-interval at x=1,2,3,4,4.8: [1.105, 0.879, 0.799, 0.788, 0.849] max lnb slope at x=0.3
+dbl_4.5_0.6_1_2400.csv 48 max dq* -5.99e-06 max dlnb*/dlns -0.018 | exponent of |dq*| per x-interval at x=1,2,3,4,4.8: [1.105, 0.879, 0.797, 0.77, 0.776] max lnb slope at x=0.3
+dbl_7.0_1.0_-1_1200.csv 48 max dq* -2.29e-06 max dlnb*/dlns -0.005 | exponent of |dq*| per x-interval at x=1,2,3,4,4.8: [1.154, 0.973, 0.928, 0.897, 0.903] max lnb slope at x=0.3
+dbl_7.0_1.0_-1_2400.csv 48 max dq* -2.35e-06 max dlnb*/dlns -0.005 | exponent of |dq*| per x-interval at x=1,2,3,4,4.8: [1.153, 0.972, 0.927, 0.893, 0.88] max lnb slope at x=0.3
+dbl_7.0_1.0_1_1200.csv 48 max dq* -2.28e-06 max dlnb*/dlns -0.006 | exponent of |dq*| per x-interval at x=1,2,3,4,4.8: [1.153, 0.974, 0.928, 0.898, 0.901] max lnb slope at x=0.3
+dbl_7.0_1.0_1_2400.csv 48 max dq* -2.35e-06 max dlnb*/dlns -0.006 | exponent of |dq*| per x-interval at x=1,2,3,4,4.8: [1.153, 0.973, 0.927, 0.893, 0.881] max lnb slope at x=0.3
+sweep_1000.csv 38 largest dlnb*/dlns (np.float64(-0.031650367538893054), np.float64(-1.6889414172382988e-05), ['8.0', '1.5', '2.0', '3.141593']) count q* increase 0
+sweep_2000.csv 38 largest dlnb*/dlns (np.float64(-0.03168505632112417), np.float64(-1.7407451270212704e-05), ['8.0', '1.5', '2.0', '3.141593']) count q* increase 0

@@ -1,0 +1,2 @@
+path 1        d=0.035 c0=1.090 r1=2.649 outside 1 | D(c0)=-113 | max|V|_HS^2/2=92.5 max log|D|=4.73 | mean log|D| 2.628, sum of (rate-c0)H 2.686 | coefficients k=1..6 [-1.2770000e+01 -1.0742000e+02 -1.0533400e+03 -1.1593250e+04
+ -1.3610104e+05 -1.6643569e+06] | first k: [3] (HS bound) [1] (exact max)

@@ -1,0 +1,34 @@
+n 0 N 48 background residual 2.8e-10 rates >0.05: [0.66667+0.j]
+   x^2       E(0) +3.571429e-03  e^-2E(1) +1.421654e-03  drop 2.149775e-03  flux integral 2.149775e-03  rel. mismatch 3.3e-12
+   x^3-x^2   E(0) +9.299868e-04  e^-2E(1) +4.611076e-04  drop 4.688792e-04  flux integral 4.688792e-04  rel. mismatch 3.6e-12
+   sin4x-4x  E(0) +1.034579e-01  e^-2E(1) +3.607013e-02  drop 6.738774e-02  flux integral 6.738774e-02  rel. mismatch 2.4e-12
+   h+const   E(0) +5.614692e-03  e^-2E(1) +2.247250e-03  drop 3.367442e-03  flux integral 3.367442e-03  rel. mismatch 7.0e-12
+n 0 N 64 background residual 4.8e-10 rates >0.05: [0.66667+0.j]
+   x^2       E(0) +3.571429e-03  e^-2E(1) +1.421654e-03  drop 2.149775e-03  flux integral 2.149775e-03  rel. mismatch 3.2e-12
+   x^3-x^2   E(0) +9.299868e-04  e^-2E(1) +4.611076e-04  drop 4.688792e-04  flux integral 4.688792e-04  rel. mismatch 3.6e-12
+   sin4x-4x  E(0) +1.034579e-01  e^-2E(1) +3.607013e-02  drop 6.738774e-02  flux integral 6.738774e-02  rel. mismatch 2.4e-12
+   h+const   E(0) +5.614692e-03  e^-2E(1) +2.247250e-03  drop 3.367442e-03  flux integral 3.367442e-03  rel. mismatch 6.6e-12
+n 1 N 48 background residual 3.4e-10 rates >0.05: [1.06396+0.j 0.42387+0.j]
+   x^2       E(0) +1.272964e-03  e^-2E(1) +2.741171e-04  drop 9.988468e-04  flux integral 9.988468e-04  rel. mismatch 6.2e-12
+   x^3-x^2   E(0) +3.981365e-04  e^-2E(1) +6.810052e-05  drop 3.300360e-04  flux integral 3.300360e-04  rel. mismatch 4.3e-12
+   sin4x-4x  E(0) +3.292930e-02  e^-2E(1) +5.269468e-03  drop 2.765983e-02  flux integral 2.765983e-02  rel. mismatch 9.3e-12
+   h+const   E(0) +4.659722e-03  e^-2E(1) +1.222552e-03  drop 3.437170e-03  flux integral 3.437170e-03  rel. mismatch 1.9e-11
+   growing mode 1.06396: E = -3.3053e-04 (must be < 0); flux relation 2(lam-1)E+Gc^2(lam-1)^2X_c^2 = 9.1e-16
+n 1 N 64 background residual 5.9e-10 rates >0.05: [1.06396+0.j 0.42387+0.j]
+   x^2       E(0) +1.272964e-03  e^-2E(1) +2.741171e-04  drop 9.988468e-04  flux integral 9.988468e-04  rel. mismatch 3.0e-12
+   x^3-x^2   E(0) +3.981365e-04  e^-2E(1) +6.810052e-05  drop 3.300360e-04  flux integral 3.300360e-04  rel. mismatch 4.9e-12
+   sin4x-4x  E(0) +3.292930e-02  e^-2E(1) +5.269468e-03  drop 2.765983e-02  flux integral 2.765983e-02  rel. mismatch 6.2e-12
+   h+const   E(0) +4.659722e-03  e^-2E(1) +1.222552e-03  drop 3.437170e-03  flux integral 3.437170e-03  rel. mismatch 1.5e-11
+   growing mode 1.06396: E = -3.3079e-04 (must be < 0); flux relation 2(lam-1)E+Gc^2(lam-1)^2X_c^2 = 8.9e-16
+n 2 N 48 background residual 3.5e-09 rates >0.05: [1.24205+0.j 0.6694 +0.j 0.30312+0.j]
+   x^2       E(0) -1.309968e-03  e^-2E(1) -1.603717e-03  drop 2.937490e-04  flux integral 2.937490e-04  rel. mismatch 1.1e-11
+   x^3-x^2   E(0) +2.922189e-04  e^-2E(1) -1.078013e-05  drop 3.029991e-04  flux integral 3.029991e-04  rel. mismatch 2.8e-11
+   sin4x-4x  E(0) -4.651618e-02  e^-2E(1) -5.047481e-02  drop 3.958625e-03  flux integral 3.958625e-03  rel. mismatch 3.5e-12
+   h+const   E(0) -6.225710e-03  e^-2E(1) -9.641536e-03  drop 3.415826e-03  flux integral 3.415826e-03  rel. mismatch 7.3e-12
+   growing mode 1.24205: E = -2.0867e-03 (must be < 0); flux relation 2(lam-1)E+Gc^2(lam-1)^2X_c^2 = -2.7e-16
+n 2 N 64 background residual 6.2e-10 rates >0.05: [1.24205+0.j 0.6694 +0.j 0.30312+0.j]
+   x^2       E(0) -1.309968e-03  e^-2E(1) -1.603717e-03  drop 2.937490e-04  flux integral 2.937490e-04  rel. mismatch 9.1e-12
+   x^3-x^2   E(0) +2.922189e-04  e^-2E(1) -1.078013e-05  drop 3.029991e-04  flux integral 3.029991e-04  rel. mismatch 5.9e-12
+   sin4x-4x  E(0) -4.651618e-02  e^-2E(1) -5.047481e-02  drop 3.958625e-03  flux integral 3.958625e-03  rel. mismatch 1.0e-12
+   h+const   E(0) -6.225710e-03  e^-2E(1) -9.641536e-03  drop 3.415826e-03  flux integral 3.415826e-03  rel. mismatch 5.5e-12
+   growing mode 1.24205: E = -2.0867e-03 (must be < 0); flux relation 2(lam-1)E+Gc^2(lam-1)^2X_c^2 = 5.9e-15

@@ -1,0 +1,24 @@
+s1 b phase 0.000 H 1.7217 e^-H 0.17877
+s 0.0500 mu_in 0.00135 R 1.12835e-04 R/e^-H 0.0006 
+s 0.1000 mu_in 0.00536 R 1.13721e-04 R/e^-H 0.0006 dlogR/dlogE_in 0.006
+s 0.2000 mu_in 0.02103 R 1.17356e-04 R/e^-H 0.0007 dlogR/dlogE_in 0.023
+s 0.3000 mu_in 0.04580 R 1.23774e-04 R/e^-H 0.0007 dlogR/dlogE_in 0.068
+s 0.4000 mu_in 0.07784 R 1.33621e-04 R/e^-H 0.0007 dlogR/dlogE_in 0.144
+s 0.5000 mu_in 0.11499 R 1.48081e-04 R/e^-H 0.0008 dlogR/dlogE_in 0.263
+s 0.6000 mu_in 0.15500 R 1.69396e-04 R/e^-H 0.0009 dlogR/dlogE_in 0.450
+s 0.7000 mu_in 0.19579 R 2.02148e-04 R/e^-H 0.0011 dlogR/dlogE_in 0.757
+s 0.8000 mu_in 0.23563 R 2.56941e-04 R/e^-H 0.0014 dlogR/dlogE_in 1.295
+s 0.8500 mu_in 0.25478 R 2.99877e-04 R/e^-H 0.0017 dlogR/dlogE_in 1.978
+s 0.9000 mu_in 0.27326 R 3.59405e-04 R/e^-H 0.0020 dlogR/dlogE_in 2.587
+s 0.9300 mu_in 0.28398 R 3.99687e-04 R/e^-H 0.0022 dlogR/dlogE_in 2.759
+s 0.9600 mu_in 0.29442 R 4.00098e-04 R/e^-H 0.0022 dlogR/dlogE_in 0.028
+s 0.9800 mu_in 0.30121 R 2.26037e-04 R/e^-H 0.0013 dlogR/dlogE_in -25.029
+s 0.9900 mu_in 0.30456 R 2.89252e-04 R/e^-H 0.0016 dlogR/dlogE_in 22.317
+s 0.9950 mu_in 0.30622 R 1.54863e-02 R/e^-H 0.0866 dlogR/dlogE_in 731.935
+s 0.9980 mu_in 0.30721 R 1.11599e-01 R/e^-H 0.6243 dlogR/dlogE_in 610.396
+s 1.0000 mu_in 0.30787 R 1.78768e-01 R/e^-H 1.0000 dlogR/dlogE_in 219.587
+s 1.0005 mu_in 0.30804 R 1.91778e-01 R/e^-H 1.0728 dlogR/dlogE_in 131.306
+s 1.0020 mu_in 0.30853 R 2.23630e-01 R/e^-H 1.2510 dlogR/dlogE_in 95.933
+s 1.0100 mu_in 0.31115 R 3.11855e-01 R/e^-H 1.7445 dlogR/dlogE_in 39.318
+s 1.0500 mu_in 0.32393 R 4.82372e-01 R/e^-H 2.6983 dlogR/dlogE_in 10.841
+s 1.2000 mu_in 0.36697  mu_C>0.999 at t=1.2545 (retained fraction there 0.7764)

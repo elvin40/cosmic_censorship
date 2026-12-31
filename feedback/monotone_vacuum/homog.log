@@ -1,0 +1,15 @@
+constraint preserved C'-2qC... mod C: 0
+VIII/IX (N1N2N3)'-3q N1N2N3: 0
+(H^3 V)'+3q H^3 V: 0
+(H^3 V N1N2N3)' (constant of motion): 0
+(H V)'-2 Omega_k H V: 0
+II: Sp'-(3/2)N1^2(2-Sp): 0
+II: (Sm/(2-Sp))': 0
+VI0/VII0: Sp'+2(1-Sp^2-Sm^2)(1+Sp): 0
+VI0/VII0: Z-1'+(16/3)Sm^2(1+Sp)/(N2N3): 0
+Z-1 - (4/3)(1-Sp^2)/(N2N3): 0
+c^2 w.r.t. 2 calG (expected -12): -12
+c.dU-4U (expected 0): 0
+M^3+1728 H^3V: 0
+golden Kasner exponents: ([1/4 - sqrt(5)/4, 1/2, 1/4 + sqrt(5)/4], [-0.30901699, 0.50000000, 0.80901699])
+after one transition minus permuted exponents (p3,p1,p2): [0, 0, 0]

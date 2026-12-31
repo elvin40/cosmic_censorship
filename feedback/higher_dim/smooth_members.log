@@ -1,0 +1,8 @@
+0 cT -0.2176353313 s* -0.31514613 dy/dzeta,dgamma/dzeta at cone 1.730012 -20.680903 | exterior: ds 0.559 y_end 0.000100 y_min 0.000100 y_max 1.346496 zeta_end 0.50001304 gamma_end -14713.384591
+0 cT -0.2176353313 s* -0.31514613 dy/dzeta,dgamma/dzeta at cone -0.013478 -18.440286 | exterior: ds 0.566 y_end 0.000100 y_min 0.000100 y_max 1.333160 zeta_end 0.50001286 gamma_end -14817.055650
+1 cT -12.78852672 s* 0.86833963 dy/dzeta,dgamma/dzeta at cone 0.012120 1.334783 | exterior: ds 3.534 y_end 0.000100 y_min 0.000100 y_max 12.646075 zeta_end 0.50000031 gamma_end 1141387.707748
+1 cT -12.78852672 s* 0.86833963 dy/dzeta,dgamma/dzeta at cone 0.000136 1.338852 | exterior: ds 3.644 y_end 0.000100 y_min 0.000100 y_max 13.606161 zeta_end 0.50000029 gamma_end 1230457.899911
+2 cT -336.0417595 s* 2.38664003 dy/dzeta,dgamma/dzeta at cone -0.000877 -0.116075 | exterior: ds 41.490 y_end 1.074412 y_min 1.074412 y_max 1.333318 zeta_end 1.00000000 gamma_end -0.707107
+2 cT -336.0417595 s* 2.38664003 dy/dzeta,dgamma/dzeta at cone -0.000019 -0.116502 | exterior: ds 41.504 y_end 1.078031 y_min 1.078031 y_max 1.333332 zeta_end 1.00000000 gamma_end -0.707107
+3 cT -8628.404371 s* 3.98741251 dy/dzeta,dgamma/dzeta at cone 0.000084 0.010177 | exterior: ds 41.423 y_end 1.362557 y_min 1.333335 y_max 1.362557 zeta_end 1.00000000 gamma_end -0.707107
+3 cT -8628.404371 s* 3.98741251 dy/dzeta,dgamma/dzeta at cone 0.000002 0.010217 | exterior: ds 41.437 y_end 1.361973 y_min 1.333333 y_max 1.361973 zeta_end 1.00000000 gamma_end -0.707107

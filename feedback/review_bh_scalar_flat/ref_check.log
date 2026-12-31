@@ -1,0 +1,5 @@
+1  symbol: scalar for (1.5); for (1.4) eigenvalues G'/2 x4 and G/2 x6: ok
+2  common null covectors exist for k = dchi (x) omega; there the symbol is nonzero and squares to zero: ok
+3  thresholds 7/4 (Kerr face) and 3/2 (time-like infinity): ok
+4  linearization of Box_g in g, formula (1.8): ok
+5  spheres r=M have U -> 0 as v -> infinity: ok

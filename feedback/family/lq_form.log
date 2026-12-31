@@ -1,0 +1,13 @@
+eps 2 c 0.5 c* 0.89443 min symbol 0.1719 at omega 1.980 
+eps 2 c 0.89 c* 0.89443 min symbol 0.0025 at omega 1.937 
+eps 2 c 0.9 c* 0.89443 min symbol -0.0031 at omega 1.936 packet of log-length 100: Q/|y|^2=-0.0021
+eps 2 c 1 c* 0.89443 min symbol -0.0625 at omega 1.920 packet of log-length 20: Q/|y|^2=-0.0381
+eps 5 c 0.98 c* 0.98058 min symbol 0.0003 at omega 4.975 
+eps 5 c 1 c* 0.98058 min symbol -0.0100 at omega 4.974 packet of log-length 50: Q/|y|^2=-0.0061
+eps 5 c 3 c* 0.98058 min symbol -2.0900 at omega 4.760 packet of log-length 20: Q/|y|^2=-2.0654
+eps 1 c 0.7 c* 0.70711 min symbol 0.0050 at omega 0.869 
+eps 1 c 0.72 c* 0.70711 min symbol -0.0092 at omega 0.861 packet of log-length 50: Q/|y|^2=-0.0053
+eps 0.3 c 0.32 c* 0.32566 min symbol 0.0059 at omega 0.000 
+eps 0.3 c 0.33 c* 0.32566 min symbol -0.0045 at omega 0.000 packet of log-length 50: Q/|y|^2=-0.0006
+eps 0 c 0.24 c* 0.25000 min symbol 0.0100 at omega 0.000 
+eps 0 c 0.26 c* 0.25000 min symbol -0.0100 at omega 0.000 packet of log-length 50: Q/|y|^2=-0.0061

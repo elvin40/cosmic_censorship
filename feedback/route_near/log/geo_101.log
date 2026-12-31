@@ -1,0 +1,8 @@
+sol 101 H 1.7227
+  after 1 half periods: 19215 survivors, area 5.3836e+02
+  after 2 half periods: 8630 survivors, area 2.7516e+02
+  after 3 half periods: 2769 survivors, area 1.0669e+02
+  after 4 half periods: 741 survivors, area 3.8028e+01
+  after 5 half periods: 161 survivors, area 1.1529e+01
+  region of last survivors: x 0.303..0.995  q 132.213..800.000  smallest return distance 0.1
+  periodic orbits found: 0

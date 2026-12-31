@@ -1,0 +1,10 @@
+Larson-Penston k 0.000 W-1 inside: min -0.667 max -0.576, sign changes 0; outside max W-1 -0.0275 | rates >=0 [1.+0.j] translation 1.0000
+Larson-Penston k 0.001 W-1 inside: min -0.667 max -0.577, sign changes 0; outside max W-1 -0.0279 | rates >=0 [0.998+0.j] translation 0.9980
+Larson-Penston k 0.010 W-1 inside: min -0.667 max -0.588, sign changes 0; outside max W-1 -0.0319 | rates >=0 [0.9802+0.j] translation 0.9802
+Larson-Penston k 0.030 W-1 inside: min -0.667 max -0.610, sign changes 0; outside max W-1 -0.0428 | rates >=0 [0.9417+0.j] translation 0.9417
+Larson-Penston k 0.050 W-1 inside: min -0.667 max -0.627, sign changes 0; outside max W-1 -0.0579 | rates >=0 [0.9048+0.j] translation 0.9048
+Larson-Penston k 0.100 W-1 inside: min -0.667 max -0.661, sign changes 0; outside max W-1 -0.1629 | rates >=0 [ 0.8182+0.j -0.0301+0.j] translation 0.8182
+Hunter A k 0.000 W-1 inside: min -0.657 max 0.353, sign changes 1; outside max W-1 0.3525 | rates >=0 [9.4637+0.j 1.    +0.j] translation 1.0000
+Hunter A k 0.001 W-1 inside: min -0.658 max 0.354, sign changes 1; outside max W-1 0.3540 | rates >=0 [9.3866+0.j 0.998 +0.j] translation 0.9980
+Hunter A k 0.010 W-1 inside: min -0.659 max 0.366, sign changes 1; outside max W-1 0.3676 | rates >=0 [8.7487+0.j 0.9802+0.j] translation 0.9802
+../../larson_penston/.venv/bin/python fluidsign.py  32.13s user 0.29s system 69% cpu 46.702 total

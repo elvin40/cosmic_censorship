@@ -1,0 +1,10 @@
+<repo>/feedback/refcode/ref.py:160: RuntimeWarning: invalid value encountered in log1p
+  M=D.shape[0];d=D/vp;K=np.zeros_like(d);K[0]=-np.log1p(d[0])
+<repo>/feedback/refcode/ref.py:160: RuntimeWarning: invalid value encountered in log1p
+  M=D.shape[0];d=D/vp;K=np.zeros_like(d);K[0]=-np.log1p(d[0])
+<repo>/feedback/refcode/ref.py:160: RuntimeWarning: invalid value encountered in log1p
+  M=D.shape[0];d=D/vp;K=np.zeros_like(d);K[0]=-np.log1p(d[0])
+<repo>/feedback/refcode/ref.py:160: RuntimeWarning: invalid value encountered in log1p
+  M=D.shape[0];d=D/vp;K=np.zeros_like(d);K[0]=-np.log1p(d[0])
+<repo>/feedback/refcode/ref.py:160: RuntimeWarning: invalid value encountered in log1p
+  M=D.shape[0];d=D/vp;K=np.zeros_like(d);K[0]=-np.log1p(d[0])

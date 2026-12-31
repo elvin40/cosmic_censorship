@@ -1,0 +1,11 @@
+bulk direction kx=K: expected L ~ k^{-3/2}
+[np.float64(0.1283105450900661), np.float64(0.0447572100244733), np.float64(0.015956879688686237), np.float64(0.005630194703267931), np.float64(0.0019883068154122395)] exponents [-1.51944773 -1.48794154 -1.50292185 -1.50164442]
+pole region K=a kx^{1/4}: expected L ~ k^0
+0.5 [np.float64(0.2516699607650533), np.float64(0.25164865127607267), np.float64(0.2516483331320696)]
+1 [np.float64(0.715230902576702), np.float64(0.7150761266677661), np.float64(0.7150711269072687)]
+2 [np.float64(0.774809257462873), np.float64(0.7740444409772822), np.float64(0.7740201503795155)]
+I(kx)=int L^2 K dK over K<kx: expected kx^{1/2}; so bounded iff -2k+1/2<-1, k>3/4
+[np.float64(14.496154445043404), np.float64(26.23569220859173), np.float64(45.30682561600936), np.float64(82.64488329822021)] exponents [0.4927332  0.49729729 0.4992598 ]
+partner of mode 2/3: rate 1.3333; in H^s for s<0.25 (file: -0.5); omega(s)=1.3333 >= rate: True
+partner of mode 1/3: rate 1.6667; in H^s for s<0 (file: -1.5); omega(s)=1.6667 >= rate: True
+partner of mode 0 (twist, quadratic): rate 2.0000; in H^s for s<-1 (file: -2.5); omega(s)=3.0000 >= rate: True

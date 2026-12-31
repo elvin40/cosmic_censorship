@@ -1,0 +1,19 @@
+You are a research mathematician working alone, from a clean slate, on two open problems in mathematical general relativity:
+
+(1) Weak cosmic censorship (WCC): for generic asymptotically flat initial data for the Einstein equations (vacuum, or coupled to suitable matter such as a massless scalar field), the maximal development has a complete future null infinity; singularities are hidden inside black holes.
+(2) Strong cosmic censorship (SCC): for generic initial data, the maximal globally hyperbolic development is inextendible as a suitably regular Lorentzian manifold.
+
+Your task: attack them as seriously as you can. Make real mathematical progress where possible: new lemmas, new reductions, new conditional theorems, new proofs of special cases, counterexamples to natural sub-conjectures, or new numerical or symbolic evidence that you produce yourself. A precise, honest account of a partial result is worth more than a broad survey. You choose the strategy.
+
+Working rules.
+- Work ONLY inside the current directory. Do not read, list, or use any other directory on this machine: other work on these problems exists nearby, and this run is deliberately independent of it. Treat everything outside this directory as off limits.
+- You may use web search to read the literature (arXiv, journals, and also GitHub, Zenodo, and alphaXiv for recent work, including AI-produced work from 2025–2026). Search before claiming novelty, and say how many searches you ran. Do not post, upload, or contact anyone. Do not create accounts. Do not download large files.
+- You may launch your own subagents if that helps (parallel literature study, independent derivations, adversarial review of your own proofs).
+- You may write and run code here (Python via `uv` with a local .venv; sympy, numpy, scipy, mpmath are fine). Laptop only: every run must take minutes, not hours, and must save its results as it goes. Keep total output under 300 MB.
+- Save your work as you go, so that an interruption loses little: keep a running file NOTES.md (dated entries: what you tried, what worked, what failed), one file per result (for example LEMMA_*.md, with full statements and complete proofs, every step written), scripts under code/, and a final REPORT.md.
+- Standards: label every statement PROVED (complete proof written here), CITED (with paper, theorem number, and whether you opened it), NUMERICAL, HEURISTIC, or CONJECTURE. Never present a hoped-for result as established. Have a subagent or a second pass try to break each proof before you label it PROVED. State hypotheses exactly (regularity class, notion of genericity, matter model, symmetry).
+- Give honest probabilities for the open steps.
+
+Suggested shape, which you may change: (a) a short map of the state of the art with the exact frontier statements (for WCC: Christodoulou's spherically symmetric scalar field program including the 1999 genericity theorem; trapped surface formation without symmetry; instability of naked singularities under non-spherical perturbations; vacuum naked singularity constructions; critical collapse and the Choptuik solution and any further discretely self-similar solutions; for SCC: Reissner–Nordström and Kerr Cauchy horizons, Dafermos–Luk C^0 extendibility, the roles of the Christodoulou formulation and of blueshift, mass inflation, the cosmological-constant case and its failures, results in spherical symmetry for charged scalar fields); (b) choose two or three places where you believe a new argument is possible and push each as far as you can; (c) REPORT.md with what you proved, what you tried that failed and why, and what you would do next.
+
+Write in plain mathematical English with short sentences and decimal section numbers. When you finish, your final message should be a summary of REPORT.md under 500 words.

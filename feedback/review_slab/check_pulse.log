@@ -1,0 +1,3 @@
+lam 4 lam*sup|w2|=0.063  ||d_v w|| late=2.038  cone=2.065  difference=0.196
+lam 8 lam*sup|w2|=0.015  ||d_v w|| late=0.971  cone=0.980  difference=0.075
+lam 16 lam*sup|w2|=0.004  ||d_v w|| late=0.756  cone=0.758  difference=0.034

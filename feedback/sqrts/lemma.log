@@ -1,0 +1,9 @@
+min l 0.4208392870587887 0.5
+lemma: min normalized discriminant 1.19960016255178e-07
+dust: cases 14 min A/w 8.75143929353053e-23
+form 0 [ 0.70639417 41.66984759]
+form 1 [ 0.23662937 41.13961238]
+a 10 min of exp(-alpha)(f_v-f_t) 0.0022107183086319537
+a 20 min of exp(-alpha)(f_v-f_t) -0.01259581758592132
+a 30 min of exp(-alpha)(f_v-f_t) -0.027111305428489052
+a 40 min of exp(-alpha)(f_v-f_t) -0.035707346861120426

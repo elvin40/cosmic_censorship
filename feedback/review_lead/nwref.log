@@ -1,0 +1,31 @@
+== 3000 80 90 11.5
+finite-difference residual of the evolved field: rms h_t 1.35, rms residual at x=0,.05,.1,.2,.5,.8,1: [0.029  0.0017 0.0009 0.0001 0.     0.     0.    ]
+start rms residual 9.85e-03 {'P': np.float64(7.675999999999999), 'a': np.float64(0.6609372418042933), 'mu': np.float64(0.5494754158385655), 'amp': np.float64(8.200672697755815), 'kap': 0.0, 'tail_t': np.float64(2.3048831921699044e-05), 'tail_x': np.float64(6.656088095956929e-05)}
+converged False 0.006285200307956399 {'P': np.float64(8.156078924538498), 'a': np.float64(0.6799041629446307), 'mu': np.float64(0.5495753465653652), 'amp': np.float64(8.546910151192554), 'kap': 0.0, 'tail_t': np.float64(8.142828886565206e-06), 'tail_x': np.float64(1.793721402589342e-05)} moved rms 0.0823 30s
+== 3000 80 110
+finite-difference residual of the evolved field: rms h_t 1.37, rms residual at x=0,.05,.1,.2,.5,.8,1: [0.0291 0.0018 0.0009 0.0001 0.     0.     0.    ]
+start rms residual 5.85e-03 {'P': np.float64(7.675999999999999), 'a': np.float64(0.6607990229912055), 'mu': np.float64(0.5494589706359114), 'amp': np.float64(8.199046876459917), 'kap': 0.0, 'tail_t': np.float64(2.2651571487799246e-05), 'tail_x': np.float64(6.099435684929702e-06)}
+converged False 0.003236900745007488 {'P': np.float64(7.411561435152682), 'a': np.float64(0.6489212479419697), 'mu': np.float64(0.5506939177832495), 'amp': np.float64(8.09779216465469), 'kap': 0.0, 'tail_t': np.float64(9.042026870159878e-06), 'tail_x': np.float64(2.0645095153168617e-06)} moved rms 0.0476 64s
+== 3000 100 90
+finite-difference residual of the evolved field: rms h_t 1.37, rms residual at x=0,.05,.1,.2,.5,.8,1: [0.0291 0.0018 0.0009 0.0001 0.     0.     0.    ]
+start rms residual 6.58e-03 {'P': np.float64(7.675999999999999), 'a': np.float64(0.6607990113063456), 'mu': np.float64(0.5494686950295011), 'amp': np.float64(8.200844036274743), 'kap': 0.0, 'tail_t': np.float64(3.106607035631183e-06), 'tail_x': np.float64(7.442102125778214e-05)}
+converged False 0.00024112202355169095 {'P': np.float64(8.509305594048033), 'a': np.float64(0.6923351626734309), 'mu': np.float64(0.541001301074465), 'amp': np.float64(8.463176863650526), 'kap': 0.0, 'tail_t': np.float64(1.5213658190810909e-06), 'tail_x': np.float64(8.18997575722551e-06)} moved rms 0.1487 125s
+== 1500 80 100 11.0
+finite-difference residual of the evolved field: rms h_t 1.37, rms residual at x=0,.05,.1,.2,.5,.8,1: [1.817e-01 2.700e-03 1.400e-03 5.000e-04 1.000e-04 1.000e-04 1.000e-04]
+start rms residual 3.24e-02 {'P': np.float64(7.675999999999999), 'a': np.float64(0.6607427667629869), 'mu': np.float64(0.5494411019447358), 'amp': np.float64(8.206602067548257), 'kap': 0.0, 'tail_t': np.float64(2.2672829654378356e-05), 'tail_x': np.float64(1.8349409839309097e-05)}
+converged False 0.0037687316256607606 {'P': np.float64(7.582543132015833), 'a': np.float64(0.6563934321018555), 'mu': np.float64(0.5497457938259599), 'amp': np.float64(8.140674884153498), 'kap': 0.0, 'tail_t': np.float64(9.767867358619159e-06), 'tail_x': np.float64(4.718024045509526e-06)} moved rms 0.0235 48s
+== 3000 90 130
+finite-difference residual of the evolved field: rms h_t 1.37, rms residual at x=0,.05,.1,.2,.5,.8,1: [0.0291 0.0018 0.0009 0.0001 0.     0.     0.    ]
+start rms residual 5.79e-03 {'P': np.float64(7.675999999999999), 'a': np.float64(0.6607989835454026), 'mu': np.float64(0.5495137587954119), 'amp': np.float64(8.200236835374094), 'kap': 0.0, 'tail_t': np.float64(8.27215390451805e-06), 'tail_x': np.float64(1.4837089120728463e-06)}
+converged True 1.2563283746658271e-12 {'P': np.float64(7.623259042933029), 'a': np.float64(0.6580834578279314), 'mu': np.float64(0.5403874549111054), 'amp': np.float64(7.723270521826022), 'kap': 0.0, 'tail_t': np.float64(1.4715166787405312e-06), 'tail_x': np.float64(7.56606842117889e-08)} moved rms 0.0502 156s
+multipliers [ 4.7778682e+04 +0.j     7.2389200e+02 +0.j     6.1241000e+01 +0.j
+ -2.2957000e+01+10.239j -2.2957000e+01-10.239j  9.0760000e+00 +7.263j
+  9.0760000e+00 -7.263j -3.0920000e+00 +9.548j] rates [2.8267 1.7275 1.0795 0.8459 0.8459 0.6436 0.6436 0.6051]
+== 3000 110 120
+finite-difference residual of the evolved field: rms h_t 1.37, rms residual at x=0,.05,.1,.2,.5,.8,1: [0.0291 0.0018 0.0009 0.0001 0.     0.     0.    ]
+start rms residual 5.83e-03 {'P': np.float64(7.675999999999999), 'a': np.float64(0.6607989945365549), 'mu': np.float64(0.5495302529451573), 'amp': np.float64(8.201113683934993), 'kap': 0.0, 'tail_t': np.float64(1.1594815665181965e-06), 'tail_x': np.float64(6.184891631191669e-06)}
+converged True 8.024692021990631e-13 {'P': np.float64(7.699498599516477), 'a': np.float64(0.661166864603328), 'mu': np.float64(0.5522019024421185), 'amp': np.float64(8.24939719076469), 'kap': 0.0, 'tail_t': np.float64(7.625553202085048e-07), 'tail_x': np.float64(1.0017888160564107e-06)} moved rms 0.0220 109s
+multipliers [ 5.848941e+04+0.j     7.871310e+02+0.j     6.703800e+01+0.j
+ -2.188600e+01+8.33j  -2.188600e+01-8.33j   1.159200e+01+0.545j
+  1.159200e+01-0.545j -5.776000e+00+5.697j] rates [2.8513 1.7322 1.0923 0.8191 0.8191 0.6368 0.6368 0.5438]
+DONE

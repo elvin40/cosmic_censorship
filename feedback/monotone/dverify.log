@@ -1,0 +1,7 @@
+D 7/2 constraint at orders 1,2,3: [True, True, True]
+D 4 constraint at orders 1,2,3: [True, True, True]
+D 7 constraint at orders 1,2,3: [True, True, True]
+D 8 constraint at orders 1,2,3: [True, True, True]
+D 20 constraint at orders 1,2,3: [True, True, True]
+datum itself, D=7: [True, True, True]
+D=7 label (1/20,1): 2c1c3/c2^2= 0.9279161521008463 exact sign of 2c1c3-c2^2: -1 c1,c2,c3= [96.53938243549518, 2328234.856743282, 26051203795.631016]

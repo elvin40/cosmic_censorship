@@ -1,0 +1,2 @@
+Ric(Kasner homothetic form)=0: True
+general rates c1,c2: vacuum iff {-2*c1**2 + 2*c1 - c2**2 + c2, (c2 - 1)*(2*c1 + c2 - 2), (c1 - 1)*(2*c1 + c2 - 2)}

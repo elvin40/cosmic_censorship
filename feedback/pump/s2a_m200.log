@@ -1,0 +1,36 @@
+s2a () nx 96 H 3.84815 kappa 0.6610 1-kappa 0.3390 check L0 h = F(h): 2.7e-12 B h = D: 8.7e-12
+ FROZEN rates(sign of raw multiplier): +0.4402(+) +0.3389(+) +0.0000(-) -0.4004(-) -0.4058(0.16pi) -0.4058(-0.16pi) -0.8380(+) -0.9153(-) -1.1191(+) -1.3714(-0.17pi)
+  multiplier of phi: -1.00000000 (expected -1), |S h -(-1) h|/|h| 7.0e-06, distance to the next multiplier 0.7858, cos(eigenvector,h) 1.00000000, |l||r|/|l.r| 1.87e+04
+  eigenvalues within 0.3 of phi multiplier: 1
+  FIRST-ORDER slope dlam/deps at 0 = <l0(D)>/<l0(h)> = 4.6944; min l0(h)/mean 1.000, min l0(D)/mean l0(h) -1.139; normalized pairing -2.4e-05
+ eps 0.02 +0.4643(+) +0.3938(+) +0.0877(-) -0.3888(-) -0.4064(0.16pi) -0.4064(-0.16pi) -0.8060(-) | branch of phi: no. 3 rate 0.0877 overlap 1.000; identity B 0.0877, min l(h) 0.96, min l(D) -0.56
+ eps 0.05 +0.4853(0.12pi) +0.4853(-0.12pi) +0.2005(-) -0.3644(-) -0.4073(0.15pi) -0.4073(-0.15pi) -0.6984(-) | branch of phi: no. 3 rate 0.2005 overlap 1.000; identity B 0.2005, min l(h) 0.91, min l(D) -0.16
+ eps 0.10 +0.5683(0.33pi) +0.5683(-0.33pi) +0.3600(-) -0.2931(-) -0.4089(0.14pi) -0.4089(-0.14pi) -0.6228(-) | branch of phi: no. 3 rate 0.3600 overlap 0.999; identity B 0.3600, min l(h) 0.86, min l(D) 0.15
+ eps 0.15 +0.6044(0.66pi) +0.6044(-0.66pi) +0.5704(-) -0.2052(-) -0.4105(0.14pi) -0.4105(-0.14pi) -0.6022(-) | branch of phi: no. 3 rate 0.5704 overlap 0.996; identity B 0.5704, min l(h) 0.85, min l(D) 1.29
+ eps 0.20 +1.1299(-) +0.4526(0.84pi) +0.4526(-0.84pi) -0.1222(-) -0.4120(0.13pi) -0.4120(-0.13pi) -0.5735(+) | branch of phi: no. 2 rate 0.4526 overlap 0.990; identity B nan, min l(h) nan, min l(D) nan
+ eps 0.25 +1.4151(-) +0.5537(-) +0.3116(-) -0.0564(-) -0.4136(0.12pi) -0.4136(-0.12pi) -0.5549(+) | branch of phi: no. 2 rate 0.5537 overlap 0.980; identity B 0.5537, min l(h) 0.64, min l(D) -1.95
+ eps 0.30 +1.6355(-) +0.6502(-) +0.2533(-) -0.0257(-) -0.4152(0.11pi) -0.4152(-0.11pi) -0.5475(+) | branch of phi: no. 2 rate 0.6502 overlap 0.953; identity B 0.6502, min l(h) 0.62, min l(D) -1.69
+ eps 0.35 +1.8217(-) +0.7207(-) +0.2799(-) -0.0362(-) -0.4168(0.11pi) -0.4168(-0.11pi) -0.5204(-) | branch of phi: no. 2 rate 0.7207 overlap 0.935; identity B 0.7207, min l(h) 0.57, min l(D) -1.81
+ eps 0.40 +1.9844(-) +0.7790(-) +0.3463(-) -0.0637(-) -0.4184(0.10pi) -0.4184(-0.10pi) -0.4870(-) | branch of phi: no. 2 rate 0.7790 overlap 0.944; identity B 0.7790, min l(h) 0.52, min l(D) -2.09
+ eps 0.45 +2.1292(-) +0.8285(-) +0.4296(-) -0.0907(-) -0.4200(0.09pi) -0.4200(-0.09pi) -0.4518(-) | branch of phi: no. 2 rate 0.8285 overlap 0.967; identity B 0.8285, min l(h) 0.44, min l(D) -2.52
+ eps 0.50 +2.2589(-) +0.8699(-) +0.5232(-) -0.1117(-) -0.4135(-) -0.4216(0.08pi) -0.4216(-0.08pi) | branch of phi: no. 2 rate 0.8699 overlap 0.983; identity B 0.8699, min l(h) 0.34, min l(D) -3.18
+ eps 0.55 +2.3757(-) +0.9022(-) +0.6265(-) -0.1254(-) -0.3688(-) -0.4232(0.08pi) -0.4232(-0.08pi) | branch of phi: no. 2 rate 0.9022 overlap 0.990; identity B 0.9019, min l(h) 0.17, min l(D) -4.26
+ eps 0.60 +2.4807(-) +0.9205(-) +0.7448(-) -0.1320(-) -0.3137(-) -0.4249(0.07pi) -0.4249(-0.07pi) | branch of phi: no. 2 rate 0.9205 overlap 0.992; identity B 0.9199, min l(h) -0.15, min l(D) -6.32
+ eps 0.65 +2.5745(-) +0.9014(0.94pi) +0.9014(-0.94pi) -0.1328(-) -0.2463(-) -0.4265(0.06pi) -0.4265(-0.06pi) | branch of phi: no. 2 rate 0.9014 overlap 0.979; identity B nan, min l(h) nan, min l(D) nan
+ eps 0.70 +2.6575(-) +0.9711(0.87pi) +0.9711(-0.87pi) -0.1370(-) -0.1606(-) -0.4281(0.05pi) -0.4281(-0.05pi) | branch of phi: no. 2 rate 0.9711 overlap 0.995; identity B nan, min l(h) nan, min l(D) nan
+ eps 0.75 +2.7297(-) +1.0419(0.84pi) +1.0419(-0.84pi) -0.1030(0.97pi) -0.1030(-0.97pi) -0.4298(0.05pi) -0.4298(-0.05pi) | branch of phi: no. 2 rate 1.0419 overlap 0.999; identity B nan, min l(h) nan, min l(D) nan
+ eps 0.80 +2.7904(-) +1.1143(0.85pi) +1.1143(-0.85pi) -0.0281(-) -0.0794(-) -0.4314(0.04pi) -0.4314(-0.04pi) | branch of phi: no. 2 rate 1.1143 overlap 0.999; identity B nan, min l(h) nan, min l(D) nan
+ eps 0.85 +2.8386(-) +1.1888(0.89pi) +1.1888(-0.89pi) +0.0621(-) -0.0661(-) -0.4331(0.03pi) -0.4331(-0.03pi) | branch of phi: no. 2 rate 1.1888 overlap 0.997; identity B nan, min l(h) nan, min l(D) nan
+ eps 0.90 +2.8723(-) +1.3704(-) +1.1620(-) +0.1506(-) -0.0462(-) -0.4348(0.02pi) -0.4348(-0.02pi) | branch of phi: no. 3 rate 1.1620 overlap 0.990; identity B 1.1619, min l(h) -0.57, min l(D) -2.77
+ eps 0.95 +2.8877(-) +1.5619(-) +1.1343(-) +0.2421(-) -0.0238(-) -0.4365(0.02pi) -0.4365(-0.02pi) | branch of phi: no. 3 rate 1.1343 overlap 0.997; identity B 1.1345, min l(h) -0.08, min l(D) -1.46
+ eps 1.00 +2.8772(-) +1.7618(-) +1.1127(-) +0.3393(-) -0.0002(-) -0.4382(0.01pi) -0.4382(-0.01pi) | branch of phi: no. 3 rate 1.1127 overlap 0.998; identity B 1.1125, min l(h) 0.15, min l(D) -0.86
+ pump 0.00 +0.4837(0.28pi) +0.4837(-0.28pi) -0.0560(0.68pi) -0.0560(-0.68pi) -0.2075(0.81pi) -0.2075(-0.81pi)
+   mean geometry, generator eigenvalues: [ 0.4837 +1.405j   0.4837 -1.405j  -0.056  +1.074j  -0.056  -1.074j
+ -0.2075+10.4605j -0.2075-10.4605j] pi/H = 0.8164
+ pump 0.25 +0.4777(0.27pi) +0.4777(-0.27pi) -0.0663(0.70pi) -0.0663(-0.70pi) -0.2360(0.77pi) -0.2360(-0.77pi)
+ pump 0.50 +0.4585(0.22pi) +0.4585(-0.22pi) -0.0948(0.75pi) -0.0948(-0.75pi) -0.3266(0.62pi) -0.3266(-0.62pi)
+ pump 0.75 +0.4266(0.14pi) +0.4266(-0.14pi) -0.1379(0.88pi) -0.1379(-0.88pi) -0.4148(0.36pi) -0.4148(-0.36pi)
+ pump 1.00 +0.4402(+) +0.3389(+) +0.0000(-) -0.4004(-) -0.4058(0.16pi) -0.4058(-0.16pi)
+ pump 1.10 +0.4222(+) +0.3329(+) +0.0259(-) -0.3951(0.13pi) -0.3951(-0.13pi) -0.5245(-)
+rss MB 327
+$P pump.py s2a 200  1.85s user 0.08s system 99% cpu 1.941 total

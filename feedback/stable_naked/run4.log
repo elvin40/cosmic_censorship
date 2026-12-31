@@ -1,0 +1,1 @@
+run4.sh: line 3: 25120 Terminated: 15          $PY newt.py MHWAV 200 400 > newt2.log 2>&1

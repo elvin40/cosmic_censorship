@@ -1,0 +1,9 @@
+u=1 sum p^2 = 1 kappa 2/3 w(1) 5/6 zero at 7/2 largest algebra rate 2/3 visible k> 3/2
+u=2 sum p^2 = 1 kappa 6/7 w(1) 13/14 zero at 15/2 largest algebra rate 4/7 visible k> 7/2
+(7,1,1)/9 sum p^2 = 17/27 kappa 7/9 w(1) 8/9 zero at 5 largest algebra rate -2/9 visible k> 6
+D=5 sum p^2 = 1 kappa 1/2 w(1) 5/4 zero at 7/2 largest algebra rate 1/2 visible k> 5/2
+D=50 sum p^2 = 1 kappa 1/7 w(1) 165/7 zero at 57/2 largest algebra rate -4/7 visible k> 175/6
+u 1 rates (2u-b u^2-c)/D > 0: [((0, 0), '0.6666666666666666'), ((0, 1), '0.3333333333333333'), ((1, 0), '0.3333333333333333')]
+u 2 rates (2u-b u^2-c)/D > 0: [((0, 0), '0.5714285714285714'), ((0, 1), '0.42857142857142855'), ((0, 2), '0.2857142857142857'), ((0, 3), '0.14285714285714285')]
+u 3/2 rates (2u-b u^2-c)/D > 0: [((0, 0), '12/19'), ((0, 1), '8/19'), ((0, 2), '4/19'), ((1, 0), '3/19')]
+f=1/t: 0 (any Kasner, sum p_i=sum p_i^2=1)

@@ -1,0 +1,27 @@
+PLANE WAVE slabs, P(u)=A cos(nu u)
+A=0.2 nu=2                 LHS  6.136e-22 (div. form -3.604e-17) kappa 1.42e+00 ell 5.96e-01 K 3.09e+00 curv.part 1.44e+00 |g-eta| 0.62 Ric/R 1e-16 | LHS/(K kappa) 1.4e-22  LHS/(K(1+ell)^2 kappa^(1/451)) 7.8e-23
+A=0.2 nu=8                 LHS -2.508e-22 (div. form -4.692e-18) kappa 1.49e-01 ell 7.89e-02 K 2.79e+00 curv.part 1.39e+00 |g-eta| 0.03 Ric/R 1e-16 | LHS/(K kappa) 6.0e-22  LHS/(K(1+ell)^2 kappa^(1/451)) 7.8e-23
+A=0.2 nu=32                LHS -8.316e-23 (div. form -4.122e-18) kappa 4.30e-02 ell 2.56e-02 K 2.63e+00 curv.part 1.31e+00 |g-eta| 0.01 Ric/R 1e-16 | LHS/(K kappa) 7.3e-22  LHS/(K(1+ell)^2 kappa^(1/451)) 3.0e-23
+A=0.8 nu=8                 LHS -4.708e-20 (div. form -6.075e-16) kappa 6.12e-01 ell 3.17e-01 K 4.80e+01 curv.part 2.20e+01 |g-eta| 0.11 Ric/R 1e-16 | LHS/(K kappa) 1.6e-21  LHS/(K(1+ell)^2 kappa^(1/451)) 5.7e-22
+A=0.8 nu=32                LHS  1.705e-21 (div. form -7.741e-17) kappa 1.77e-01 ell 1.04e-01 K 4.68e+01 curv.part 2.09e+01 |g-eta| 0.05 Ric/R 1e-16 | LHS/(K kappa) 2.1e-22  LHS/(K(1+ell)^2 kappa^(1/451)) 3.0e-23
+A=3.2 nu=32                LHS  2.703e-19 (div. form  1.299e-16) kappa 9.63e-01 ell 9.75e-01 K 1.91e+03 curv.part 3.37e+02 |g-eta| 0.21 Ric/R 1e-16 | LHS/(K kappa) 1.5e-22  LHS/(K(1+ell)^2 kappa^(1/451)) 3.6e-23
+KASNER slabs, wave coordinates: g=-e^{2 e t}dt^2+sum e^{2 p_i e t}dx_i^2, e=1/t0
+p1=-0.333 1/t0=0.3         LHS  3.032e-04 (div. form  3.032e-04) kappa 3.93e+00 ell 1.10e+00 K 4.53e+00 curv.part 1.79e-01 |g-eta| 0.82 Ric/R 2e-16 | LHS/(K kappa) 1.7e-05  LHS/(K(1+ell)^2 kappa^(1/451)) 1.5e-05
+p1=-0.333 1/t0=0.1         LHS  1.670e-06 (div. form  1.670e-06) kappa 9.38e-01 ell 3.07e-01 K 2.77e-02 curv.part 1.93e-03 |g-eta| 0.22 Ric/R 3e-16 | LHS/(K kappa) 6.4e-05  LHS/(K(1+ell)^2 kappa^(1/451)) 3.5e-05
+p1=-0.333 1/t0=0.03        LHS  4.504e-09 (div. form  4.504e-09) kappa 2.52e-01 ell 8.69e-02 K 1.78e-04 curv.part 1.54e-05 |g-eta| 0.06 Ric/R 4e-16 | LHS/(K kappa) 1.0e-04  LHS/(K(1+ell)^2 kappa^(1/451)) 2.2e-05
+p1=-0.333 1/t0=0.01        LHS  1.910e-11 (div. form  1.910e-11) kappa 8.13e-02 ell 2.85e-02 K 2.06e-06 curv.part 1.90e-07 |g-eta| 0.02 Ric/R 4e-16 | LHS/(K kappa) 1.1e-04  LHS/(K(1+ell)^2 kappa^(1/451)) 8.8e-06
+p1=-0.286 1/t0=0.3         LHS  2.148e-04 (div. form  2.148e-04) kappa 4.06e+00 ell 1.13e+00 K 5.18e+00 curv.part 1.22e-01 |g-eta| 0.82 Ric/R 3e-16 | LHS/(K kappa) 1.0e-05  LHS/(K(1+ell)^2 kappa^(1/451)) 9.1e-06
+p1=-0.286 1/t0=0.1         LHS  1.183e-06 (div. form  1.183e-06) kappa 9.49e-01 ell 3.09e-01 K 3.08e-02 curv.part 1.36e-03 |g-eta| 0.22 Ric/R 3e-16 | LHS/(K kappa) 4.1e-05  LHS/(K(1+ell)^2 kappa^(1/451)) 2.2e-05
+p1=-0.286 1/t0=0.03        LHS  3.191e-09 (div. form  3.191e-09) kappa 2.52e-01 ell 8.71e-02 K 1.94e-04 curv.part 1.09e-05 |g-eta| 0.06 Ric/R 3e-16 | LHS/(K kappa) 6.5e-05  LHS/(K(1+ell)^2 kappa^(1/451)) 1.4e-05
+p1=-0.286 1/t0=0.01        LHS  1.353e-11 (div. form  1.353e-11) kappa 8.14e-02 ell 2.85e-02 K 2.23e-06 curv.part 1.34e-07 |g-eta| 0.02 Ric/R 4e-16 | LHS/(K kappa) 7.4e-05  LHS/(K(1+ell)^2 kappa^(1/451)) 5.8e-06
+FREQUENCY SHIFT of a transverse null ray (Rosen form, T=(d_u+d_v)/sqrt2): net shift against the integral of |d log w|
+  curvature fixed
+    A=0.8 nu=8: |k|~A/nu=1.0e-01; sup|shift| 2.36e-02; total variation 9.89e-02; ratio 0.239
+    A=0.8 nu=32: |k|~A/nu=2.5e-02; sup|shift| 1.53e-03; total variation 2.42e-02; ratio 0.063
+    A=0.8 nu=128: |k|~A/nu=6.3e-03; sup|shift| 9.88e-05; total variation 6.10e-03; ratio 0.016
+    A=0.8 nu=512: |k|~A/nu=1.6e-03; sup|shift| 6.21e-06; total variation 1.52e-03; ratio 0.004
+  first derivatives fixed, K -> infinity
+    A=0.8 nu=8: |k|~A/nu=1.0e-01; sup|shift| 2.36e-02; total variation 9.89e-02; ratio 0.239
+    A=3.2 nu=32: |k|~A/nu=1.0e-01; sup|shift| 1.20e-02; total variation 9.71e-02; ratio 0.124
+    A=12.8 nu=128: |k|~A/nu=1.0e-01; sup|shift| 9.79e-03; total variation 9.83e-02; ratio 0.100
+    A=51.2 nu=512: |k|~A/nu=1.0e-01; sup|shift| 9.17e-03; total variation 9.84e-02; ratio 0.093

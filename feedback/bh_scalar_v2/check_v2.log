@@ -1,0 +1,13 @@
+ok  w_v = r^2 phi_v^2/(2 kappa)
+ok  w_u = -r^2 phi_u^2/(2 gamma)
+ok  w_u = (1/2) r^2 (1-mu) zeta^2 r_u
+ok  kappa_u/kappa = r zeta^2 r_u
+ok  gamma_v/gamma = r xi^2 r_v
+ok  zeta_v = -phi_v/r - kappa a zeta
+ok  xi_u = -phi_u/r + gamma a xi
+ok  (r r_v)_u = kappa (1-L r^2) r_u
+ok  (r r_u)_v = -gamma (1-L r^2) r_v
+ok  (r phi_v)_u = -r_v phi_u
+ok  r_v = kappa(1-mu), r_u=-gamma(1-mu)
+ok  Hamiltonian constraint
+ok  momentum constraint

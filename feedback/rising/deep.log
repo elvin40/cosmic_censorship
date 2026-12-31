@@ -1,0 +1,10 @@
+L_33 rising K12 stall P 12.7872 e 3.857 c 1.40e-04 raw 8.2e-07 rate min 0.0031 it 2
+L_33 rising K16 stall P 12.7872 e 3.857 c 1.40e-04 raw 8.2e-07 rate min 0.0031 it 1
+known2 rising K12 stall P 7.8120 e 1.993 c 1.15e-03 raw 6.3e-05 rate min -0.0018 it 6
+known4 rising K16 stall P 14.0539 e 4.337 c 9.94e-04 raw 3.2e-06 rate min 0.0001 it 3
+known3 rising K12 stall P 10.4633 e 2.988 c 1.28e-02 raw 2.1e-04 rate min -0.0003 it 3
+known3 rising K16 stall P 10.4633 e 2.988 c 1.27e-02 raw 2.1e-04 rate min -0.0005 it 1
+known2 rising K16 stall P 7.8120 e 1.993 c 1.15e-03 raw 6.3e-05 rate min -0.0002 it 3
+L_33 free K12 maxit P 12.3366 e 3.685 c 4.99e-05 raw 3.6e-07 rate min -0.8876 it 30
+L_33 free K16 stall P 12.2735 e 3.660 c 4.43e-05 raw 3.3e-07 rate min -1.4816 it 7
+known1 rising K12 stall P 3.5722 e 0.660 c 2.68e-02 raw 6.6e-03 rate min -0.0025 it 9

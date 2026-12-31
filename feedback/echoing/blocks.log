@@ -1,0 +1,88 @@
+n 0 M 48
+  Q        a1 -0.556 g 0.31 tau 0.05 sig 1.07 p 1.57 (g-p)^2/4tau.sig -7.48 forced nan | cone -0.115 | angle mode-h 23 mode-D 21 | top 0.10
+  x(1-x)   a1 -0.491 g 0.34 tau 0.07 sig 0.97 p 1.49 (g-p)^2/4tau.sig -4.80 forced nan | cone -0.115 | angle mode-h 30 mode-D 27 | top 0.10
+  x^2(1-x) a1 -0.533 g 0.32 tau 0.06 sig 0.97 p 1.45 (g-p)^2/4tau.sig -5.17 forced nan | cone -0.115 | angle mode-h 29 mode-D 27 | top 0.10
+n 0 M 72
+  Q        a1 -0.556 g 0.31 tau 0.05 sig 1.08 p 1.68 (g-p)^2/4tau.sig -8.76 forced nan | cone -0.115 | angle mode-h 23 mode-D 21 | top 0.10
+  x(1-x)   a1 -0.491 g 0.34 tau 0.07 sig 0.97 p 1.67 (g-p)^2/4tau.sig -6.44 forced nan | cone -0.115 | angle mode-h 29 mode-D 27 | top 0.10
+  x^2(1-x) a1 -0.533 g 0.32 tau 0.06 sig 0.98 p 1.66 (g-p)^2/4tau.sig -7.18 forced nan | cone -0.115 | angle mode-h 29 mode-D 26 | top 0.10
+n 1 M 48
+  Q        a1 +1.223 g 6.85 tau 2.93 sig 2.21 p 2.48 (g-p)^2/4tau.sig 0.74 forced nan | cone +0.253 | angle mode-h 24 mode-D 12 | top 6.25
+  x(1-x)   a1 +0.947 g 5.78 tau 4.10 sig 1.08 p 2.41 (g-p)^2/4tau.sig 0.64 forced nan | cone +0.114 | angle mode-h 37 mode-D 19 | top 6.25
+  x^2(1-x) a1 +1.155 g 6.60 tau 4.13 sig 0.62 p 2.37 (g-p)^2/4tau.sig 1.74 forced 5.86 | cone +0.212 | angle mode-h 33 mode-D 16 | top 6.25
+n 1 M 72
+  Q        a1 +1.223 g 6.85 tau 2.93 sig 27.92 p 12.60 (g-p)^2/4tau.sig -0.10 forced nan | cone -0.117 | angle mode-h 24 mode-D 12 | top 6.25
+  x(1-x)   a1 +0.947 g 5.78 tau 4.10 sig 1.08 p 2.67 (g-p)^2/4tau.sig 0.55 forced nan | cone +0.112 | angle mode-h 37 mode-D 19 | top 6.25
+  x^2(1-x) a1 +1.155 g 6.60 tau 4.13 sig 0.62 p 2.69 (g-p)^2/4tau.sig 1.49 forced 5.76 | cone +0.206 | angle mode-h 33 mode-D 16 | top 6.25
+n 2 M 48
+  Q        a1 +1.368 g 8.99 tau 3.59 sig 3.18 p 3.66 (g-p)^2/4tau.sig 0.62 forced nan | cone +0.204 | angle mode-h 27 mode-D 21 | top 8.50
+  x(1-x)   a1 +1.203 g 8.12 tau 5.07 sig 1.47 p 3.78 (g-p)^2/4tau.sig 0.63 forced nan | cone +0.173 | angle mode-h 34 mode-D 19 | top 8.50
+  x^2(1-x) a1 +1.423 g 9.11 tau 5.08 sig 1.80 p 3.81 (g-p)^2/4tau.sig 0.77 forced nan | cone +0.233 | angle mode-h 31 mode-D 19 | top 8.50
+n 2 M 72
+  Q        a1 +1.368 g 8.99 tau 3.59 sig 44.21 p 18.81 (g-p)^2/4tau.sig -0.15 forced nan | cone -0.116 | angle mode-h 27 mode-D 21 | top 8.50
+  x(1-x)   a1 +1.203 g 8.12 tau 5.07 sig 1.47 p 3.79 (g-p)^2/4tau.sig 0.63 forced nan | cone +0.168 | angle mode-h 33 mode-D 19 | top 8.50
+  x^2(1-x) a1 +1.423 g 9.11 tau 5.08 sig 1.80 p 3.82 (g-p)^2/4tau.sig 0.77 forced nan | cone +0.229 | angle mode-h 31 mode-D 19 | top 8.50
+n 3 M 48
+  Q        a1 +1.458 g 10.63 tau 5.96 sig 3.92 p 4.65 (g-p)^2/4tau.sig 0.38 forced nan | cone +0.098 | angle mode-h 41 mode-D 34 | top 10.04
+  x(1-x)   a1 +1.313 g 9.46 tau 6.23 sig 1.72 p 4.86 (g-p)^2/4tau.sig 0.49 forced nan | cone +0.142 | angle mode-h 39 mode-D 29 | top 10.04
+  x^2(1-x) a1 +1.534 g 10.50 tau 6.55 sig 2.53 p 5.01 (g-p)^2/4tau.sig 0.46 forced nan | cone +0.157 | angle mode-h 40 mode-D 31 | top 10.04
+n 3 M 72
+  Q        a1 +1.458 g 10.63 tau 5.96 sig 59.87 p 36.23 (g-p)^2/4tau.sig -0.46 forced nan | cone -0.117 | angle mode-h 41 mode-D 34 | top 10.04
+  x(1-x)   a1 +1.313 g 9.46 tau 6.23 sig 1.72 p 4.86 (g-p)^2/4tau.sig 0.49 forced nan | cone +0.142 | angle mode-h 39 mode-D 28 | top 10.04
+  x^2(1-x) a1 +1.534 g 10.50 tau 6.55 sig 2.53 p 5.01 (g-p)^2/4tau.sig 0.45 forced nan | cone +0.157 | angle mode-h 40 mode-D 31 | top 10.04
+n 4 M 48
+  Q        a1 +1.542 g 12.14 tau 8.59 sig 4.63 p 5.51 (g-p)^2/4tau.sig 0.28 forced nan | cone +0.039 | angle mode-h 49 mode-D 41 | top 11.14
+  x(1-x)   a1 +1.379 g 10.36 tau 7.48 sig 1.89 p 5.76 (g-p)^2/4tau.sig 0.37 forced nan | cone +0.104 | angle mode-h 46 mode-D 37 | top 11.14
+  x^2(1-x) a1 +1.601 g 11.42 tau 8.20 sig 3.04 p 6.07 (g-p)^2/4tau.sig 0.29 forced nan | cone +0.095 | angle mode-h 48 mode-D 40 | top 11.14
+n 4 M 72
+  Q        a1 +1.542 g 12.14 tau 8.59 sig 71.99 p 54.64 (g-p)^2/4tau.sig -0.73 forced nan | cone -0.119 | angle mode-h 49 mode-D 41 | top 11.14
+  x(1-x)   a1 +1.379 g 10.36 tau 7.49 sig 1.89 p 5.76 (g-p)^2/4tau.sig 0.37 forced nan | cone +0.104 | angle mode-h 46 mode-D 37 | top 11.14
+  x^2(1-x) a1 +1.601 g 11.42 tau 8.21 sig 3.05 p 6.07 (g-p)^2/4tau.sig 0.29 forced nan | cone +0.095 | angle mode-h 48 mode-D 40 | top 11.14
+threshold T 4.00 M 64
+  Q        a1 +0.697 g 49.58 tau 59.46 sig 181.66 p 222.61 (g-p)^2/4tau.sig -0.69 forced nan | cone -0.543 | angle mode-h 50 mode-D 10 | top 112.68
+  x(1-x)   a1 +2.429 g 119.21 tau 74.27 sig 56.51 p 35.70 (g-p)^2/4tau.sig 0.42 forced nan | cone +0.382 | angle mode-h 32 mode-D 10 | top 98.77
+  x^2(1-x) a1 +2.350 g 115.71 tau 78.55 sig 41.55 p 28.55 (g-p)^2/4tau.sig 0.58 forced nan | cone +0.441 | angle mode-h 34 mode-D 10 | top 98.68
+threshold T 4.00 M 96
+  Q        a1 +0.697 g 48.42 tau 58.20 sig 5451.49 p 6693.58 (g-p)^2/4tau.sig -34.79 forced nan | cone -0.616 | angle mode-h 51 mode-D 10 | top 106.33
+  x(1-x)   a1 +2.429 g 122.79 tau 81.13 sig 59.50 p 39.88 (g-p)^2/4tau.sig 0.36 forced nan | cone +0.359 | angle mode-h 33 mode-D 10 | top 99.38
+  x^2(1-x) a1 +2.350 g 119.73 tau 85.68 sig 44.68 p 32.29 (g-p)^2/4tau.sig 0.50 forced nan | cone +0.423 | angle mode-h 36 mode-D 9 | top 99.38
+threshold T 4.29 M 64
+  Q        a1 +1.415 g 65.00 tau 92.11 sig 98.47 p 142.84 (g-p)^2/4tau.sig -0.17 forced nan | cone -0.389 | angle mode-h 55 mode-D 13 | top 98.03
+  x(1-x)   a1 +1.386 g 125.67 tau 78.30 sig 71.32 p 44.64 (g-p)^2/4tau.sig 0.29 forced nan | cone +0.331 | angle mode-h 32 mode-D 17 | top 99.86
+  x^2(1-x) a1 +1.485 g 113.22 tau 90.84 sig 40.66 p 32.85 (g-p)^2/4tau.sig 0.44 forced nan | cone +0.384 | angle mode-h 39 mode-D 20 | top 99.92
+threshold T 4.29 M 96
+  Q        a1 +1.415 g 64.76 tau 91.80 sig 2673.15 p 3877.06 (g-p)^2/4tau.sig -14.81 forced nan | cone -0.687 | angle mode-h 55 mode-D 13 | top 94.15
+  x(1-x)   a1 +1.386 g 128.41 tau 84.20 sig 73.77 p 48.60 (g-p)^2/4tau.sig 0.26 forced nan | cone +0.317 | angle mode-h 33 mode-D 16 | top 100.13
+  x^2(1-x) a1 +1.485 g 115.07 tau 94.59 sig 41.98 p 34.77 (g-p)^2/4tau.sig 0.41 forced nan | cone +0.378 | angle mode-h 39 mode-D 20 | top 100.14
+threshold T 4.57 M 64
+  Q        a1 +4.000 g 118.12 tau 64.62 sig 334.25 p 183.16 (g-p)^2/4tau.sig -0.05 forced nan | cone -0.151 | angle mode-h 29 mode-D 12 | top 101.32
+  x(1-x)   a1 +2.180 g 108.41 tau 70.10 sig 26.56 p 17.95 (g-p)^2/4tau.sig 1.10 forced 76.76 | cone +0.552 | angle mode-h 33 mode-D 22 | top 100.01
+  x^2(1-x) a1 +3.432 g 119.27 tau 85.44 sig 36.92 p 26.97 (g-p)^2/4tau.sig 0.68 forced nan | cone +0.513 | angle mode-h 36 mode-D 16 | top 100.00
+threshold T 4.57 M 96
+  Q        a1 +4.000 g 117.98 tau 64.54 sig 7164.30 p 3919.06 (g-p)^2/4tau.sig -7.81 forced nan | cone -0.260 | angle mode-h 29 mode-D 12 | top 101.13
+  x(1-x)   a1 +2.180 g 108.45 tau 70.20 sig 26.58 p 18.01 (g-p)^2/4tau.sig 1.10 forced 76.59 | cone +0.548 | angle mode-h 33 mode-D 22 | top 100.01
+  x^2(1-x) a1 +3.432 g 119.29 tau 85.47 sig 36.94 p 26.99 (g-p)^2/4tau.sig 0.67 forced nan | cone +0.513 | angle mode-h 36 mode-D 16 | top 100.00
+threshold T 4.86 M 64
+  Q        a1 +4.084 g 133.97 tau 48.21 sig 939.09 p 337.53 (g-p)^2/4tau.sig -0.23 forced nan | cone -0.110 | angle mode-h 20 mode-D 26 | top 98.89
+  x(1-x)   a1 +3.508 g 106.13 tau 78.24 sig 28.05 p 19.58 (g-p)^2/4tau.sig 0.85 forced nan | cone +0.404 | angle mode-h 37 mode-D 21 | top 100.21
+  x^2(1-x) a1 +4.952 g 142.40 tau 84.68 sig 92.75 p 54.54 (g-p)^2/4tau.sig 0.25 forced nan | cone +0.331 | angle mode-h 31 mode-D 20 | top 100.21
+threshold T 4.86 M 96
+  Q        a1 +4.084 g 134.14 tau 48.27 sig 25204.41 p 9061.08 (g-p)^2/4tau.sig -16.37 forced nan | cone -0.116 | angle mode-h 20 mode-D 26 | top 100.83
+  x(1-x)   a1 +3.508 g 106.13 tau 78.28 sig 28.05 p 19.59 (g-p)^2/4tau.sig 0.85 forced nan | cone +0.404 | angle mode-h 37 mode-D 21 | top 100.21
+  x^2(1-x) a1 +4.952 g 142.41 tau 84.72 sig 92.76 p 54.57 (g-p)^2/4tau.sig 0.25 forced nan | cone +0.331 | angle mode-h 31 mode-D 20 | top 100.22
+threshold T 5.15 M 64
+  Q        a1 +2.294 g 96.40 tau 52.36 sig 579.15 p 315.78 (g-p)^2/4tau.sig -0.40 forced nan | cone -0.228 | angle mode-h 29 mode-D 24 | top 110.11
+  x(1-x)   a1 +4.026 g 118.22 tau 85.67 sig 49.95 p 35.63 (g-p)^2/4tau.sig 0.40 forced nan | cone +0.347 | angle mode-h 36 mode-D 16 | top 100.15
+  x^2(1-x) a1 +4.650 g 138.31 tau 85.08 sig 131.33 p 80.55 (g-p)^2/4tau.sig 0.07 forced nan | cone +0.162 | angle mode-h 32 mode-D 14 | top 100.17
+threshold T 5.15 M 96
+  Q        a1 +2.294 g 93.13 tau 50.65 sig 14683.18 p 8011.45 (g-p)^2/4tau.sig -21.08 forced nan | cone -0.260 | angle mode-h 29 mode-D 24 | top 80.27
+  x(1-x)   a1 +4.026 g 118.54 tau 86.77 sig 50.15 p 36.19 (g-p)^2/4tau.sig 0.39 forced nan | cone +0.346 | angle mode-h 36 mode-D 16 | top 100.20
+  x^2(1-x) a1 +4.650 g 138.71 tau 86.39 sig 131.79 p 81.87 (g-p)^2/4tau.sig 0.07 forced nan | cone +0.161 | angle mode-h 32 mode-D 14 | top 100.21
+threshold T 5.43 M 64
+  Q        a1 +0.749 g 51.94 tau 49.90 sig 269.23 p 263.18 (g-p)^2/4tau.sig -0.83 forced nan | cone -0.454 | angle mode-h 44 mode-D 22 | top 83.74
+  x(1-x)   a1 +3.572 g 116.58 tau 77.08 sig 34.56 p 23.63 (g-p)^2/4tau.sig 0.81 forced nan | cone +0.457 | angle mode-h 33 mode-D 12 | top 99.99
+  x^2(1-x) a1 +3.688 g 122.32 tau 77.93 sig 94.50 p 60.67 (g-p)^2/4tau.sig 0.13 forced nan | cone +0.245 | angle mode-h 33 mode-D 10 | top 100.02
+threshold T 5.43 M 96
+  Q        a1 +0.749 g 52.14 tau 50.34 sig 7763.62 p 7616.85 (g-p)^2/4tau.sig -36.61 forced nan | cone -0.510 | angle mode-h 44 mode-D 21 | top 77.62
+  x(1-x)   a1 +3.572 g 118.61 tau 81.72 sig 35.99 p 25.76 (g-p)^2/4tau.sig 0.73 forced nan | cone +0.449 | angle mode-h 35 mode-D 11 | top 100.37
+  x^2(1-x) a1 +3.688 g 124.57 tau 82.86 sig 96.83 p 64.94 (g-p)^2/4tau.sig 0.11 forced nan | cone +0.238 | angle mode-h 34 mode-D 10 | top 100.39

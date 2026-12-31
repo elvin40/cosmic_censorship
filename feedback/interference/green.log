@@ -1,0 +1,22 @@
+l= 0  sup over omega of |G|_inf = 0.1667 at omega=0.00 (N=110: 0.1667); at omega=0: 0.1667, at omega=40: 0.1578
+l= 1  sup over omega of |G|_inf = 0.1023 at omega=0.00 (N=110: 0.1023); at omega=0: 0.1023, at omega=40: 0.0690
+l= 2  sup over omega of |G|_inf = 0.0662 at omega=0.50 (N=110: 0.0662); at omega=0: 0.0661, at omega=40: 0.0491
+l= 3  sup over omega of |G|_inf = 0.0492 at omega=3.50 (N=110: 0.0493); at omega=0: 0.0452, at omega=40: 0.0387
+l= 4  sup over omega of |G|_inf = 0.0404 at omega=5.50 (N=110: 0.0404); at omega=0: 0.0324, at omega=40: 0.0324
+l= 5  sup over omega of |G|_inf = 0.0345 at omega=7.25 (N=110: 0.0345); at omega=0: 0.0241, at omega=40: 0.0284
+l= 6  sup over omega of |G|_inf = 0.0302 at omega=9.75 (N=110: 0.0302); at omega=0: 0.0186, at omega=40: 0.0256
+l= 7  sup over omega of |G|_inf = 0.0269 at omega=10.00 (N=110: 0.0269); at omega=0: 0.0147, at omega=40: 0.0231
+l= 8  sup over omega of |G|_inf = 0.0244 at omega=12.00 (N=110: 0.0244); at omega=0: 0.0119, at omega=40: 0.0212
+l= 9  sup over omega of |G|_inf = 0.0223 at omega=16.00 (N=110: 0.0223); at omega=0: 0.0098, at omega=40: 0.0196
+l=10  sup over omega of |G|_inf = 0.0206 at omega=16.00 (N=110: 0.0206); at omega=0: 0.0082, at omega=40: 0.0185
+l=11  sup over omega of |G|_inf = 0.0191 at omega=20.00 (N=110: 0.0192); at omega=0: 0.0069, at omega=40: 0.0172
+l=12  sup over omega of |G|_inf = 0.0178 at omega=20.00 (N=110: 0.0179); at omega=0: 0.0059, at omega=40: 0.0161
+l=0 poles sigma with Re sigma>-2.6, |sigma|<6.5: [-0.   +0.j     1.   +0.j     2.   +0.j     2.929+0.j     3.464+0.65j
+  3.464-0.65j   4.016-1.669j  4.016+1.669j  4.607-2.793j  4.607+2.793j]
+l=1 poles sigma with Re sigma>-2.6, |sigma|<6.5: [1.   +0.j    2.   +0.j    2.975+0.j    3.651+0.544j 3.651-0.544j
+ 4.208-1.554j 4.208+1.554j 4.809-2.687j 4.809+2.687j]
+l=2 poles sigma with Re sigma>-2.6, |sigma|<6.5: [2.   +0.j    3.017+0.j    3.545+0.j    3.944-0.96j  3.944+0.96j
+ 4.469+1.99j  4.469-1.99j  5.026+3.124j 5.026-3.124j]
+l=3 poles sigma with Re sigma>-2.6, |sigma|<6.5: [3.   +0.j    3.902+0.j    4.372-0.681j 4.372+0.681j 4.89 -1.687j
+ 4.89 +1.687j 5.436-2.794j 5.436+2.794j]
+$P $s.py  0.80s user 0.06s system 89% cpu 0.955 total

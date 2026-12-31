@@ -1,0 +1,12 @@
+n51 fit error 5.2e-04 smallest dU/dt 0.47
+  gen.py: c 7.30e+00 P 5.64516 <a> 0.80494 (collocation P,k: 5.64516 0.83167)
+  after Newton: stall c 1.66e-02 P 5.64621 <a> 0.80513 k 0.83185
+  zeros of phi_c per period 2 major 4.490 minor 1.156
+   STOP max mu 0.59645 min mu 0.280 | theta*sign(k) on C 0.72 to 1.18 | at the end -4.32 to -1.65, fraction positive 0.00
+   STOP max mu 0.59649 min mu 0.280 | theta*sign(k) on C 0.72 to 1.18 | at the end -4.32 to -1.65, fraction positive 0.00
+n61 fit error 9.0e-04 smallest dU/dt 0.47
+  gen.py: c 2.85e+01 P 6.08253 <a> 0.83712 (collocation P,k: 6.08253 0.86342)
+  after Newton: maxit c 1.18e-01 P 6.07716 <a> 0.83727 k 0.86358
+  zeros of phi_c per period 2 major 4.953 minor 1.130
+   STOP max mu 0.55139 min mu 0.282 | theta*sign(k) on C 0.75 to 1.18 | at the end 1.50 to 2.53, fraction positive 1.00
+   STOP max mu 0.55144 min mu 0.282 | theta*sign(k) on C 0.75 to 1.18 | at the end 1.50 to 2.53, fraction positive 1.00

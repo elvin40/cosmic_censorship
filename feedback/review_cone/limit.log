@@ -1,0 +1,56 @@
+rays 800 g 1.50 T 4.755: margin by polynomial degree [(16, np.float64(0.3631)), (32, np.float64(0.3401)), (48, np.float64(0.3178)), (64, np.float64(0.2964)), (100, np.float64(0.2849)), (150, np.float64(0.2757)), (200, np.float64(0.2718)), (300, np.float64(0.2684))]; all grid functions 0.2633
+   minimizer at x=.05 .2 .3 .38 .395 .41 .42 .45 .46 .6 .8 .9 .97 .995: [ 0.22  0.04  0.01 -0.24 -0.33 -0.15 -0.39 -0.41 -0.02 -0.22  0.24  0.14
+  0.12  0.12]
+rays 1200 g 1.50 T 4.755: margin by polynomial degree [(16, np.float64(0.3632)), (32, np.float64(0.3403)), (48, np.float64(0.318)), (64, np.float64(0.2966)), (100, np.float64(0.2851)), (150, np.float64(0.2758)), (200, np.float64(0.2721)), (300, np.float64(0.2686))]; all grid functions 0.2603
+   minimizer at x=.05 .2 .3 .38 .395 .41 .42 .45 .46 .6 .8 .9 .97 .995: [-0.23 -0.04 -0.    0.24  0.33  0.15  0.39  0.41  0.02  0.22 -0.24 -0.14
+ -0.12 -0.12]
+rays 800 g 1.24 T 4.860: margin by polynomial degree [(16, np.float64(0.3496)), (32, np.float64(0.3245)), (48, np.float64(0.3138)), (64, np.float64(0.3058)), (100, np.float64(0.2917)), (150, np.float64(0.2874)), (200, np.float64(0.2835)), (300, np.float64(0.2807))]; all grid functions 0.2765
+   minimizer at x=.05 .2 .3 .38 .395 .41 .42 .45 .46 .6 .8 .9 .97 .995: [ 0.22 -0.08  0.02 -0.2  -0.31 -0.44 -0.33 -0.36  0.04 -0.18  0.23  0.16
+  0.15  0.14]
+P^1: rays that stay: x0>0.4020; norm on data orthogonal to degree<40: 7.30, per half echo 7.30; ray stretch at the cone 2.8763 = e^{0.6133} per half echo
+P^2: rays that stay: x0>0.7020; norm on data orthogonal to degree<40: 38.69, per half echo 6.22; ray stretch at the cone 8.2585 = e^{0.6128} per half echo
+P^3: rays that stay: x0>0.8810; norm on data orthogonal to degree<40: 3700.80, per half echo 15.47; ray stretch at the cone 23.5927 = e^{0.6116} per half echo
+best cone of the form |f|<=const*V_f(x1): margin, opening half angle about the Riesz vector of l, by phase and x1; last: l=left eigenvector
+ T 4.000  0.3: -0.292 (77, off 34) | 0.5: -0.437 (77, off 43) | 0.6: -0.528 (77, off 48) | 0.8: -0.641 (79, off 54) | 1.0: -0.719 (81, off 58) | left vector +0.067 (72)
+ T 4.100  0.3: -0.314 (77, off 36) | 0.5: -0.389 (77, off 40) | 0.6: -0.498 (77, off 47) | 0.8: -0.638 (79, off 54) | 1.0: -0.724 (79, off 59) | left vector +0.087 (72)
+ T 4.200  0.3: -0.309 (77, off 36) | 0.5: -0.341 (77, off 38) | 0.6: -0.479 (77, off 46) | 0.8: -0.638 (77, off 55) | 1.0: -0.727 (77, off 59) | left vector +0.120 (69)
+ T 4.300  0.3: -0.288 (77, off 35) | 0.5: -0.283 (75, off 35) | 0.6: -0.462 (75, off 45) | 0.8: -0.637 (75, off 55) | 1.0: -0.726 (75, off 59) | left vector +0.166 (66)
+ T 4.400  0.3: -0.279 (77, off 34) | 0.5: -0.229 (72, off 33) | 0.6: -0.434 (69, off 45) | 0.8: -0.625 (69, off 56) | 1.0: -0.711 (69, off 60) | left vector +0.234 (62)
+ T 4.500  0.3: -0.303 (75, off 35) | 0.5: -0.142 (66, off 31) | 0.6: -0.398 (62, off 46) | 0.8: -0.592 (62, off 56) | 1.0: -0.668 (62, off 59) | left vector +0.350 (57)
+ T 4.600  0.3: -0.361 (75, off 38) | 0.5: +0.049 (57, off 29) | 0.6: -0.303 (52, off 46) | 0.8: -0.461 (47, off 56) | 1.0: -0.539 (47, off 58) | left vector +0.500 (52)
+ T 4.700  0.3: -0.473 (75, off 44) | 0.5: +0.324 (47, off 26) | 0.6: -0.103 (42, off 45) | 0.8: -0.130 (37, off 54) | 1.0: +0.002 (33, off 55) | left vector +0.543 (47)
+ T 4.800  0.3: -0.608 (81, off 51) | 0.5: +0.397 (47, off 25) | 0.6: -0.081 (37, off 44) | 0.8: -0.049 (33, off 52) | 1.0: +0.276 (24, off 49) | left vector +0.467 (52)
+ T 4.900  0.3: -0.709 (81, off 56) | 0.5: +0.302 (47, off 25) | 0.6: -0.238 (42, off 45) | 0.8: -0.157 (37, off 50) | 1.0: +0.319 (24, off 44) | left vector +0.376 (52)
+ T 5.000  0.3: -0.754 (81, off 59) | 0.5: +0.130 (47, off 27) | 0.6: -0.442 (52, off 46) | 0.8: -0.420 (42, off 49) | 1.0: +0.148 (33, off 41) | left vector +0.314 (57)
+ T 5.100  0.3: -0.747 (81, off 58) | 0.5: -0.081 (52, off 31) | 0.6: -0.537 (81, off 48) | 0.8: -0.548 (81, off 49) | 1.0: -0.279 (42, off 43) | left vector +0.320 (52)
+ T 5.200  0.3: -0.689 (81, off 55) | 0.5: -0.215 (33, off 36) | 0.6: -0.576 (24, off 49) | 0.8: -0.592 (81, off 50) | 1.0: -0.466 (28, off 46) | left vector +0.480 (47)
+ T 5.300  0.3: -0.682 (81, off 49) | 0.5: -0.498 (81, off 40) | 0.6: -0.687 (81, off 50) | 0.8: -0.701 (81, off 51) | 1.0: -0.678 (81, off 50) | left vector -0.073 (81)
+ T 5.400  0.3: -1.810 (81, off 41) | 0.5: -1.401 (81, off 43) | 0.6: -1.568 (81, off 50) | 0.8: -1.660 (81, off 52) | 1.0: -1.708 (81, off 53) | left vector -1.259 (81)
+ T 5.500  0.3: -0.295 (79, off 33) | 0.5: -0.509 (81, off 45) | 0.6: -0.599 (81, off 50) | 0.8: -0.654 (81, off 53) | 1.0: -0.697 (81, off 55) | left vector +0.008 (81)
+ T 5.600  0.3: -0.244 (77, off 31) | 0.5: -0.487 (79, off 45) | 0.6: -0.566 (79, off 49) | 0.8: -0.645 (79, off 54) | 1.0: -0.709 (79, off 57) | left vector +0.034 (77)
+ T 4.756  0.3: -0.547 (77, off 47) | 0.5: +0.402 (47, off 25) | 0.6: -0.060 (37, off 45) | 0.8: -0.056 (33, off 53) | 1.0: +0.169 (28, off 52) | left vector +0.494 (52)
+     random l at 10 deg from the left vector, decay 0: works 100 %, median margin +0.437
+     random l at 10 deg from the left vector, decay 1: works 100 %, median margin +0.426
+     random l at 20 deg from the left vector, decay 0: works 98 %, median margin +0.246
+     random l at 20 deg from the left vector, decay 1: works 77 %, median margin +0.343
+     random l at 25 deg from the left vector, decay 0: works 78 %, median margin +0.126
+     random l at 25 deg from the left vector, decay 1: works 63 %, median margin +0.083
+     random l at 30 deg from the left vector, decay 0: works 42 %, median margin -0.036
+     random l at 30 deg from the left vector, decay 1: works 42 %, median margin -0.084
+     random l at 40 deg from the left vector, decay 0: works 0 %, median margin -0.322
+     random l at 40 deg from the left vector, decay 1: works 23 %, median margin -0.341
+     random l at 50 deg from the left vector, decay 0: works 0 %, median margin -0.569
+     random l at 50 deg from the left vector, decay 1: works 3 %, median margin -0.564
+ T 4.860  0.3: -0.673 (81, off 54) | 0.5: +0.350 (47, off 24) | 0.6: -0.159 (42, off 45) | 0.8: -0.101 (37, off 51) | 1.0: +0.323 (21, off 46) | left vector +0.416 (52)
+     random l at 10 deg from the left vector, decay 0: works 100 %, median margin +0.332
+     random l at 10 deg from the left vector, decay 1: works 100 %, median margin +0.325
+     random l at 20 deg from the left vector, decay 0: works 100 %, median margin +0.167
+     random l at 20 deg from the left vector, decay 1: works 68 %, median margin +0.224
+     random l at 25 deg from the left vector, decay 0: works 68 %, median margin +0.035
+     random l at 25 deg from the left vector, decay 1: works 63 %, median margin +0.115
+     random l at 30 deg from the left vector, decay 0: works 22 %, median margin -0.089
+     random l at 30 deg from the left vector, decay 1: works 37 %, median margin -0.160
+     random l at 40 deg from the left vector, decay 0: works 0 %, median margin -0.347
+     random l at 40 deg from the left vector, decay 1: works 17 %, median margin -0.366
+     random l at 50 deg from the left vector, decay 0: works 0 %, median margin -0.569
+     random l at 50 deg from the left vector, decay 1: works 2 %, median margin -0.605

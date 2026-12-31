@@ -1,0 +1,12 @@
+0.43750-0.50000 l0 6.5 N 49 | residual 5.7e-12 | errors h 4.7e-09 logQ 1.4e-08 K 8.8e-09 | q max 0.011 margin 0.0019 | R_C <= 0.6120 | <a> <= 0.3275 (approx value of mean a at l0 0.263) | cpu-wall 581 s
+0.50000-0.56250 l0 6.5 N 49 | residual 6.9e-12 | errors h 1.9e-08 logQ 5.7e-08 K 4.0e-08 | q max 0.017 margin 0.0002 | R_C <= 0.6571 | <a> <= 0.4158 (approx value of mean a at l0 0.311) | cpu-wall 634 s
+0.56250-0.62500 l0 6.5 N 49 | residual 7.7e-12 | errors h 8.8e-08 logQ 2.7e-07 K 2.0e-07 | q max 0.026 margin 0.0216 | R_C <= 0.7173 | <a> <= 0.5270 (approx value of mean a at l0 0.352) | cpu-wall 643 s
+0.62500-0.68750 l0 7.5 N 49 | residual 9.1e-12 | errors h 8.9e-07 logQ 3.8e-06 K 4.2e-06 | q max 0.020 margin 0.0234 | R_C <= 0.7918 | <a> <= 0.5451 (approx value of mean a at l0 0.378) | cpu-wall 701 s
+0.68750-0.75000 l0 7.5 N 49 | residual 1.1e-11 | errors h 5.3e-06 logQ 2.2e-05 K 2.6e-05 | q max 0.029 margin 0.0160 | R_C <= 0.8927 | <a> <= 0.6562 (approx value of mean a at l0 0.399) | cpu-wall 709 s
+0.75000-0.81250 l0 8.0 N 49 | residual 1.4e-11 | errors h 5.4e-05 logQ 2.0e-04 K 1.8e-04 | q max 0.027 margin 0.0092 | R_C <= 1.0158 | <a> <= 0.6827 (approx value of mean a at l0 0.407) | cpu-wall 791 s
+0.81250-0.87500 l0 8.0 N 57 | residual 1.3e-11 | errors h 7.8e-05 logQ 2.9e-04 K 2.6e-04 | q max 0.038 margin 0.0219 | R_C <= 1.1765 | <a> <= 0.8281 (approx value of mean a at l0 0.410) | cpu-wall 1084 s
+0.87500-0.90625 l0 8.5 N 57 | residual 1.4e-11 | errors h 1.8e-04 logQ 6.5e-04 K 6.8e-04 | q max 0.021 margin 0.0340 | R_C <= 1.2512 | <a> <= 0.6259 (approx value of mean a at l0 0.405) | cpu-wall 1140 s
+0.90625-0.93750 l0 8.5 N 57 | residual 1.4e-11 | errors h 3.6e-04 logQ 1.3e-03 K 1.3e-03 | q max 0.023 margin 0.0332 | R_C <= 1.3493 | <a> <= 0.6579 (approx value of mean a at l0 0.404) | cpu-wall 1151 s
+0.93750-0.96875 l0 8.5 N 57 | residual 1.5e-11 | errors h 7.7e-04 logQ 2.7e-03 K 2.8e-03 | q max 0.025 margin 0.0321 | R_C <= 1.4575 | <a> <= 0.6957 (approx value of mean a at l0 0.402) | cpu-wall 1149 s
+0.96875-1.00000 l0 8.5 N 57 | residual 1.5e-11 | errors h 1.7e-03 logQ 5.9e-03 K 5.9e-03 | q max 0.028 margin 0.0296 | R_C <= 1.5769 | <a> <= 0.7464 (approx value of mean a at l0 0.400) | cpu-wall 1153 s
+covered from 0.4375 to 1.0 sM at 0.4375 <= 0.9551349615575508 M0 2.183165626417259 Dphi 3.3593757728577716 code {'b4f0c1b6ddce0435'}

@@ -1,0 +1,58 @@
+author code, zero mean, A2=.6, P0: start s0 and tolerance
+48 1e-05 1e-08 ('trapped (mu->1)', np.float64(0.0032473158777727574), np.float64(0.9998999999936882))
+48 0.0001 1e-10 ('trapped (mu->1)', np.float64(0.03654478331776928), np.float64(0.9998999999602632))
+48 0.001 1e-10 ('trapped (mu->1)', np.float64(0.3223186776752617), np.float64(0.9998999999975056))
+48 0.01 1e-10 ('naked', np.float64(24.999999999999996), np.float64(0.45515309832541573))
+48 0.001 1e-12 ('trapped (mu->1)', np.float64(0.298027561167019), np.float64(0.999900000023134))
+96 1e-05 1e-08 ('trapped (mu->1)', np.float64(0.010434867944398149), np.float64(0.9998998487184327))
+96 0.0001 1e-10 ('w>=1', np.float64(0.12639127328883837), np.float64(0.9998681470344166))
+96 0.001 1e-10 ('naked', np.float64(24.999999999999996), np.float64(0.4588209583446595))
+96 0.01 1e-10 ('naked', np.float64(24.999999999999996), np.float64(0.4555591541565469))
+96 0.001 1e-12 ('naked', np.float64(24.999999999999996), np.float64(0.4588209583446595))
+P/P0 0.125 A 0.10 <a> 0.0101 m 0.0101 | ratio 0.999 qmean -0.002 thmean 0.999 thmax 1.009 thmin 0.989 B0mean -0.002 kth2 0.999 th3 -0.002
+P/P0 0.125 A 0.20 <a> 0.0417 m 0.0417 | ratio 1.000 qmean -0.001 thmean 0.999 thmax 1.019 thmin 0.980 B0mean -0.001 kth2 1.000 th3 -0.001
+P/P0 0.125 A 0.30 <a> 0.1000 m 0.1000 | ratio 1.000 qmean 0.000 thmean 0.999 thmax 1.028 thmin 0.970 B0mean 0.000 kth2 1.001 th3 0.000
+P/P0 0.125 A 0.40 <a> 0.2001 m 0.2003 | ratio 1.001 qmean 0.001 thmean 0.999 thmax 1.037 thmin 0.960 B0mean 0.001 kth2 1.001 th3 0.001
+P/P0 0.125 A 0.50 <a> 0.3777 m 0.3573 | ratio 0.946 qmean -0.570 thmean 0.943 thmax 0.991 thmin 0.894 B0mean -0.137 kth2 0.947 th3 -0.137
+P/P0 0.500 A 0.10 <a> 0.0101 m 0.0101 | ratio 0.999 qmean -0.002 thmean 0.998 thmax 1.036 thmin 0.959 B0mean -0.002 kth2 0.999 th3 -0.002
+P/P0 0.500 A 0.20 <a> 0.0418 m 0.0418 | ratio 1.002 qmean 0.002 thmean 0.996 thmax 1.073 thmin 0.919 B0mean 0.002 kth2 1.004 th3 0.002
+P/P0 0.500 A 0.30 <a> 0.1001 m 0.1007 | ratio 1.006 qmean 0.006 thmean 0.992 thmax 1.104 thmin 0.876 B0mean 0.007 kth2 1.009 th3 0.007
+P/P0 0.500 A 0.40 <a> 0.2017 m 0.2042 | ratio 1.012 qmean 0.015 thmean 0.986 thmax 1.131 thmin 0.833 B0mean 0.017 kth2 1.018 th3 0.017
+P/P0 0.500 A 0.50 <a> 0.3777 m 0.3573 | ratio 0.946 qmean -0.715 thmean 0.903 thmax 1.078 thmin 0.718 B0mean -0.144 kth2 0.954 th3 -0.144
+P/P0 1.000 A 0.10 <a> 0.0101 m 0.0101 | ratio 0.999 qmean -0.002 thmean 0.994 thmax 1.071 thmin 0.917 B0mean -0.002 kth2 1.001 th3 -0.002
+P/P0 1.000 A 0.20 <a> 0.0418 m 0.0420 | ratio 1.005 qmean 0.008 thmean 0.985 thmax 1.134 thmin 0.831 B0mean 0.007 kth2 1.010 th3 0.007
+P/P0 1.000 A 0.30 <a> 0.1004 m 0.1018 | ratio 1.014 qmean 0.027 thmean 0.969 thmax 1.180 thmin 0.743 B0mean 0.020 kth2 1.025 th3 0.020
+P/P0 1.000 A 0.40 <a> 0.2052 m 0.2126 | ratio 1.036 qmean 0.073 thmean 0.951 thmax 1.206 thmin 0.666 B0mean 0.048 kth2 1.051 th3 0.048
+P/P0 1.000 A 0.50 <a> 0.3777 m 0.3573 | ratio 0.946 qmean -0.984 thmean 0.823 thmax 1.111 thmin 0.498 B0mean -0.154 kth2 0.964 th3 -0.154
+P/P0 2.000 A 0.10 <a> 0.0101 m 0.0096 | ratio 0.951 qmean -0.076 thmean 0.941 thmax 1.092 thmin 0.786 B0mean -0.075 kth2 0.957 th3 -0.075
+P/P0 2.000 A 0.20 <a> 0.0414 m 0.0377 | ratio 0.910 qmean -0.105 thmean 0.869 thmax 1.154 thmin 0.565 B0mean -0.102 kth2 0.930 th3 -0.102
+P/P0 2.000 A 0.30 <a> 0.0976 m 0.0872 | ratio 0.893 qmean -0.075 thmean 0.801 thmax 1.188 thmin 0.366 B0mean -0.083 kth2 0.932 th3 -0.083
+P/P0 2.000 A 0.40 <a> 0.1929 m 0.1815 | ratio 0.941 qmean 0.030 thmean 0.769 thmax 1.187 thmin 0.247 B0mean -0.038 kth2 0.983 th3 -0.038
+P/P0 2.000 A 0.50 <a> 0.3654 m 0.3397 | ratio 0.930 qmean -1.235 thmean 0.694 thmax 1.099 thmin 0.162 B0mean -0.145 kth2 0.958 th3 -0.145
+P/P0 4.000 A 0.10 <a> 0.0101 m 0.0079 | ratio 0.780 qmean -0.215 thmean 0.767 thmax 1.067 thmin 0.458 B0mean -0.211 kth2 0.802 th3 -0.211
+P/P0 4.000 A 0.20 <a> 0.0405 m 0.0235 | ratio 0.578 qmean -0.120 thmean 0.536 thmax 1.107 thmin -0.066 B0mean -0.112 kth2 0.681 th3 -0.112
+P/P0 4.000 A 0.30 <a> 0.0913 m 0.0363 | ratio 0.398 qmean 0.054 thmean 0.327 thmax 1.128 thmin -0.533 B0mean 0.039 kth2 0.660 th3 0.039
+P/P0 4.000 A 0.40 <a> 0.1616 m 0.0398 | ratio 0.246 qmean 0.142 thmean 0.162 thmax 1.134 thmin -0.883 B0mean 0.082 kth2 0.719 th3 0.082
+P/P0 4.000 A 0.50 <a> 0.2520 m 0.0447 | ratio 0.177 qmean 0.148 thmean 0.082 thmax 1.122 thmin -1.045 B0mean 0.047 kth2 0.799 th3 0.047
+pockets, true periodic data
+0.015625 0.49 0.4913 0.4913000000000134 naked naked naked
+0.015625 0.48 0.4813 0.4813000000000327 naked naked naked
+0.015625 0.51 0.7613 0.7612999999999739 naked naked naked
+0.015625 0.53 0.8113 0.8112999999999645 naked naked naked
+0.015625 0.53 0.79 0.7900000000000517 w1 trapped trapped
+0.015625 0.45 0.6513 0.6513000000000247 w1 trapped trapped
+0.015625 0.43 0.6413 0.6412999999999984 w1 trapped trapped
+0.0625 0.49 0.4913 0.49129999999999213 naked naked naked
+0.0625 0.48 0.4813 0.48130000000000084 naked naked naked
+0.0625 0.51 0.7613 0.7613000000000069 naked naked naked
+0.0625 0.53 0.8113 0.8113000000000028 naked naked naked
+0.0625 0.53 0.79 0.79 w1 trapped trapped
+0.0625 0.45 0.6513 0.6513000000000102 w1 trapped trapped
+0.0625 0.43 0.6413 0.6413000000000053 w1 trapped trapped
+0.25 0.49 0.4913 0.49130000000000595 trapped trapped trapped
+0.25 0.48 0.4813 0.481300000000002 trapped trapped trapped
+0.25 0.51 0.7613 0.761299999999999 w1 trapped trapped
+0.25 0.53 0.8113 0.8112999999999981 w1 trapped trapped
+0.25 0.53 0.79 0.7899999999999998 w1 trapped trapped
+0.25 0.45 0.6513 0.6513000000000005 w1 trapped trapped
+0.25 0.43 0.6413 0.6413 w1 trapped trapped

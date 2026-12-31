@@ -1,0 +1,4 @@
+<repo>/feedback/review_pairing/core.py:64: RuntimeWarning: divide by zero encountered in scalar divide
+  hi=.02/np.ptp(h) if g is None else g*.7
+<repo>/feedback/review_pairing/core.py:64: RuntimeWarning: divide by zero encountered in scalar divide
+  hi=.02/np.ptp(h) if g is None else g*.7

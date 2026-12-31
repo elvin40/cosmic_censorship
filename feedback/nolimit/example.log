@@ -1,0 +1,2 @@
+min,max dL/dV 0.9194185954177367 1.080581429008633 | slope of K per unit log 1/eta: min -7.843249135603401 max 9.423263791001773
+largest over V and factor-2 blocks of the smallest slope (must be <0) -7.812100438681227

@@ -1,0 +1,28 @@
+eps 2.0 c 0.5 p [-4.13, 0.067, -0.027, -0.214, 0.552, -0.306, 1.311, -0.157, 0.104, -0.301, 0.157]
+  tube-to-disc family al in[0,pi]   -aa              lower bound 0.03275  grid min 0.03275 max 0.0561 spectral tail 6.5e-14
+  tube-to-disc family al in[0,pi]   -det             lower bound 0.05408  grid min 0.05408 max 2.91 spectral tail 4.0e-14
+  tube-to-disc family al in[0,pi]   ta               lower bound 0.3937  grid min 0.3938 max 187 spectral tail 2.9e-13
+  tube-to-disc family al in[0,pi]   |H|^2 timelike   lower bound 0.003434  grid min 0.003613 max 157 spectral tail 4.4e-13
+  upper discs                       -aa              lower bound 0.03275  grid min 0.03275 max 4 spectral tail 1.6e-14
+  upper discs                       -det             lower bound 0.08231  grid min 0.08232 max 4 spectral tail 4.4e-14
+  upper discs                       ta               lower bound 0.4898  grid min 0.491 max 255 spectral tail 2.0e-13
+  upper discs                       |H|^2 timelike   lower bound 0.007369  grid min 0.009654 max 1.11e+03 spectral tail 2.3e-13
+  lower discs                       -aa              lower bound 0.03275  grid min 0.03275 max 4 spectral tail 1.6e-14
+  lower discs                       -det             lower bound 0.08231  grid min 0.08232 max 4 spectral tail 4.4e-14
+  lower discs                       ta               lower bound 0.4898  grid min 0.491 max 255 spectral tail 2.0e-13
+  lower discs                       |H|^2 timelike   lower bound 0.007369  grid min 0.009654 max 1.11e+03 spectral tail 2.3e-13
+  ALL POSITIVE
+eps 2.0 c 0.6708203932499369 p [-2.868, 0.09, -0.034, -0.206, 0.461, -0.22, 1.075, -0.128, 0.246, -0.316, 0.193]
+  tube-to-disc family al in[0,pi]   -aa              lower bound 0.06162  grid min 0.06162 max 0.129 spectral tail 3.8e-14
+  tube-to-disc family al in[0,pi]   -det             lower bound 0.07185  grid min 0.07186 max 12.1 spectral tail 1.8e-14
+  tube-to-disc family al in[0,pi]   ta               lower bound 0.4031  grid min 0.4039 max 1.04e+03 spectral tail 1.1e-13
+  tube-to-disc family al in[0,pi]   |H|^2 timelike   lower bound 0.002437  grid min 0.005874 max 2.74e+03 spectral tail 1.5e-13
+  upper discs                       -aa              lower bound 0.06162  grid min 0.06162 max 4 spectral tail 1.6e-14
+  upper discs                       -det             lower bound 0.1276  grid min 0.1276 max 4.57 spectral tail 4.2e-14
+  upper discs                       ta               lower bound 0.5376  grid min 0.5402 max 610 spectral tail 1.2e-13
+  upper discs                       |H|^2 timelike   lower bound 0.02542  grid min 0.029 max 1.19e+03 spectral tail 2.2e-13
+  lower discs                       -aa              lower bound 0.06162  grid min 0.06162 max 4 spectral tail 1.6e-14
+  lower discs                       -det             lower bound 0.1276  grid min 0.1276 max 4.57 spectral tail 4.2e-14
+  lower discs                       ta               lower bound 0.5376  grid min 0.5402 max 610 spectral tail 1.2e-13
+  lower discs                       |H|^2 timelike   lower bound 0.02542  grid min 0.029 max 1.19e+03 spectral tail 2.2e-13
+  ALL POSITIVE

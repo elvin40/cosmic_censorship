@@ -1,0 +1,28 @@
+ arrival phase 0.000 r0/rc 0.307 mu_max 0.533 |    0.926    1.878    3.663    5.578
+ arrival phase 0.042 r0/rc 0.304 mu_max 0.529 |    2.509    4.656    7.377    8.596
+ arrival phase 0.083 r0/rc 0.299 mu_max 0.520 |    3.936    7.156   10.699   11.306
+ arrival phase 0.125 r0/rc 0.292 mu_max 0.507 |    4.919    8.951   13.309   13.660
+ arrival phase 0.167 r0/rc 0.284 mu_max 0.491 |    5.274    9.740   14.901   15.519
+ arrival phase 0.208 r0/rc 0.277 mu_max 0.473 |    5.091    9.635   15.558   17.019
+ arrival phase 0.250 r0/rc 0.269 mu_max 0.454 |    4.487    8.764   15.220   17.999
+ arrival phase 0.292 r0/rc 0.263 mu_max 0.433 |    3.698    7.407   13.859   18.203
+ arrival phase 0.333 r0/rc 0.256 mu_max 0.410 |    2.980    6.020   11.897   17.575
+ arrival phase 0.375 r0/rc 0.253 mu_max 0.385 |    2.374    4.789    9.747   16.209
+ arrival phase 0.417 r0/rc 0.251 mu_max 0.360 |    1.883    3.803    7.829   14.312
+ arrival phase 0.458 r0/rc 0.252 mu_max 0.332 |    1.524    3.076    6.317   12.197
+ arrival phase 0.500 r0/rc 0.254 mu_max 0.302 |    1.312    2.631    5.311   10.326
+ arrival phase 0.542 r0/rc 0.258 mu_max 0.309 |    1.185    2.367    4.701    8.858
+ arrival phase 0.583 r0/rc 0.264 mu_max 0.330 |    1.146    2.279    4.450    7.977
+ arrival phase 0.625 r0/rc 0.272 mu_max 0.353 |    1.165    2.308    4.432    7.490
+ arrival phase 0.667 r0/rc 0.281 mu_max 0.378 |    1.270    2.502    4.711    7.375
+ arrival phase 0.708 r0/rc 0.289 mu_max 0.404 |    1.403    2.747    5.047    7.226
+ arrival phase 0.750 r0/rc 0.296 mu_max 0.429 |    1.550    3.011    5.346    6.823
+ arrival phase 0.792 r0/rc 0.301 mu_max 0.456 |    1.678    3.221    5.462    6.061
+ arrival phase 0.833 r0/rc 0.305 mu_max 0.479 |    1.750    3.296    5.227    4.793
+ arrival phase 0.875 r0/rc 0.307 mu_max 0.501 |    1.647    3.014    4.329    2.926
+ arrival phase 0.917 r0/rc 0.308 mu_max 0.518 |    1.264    2.194    2.606    0.501
+ arrival phase 0.958 r0/rc 0.308 mu_max 0.529 |    0.424    0.573   -0.114   -2.413
+s=0.05 strongest phase 0.167 C 5.27; zero crossings []; rms 2.72; correlation |C| with mu_max 0.33
+s=0.10 strongest phase 0.167 C 9.74; zero crossings []; rms 5.17; correlation |C| with mu_max 0.29
+s=0.20 strongest phase 0.208 C 15.56; zero crossings [0.957]; rms 8.74; correlation |C| with mu_max 0.13
+s=0.40 strongest phase 0.292 C 18.20; zero crossings [0.924]; rms 11.30; correlation |C| with mu_max -0.22

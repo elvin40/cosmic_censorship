@@ -1,0 +1,48 @@
+Kasner Ric=0: True
+ L_Kg=2g: True
+ d(omega)=2*dK: True ; nonzero: True
+ dlam=2K-i_KH: True
+ div(lam^-2 omega)=0: True
+ lam box lam = |dlam|^2-|omega|^2+4 lam: True K.omega=0: True
+ lam*dK=K^omega+s*(K^a), s: [1]
+ max|linRic| of K.omega (weight 4): 2.3703703703703702  of K.omega/lam (weight 2): 1.9798037003134044
+  w4 ansatz size 30 equations 40 null space 12
+     {'lam g*I2': '1'}
+     {'KK*I2': '1'}
+     {'Kw*I2': '1'}
+     {'lam g': '-2', 'KK': '-2', 'Ka': '1'}
+     {'Ka*I2': '1'}
+     {'aa*I2': '1'}
+     {'aw*I2': '1'}
+     {'ww*I2': '1'}
+     {'|w|2 g*I2': '1'}
+     {'lam g*I1': '-1/2', '|w|2 g': '-1', '|a|2 g': '1'}
+     {'|a|2 g*I2': '1'}
+     {'lam H2*I2': '1'}
+  w2 ansatz size 30 equations 40 null space 12
+     {'lam g/lam': '1'}
+     {'lam g*I2/lam': '1'}
+     {'KK*I2/lam': '1'}
+     {'Kw*I2/lam': '1'}
+     {'Ka*I2/lam': '1'}
+     {'aa*I2/lam': '1'}
+     {'aw*I2/lam': '1'}
+     {'ww*I2/lam': '1'}
+     {'|w|2 g*I2/lam': '1'}
+     {'lam g*I1/lam': '-1/2', '|w|2 g/lam': '-1', '|a|2 g/lam': '1'}
+     {'|a|2 g*I2/lam': '1'}
+     {'lam H2*I2/lam': '1'}
+F(2,1/2) Ric=0: True
+ L_Kg=2g: True
+ d(omega)=2*dK: True ; nonzero: True
+ dlam=2K-i_KH: True
+ div(lam^-2 omega)=0: True
+ lam box lam = |dlam|^2-|omega|^2+4 lam: True K.omega=0: True
+ lam*dK=K^omega+s*(K^a), s: [1]
+ max|linRic| of K.omega (weight 4): 6.9513955878190625  of K.omega/lam (weight 2): 29308.532181504528
+  w4 ansatz size 30 equations 40 null space 2
+     {'lam g': '-2', 'KK': '-2', 'Ka': '1'}
+     {'lam g*I1': '-1/2', '|w|2 g': '-1', '|a|2 g': '1'}
+  w2 ansatz size 30 equations 40 null space 2
+     {'lam g/lam': '1'}
+     {'lam g*I1/lam': '-1/2', '|w|2 g/lam': '-1', '|a|2 g/lam': '1'}

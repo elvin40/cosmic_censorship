@@ -1,0 +1,10 @@
+inversion error 8.04e-41
+two roots of fb+fb^2/4 = -0.5: ['-0.585786', '-3.41421']
+frame products True
+residual of the displayed [KS] formulas, (f,fb) -> s(f,fb)
+  s 1 {'omb': '0.0201', 'eta': '0.000818', 'eta_half': '0.0063', 'tr': '0.0278', 'om': '5.76e-28'}
+  s .1 {'omb': '1.29e-5', 'eta': '7.52e-5', 'eta_half': '5.66e-6', 'tr': '1.81e-5', 'om': '3.26e-28'}
+  s .01 {'omb': '1.24e-8', 'eta': '7.95e-7', 'eta_half': '5.71e-9', 'tr': '1.73e-8', 'om': '1.4e-28'}
+  ratio per decade {'omb': '1044.0', 'eta': '94.6', 'eta_half': '992.1', 'tr': '1042.0', 'om': '2.327'}
+  response/d, d = 1e-3 {'omb': '0.26679', 'om': '0.71214', 'tr': '0.14792', 'trb': '0.60516'} eta 0.077661
+  response/d, d = 1e-5 {'omb': '0.26715', 'om': '0.71179', 'tr': '0.14746', 'trb': '0.60463'} eta 0.07804

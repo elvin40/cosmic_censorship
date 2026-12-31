@@ -1,0 +1,7 @@
+seed 0 P 18.701527838119095 amp [6.77995348 1.17932821 0.44707752 0.22802956]
+0 20 maxit 268s [('4.4e-06', np.float64(18.7015), np.float64(2.63418)), ('1.5e-06', np.float64(17.3534), np.float64(2.63752)), ('6.1e-07', np.float64(17.0615), np.float64(2.63905)), ('8.3e-07', np.float64(16.8599), np.float64(2.63863)), ('7.0e-07', np.float64(16.6613), np.float64(2.63813)), (np.float64(6.971200012909432e-07), np.float64(16.6568528058587), np.float64(0.8416198968386237))]
+Traceback (most recent call last):
+  File "<repo>/feedback/ladder/seed5.py", line 11, in <module>
+    if K>20: w[m:K]=C24[0][m:K]; w[K+m:2*K]=C24[1][m:K]
+             ~^^^^^
+ValueError: could not broadcast input array from shape (4,) into shape (8,)

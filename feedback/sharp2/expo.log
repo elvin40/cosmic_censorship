@@ -1,0 +1,4 @@
+control 800 per half echo, slope on ray V: [0.143 0.147 0.152 0.166 0.213] max ray: [0.257 0.228 0.172 0.154 0.148] local slope range (first 3 half echoes) 0.140..0.157
+control 1600 per half echo, slope on ray V: [0.143 0.147 0.152 0.166 0.213] max ray: [0.257 0.228 0.172 0.154 0.148] local slope range (first 3 half echoes) 0.140..0.157
+pair 800 per half echo, slope on ray V: [0.132 0.146 0.15  0.16  0.194] max ray: [0.25  0.221 0.17  0.153 0.147] local slope range (first 3 half echoes) 0.118..0.152
+pair 1600 per half echo, slope on ray V: [0.131 0.145 0.149 0.159 0.188] max ray: [0.249 0.22  0.169 0.153 0.147] local slope range (first 3 half echoes) 0.118..0.151

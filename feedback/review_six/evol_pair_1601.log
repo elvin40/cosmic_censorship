@@ -1,0 +1,16 @@
+pair 1601 threshold 1.200940912921 critical ray 4.2104708
+  -log(V-y) in [0,1]: min S -0.917 max S 2.810
+  -log(V-y) in [1,2]: min S -0.948 max S 2.318
+  -log(V-y) in [2,3]: min S -0.938 max S 2.006
+  -log(V-y) in [3,4]: min S -0.819 max S 1.288
+  -log(V-y) in [4,5]: min S -0.283 max S 1.320
+  -log(V-y) in [5,6]: min S -0.019 max S -0.019
+  largest decrease of K_c for -log(V-y)>1.5: 0.237
+  exponent on critical ray, 1e-9..1e-3: 0.1613 rms 2.8e-02
+  exponent on critical ray, 1e-9..1e-4: 0.1652 rms 2.2e-02
+  exponent on critical ray, 1e-9..1e-5: 0.1698 rms 1.9e-02
+  V-y 0.3993 s_y/s0-1 7.11e-06 rho 0.098 trapped ray (v-V)/(V-y) 0.05
+  V-y 0.1997 s_y/s0-1 2.48e-07 rho 0.135 trapped ray (v-V)/(V-y) 0.14
+  V-y 0.1001 s_y/s0-1 2.60e-08 rho 0.071 trapped ray (v-V)/(V-y) 0.09
+  V-y 0.0501 s_y/s0-1 7.53e-10 rho 0.152 trapped ray (v-V)/(V-y) 0.10
+  V-y 0.0256 s_y/s0-1 1.52e-10 rho 0.084 trapped ray (v-V)/(V-y) 0.14

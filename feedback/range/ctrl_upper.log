@@ -1,0 +1,10 @@
+linear no inner [] max 0.755
+linear inner regular [] max 0.684
+pulse no inner [(2.8, 45.7)] max 1.574
+pulse inner regular [(3.347, 45.7)] max 1.247
+pair no inner [(3.695, 45.7)] max 1.356
+pair inner regular [(4.329, 45.7)] max 1.149
+packet no inner [(3.551, 13.9), (14.204, 45.7)] max 1.543
+packet inner regular [(17.661, 45.7)] max 1.119
+step no inner [(1.961, 45.7)] max 3.107
+step inner regular [(2.208, 45.7)] max 1.966

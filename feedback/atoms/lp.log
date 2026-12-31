@@ -1,0 +1,9 @@
+pairs 160 features 46 | without G: worst nu row (scaled) -1.000e+00
+mode 0 coefficients bounded by 1 : worst scaled violation train 9.400e-10, test 3.185e-02, share of test rows below -1e-6: 0.0017
+mode 0 coefficients bounded by 10 : worst scaled violation train -1.013e-08, test 5.166e-01, share of test rows below -1e-6: 0.0091
+mode 0 coefficients bounded by 100 : worst scaled violation train -7.467e-11, test 4.413e-02, share of test rows below -1e-6: 0.0080
+   largest coefficients: [('M*log om', -2.06), ('M*1/gbar', -1.15), ('r*L mu', 1.11), ('M*L', -1.1), ('r*log om', -1.03), ('r*mu^2', -1.0), ('M*g', 0.86), ('r*1/g', -0.81), ('r*1/gbar', 0.81), ('r*g', -0.79), ('r*gbar', 0.79), ('r*lam', 0.79)]
+mode 1 coefficients bounded by 1 : worst scaled violation train 1.075e-10, test 4.046e-03, share of test rows below -1e-6: 0.0022
+mode 1 coefficients bounded by 10 : worst scaled violation train 8.269e-11, test 2.096e-02, share of test rows below -1e-6: 0.0037
+mode 1 coefficients bounded by 100 : worst scaled violation train 5.962e-11, test 2.126e-02, share of test rows below -1e-6: 0.0030
+   largest coefficients: [('r*1', 0.4), ('M*L', -0.38), ('r*L mu', 0.37), ('r*K mu', 0.37), ('r*om', 0.36), ('M*K', -0.32), ('M*1/om', -0.32), ('r*gbar', 0.26), ('r*g', -0.26), ('M*om', 0.25), ('M*g', 0.24), ('r*1/om', 0.24)]

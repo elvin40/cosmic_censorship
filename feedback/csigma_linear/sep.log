@@ -1,0 +1,6 @@
+sign W 1 Ricci at a rational point [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+ D*H = epsilon**2*q**2*rho**6 + 2*epsilon*l*q*rho**2 + l**2/rho**2 - 4*p_r**2*r + p_r*(-4*epsilon*l + 4*q*r**2) + p_rho**2
+ K-homothety check 0
+sign W -1 Ricci at a rational point [0, 5376000/11296321, 6446400/11296321, 2560000/11296321, -6400/3361, -22804182000/37966934881, 43864320000/37966934881, -87842347200/37966934881, 245*2**(20/43)*3**(29/86)*5**(81/86)*7**(63/86)/13824, 27033600000/37966934881]
+ D*H = epsilon**2*q**2*rho**6 + 2*epsilon*l*q*rho**2 + l**2/rho**2 - 4*p_r**2*r + p_r*(8*epsilon**2*q*rho**4 + 4*epsilon*l + 4*q*r**2) + p_rho**2
+ K-homothety check 0

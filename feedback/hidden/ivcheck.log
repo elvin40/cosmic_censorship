@@ -1,0 +1,13 @@
+g_eps 0 R=3: upper bound of sqrt(G)theta_+ on [0,3]: -0.33300002777777776
+g_eps 0.3 R=3: upper bound of sqrt(G)theta_+ on [0,3]: -0.33300002777777776
+g_eps 1 R=3: upper bound of sqrt(G)theta_+ on [0,3]: -0.33300002777777776
+g_eps 5 R=3: upper bound of sqrt(G)theta_+ on [0,3]: -0.33300002777777776
+g_eps 50 R=3: upper bound of sqrt(G)theta_+ on [0,3]: -0.33300002777777776
+g_j 1 R=2j+1: upper bound: -0.33300002777777776
+g_j 2 R=2j+1: upper bound: -0.29082453314387385
+g_j 3 R=2j+1: upper bound: -0.28620091023127986
+g_j 4 R=2j+1: upper bound: -0.28429678868919234
+g_j 5 R=2j+1: upper bound: -0.28139679503038467
+g_j 6 R=2j+1: upper bound: -0.27691322685962266
+g_j 7 R=2j+1: upper bound: -0.27078316013526116
+g_j 8 R=2j+1: upper bound: -0.2630437053369768

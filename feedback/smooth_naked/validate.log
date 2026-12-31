@@ -1,0 +1,12 @@
+threshold n 32 s0 1e-05 <a> 0.386145 max|theta0| 0.4596 max|q1| 0.4919 naked max mu exterior 0.33204 (cone 0.33204) <a>_FC 1.4334e-06 <th^2>_FC 1.4334e-06 published 1.4710e-6 tail 1.5e-05
+threshold n 64 s0 1e-05 <a> 0.386145 max|theta0| 0.4596 max|q1| 0.4933 naked max mu exterior 0.33210 (cone 0.33210) <a>_FC 1.4091e-06 <th^2>_FC 1.4091e-06 published 1.4710e-6 tail 1.5e-10
+threshold n 96 s0 1e-05 <a> 0.386145 max|theta0| 0.4598 max|q1| 0.4933 naked max mu exterior 0.33227 (cone 0.33227) <a>_FC 1.4091e-06 <th^2>_FC 1.4091e-06 published 1.4710e-6 tail 7.1e-11
+threshold n 64 s0 0.0001 <a> 0.386145 max|theta0| 0.4596 max|q1| 0.4933 naked max mu exterior 0.33208 (cone 0.33210) <a>_FC 1.4083e-06 <th^2>_FC 1.4083e-06 published 1.4710e-6 tail 1.4e-11
+threshold n 64 s0 1e-06 <a> 0.386145 max|theta0| 0.4596 max|q1| 0.4933 naked max mu exterior 0.33210 (cone 0.33210) <a>_FC 1.4091e-06 <th^2>_FC 1.4091e-06 published 1.4710e-6 tail 1.5e-11
+K 0.05 [(0, 'trapped (mu->1)'), (0.5, 'trapped (mu->1)')] window lo 0.87292 hi 1.28969 width 4.168e-01 naked
+K 0.1 [(0, 'trapped (mu->1)'), (0.5, 'trapped (mu->1)')] window lo 0.89622 hi 1.41328 width 5.171e-01 naked
+K 0.2 [(0, 'trapped (mu->1)'), (0.5, 'trapped (mu->1)')] window lo 1.10435 hi 1.49976 width 3.954e-01 naked
+K 0.3 [(0, 'trapped (mu->1)'), (0.5, 'trapped (mu->1)')] window lo 1.72874 hi 1.77320 width 4.445e-02 naked
+K 0.32 [(0, 'trapped (mu->1)'), (0.5, 'trapped (mu->1)')] window lo 1.97252 hi 1.97998 width 7.465e-03 naked
+K 0.34 [(0, 'trapped (mu->1)'), (0.5, 'trapped (mu->1)')] window lo 2.29599 hi 2.29599 width -8.941e-08 trapped (mu->1)
+K 0.4 [(0, 'trapped (mu->1)'), (0.5, 'trapped (mu->1)')] window lo 4.30126 hi 4.30126 width -8.941e-08 trapped (mu->1)

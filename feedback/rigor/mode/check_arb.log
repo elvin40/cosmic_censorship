@@ -1,0 +1,3 @@
+2 16 41 0 cols.py bound 0.353126876150 exact value [0.353118034564 +/- 4.87e-13] steps 1
+4 1 0 0 cols.py bound 0.153278872805 exact value [0.152453706533 +/- 4.87e-13] steps 1
+4 1 7 1 cols.py bound 0.019895183303 exact value [0.0197850311934 +/- 4.16e-14] steps 1

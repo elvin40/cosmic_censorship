@@ -1,0 +1,6 @@
+k2 0.3333 min over const of E[h+c]/int psi^2 = 2.2735 at c=-3.00 | identity: 2E(f,f_T) -3.47866686e-01, -kappa psi_T(1)^2 -3.47866686e-01
+k2 0.5761 min over const of E[h+c]/int psi^2 = 0.7192 at c=-0.75 | identity: 2E(f,f_T) -1.91759303e-01, -kappa psi_T(1)^2 -1.91759304e-01
+k2 0.6969 min over const of E[h+c]/int psi^2 = -0.6808 at c=0.00 | identity: 2E(f,f_T) -1.02775481e-01, -kappa psi_T(1)^2 -1.02775479e-01
+0.35_3.0 4.86 E[h] -8.75, E[growing mode] -8.56, E[shift] -3.27 (relative to int psi^2)
+0.35_3.0 4.95 E[h] -7.65, E[growing mode] -8.30, E[shift] -3.92 (relative to int psi^2)
+0.6_3.5 4.36 E[h] -8.54, E[growing mode] -8.49, E[shift] -3.33 (relative to int psi^2)

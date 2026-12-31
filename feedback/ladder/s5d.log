@@ -1,0 +1,23 @@
+0 s 0.83350 ds 5.0e-02 P 18.7314840 it 0 ds/dl -3.33e+00  11s
+1 s 0.53407 ds 9.0e-02 P 18.7317068 it 1 ds/dl -3.32e+00  37s
+   reject ['7e-02', '2e-01'] lin 9e-04
+2 s 0.31928 ds 6.5e-02 P 18.7317889 it 1 ds/dl -3.30e+00  84s
+   reject ['6e-02', '2e-01'] lin 1e-05
+3 s 0.16608 ds 4.7e-02 P 18.7318210 it 1 ds/dl -3.25e+00  142s
+   reject ['1e-01', '2e+00'] lin 2e-02
+   reject ['5e-03', '2e-02'] lin 3e-05
+4 s 0.12271 ds 1.3e-02 P 18.7318008 it 1 ds/dl -3.20e+00  278s
+   reject ['4e-03', '2e-02'] lin 5e-06
+5 s 0.09197 ds 9.7e-03 P 18.7317282 it 1 ds/dl -3.15e+00  373s
+   reject ['2e-01'] lin 3e-04
+6 s 0.07028 ds 7.0e-03 P 18.7315722 it 1 ds/dl -2.65e+00  440s
+   reject ['1e-02', '8e-02'] lin 5e-06
+   reject ['7e-03', '8e-03'] lin 1e-06
+   reject ['3e-02'] lin 6e-04
+   reject ['3e-04', '2e-03'] lin 3e-03
+   reject ['1e-04', '5e-05', '6e-05'] lin 4e-07
+   reject ['6e-05', '7e-05'] lin 1e-04
+   reject ['4e-05', '7e-05'] lin 2e-05
+   reject ['9e-05'] lin 6e-05
+ds small
+s5d False P 18.7315721620 <a> 0.8593735938 P(1-a) 2.6341536754 flux 1.9e-06 tails 1.6e-04 3.5e-06 amax 0.99984135 mumax 0.546607

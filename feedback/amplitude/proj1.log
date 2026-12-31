@@ -1,0 +1,10 @@
+solution 1 nx 48 nt 144 steps 1152 H 1.7227262 <a> 0.386145
+  rate 0.61383 mult 2.879+0e+00j  |c| (h on mode of sup norm 1) by phase: [3.792 2.844 1.021 0.607 1.47  1.745 1.775 1.838 1.888 1.789 1.531 1.062
+ 0.337 0.661 2.013 3.477] min 0.3369 max 3.7917 | c(t) one sign: False | source l.S one sign: False | identity lam*mean c/mean(l.S) 0.99930
+  rate 2.67407 mult 100.152+0e+00j  |c| (h on mode of sup norm 1) by phase: [4.457 5.037 4.824 4.499 3.952 3.335 2.918 2.626 2.418 2.263 2.117 2.243
+ 2.667 3.119 3.62  4.042] min 2.1175 max 5.0369 | c(t) one sign: True | source l.S one sign: True | identity lam*mean c/mean(l.S) 1.00000
+solution 1 nx 72 nt 144 steps 1152 H 1.7227262 <a> 0.386145
+  rate 0.61386 mult 2.879+0e+00j  |c| (h on mode of sup norm 1) by phase: [3.839 2.816 0.994 0.606 1.462 1.735 1.75  1.841 1.888 1.796 1.536 1.058
+ 0.338 0.67  2.092 3.443] min 0.3383 max 3.8390 | c(t) one sign: False | source l.S one sign: False | identity lam*mean c/mean(l.S) 1.00001
+  rate 2.67408 mult 100.153+0e+00j  |c| (h on mode of sup norm 1) by phase: [4.656 5.042 5.05  4.64  3.945 3.39  2.929 2.622 2.419 2.262 2.115 2.223
+ 2.643 3.117 3.607 4.116] min 2.1147 max 5.0502 | c(t) one sign: True | source l.S one sign: True | identity lam*mean c/mean(l.S) 1.00000

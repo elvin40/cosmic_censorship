@@ -1,0 +1,36 @@
+== s3a 400 100
+s3a () nx 127 m 400 H 5.66249 kappa 0.7677 1-kappa 0.2323
+ eps=0: +0.5278(0.96pi) +0.5278(-0.96pi) +0.1564(+) +0.0691(+) +0.0000(-) -0.1144(0.62pi) -0.1144(-0.62pi) -0.3970(-)
+ eps=1: +3.0923(-) +2.1911(-) +1.6790(-) +1.1277(-) +0.7125(-) +0.2325(-) -0.0012(-) -0.1256(0.75pi)
+ phi multiplier: d rate/d eps by difference quotient 4.1862; two smallest singular values of S0-(-1): 7.8e-13 1.7e-06
+ phi multiplier no. 5 at eps=0, -1.0000000; slope 4.1860, range of l0(D)/l0(h) over a period [-7.48,8.91], variation of l0(h) 4.2e-08
+ path eta +0.00 (largest matched jump 0.250 in the log per unit time): +0.5278(0.96pi) -> +1.6790(-)  +0.5278(-0.96pi) -> +2.1911(-)  +0.1564(+) -> -0.0012(-)  +0.0691(+) -> +1.1277(-)  +0.0000(-) -> +3.0923(-)  -0.1144(0.62pi) -> -0.1256(0.75pi) | phi -> +3.0923(-)
+ path eta +0.15 (largest matched jump 0.164 in the log per unit time): +0.5278(0.96pi) -> +3.0923(-)  +0.5278(-0.96pi) -> -0.2660(-0.54pi)  +0.1564(+) -> +1.6790(-)  +0.0691(+) -> +0.7125(-)  +0.0000(-) -> +2.1911(-)  -0.1144(0.62pi) -> -0.1256(0.75pi) | phi -> +2.1911(-)
+ path eta -0.15 (largest matched jump 0.164 in the log per unit time): +0.5278(0.96pi) -> -0.2660(0.54pi)  +0.5278(-0.96pi) -> +3.0923(-)  +0.1564(+) -> +1.6790(-)  +0.0691(+) -> +0.7125(-)  +0.0000(-) -> +2.1911(-)  -0.1144(0.62pi) -> -0.1256(0.75pi) | phi -> +2.1911(-)
+ generator of the time-averaged FULL operator: [2.3561-1.2935j 2.3561+1.2935j 1.5013+0.j     1.1348+0.j
+ 0.6562+0.j     0.2779+0.j    ] pi/H 0.5548
+  full operator, oscillating part x 0.00: +2.3561(0.33pi) +2.3561(-0.33pi) +1.5013(+) +1.1348(+) +0.6562(+) +0.2779(+)
+  full operator, oscillating part x 0.25: +2.3606(0.13pi) +2.3606(-0.13pi) +1.5198(+) +1.1247(+) +0.6464(+) +0.2899(+)
+  full operator, oscillating part x 0.50: +2.4022(0.08pi) +2.4022(-0.08pi) +1.5804(+) +1.1070(+) +0.6322(+) +0.2746(+)
+  full operator, oscillating part x 0.75: +2.6875(-) +2.3681(-) +1.6124(+) +1.0500(+) +0.6364(+) +0.0963(0.49pi)
+  full operator, oscillating part x 1.00: +3.0923(-) +2.1911(-) +1.6790(-) +1.1277(-) +0.7125(-) +0.2325(-)
+rss MB 886
+real	2m21.353s
+== s4r 250 4
+s4r () nx 211 m 250 H 7.50575 kappa 0.8245 1-kappa 0.1755
+ eps=0: +0.5948(0.12pi) +0.5948(-0.12pi) +0.2843(0.88pi) +0.2843(-0.88pi) +0.0792(0.12pi) +0.0792(-0.12pi) +0.0594(+) +0.0000(-)
+ eps=1: +3.2012(-) +2.4743(-) +1.9778(-) +1.5801(-) +1.1928(-) +0.8357(-) +0.5210(-) +0.3394(0.30pi)
+ phi multiplier: d rate/d eps by difference quotient 4.1361; two smallest singular values of S0-(-1): 1.8e-11 2.3e-09
+ phi multiplier no. 8 at eps=0, -1.0003227; slope 4.1121, range of l0(D)/l0(h) over a period [-20.95,11.63], variation of l0(h) 1.2e-04
+ path eta +0.00 (largest matched jump 0.478 in the log per unit time): +0.5948(0.12pi) -> +0.2766(0.68pi)  +0.5948(-0.12pi) -> +0.8357(-)  +0.2843(0.88pi) -> +0.5210(-)  +0.2843(-0.88pi) -> +0.3157(0.86pi)  +0.0792(0.12pi) -> +0.1008(0.09pi)  +0.0792(-0.12pi) -> +0.2766(-0.68pi) | phi -> +0.3394(0.30pi)
+ path eta +0.15 (largest matched jump 0.379 in the log per unit time): +0.5948(0.12pi) -> +0.8357(-)  +0.5948(-0.12pi) -> +0.2997(-0.32pi)  +0.2843(0.88pi) -> +0.1852(0.32pi)  +0.2843(-0.88pi) -> +0.2932(-0.93pi)  +0.0792(0.12pi) -> +0.2997(0.32pi)  +0.0792(-0.12pi) -> +0.1663(-0.26pi) | phi -> +0.1918(0.97pi)
+ path eta -0.15 (largest matched jump 0.379 in the log per unit time): +0.5948(0.12pi) -> +0.2997(0.32pi)  +0.5948(-0.12pi) -> +0.8357(-)  +0.2843(0.88pi) -> +0.2932(0.93pi)  +0.2843(-0.88pi) -> +0.1852(-0.32pi)  +0.0792(0.12pi) -> +0.1663(0.26pi)  +0.0792(-0.12pi) -> +0.2997(-0.32pi) | phi -> +0.1918(0.97pi)
+ generator of the time-averaged FULL operator: [2.5608+1.4807j 2.5608-1.4807j 1.5226+0.3177j 1.5226-0.3177j
+ 1.1688+0.j     0.8165+0.j    ] pi/H 0.4186
+  full operator, oscillating part x 0.00: +2.5608(0.46pi) +2.5608(-0.46pi) +1.5226(0.76pi) +1.5226(-0.76pi) +1.1688(+) +0.8165(+)
+  full operator, oscillating part x 0.25: +2.5562(0.69pi) +2.5562(-0.69pi) +1.5405(0.71pi) +1.5405(-0.71pi) +1.1603(+) +0.8070(+)
+  full operator, oscillating part x 0.50: +2.5609(0.82pi) +2.5609(-0.82pi) +1.6157(0.48pi) +1.6157(-0.48pi) +1.1420(+) +0.7818(+)
+  full operator, oscillating part x 0.75: +2.9631(-) +2.3384(-) +1.9795(+) +1.4988(+) +1.1263(+) +0.7261(+)
+  full operator, oscillating part x 1.00: +3.2012(-) +2.4743(-) +1.9778(-) +1.5801(-) +1.1928(-) +0.8357(-)
+rss MB 1417
+real	0m18.118s

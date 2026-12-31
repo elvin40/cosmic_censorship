@@ -1,0 +1,6 @@
+1 P 3.4455 rise 4.374 in U-time 1.723, fall 4.374 in 1.723; max dphi 3.294 min -3.294; sign changes 2; local extrema of dphi/dU 6
+2 P 7.6964 rise 8.208 in U-time 3.849, fall 8.207 in 3.848; max dphi 3.632 min -3.632; sign changes 2; local extrema of dphi/dU 6
+3 P 11.3208 rise 11.730 in U-time 5.661, fall 11.729 in 5.660; max dphi 4.236 min -4.236; sign changes 2; local extrema of dphi/dU 74
+P=3.940 P 3.9404 rise 5.682 in U-time 2.601, fall 3.658 in 1.339; max dphi 3.442 min -3.267; sign changes 2; local extrema of dphi/dU 6
+P=9.227 P 9.2270 rise 6.144 in U-time 2.989, fall 10.955 in 6.239; max dphi 3.523 min -4.002; sign changes 2; local extrema of dphi/dU 40
+P=4.580 P 4.5813 rise 6.627 in U-time 3.346, fall 3.442 in 1.236; max dphi 3.561 min -3.389; sign changes 2; local extrema of dphi/dU 8

@@ -1,0 +1,44 @@
+## 2.1 mass budget over one half echo from peak mu to peak mu; masses in units of the mass at the start; 2.2 budget of the mode
+ surface cone r/rc 1.00..1.00 min local ray speed 1.04 | in 0.0000 out 0.8213 end 0.1787 balance error -1.9e-06 | left outward / (start+in) 0.8213, carried 0.1787, out/in -
+    mode: dm*e^-(lam-1)T min -22.79 max 1.38 of start; balance error 4.3e-04; growth of dm: from more inflow 0.784, from less outflow 0.883, sum 1.668 (lam-1=1.667); time fraction with less outflow 0.46; relative change of out/in per unit dmu(peak): see text
+ surface c=0.20 r/rc 0.13..0.15 min local ray speed 0.51 | in 3.1995 out 4.0209 end 0.1786 balance error 2.5e-05 | left outward / (start+in) 0.9575, carried 0.0425, out/in 1.257
+    mode: dm*e^-(lam-1)T min 0.15 max 1.17 of start; balance error 4.4e-04; growth of dm: from more inflow 5.917, from less outflow -4.241, sum 1.675 (lam-1=1.667); time fraction with less outflow 0.07; relative change of out/in per unit dmu(peak): see text
+ surface c=0.30 r/rc 0.19..0.23 min local ray speed 0.54 | in 1.6483 out 2.4696 end 0.1786 balance error 8.5e-06 | left outward / (start+in) 0.9326, carried 0.0674, out/in 1.498
+    mode: dm*e^-(lam-1)T min 0.41 max 1.56 of start; balance error 2.5e-04; growth of dm: from more inflow 3.242, from less outflow -1.570, sum 1.673 (lam-1=1.667); time fraction with less outflow 0.13; relative change of out/in per unit dmu(peak): see text
+ surface c=0.45 r/rc 0.29..0.35 min local ray speed 0.61 | in 0.6305 out 1.4519 end 0.1786 balance error 1.6e-06 | left outward / (start+in) 0.8905, carried 0.1095, out/in 2.303
+    mode: dm*e^-(lam-1)T min 0.60 max 1.47 of start; balance error 8.9e-05; growth of dm: from more inflow 1.665, from less outflow 0.007, sum 1.672 (lam-1=1.667); time fraction with less outflow 0.43; relative change of out/in per unit dmu(peak): see text
+ surface c=0.60 r/rc 0.38..0.46 min local ray speed 0.70 | in 0.2326 out 1.0540 end 0.1786 balance error 1.5e-06 | left outward / (start+in) 0.8551, carried 0.1449, out/in 4.531
+    mode: dm*e^-(lam-1)T min 0.61 max 1.36 of start; balance error 1.2e-04; growth of dm: from more inflow 1.165, from less outflow 0.509, sum 1.674 (lam-1=1.667); time fraction with less outflow 0.67; relative change of out/in per unit dmu(peak): see text
+ surface c=0.80 r/rc 0.51..0.62 min local ray speed 0.81 | in 0.0688 out 0.8901 end 0.1786 balance error 2.7e-06 | left outward / (start+in) 0.8328, carried 0.1671, out/in 12.941
+    mode: dm*e^-(lam-1)T min 0.66 max 2.52 of start; balance error 2.7e-04; growth of dm: from more inflow 0.953, from less outflow 0.719, sum 1.673 (lam-1=1.667); time fraction with less outflow 0.60; relative change of out/in per unit dmu(peak): see text
+## 2.2 outgoing share = int (1-mu) zeta^2 / int (1-mu)(zeta^2+theta^2) over 0<r<r_cone; for the mode with d zeta, d theta. Second pair: only r/rc<0.5
+  mean over half echo: background 0.482 mode 0.392 | r/rc<0.5: background 0.415 mode 0.180 ; range of the mode 0.267..0.459, background 0.257..0.672
+  scatter source along ingoing rays |dh/dT| = (u*-u)(d_r gb)theta/2, for background and mode
+  phase  r/rc of: max mu, max source(bg), max source(mode), max mu/(1-mu)/r | out share bg, mode | source max bg, mode/max|dh|
+  0.00  0.42 0.38 0.38 0.43 | 0.602 0.368 | 2.311 4.150  mu 0.533
+  0.08  0.42 0.37 0.36 0.42 | 0.658 0.383 | 2.201 3.518  mu 0.520
+  0.17  0.39 0.35 0.35 0.39 | 0.672 0.400 | 1.844 2.867  mu 0.491
+  0.25  0.36 0.33 0.32 0.36 | 0.652 0.419 | 1.497 2.342  mu 0.453
+  0.33  0.33 0.29 0.29 0.32 | 0.594 0.438 | 1.203 1.926  mu 0.410
+  0.42  0.29 0.26 0.25 0.28 | 0.500 0.453 | 0.941 1.566  mu 0.360
+  0.50  0.24 0.22 0.21 0.24 | 0.384 0.459 | 0.700 1.232  mu 0.303
+  0.58  0.62 0.18 0.41 0.20 | 0.289 0.446 | 0.476 1.062  mu 0.331
+  0.67  0.57 0.44 0.39 0.50 | 0.257 0.408 | 0.561 1.528  mu 0.378
+  0.75  0.52 0.41 0.38 0.48 | 0.295 0.334 | 0.810 2.371  mu 0.430
+  0.83  0.47 0.39 0.37 0.46 | 0.380 0.268 | 1.204 3.182  mu 0.479
+  0.92  0.43 0.38 0.37 0.44 | 0.496 0.321 | 1.806 3.955  mu 0.518
+  1.00  0.42 0.38 0.38 0.43 | 0.602 0.369 | 2.311 4.152  mu 0.533
+  strongest in spacetime: background phase 0.024 r/rc 0.380; mode (relative to max|dh|) phase 0.974 r/rc 0.375; mu peak phase 0 r/rc 0.425
+  mean |separation| from max mu: bg source 0.092, mode source 0.099
+## 2.3 leading rates when terms of the linear equation are multiplied: ray = dgb h'/2, scatter = (g-gb)dtheta/(2r), geom = (dg-dgb)theta/(2r)
+  ray      d rate/d factor at 1: 0.301 | x0.00: 2.434 x0.25: 2.482 x0.50: 2.538 x0.75: 2.602 x0.90: 2.644 x1.00: 2.673 x1.10: 2.704
+  scatter  d rate/d factor at 1: 0.549 | x0.00: 2.095 x0.25: 2.243 x0.50: 2.389 x0.75: 2.533 x0.90: 2.618 x1.00: 2.673 x1.10: 2.728
+  geom     d rate/d factor at 1: 2.072 | x0.00: 0.862 x0.25: 1.098 x0.50: 1.331 x0.75: 2.047 x0.90: 2.454 x1.00: 2.673 x1.10: 2.871
+  sum of the three derivatives 2.922, rate 2.673
+  test field on the fixed background (0,1,0)    [ 0.354  0.354 -0.    -0.003] [ 0.391+1.797j  0.391-1.797j -1.   +0.j     0.996+0.j   ]
+  no perturbed ray, no scatter (0,0,1)          [ 1.628 -0.    -0.513 -0.513] [16.533+0.j    -1.   +0.j    -0.169+0.377j -0.169-0.377j]
+  ray only (1,0,0)                              [ 0.207 -0.    -0.195 -0.508] [-1.428+0.j -1.   +0.j  0.715+0.j -0.417+0.j]
+  geometry terms only (1,0,1)                   [ 2.095 -0.    -0.035 -0.035] [36.9  +0.j    -1.   +0.j    -0.397+0.854j -0.397-0.854j]
+  transport only (0,0,0)                        [ 0.    -0.614 -0.631 -0.631] [-1.   +0.j    -0.347+0.j     0.052-0.333j  0.052+0.333j]
+  all three x0.5                                [ 1.101  0.    -0.131 -0.131] [ 6.664+0.j    -1.   +0.j     0.116+0.789j  0.116-0.789j]
+  all three x0.9                                [2.377 0.517 0.295 0.267] [59.972+0.j     2.437+0.j     1.662+0.j     0.214+1.569j]

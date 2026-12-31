@@ -1,0 +1,9 @@
+norm 1.005 1.15 [1.0, 3.0, 0.3, 1.1] 
+RIGOROUS defect 4.175e-21 K2 138.1 gamma1 23.53 bilinear 1.667 c 1924 Y 5.765e-19 : closes if beta < 1.501e+07
+beta = 1.195e+06 closes: True radius 1.378e-12
+2K in [7.6963085225 +/- 8.93e-11]  <a> in [0.6610134929 +/- 1.07e-11]
+needed 11783 missing 0 Z 0.95 B 714.4302090145035 COMPLETE
+constraint operator: beta 14289, change 3.972e-09, product 5.676e-05 -> invertible at the true solution
+grid minimum 0.4152, lower bound on |xi|<=1: 0.4044, extra loss for 1<|xi|<xi*: 0.5851
+at xi=+-1 lower bound 1.7517 -> outside >= 1.1666
+nonzero coefficient m=1 of w4: 0.531

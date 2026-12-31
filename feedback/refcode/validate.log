@@ -1,0 +1,49 @@
+1 convergence, amplitude x of threshold. K at labels 0.75,1.5,2.25,3; central time U(3); max |c|
+ x 0.30 N   129 diff to next: K 6.47e-07 U 1.45e-07  max|c| 1.41e-06 center 1.84e-06 
+ x 0.30 N   257 diff to next: K 3.18e-08 U 8.35e-09 order K 4.35 U 4.12 max|c| 1.12e-07 center 1.14e-07 order c 3.66
+ x 0.30 N   513 diff to next: K 1.09e-09 U 4.45e-10 order K 4.87 U 4.23 max|c| 8.26e-09 center 6.49e-09 order c 3.76
+ x 0.30 N  1025 diff to next: K 2.09e-12 U 2.15e-11 order K 9.02 U 4.37 max|c| 5.94e-10 center 3.57e-10 order c 3.80
+ x 0.90 N   129 diff to next: K 1.07e-05 U 3.60e-06  max|c| 2.19e-05 center 3.05e-05 
+ x 0.90 N   257 diff to next: K 4.89e-07 U 1.97e-07 order K 4.45 U 4.19 max|c| 2.01e-06 center 1.99e-06 order c 3.44
+ x 0.90 N   513 diff to next: K 1.40e-08 U 1.07e-08 order K 5.13 U 4.21 max|c| 1.60e-07 center 1.19e-07 order c 3.65
+ x 0.90 N  1025 diff to next: K 3.44e-10 U 5.49e-10 order K 5.35 U 4.28 max|c| 1.22e-08 center 6.82e-09 order c 3.71
+ x 0.99 N   129 diff to next: K 1.69e-05 U 9.42e-06  max|c| 5.26e-05 center 6.71e-05 
+ x 0.99 N   257 diff to next: K 7.24e-07 U 5.12e-07 order K 4.55 U 4.20 max|c| 3.28e-06 center 3.72e-06 order c 4.00
+ x 0.99 N   513 diff to next: K 1.85e-08 U 3.29e-08 order K 5.29 U 3.96 max|c| 2.68e-07 center 1.95e-07 order c 3.61
+ x 0.99 N  1025 diff to next: K 2.08e-09 U 2.16e-09 order K 3.15 U 3.92 max|c| 2.08e-08 center 1.14e-08 order c 3.68
+2 weak field: W=1-e^-K at arrival, series in s from ref (order 4) against exact K_2 kernel and W_4 formula, V=1
+ gauss    K2 exact 0.1104944361 ref 0.1104944242 0.1104944347 0.1104944360 | W4 formula(extrap) 0.02764752 ref 0.02765635 0.02765634 0.02765634
+ x        K2 exact 0.0416666667 ref 0.0416666667 0.0416666667 0.0416666667 | W4 formula(extrap) 0.00211822 ref 0.00214121 0.00214120 0.00214120
+ x^2      K2 exact 0.0777777778 ref 0.0777777754 0.0777777776 0.0777777778 | W4 formula(extrap) 0.00547716 ref 0.00558717 0.00558711 0.00558711
+ two opp  K2 exact 0.1356247833 ref 0.1356247280 0.1356247735 0.1356247824 | W4 formula(extrap) 0.04959394 ref 0.04959574 0.04959558 0.04959558
+ sin      K2 exact 0.7260987372 ref 0.7260892859 0.7260981156 0.7260987010 | W4 formula(extrap) 0.80565787 ref 0.80293744 0.80295543 0.80295674
+3 rate K_y in the cell next to the center, linear data h=b v on the first cone, b=1e-3: ratio to b^2 (v-y)/12. exact limit 1
+ dn  cells 1..6 [1.5    1.125  1.0556 1.0313 1.02   1.0139]
+ ref cells 1..6 [1. 1. 1. 1. 1. 1.]
+ only 2 rays left (cone 199): dn [1.5] ref [1.]
+ only 3 rays left (cone 198): dn [1.5   1.125] ref [1. 1.]
+ only 4 rays left (cone 197): dn [1.5    1.125  1.0556] ref [1. 1. 1.]
+ only 5 rays left (cone 196): dn [1.5    1.125  1.0556 1.0313] ref [1. 1. 1. 1.]
+ last cell, dn: b, max mu reported (limit 1/2); exact mu at the outer sphere for the same linear data; ref 2m/r from k of the exact cone
+  b*cell 0.01 dn 0.00000 exact 0.00000
+  b*cell 0.05 dn 0.00016 exact 0.00021
+  b*cell 0.15 dn 0.00140 exact 0.00187
+  b*cell 0.30 dn 0.00559 exact 0.00747
+  growth: b*cell=1,3,10,100 -> dn [np.float64(0.05875), np.float64(0.33767), np.float64(0.5), np.float64(0.5)] exact [0.07931, 0.49858, 0.95815, 0.9996]
+4 rate at y=0 against ODE integration (rtol 1e-12), h=0.9*s0*f, v=1.5,3
+  N 101 relative error -3.2508604808079156e-08 -4.077943538405293e-07
+  N 201 relative error -6.830744858632443e-10 -2.5487146837477326e-08
+  N 401 relative error -2.120659203797004e-11 -1.592942111550144e-09
+  N 801 relative error -9.167111514329918e-13 -9.950829049643062e-11
+5 near arrival, evolved data 0.9 of threshold: K_y(y,v)*12/(h_v(y,y)^2 (v-y)) for v-y = 1,2,4,8 cells; h_v from phi_x: h_v=2 phi_x at the center
+  N 401 y 0.6 [1.08648 1.15895 1.24664 1.3415  1.44347 1.55296 1.67044 1.7964 ]
+  N 401 y 1.2 [0.89309 0.7665  0.65692 0.55487 0.46069 0.37515 0.29902 0.23299]
+  N 401 y 1.8 [0.93197 0.85426 0.7865  0.72285 0.66293 0.60664 0.55388 0.50457]
+  N 1601 y 0.6 [1.01911 1.03748 1.05669 1.07629 1.09626 1.1166  1.13731 1.1584 ]
+  N 1601 y 1.2 [0.97034 0.9397  0.90991 0.88043 0.85126 0.82242 0.79391 0.76575]
+  N 1601 y 1.8 [0.98135 0.96207 0.94342 0.92503 0.90689 0.88899 0.87132 0.85389]
+6 mass flux on the ray v=3 (not used by the scheme): m(y)-m(0) against int r_v r k_u/(2 k^2) du, 0.9 of threshold; relative to m(0). And max |c| over all spheres
+  N 129 error 2.43e-05 m(0) 0.205683 max|c| 2.19e-05
+  N 257 error 1.23e-06 m(0) 0.205683 max|c| 2.01e-06
+  N 513 error 7.07e-08 m(0) 0.205683 max|c| 1.60e-07
+  N 1025 error 3.96e-09 m(0) 0.205683 max|c| 1.22e-08

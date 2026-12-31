@@ -1,0 +1,4 @@
+identities (all 0): 0 0
+kappa 0.7 n 0 orders 0..4 points 113 wrong signs 0 smallest scaled value 2.1e-19 | D^(n+1) at z=1.4e-7: -1218.0, times z^(n+1-kappa): -10.82
+kappa 2 n 2 orders 0..6 points 110 wrong signs 0 smallest scaled value 6.94e-29 | D^(n+1) at z=9.6e-8: -1.538e+9, times z^(n+1-kappa): -146.97
+kappa 3.6 n 3 orders 0..7 points 107 wrong signs 0 smallest scaled value 1.01e-38 | D^(n+1) at z=1.0e-7: 2.846e+7, times z^(n+1-kappa): 45407.0

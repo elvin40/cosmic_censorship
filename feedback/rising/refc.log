@@ -1,0 +1,7 @@
+known3  K12 P 10.483 a 0.750 k 0.000 c 0.014 min -0.001 osz 1.94 tail 8e-03 | K16 P 10.483 a 0.750 k 0.000 c 0.014 min -0.001 osz 1.94 tail 0e+00 | K20 P 10.483 a 0.750 k 0.000 c 0.014 min -0.001 osz 1.94 tail 0e+00
+known4  K12 P 13.962 a 0.811 k 0.000 c 0.001 min 0.001 osz 1.94 tail 8e-04 | K16 P 14.034 a 0.812 k 0.000 c 0.000 min 0.001 osz 2.06 tail 5e-05 | K20 P 14.080 a 0.813 k 0.000 c 0.000 min 0.002 osz 2.07 tail 7e-05
+known2  K12 P 7.792 a 0.665 k 0.000 c 0.001 min -0.003 osz 2.58 tail 2e-02 | K16 P 7.784 a 0.665 k 0.000 c 0.001 min -0.001 osz 2.53 tail 3e-04 | K20 P 7.783 a 0.665 k 0.000 c 0.001 min -0.001 osz 2.52 tail 3e-05
+new  K12 P 4.360 a 0.567 k 0.512 c 0.047 min -0.004 osz 2.83 tail 4e-02 | K16 P 4.352 a 0.567 k 0.513 c 0.039 min -0.003 osz 2.75 tail 1e-02 | K20 P 4.349 a 0.567 k 0.513 c 0.039 min -0.001 osz 2.75 tail 5e-04
+known1  K12 P 3.585 a 0.399 k 0.000 c 0.028 min -0.003 osz 3.07 tail 1e-02 | K16 P 3.552 a 0.396 k 0.000 c 0.025 min -0.002 osz 3.04 tail 7e-03 | K20 P 3.552 a 0.396 k 0.000 c 0.025 min -0.002 osz 3.04 tail 0e+00
+CD_37  K12 P 3.698 a 0.408 k -0.000 c 0.042 min -0.007 osz 3.10 tail 2e-02 | K16 P 3.621 a 0.401 k -0.000 c 0.033 min -0.001 osz 3.08 tail 1e-02 | K20 P 3.606 a 0.400 k -0.000 c 0.031 min -0.002 osz 3.04 tail 4e-03
+CD_40  K12 P 3.707 a 0.409 k 0.000 c 0.042 min -0.006 osz 3.08 tail 2e-02 | K16 P 3.664 a 0.405 k 0.000 c 0.036 min -0.002 osz 3.06 tail 8e-03 | K20 P 3.649 a 0.404 k 0.000 c 0.032 min -0.005 osz 3.02 tail 4e-03

@@ -1,0 +1,8 @@
+kap 0.70000 n=0 orders<=3 all signs positive: True (min scaled 1.33e-11)  coefficient c -5.8601, sign*(-1)^(n+1) = +1
+kap 1.35922 n=1 orders<=4 all signs positive: True (min scaled 4.08e-16)  coefficient c 28.938, sign*(-1)^(n+1) = +1
+kap 1.80000 n=1 orders<=4 all signs positive: True (min scaled 1.32e-15)  coefficient c 121.9, sign*(-1)^(n+1) = +1
+kap 2.29901 n=2 orders<=5 all signs positive: True (min scaled 1.51e-19)  coefficient c -258.51, sign*(-1)^(n+1) = +1
+kap 3.26600 n=3 orders<=6 all signs positive: True (min scaled 4.93e-22)  coefficient c 1914.7, sign*(-1)^(n+1) = +1
+kap 5.23100 n=5 orders<=8 all signs positive: True (min scaled 1.79e-33)  coefficient c 77714, sign*(-1)^(n+1) = +1
+kap 7.21260 n=7 orders<=10 all signs positive: True (min scaled 7.58e-39)  coefficient c 2.5071e+06, sign*(-1)^(n+1) = +1
+kap 14.18600 n=14 orders<=17 all signs positive: False (min scaled -3.90e-43)  coefficient c -2.1229e+11, sign*(-1)^(n+1) = +1

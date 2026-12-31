@@ -1,0 +1,80 @@
+25 l=-0.045 rad0=1.5e-06 width=1.2e+00 27s
+50 l=-0.062 rad0=1.5e-06 width=1.2e+00 49s
+75 l=-0.086 rad0=1.6e-06 width=1.2e+00 68s
+100 l=-0.119 rad0=1.7e-06 width=1.2e+00 88s
+125 l=-0.161 rad0=1.8e-06 width=1.2e+00 108s
+150 l=-0.217 rad0=2.0e-06 width=1.2e+00 127s
+175 l=-0.289 rad0=2.3e-06 width=1.2e+00 146s
+200 l=-0.378 rad0=2.7e-06 width=1.2e+00 166s
+225 l=-0.486 rad0=3.4e-06 width=1.2e+00 186s
+250 l=-0.616 rad0=4.3e-06 width=1.2e+00 205s
+275 l=-0.770 rad0=5.6e-06 width=1.2e+00 225s
+300 l=-0.949 rad0=7.5e-06 width=1.2e+00 245s
+325 l=-1.145 rad0=1.0e-05 width=1.2e+00 265s
+350 l=-1.339 rad0=1.4e-05 width=1.2e+00 285s
+375 l=-1.561 rad0=1.8e-05 width=1.2e+00 305s
+400 l=-1.820 rad0=2.6e-05 width=1.2e+00 326s
+425 l=-2.114 rad0=3.6e-05 width=1.2e+00 346s
+450 l=-2.444 rad0=5.0e-05 width=1.2e+00 367s
+475 l=-2.806 rad0=7.0e-05 width=1.2e+00 388s
+500 l=-3.198 rad0=9.8e-05 width=1.2e+00 409s
+525 l=-3.615 rad0=1.3e-04 width=1.2e+00 429s
+550 l=-4.049 rad0=1.8e-04 width=1.2e+00 450s
+575 l=-4.494 rad0=2.3e-04 width=1.2e+00 472s
+600 l=-4.949 rad0=2.9e-04 width=1.2e+00 493s
+625 l=-5.408 rad0=3.6e-04 width=1.2e+00 515s
+650 l=-5.871 rad0=4.4e-04 width=1.2e+00 537s
+675 l=-6.335 rad0=5.2e-04 width=1.2e+00 559s
+700 l=-6.799 rad0=6.1e-04 width=1.2e+00 582s
+725 l=-7.263 rad0=7.0e-04 width=1.2e+00 603s
+750 l=-7.724 rad0=7.9e-04 width=1.2e+00 625s
+775 l=-8.184 rad0=8.8e-04 width=1.2e+00 647s
+800 l=-8.641 rad0=9.8e-04 width=1.2e+00 669s
+825 l=-9.096 rad0=1.1e-03 width=1.2e+00 690s
+850 l=-9.547 rad0=1.2e-03 width=1.2e+00 710s
+875 l=-9.996 rad0=1.3e-03 width=1.2e+00 731s
+900 l=-10.442 rad0=1.4e-03 width=1.2e+00 753s
+925 l=-10.884 rad0=1.4e-03 width=1.2e+00 775s
+950 l=-11.324 rad0=1.5e-03 width=1.2e+00 795s
+975 l=-11.761 rad0=1.6e-03 width=1.2e+00 816s
+1000 l=-12.194 rad0=1.7e-03 width=1.2e+00 836s
+1025 l=-12.624 rad0=1.8e-03 width=1.2e+00 857s
+1050 l=-13.052 rad0=1.9e-03 width=1.2e+00 877s
+1075 l=-13.476 rad0=2.0e-03 width=1.2e+00 898s
+1100 l=-13.897 rad0=2.1e-03 width=1.2e+00 919s
+1125 l=-14.315 rad0=2.2e-03 width=1.2e+00 939s
+1150 l=-14.730 rad0=2.3e-03 width=1.2e+00 959s
+1175 l=-15.142 rad0=2.3e-03 width=1.2e+00 979s
+1200 l=-15.552 rad0=2.4e-03 width=1.2e+00 999s
+1225 l=-15.958 rad0=2.5e-03 width=1.2e+00 1019s
+1250 l=-16.361 rad0=2.6e-03 width=1.2e+00 1039s
+1275 l=-16.761 rad0=2.7e-03 width=1.2e+00 1059s
+1300 l=-17.159 rad0=2.8e-03 width=1.2e+00 1078s
+1325 l=-17.553 rad0=2.8e-03 width=1.2e+00 1098s
+1350 l=-17.945 rad0=2.9e-03 width=1.2e+00 1118s
+1375 l=-18.334 rad0=3.0e-03 width=1.2e+00 1138s
+1400 l=-18.720 rad0=3.1e-03 width=1.2e+00 1158s
+1425 l=-19.103 rad0=3.2e-03 width=1.2e+00 1178s
+1450 l=-19.483 rad0=3.2e-03 width=1.2e+00 1197s
+1475 l=-19.861 rad0=3.3e-03 width=1.2e+00 1217s
+1500 l=-20.236 rad0=3.4e-03 width=1.2e+00 1237s
+1525 l=-20.608 rad0=3.5e-03 width=1.2e+00 1257s
+1550 l=-20.977 rad0=3.5e-03 width=1.2e+00 1276s
+1575 l=-21.344 rad0=3.6e-03 width=1.2e+00 1296s
+1600 l=-21.708 rad0=3.7e-03 width=1.2e+00 1316s
+1625 l=-22.069 rad0=3.7e-03 width=1.2e+00 1335s
+1650 l=-22.428 rad0=3.8e-03 width=1.2e+00 1355s
+1675 l=-22.783 rad0=3.9e-03 width=1.2e+00 1374s
+1700 l=-23.137 rad0=4.0e-03 width=1.2e+00 1394s
+1725 l=-23.487 rad0=4.0e-03 width=1.2e+00 1414s
+1750 l=-23.836 rad0=4.1e-03 width=1.2e+00 1433s
+Traceback (most recent call last):
+  File "<repo>/k_selfsimilar/proof/cert_iv.py", line 368, in <module>
+    else: run(sys.argv[1], sys.argv[2], sys.argv[3], int(sys.argv[4]) if len(sys.argv) > 4 else 6, float(sys.argv[5]) if len(sys.argv) > 5 else -20.0)
+          ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/k_selfsimilar/proof/cert_iv.py", line 330, in run
+    out = cone(p, piv, U, cur_l())
+  File "<repo>/k_selfsimilar/proof/cert_iv.py", line 244, in cone
+    assert Hb > 0                                                                # needed for Phi(0) in Phi(t_e) + [0, Hbar eps]
+           ^^^^^^
+AssertionError

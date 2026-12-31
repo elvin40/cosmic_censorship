@@ -1,0 +1,46 @@
+N 160 ## 3.2 scale invariance (the background field changes sign, so C must change sign): C for the same l/r_cone and r0/r_cone=.3 at injection time T and T+Delta/2 (direct runs)
+   phase 0.000  [-0.2679 -0.3246 -0.1544] [0.265  0.3206 0.1521]
+   phase 0.125  [-0.3287 -0.2986 -0.0595] [0.3282 0.2962 0.0571]
+   phase 0.250  [-0.145   0.0015  0.139 ] [ 0.1355 -0.0116 -0.144 ]
+   phase 0.375  [0.5576 0.5674 0.3751] [-0.5627 -0.5708 -0.3756]
+   phase 0.500  [0.8113 0.8881 0.5171] [-0.812  -0.8888 -0.5164]
+   phase 0.625  [0.3505 0.6563 0.4793] [-0.3433 -0.6489 -0.475 ]
+   phase 0.750  [0.1186 0.3123 0.311 ] [-0.1142 -0.3047 -0.3045]
+   phase 0.875  [0.1292 0.2155 0.1744] [-0.1251 -0.2087 -0.1684]
+  largest difference relative to the largest C of the phase: 0.070, median 0.0099
+ arrival phase scan: r0*a = (u*-u_arrival), l=s*(u*-u_arrival), injected 1.2 in T before arrival. C_arr: growing perturbation in max|dmu| units scaled to the arrival time
+   arrival phase 0.000 r0/rc 0.307 max mu at arrival 0.533 |  s=0.05:   0.946 s=0.10:   1.914 s=0.20:   3.714 s=0.40:   5.626
+   arrival phase 0.083 r0/rc 0.299 max mu at arrival 0.520 |  s=0.05:   3.945 s=0.10:   7.172 s=0.20:  10.723 s=0.40:  11.327
+   arrival phase 0.167 r0/rc 0.284 max mu at arrival 0.491 |  s=0.05:   5.295 s=0.10:   9.779 s=0.20:  14.960 s=0.40:  15.579
+   arrival phase 0.250 r0/rc 0.269 max mu at arrival 0.453 |  s=0.05:   4.465 s=0.10:   8.723 s=0.20:  15.163 s=0.40:  17.955
+   arrival phase 0.333 r0/rc 0.257 max mu at arrival 0.410 |  s=0.05:   2.987 s=0.10:   6.035 s=0.20:  11.935 s=0.40:  17.672
+   arrival phase 0.417 r0/rc 0.251 max mu at arrival 0.360 |  s=0.05:   1.884 s=0.10:   3.806 s=0.20:   7.837 s=0.40:  14.348
+   arrival phase 0.500 r0/rc 0.254 max mu at arrival 0.303 |  s=0.05:   1.305 s=0.10:   2.617 s=0.20:   5.281 s=0.40:  10.262
+   arrival phase 0.583 r0/rc 0.265 max mu at arrival 0.330 |  s=0.05:   1.140 s=0.10:   2.266 s=0.20:   4.426 s=0.40:   7.946
+   arrival phase 0.667 r0/rc 0.281 max mu at arrival 0.378 |  s=0.05:   1.265 s=0.10:   2.493 s=0.20:   4.695 s=0.40:   7.359
+   arrival phase 0.750 r0/rc 0.296 max mu at arrival 0.429 |  s=0.05:   1.543 s=0.10:   2.997 s=0.20:   5.323 s=0.40:   6.802
+   arrival phase 0.833 r0/rc 0.305 max mu at arrival 0.479 |  s=0.05:   1.742 s=0.10:   3.281 s=0.20:   5.203 s=0.40:   4.775
+   arrival phase 0.917 r0/rc 0.308 max mu at arrival 0.518 |  s=0.05:   1.264 s=0.10:   2.192 s=0.20:   2.595 s=0.40:   0.479
+  most effective arrival phase per s: [(0.05, 0.167), (0.1, 0.167), (0.2, 0.25), (0.4, 0.25)]  correlation of |C_arr| with max mu: [0.34, 0.3, 0.16, -0.22]  max/min of |C_arr|: [5.6, 5.1, 5.8, 37.5]
+## 3.3 trains: distance to the cone d_n=0.45*rho^n, width l_n=0.12*rho^n, amplitude q^n in dphi
+ rho=exp(-0.612 Delta/2)=0.348 INSIDE: c_n (projection) 4.97e-01 4.33e-03 -4.58e-04 2.75e-05 2.02e-06 -1.69e-06  ratios [ 0.0087 -0.1058 -0.06    0.0734 -0.8353]  predicted |ratio| rho^((lam-1)/0.612) = 0.0566
+    q=0.5: |sum of n bumps|/|largest single bump so far|  [1. 1. 1. 1. 1. 1.]  |sum|/|c_0| [1. 1. 1. 1. 1. 1.]
+    q=1.0: |sum of n bumps|/|largest single bump so far|  [1.   1.01 1.01 1.01 1.01 1.01]  |sum|/|c_0| [1.   1.01 1.01 1.01 1.01 1.01]
+    q=5.0: |sum of n bumps|/|largest single bump so far|  [1.   1.04 1.02 1.03 1.03 1.02]  |sum|/|c_0| [1.   1.04 1.02 1.03 1.03 1.02]
+    q=17.8: |sum of n bumps|/|largest single bump so far|  [1.   1.16 0.86 1.18 1.58 0.74]  |sum|/|c_0| [1.   1.16 0.86 1.18 1.58 4.48]
+    q=40.0: |sum of n bumps|/|largest single bump so far|  [1.   1.35 0.09 0.96 1.33 0.96]  |sum|/|c_0| [1.0000e+00 1.3500e+00 1.3000e-01 3.4100e+00 1.3810e+01 3.3355e+02]
+ rho=exp(-Delta/2)=0.179 INSIDE: c_n (projection) 4.97e-01 2.62e-03 1.75e-05 -1.13e-06 -2.26e-06 -5.22e-07  ratios [ 0.0053  0.0066 -0.0647  2.0056  0.2308]  predicted |ratio| rho^((lam-1)/0.612) = 0.0092
+    q=0.5: |sum of n bumps|/|largest single bump so far|  [1. 1. 1. 1. 1. 1.]  |sum|/|c_0| [1. 1. 1. 1. 1. 1.]
+    q=1.0: |sum of n bumps|/|largest single bump so far|  [1.   1.01 1.01 1.01 1.01 1.01]  |sum|/|c_0| [1.   1.01 1.01 1.01 1.01 1.01]
+    q=5.0: |sum of n bumps|/|largest single bump so far|  [1.   1.03 1.03 1.03 1.02 1.02]  |sum|/|c_0| [1.   1.03 1.03 1.03 1.02 1.02]
+    q=17.8: |sum of n bumps|/|largest single bump so far|  [1.   1.09 1.11 1.09 0.64 0.66]  |sum|/|c_0| [1.   1.09 1.11 1.09 0.64 1.24]
+    q=40.0: |sum of n bumps|/|largest single bump so far|  [1.   1.21 1.27 1.12 0.9  1.1 ]  |sum|/|c_0| [  1.     1.21   1.27   1.12  10.54 118.2 ]
+  direct runs, single inside bumps n=0..3 (rho=0.348): 5.02e-01 4.44e-03 -4.63e-04 2.85e-05  three bumps in one run q=5: 0.5024221251062692
+   train of 4 with q=5 in one direct run: 5.1660e-01, sum of singles 5.1660e-01
+ OUTSIDE, compact support l_n=0.9 d_n, direct C: [np.float64(1.44393409216131e-08), np.float64(3.003983642069491e-10), np.float64(1.2355868671269285e-08)]  (projection: exactly 0)
+ OUTSIDE exterior response, Gaussian l_n=.12 rho^n: largest |dtheta| on 1<r/rc<2 after emission, per unit a, and the T at which it occurs
+    n=0: overall max 12.440 at dT 0.72; max after dT>0 half echoes 12.4400 at 0.72
+    n=1: overall max 41.408 at dT 2.22; max after dT>1 half echoes 41.4077 at 2.22
+    n=2: overall max 184.024 at dT 3.85; max after dT>2 half echoes 184.0237 at 3.85
+    n=3: overall max 932.803 at dT 5.52; max after dT>3 half echoes 932.8030 at 5.52
+    response ratios [3.329 4.444 5.069]  predicted 1/rho^(1+0.388/0.612) = 5.599; so the exterior response of the train stays level at q = 0.179 and falls for smaller q

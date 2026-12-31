@@ -1,0 +1,49 @@
+<repo>/feedback/limits/leave.py:39: RuntimeWarning: divide by zero encountered in log
+  s=np.log(Rr[q]/Rr[q,n]);m=slice(n-2,n+3);A.append((float(-np.log(Rr[q,n])),float(np.polyfit(s[m],T[q][m],2)[1]),float(1-v[i])))
+<repo>/feedback/limits/leave.py:39: RuntimeWarning: divide by zero encountered in log
+  s=np.log(Rr[q]/Rr[q,n]);m=slice(n-2,n+3);A.append((float(-np.log(Rr[q,n])),float(np.polyfit(s[m],T[q][m],2)[1]),float(1-v[i])))
+<repo>/feedback/limits/leave.py:39: RuntimeWarning: divide by zero encountered in log
+  s=np.log(Rr[q]/Rr[q,n]);m=slice(n-2,n+3);A.append((float(-np.log(Rr[q,n])),float(np.polyfit(s[m],T[q][m],2)[1]),float(1-v[i])))
+<repo>/feedback/limits/leave.py:39: RuntimeWarning: divide by zero encountered in log
+  s=np.log(Rr[q]/Rr[q,n]);m=slice(n-2,n+3);A.append((float(-np.log(Rr[q,n])),float(np.polyfit(s[m],T[q][m],2)[1]),float(1-v[i])))
+<repo>/feedback/limits/leave.py:39: RuntimeWarning: divide by zero encountered in log
+  s=np.log(Rr[q]/Rr[q,n]);m=slice(n-2,n+3);A.append((float(-np.log(Rr[q,n])),float(np.polyfit(s[m],T[q][m],2)[1]),float(1-v[i])))
+<repo>/feedback/limits/leave.py:39: RuntimeWarning: divide by zero encountered in log
+  s=np.log(Rr[q]/Rr[q,n]);m=slice(n-2,n+3);A.append((float(-np.log(Rr[q,n])),float(np.polyfit(s[m],T[q][m],2)[1]),float(1-v[i])))
+<repo>/feedback/limits/leave.py:39: RuntimeWarning: divide by zero encountered in log
+  s=np.log(Rr[q]/Rr[q,n]);m=slice(n-2,n+3);A.append((float(-np.log(Rr[q,n])),float(np.polyfit(s[m],T[q][m],2)[1]),float(1-v[i])))
+<repo>/feedback/limits/leave.py:39: RuntimeWarning: divide by zero encountered in log
+  s=np.log(Rr[q]/Rr[q,n]);m=slice(n-2,n+3);A.append((float(-np.log(Rr[q,n])),float(np.polyfit(s[m],T[q][m],2)[1]),float(1-v[i])))
+<repo>/feedback/limits/leave.py:25: RuntimeWarning: divide by zero encountered in log
+  s=np.log(R/R[n]);g=np.isfinite(s);x=np.linspace(smin,.02,45)
+<repo>/feedback/limits/leave.py:25: RuntimeWarning: divide by zero encountered in log
+  s=np.log(R/R[n]);g=np.isfinite(s);x=np.linspace(smin,.02,45)
+<repo>/feedback/limits/leave.py:25: RuntimeWarning: divide by zero encountered in log
+  s=np.log(R/R[n]);g=np.isfinite(s);x=np.linspace(smin,.02,45)
+<repo>/feedback/limits/leave.py:25: RuntimeWarning: divide by zero encountered in log
+  s=np.log(R/R[n]);g=np.isfinite(s);x=np.linspace(smin,.02,45)
+<repo>/feedback/limits/leave.py:25: RuntimeWarning: divide by zero encountered in log
+  s=np.log(R/R[n]);g=np.isfinite(s);x=np.linspace(smin,.02,45)
+<repo>/feedback/limits/leave.py:25: RuntimeWarning: divide by zero encountered in log
+  s=np.log(R/R[n]);g=np.isfinite(s);x=np.linspace(smin,.02,45)
+<repo>/feedback/limits/leave.py:25: RuntimeWarning: divide by zero encountered in log
+  s=np.log(R/R[n]);g=np.isfinite(s);x=np.linspace(smin,.02,45)
+<repo>/feedback/limits/leave.py:25: RuntimeWarning: divide by zero encountered in log
+  s=np.log(R/R[n]);g=np.isfinite(s);x=np.linspace(smin,.02,45)
+<repo>/feedback/limits/leave.py:39: RuntimeWarning: divide by zero encountered in log
+  s=np.log(Rr[q]/Rr[q,n]);m=slice(n-2,n+3);A.append((float(-np.log(Rr[q,n])),float(np.polyfit(s[m],T[q][m],2)[1]),float(1-v[i])))
+<repo>/feedback/limits/leave.py:39: RuntimeWarning: divide by zero encountered in log
+  s=np.log(Rr[q]/Rr[q,n]);m=slice(n-2,n+3);A.append((float(-np.log(Rr[q,n])),float(np.polyfit(s[m],T[q][m],2)[1]),float(1-v[i])))
+<repo>/feedback/limits/leave.py:39: RuntimeWarning: divide by zero encountered in log
+  s=np.log(Rr[q]/Rr[q,n]);m=slice(n-2,n+3);A.append((float(-np.log(Rr[q,n])),float(np.polyfit(s[m],T[q][m],2)[1]),float(1-v[i])))
+<repo>/feedback/limits/leave.py:39: RuntimeWarning: divide by zero encountered in log
+  s=np.log(Rr[q]/Rr[q,n]);m=slice(n-2,n+3);A.append((float(-np.log(Rr[q,n])),float(np.polyfit(s[m],T[q][m],2)[1]),float(1-v[i])))
+<repo>/feedback/limits/leave.py:39: RuntimeWarning: divide by zero encountered in log
+  s=np.log(Rr[q]/Rr[q,n]);m=slice(n-2,n+3);A.append((float(-np.log(Rr[q,n])),float(np.polyfit(s[m],T[q][m],2)[1]),float(1-v[i])))
+<repo>/feedback/limits/leave.py:39: RuntimeWarning: divide by zero encountered in log
+  s=np.log(Rr[q]/Rr[q,n]);m=slice(n-2,n+3);A.append((float(-np.log(Rr[q,n])),float(np.polyfit(s[m],T[q][m],2)[1]),float(1-v[i])))
+<repo>/feedback/limits/leave.py:39: RuntimeWarning: divide by zero encountered in log
+  s=np.log(Rr[q]/Rr[q,n]);m=slice(n-2,n+3);A.append((float(-np.log(Rr[q,n])),float(np.polyfit(s[m],T[q][m],2)[1]),float(1-v[i])))
+<repo>/feedback/limits/leave.py:39: RuntimeWarning: divide by zero encountered in log
+  s=np.log(Rr[q]/Rr[q,n]);m=slice(n-2,n+3);A.append((float(-np.log(Rr[q,n])),float(np.polyfit(s[m],T[q][m],2)[1]),float(1-v[i])))
+$PY leave.py  467.91s user 3.22s system 368% cpu 2:07.82 total

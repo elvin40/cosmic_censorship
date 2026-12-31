@@ -1,0 +1,32 @@
+control N 300 delta 1e-01: max|K| at beta/pi=.01,.02,.05,.1,.2,.5,1: inf inf 1.99 1.79 1.49 0.92 0.63 | breakdown below beta = 0.0398 pi
+control N 300 delta 1e-02: max|K| at beta/pi=.01,.02,.05,.1,.2,.5,1: inf inf inf 2.25 1.98 1.56 1.37 | breakdown below beta = 0.0574 pi
+control N 300 delta 1e-03: max|K| at beta/pi=.01,.02,.05,.1,.2,.5,1: inf inf inf 3.31 2.93 2.43 2.21 | breakdown below beta = 0.0554 pi
+control N 300 delta 1e-04: max|K| at beta/pi=.01,.02,.05,.1,.2,.5,1: inf inf inf 3.41 3.14 2.72 2.55 | breakdown below beta = 0.0628 pi
+control N 300 delta 1e-05: max|K| at beta/pi=.01,.02,.05,.1,.2,.5,1: inf inf inf 4.32 3.96 3.49 3.28 | breakdown below beta = 0.0549 pi
+pair N 300 delta 1e-01: max|K| at beta/pi=.01,.02,.05,.1,.2,.5,1: inf inf inf 1.79 1.52 0.99 0.68 | breakdown below beta = 0.0572 pi
+pair N 300 delta 1e-02: max|K| at beta/pi=.01,.02,.05,.1,.2,.5,1: inf inf inf 2.18 1.96 1.55 1.36 | breakdown below beta = 0.0738 pi
+pair N 300 delta 1e-03: max|K| at beta/pi=.01,.02,.05,.1,.2,.5,1: inf inf inf 2.60 2.35 1.97 1.81 | breakdown below beta = 0.0612 pi
+pair N 300 delta 1e-04: max|K| at beta/pi=.01,.02,.05,.1,.2,.5,1: inf inf inf 3.32 3.08 2.71 2.53 | breakdown below beta = 0.0630 pi
+pair N 300 delta 1e-05: max|K| at beta/pi=.01,.02,.05,.1,.2,.5,1: inf inf inf 3.71 3.47 3.06 2.87 | breakdown below beta = 0.0686 pi
+control N 600 delta 1e-01: max|K| at beta/pi=.01,.02,.05,.1,.2,.5,1: inf inf 1.97 1.80 1.49 0.92 0.63 | breakdown below beta = 0.0221 pi
+control N 600 delta 1e-02: max|K| at beta/pi=.01,.02,.05,.1,.2,.5,1: inf inf 2.55 2.29 1.99 1.56 1.36 | breakdown below beta = 0.0311 pi
+control N 600 delta 1e-03: max|K| at beta/pi=.01,.02,.05,.1,.2,.5,1: inf inf 3.61 3.31 2.93 2.42 2.20 | breakdown below beta = 0.0295 pi
+control N 600 delta 1e-04: max|K| at beta/pi=.01,.02,.05,.1,.2,.5,1: inf inf 3.76 3.48 3.16 2.72 2.55 | breakdown below beta = 0.0350 pi
+control N 600 delta 1e-05: max|K| at beta/pi=.01,.02,.05,.1,.2,.5,1: inf inf 4.64 4.32 3.96 3.48 3.27 | breakdown below beta = 0.0312 pi
+pair N 600 delta 1e-01: max|K| at beta/pi=.01,.02,.05,.1,.2,.5,1: inf inf 2.52 1.77 1.53 1.00 0.69 | breakdown below beta = 0.0402 pi
+pair N 600 delta 1e-02: max|K| at beta/pi=.01,.02,.05,.1,.2,.5,1: inf inf inf 2.29 2.01 1.57 1.36 | breakdown below beta = 0.0534 pi
+pair N 600 delta 1e-03: max|K| at beta/pi=.01,.02,.05,.1,.2,.5,1: inf inf 2.87 2.62 2.33 1.95 1.83 | breakdown below beta = 0.0300 pi
+pair N 600 delta 1e-04: max|K| at beta/pi=.01,.02,.05,.1,.2,.5,1: inf inf 3.66 3.34 3.09 2.70 2.52 | breakdown below beta = 0.0344 pi
+pair N 600 delta 1e-05: max|K| at beta/pi=.01,.02,.05,.1,.2,.5,1: inf inf 4.04 3.78 3.47 3.04 2.85 | breakdown below beta = 0.0371 pi
+control N 500 s 1.10 code 0 V 1.119474 K(V-y=3e-01 1e-01 3e-02 1e-02 3e-03 1e-03 3e-04): 0.063 0.115 0.128 0.145 0.153 0.155 0.156 local slopes 0.045 0.012 0.015 0.006 0.002 0.001
+control N 500 s 1.30 code 0 V 0.879976 K(V-y=3e-01 1e-01 3e-02 1e-02 3e-03 1e-03 3e-04): 0.003 0.073 0.127 0.144 0.149 0.150 0.151 local slopes 0.061 0.047 0.014 0.004 0.001 0.000
+control N 500 s 1.80 code 0 V 0.540827 K(V-y=3e-01 1e-01 3e-02 1e-02 3e-03 1e-03 3e-04): 0.000 0.000 0.002 0.003 0.003 0.003 0.003 local slopes 0.000 0.001 0.001 0.000 0.000 0.000
+pair N 500 s 1.10 code 0 V 0.976960 K(V-y=3e-01 1e-01 3e-02 1e-02 3e-03 1e-03 3e-04): 0.029 0.112 0.109 0.115 0.118 0.119 0.120 local slopes 0.072 -0.003 0.005 0.003 0.001 0.000
+pair N 500 s 1.30 code 0 V 0.747784 K(V-y=3e-01 1e-01 3e-02 1e-02 3e-03 1e-03 3e-04): 0.000 0.035 0.079 0.097 0.103 0.105 0.105 local slopes 0.030 0.039 0.015 0.005 0.002 0.001
+pair N 500 s 1.80 code 0 V 0.415951 K(V-y=3e-01 1e-01 3e-02 1e-02 3e-03 1e-03 3e-04): 0.000 0.000 0.000 0.000 0.001 0.001 0.001 local slopes 0.000 0.000 0.000 0.000 0.000 0.000
+control N 1000 s 1.10 code 0 V 1.119263 K(V-y=3e-01 1e-01 3e-02 1e-02 3e-03 1e-03 3e-04): 0.063 0.115 0.128 0.145 0.152 0.155 0.156 local slopes 0.045 0.012 0.015 0.006 0.002 0.001
+control N 1000 s 1.30 code 0 V 0.879815 K(V-y=3e-01 1e-01 3e-02 1e-02 3e-03 1e-03 3e-04): 0.003 0.073 0.127 0.144 0.149 0.150 0.151 local slopes 0.061 0.047 0.014 0.004 0.001 0.000
+control N 1000 s 1.80 code 0 V 0.541144 K(V-y=3e-01 1e-01 3e-02 1e-02 3e-03 1e-03 3e-04): 0.000 0.000 0.002 0.003 0.003 0.003 0.003 local slopes 0.000 0.001 0.001 0.000 0.000 0.000
+pair N 1000 s 1.10 code 0 V 0.976781 K(V-y=3e-01 1e-01 3e-02 1e-02 3e-03 1e-03 3e-04): 0.029 0.112 0.109 0.114 0.118 0.119 0.119 local slopes 0.072 -0.003 0.005 0.003 0.001 0.000
+pair N 1000 s 1.30 code 0 V 0.746851 K(V-y=3e-01 1e-01 3e-02 1e-02 3e-03 1e-03 3e-04): 0.000 0.034 0.079 0.096 0.102 0.104 0.105 local slopes 0.030 0.038 0.015 0.005 0.002 0.001
+pair N 1000 s 1.80 code 0 V 0.416762 K(V-y=3e-01 1e-01 3e-02 1e-02 3e-03 1e-03 3e-04): 0.000 0.000 0.000 0.000 0.001 0.001 0.001 local slopes 0.000 0.000 0.000 0.000 0.000 0.000

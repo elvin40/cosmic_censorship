@@ -1,0 +1,87 @@
+I' on I=0: -K*(3*K - 1)*(w - 1)*(2*w + 1)/((K - 1)**2*(w + 1)**2)
+K=0.0001 max I=-3.335e-08 max w=0.003893 kc(1+kap)/lam0=0.999943 ok=True
+K=0.0003 max I=-1.000e-07 max w=0.011636 kc(1+kap)/lam0=1.00025 ok=True
+K=0.001 max I=-3.332e-07 max w=0.038291 kc(1+kap)/lam0=1.00098 ok=True
+K=0.05 max I=-1.571e-05 max w=0.873278 kc(1+kap)/lam0=1.0403 ok=True
+K=0.1 max I=-2.882e-05 max w=0.987622 kc(1+kap)/lam0=1.05398 ok=True
+K=0.15 max I=-3.808e-05 max w=0.999118 kc(1+kap)/lam0=1.02635 ok=True
+K=0.2 max I=-1.061e-05 max w=0.999958 kc(1+kap)/lam0=0.934862 ok=True
+K=0.25 max I=-4.012e-07 max w=0.999999 kc(1+kap)/lam0=0.743097 ok=True
+K=0.3 max I=-5.954e-09 max w=1.000000 kc(1+kap)/lam0=0.387088 ok=True
+K=0.33 max I=-6.319e-11 max w=1.000000 kc(1+kap)/lam0=0.0461597 ok=True
+K=0.333 max I=-4.989e-12 max w=1.000000 kc(1+kap)/lam0=0.0047026 ok=True
+K=0.3333 max I=-4.872e-13 max w=1.000000 kc(1+kap)/lam0=0.000471141 ok=True
+K=0.33333 max I=-4.856e-14 max w=1.000000 kc(1+kap)/lam0=4.71229e-05 ok=True
+grid 75 failures 0
+control K 0.3334 C= -0.0009428699575809779
+control K 0.34 C= -0.09830374836299406
+control K 0.4 C= -1.540899399519912
+K=0.01: F(-1)=-0.0189672 formula -0.0189629 | F(-K)=0.933332 formula 0.933297 beta2(-K)=-0.09734 | F(-q)=-0.0095787 | root -0.97981311 scan -0.97981011
+   sigma0=-0.990 second difference/F: -1.5e-07, slope 0.9396
+   sigma0=-0.010 second difference/F: 2.5e-11, slope 0.9684
+   sigma0=0.000 second difference/F: 2.4e-11, slope 0.9684
+   sigma0=0.010 second difference/F: 2.3e-11, slope 0.9684
+   sigma0=-0.500 second difference/F: -9.5e-05, slope 0.7463
+   sign changes: [(np.float64(-1.0), np.float64(-0.975))]
+   s=10 D=0.967402 Ainf=0.969065 (D-A)*s/log s=-0.0072 beta2*s/log s=-0.1036 gamma2=-0.75688
+   s=100 D=0.966951 Ainf=0.969065 (D-A)*s/log s=-0.0459 beta2*s/log s=-0.0986 gamma2=-0.95289
+   s=1000 D=0.949669 Ainf=0.969065 (D-A)*s/log s=-2.8079 beta2*s/log s=-0.0970 gamma2=-0.98316
+   s=5000 D=0.875958 Ainf=0.969065 (D-A)*s/log s=-54.6584 beta2*s/log s=-0.0929 gamma2=-0.94915
+K=0.03: F(-1)=-0.0510429 formula -0.0510312 | F(-K)=0.810287 formula 0.810264 beta2(-K)=-0.1598 | F(-q)=-0.026334 | root -0.93848084 scan -0.93847551
+   sigma0=-0.970 second difference/F: -1.5e-07, slope 0.8298
+   sigma0=-0.030 second difference/F: 9.7e-11, slope 0.9075
+   sigma0=0.000 second difference/F: 8.6e-11, slope 0.9077
+   sigma0=0.030 second difference/F: 7.6e-11, slope 0.9079
+   sigma0=-0.500 second difference/F: -7.2e-05, slope 0.7598
+   sign changes: [(np.float64(-0.95), np.float64(-0.925))]
+   s=10 D=0.905825 Ainf=0.910157 (D-A)*s/log s=-0.0188 beta2*s/log s=-0.1685 gamma2=-0.76309
+   s=100 D=0.907836 Ainf=0.910157 (D-A)*s/log s=-0.0504 beta2*s/log s=-0.1604 gamma2=-0.95441
+   s=1000 D=0.891539 Ainf=0.910157 (D-A)*s/log s=-2.6953 beta2*s/log s=-0.1578 gamma2=-0.98321
+   s=5000 D=0.820993 Ainf=0.910157 (D-A)*s/log s=-52.3439 beta2*s/log s=-0.1510 gamma2=-0.94822
+K=0.1: F(-1)=-0.112853 formula -0.112819 | F(-K)=0.472343 formula 0.472334 beta2(-K)=-0.2421 | F(-q)=-0.06391 | root -0.78962978 scan -0.78962770
+   sigma0=-0.900 second difference/F: -1.3e-07, slope 0.5405
+   sigma0=-0.100 second difference/F: 7.5e-10, slope 0.7164
+   sigma0=0.000 second difference/F: 4.9e-10, slope 0.7194
+   sigma0=0.100 second difference/F: 3.3e-10, slope 0.7217
+   sigma0=-0.500 second difference/F: -3.1e-05, slope 0.6583
+   sign changes: [(np.float64(-0.8), np.float64(-0.775))]
+   s=10 D=0.720217 Ainf=0.731581 (D-A)*s/log s=-0.0494 beta2*s/log s=-0.2474 gamma2=-0.78686
+   s=100 D=0.728748 Ainf=0.731581 (D-A)*s/log s=-0.0615 beta2*s/log s=-0.2353 gamma2=-0.96016
+   s=1000 D=0.715383 Ainf=0.731581 (D-A)*s/log s=-2.3448 beta2*s/log s=-0.2312 gamma2=-0.98336
+   s=5000 D=0.654625 Ainf=0.731581 (D-A)*s/log s=-45.1767 beta2*s/log s=-0.2206 gamma2=-0.94466
+K=0.2: F(-1)=-0.107613 formula -0.107527 | F(-K)=0.177207 formula 0.177204 beta2(-K)=-0.2635 | F(-q)=-0.078607 | root -0.58345978 scan -0.58345964
+   sigma0=-0.800 second difference/F: -1.2e-07, slope 0.2877
+   sigma0=-0.200 second difference/F: 5.4e-09, slope 0.491
+   sigma0=0.000 second difference/F: 2.0e-09, slope 0.5057
+   sigma0=0.200 second difference/F: 9.1e-10, slope 0.5145
+   sigma0=-0.500 second difference/F: -1.3e-05, slope 0.4405
+   sign changes: [(np.float64(-0.6), np.float64(-0.575))]
+   s=10 D=0.519446 Ainf=0.536238 (D-A)*s/log s=-0.0729 beta2*s/log s=-0.2566 gamma2=-0.82871
+   s=100 D=0.533096 Ainf=0.536238 (D-A)*s/log s=-0.0682 beta2*s/log s=-0.2437 gamma2=-0.96998
+   s=1000 D=0.522820 Ainf=0.536238 (D-A)*s/log s=-1.9424 beta2*s/log s=-0.2392 gamma2=-0.98359
+   s=5000 D=0.473195 Ainf=0.536238 (D-A)*s/log s=-37.0087 beta2*s/log s=-0.2270 gamma2=-0.93850
+K=0.3: F(-1)=-0.0361806 formula -0.0357996 | F(-K)=0.0276142 formula 0.0276138 beta2(-K)=-0.2488 | F(-q)=-0.069238 | root -0.39330802 scan -0.39330801
+   sigma0=-0.700 second difference/F: -1.3e-07, slope 0.1362
+   sigma0=-0.300 second difference/F: 6.8e-08, slope 0.3057
+   sigma0=0.000 second difference/F: 6.6e-09, slope 0.3436
+   sigma0=0.300 second difference/F: 1.8e-09, slope 0.3615
+   sigma0=-0.500 second difference/F: -6.9e-06, slope 0.2531
+   sign changes: [(np.float64(-0.4), np.float64(-0.375))]
+   s=10 D=0.373889 Ainf=0.392608 (D-A)*s/log s=-0.0813 beta2*s/log s=-0.2302 gamma2=-0.88819
+   s=100 D=0.389468 Ainf=0.392608 (D-A)*s/log s=-0.0682 beta2*s/log s=-0.2184 gamma2=-0.98333
+   s=1000 D=0.381350 Ainf=0.392608 (D-A)*s/log s=-1.6297 beta2*s/log s=-0.2140 gamma2=-0.98396
+   s=5000 D=0.340307 Ainf=0.392608 (D-A)*s/log s=-30.7029 beta2*s/log s=-0.2016 gamma2=-0.93067
+K=0.33: F(-1)=-0.00460896 formula -0.00388906 | F(-K)=0.002356 formula 0.00235596 beta2(-K)=-0.2414 | F(-q)=-0.064169 | root -0.33926039 scan -0.33926039
+   sigma0=-0.670 second difference/F: -1.3e-07, slope 0.1029
+   sigma0=-0.330 second difference/F: 9.6e-07, slope 0.2555
+   sigma0=0.000 second difference/F: 9.4e-09, slope 0.3032
+   sigma0=0.330 second difference/F: 2.2e-09, slope 0.3241
+   sigma0=-0.500 second difference/F: -5.9e-06, slope 0.2046
+   sign changes: [(np.float64(-0.35), np.float64(-0.325))]
+   s=10 D=0.338449 Ainf=0.357288 (D-A)*s/log s=-0.0818 beta2*s/log s=-0.2198 gamma2=-0.91288
+   s=100 D=0.354188 Ainf=0.357288 (D-A)*s/log s=-0.0673 beta2*s/log s=-0.2084 gamma2=-0.98870
+   s=1000 D=0.346580 Ainf=0.357288 (D-A)*s/log s=-1.5501 beta2*s/log s=-0.2041 gamma2=-0.98417
+   s=5000 D=0.307714 Ainf=0.357288 (D-A)*s/log s=-29.1020 beta2*s/log s=-0.1918 gamma2=-0.92789
+../.venv/bin/python modef.py  164.44s user 0.67s system 99% cpu 2:45.20 total
+
+[exited with code 0]

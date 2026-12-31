@@ -1,0 +1,24 @@
+control Kasner (-1,2,2)/3; CENTER.md: 2m/R=0.653502, |S|=68.013362/9*... (H=1/(3t))
+Sp=1.00000 q=2.00000 area=7.55704 vol=1.25951 twom_R=0.65350 willmore=2.09130 torsion=0.44285 shear=0.69299 theta2=5.80017 entropy=-0.74608 iso=0.41572 theta_out_min=-4.00000 dareadtau=-1.8e-07 asym=8.5e-15
+Sp=1.00000 q=2.00000 area=7.55704 vol=1.25951 twom_R=0.65350 willmore=2.09130 torsion=0.44285 shear=0.69299 theta2=5.80017 entropy=-0.74608 iso=0.41572 theta_out_min=-4.00000 dareadtau=-2.0e-07 asym=6.8e-15
+golden Kasner state, two labellings
+Sp=0.96353 q=2.00000 area=9.63882 vol=1.60647 twom_R=nan willmore=nan torsion=nan shear=nan theta2=nan entropy=-0.0e+00 iso=0.32593 theta_out_min=nan dareadtau=nan asym=inf
+Sp=-0.71353 q=2.00000 area=9.63883 vol=1.60647 twom_R=0.64387 willmore=2.51220 torsion=0.47155 shear=0.71226 theta2=7.34257 entropy=-0.64992 iso=0.32593 theta_out_min=-3.92702 dareadtau=-1.4e-05 asym=1.1e-07
+golden Bianchi II orbit, from tau=+inf (Sp=0.96353) to the singularity (Sp=-0.71353)
+Sp=0.96352 q=1.99999 area=9.68164 vol=1.60649 twom_R=0.65044 willmore=2.51632 torsion=0.47432 shear=0.71331 theta2=7.37208 entropy=-0.65110 iso=0.32163 theta_out_min=-3.92704 dareadtau=-0.00266 asym=1.2e-07
+Sp=0.96336 q=1.99940 area=9.64188 vol=1.60995 twom_R=0.63671 willmore=2.51472 torsion=0.47449 shear=0.71383 theta2=7.34170 entropy=-0.64580 iso=0.32703 theta_out_min=-3.92574 dareadtau=0.00598 asym=1.7e-07
+Sp=0.94675 q=1.94060 area=10.38765 vol=2.11488 twom_R=0.89497 willmore=2.06857 torsion=0.64650 shear=0.61231 theta2=6.66452 entropy=-0.42261 iso=0.45131 theta_out_min=-3.79643 dareadtau=-3.13511 asym=6.5e-07
+Sp=0.87967 q=1.71500 area=13.45306 vol=3.76338 twom_R=0.91013 willmore=1.66370 torsion=0.81183 shear=2.72550 theta2=5.78916 entropy=-0.34827 iso=0.65788 theta_out_min=-3.27394 dareadtau=-12.29745 asym=1.0e-06
+Sp=0.76228 q=1.36640 area=16.58422 vol=5.05885 twom_R=0.70310 willmore=1.68424 torsion=0.65501 shear=5.87673 theta2=5.59211 entropy=-0.20585 iso=0.63456 theta_out_min=-2.35958 dareadtau=-13.07182 asym=1.3e-06
+Sp=0.62812 q=1.04000 area=17.80797 vol=5.27835 twom_R=0.59209 willmore=1.80062 torsion=0.46628 shear=7.64020 theta2=5.72296 entropy=-0.15066 iso=0.55796 theta_out_min=-1.98540 dareadtau=-4.14740 asym=1.4e-06
+Sp=0.46041 q=0.74000 area=17.60377 vol=4.84819 twom_R=0.54400 willmore=1.94316 torsion=0.33135 shear=8.19961 theta2=5.98465 entropy=-0.12220 iso=0.48730 theta_out_min=-2.22810 dareadtau=8.57287 asym=1.4e-06
+Sp=0.29271 q=0.56000 area=16.58711 vol=4.21205 twom_R=0.53734 willmore=2.06621 torsion=0.27795 shear=7.78160 theta2=6.24922 entropy=-0.10887 iso=0.43967 theta_out_min=-2.47080 dareadtau=17.70270 asym=1.5e-06
+Sp=0.12500 q=0.50000 area=15.30226 vol=3.58726 twom_R=0.54760 willmore=2.17071 torsion=0.27243 shear=6.86946 theta2=6.49079 entropy=-0.10237 iso=0.40617 theta_out_min=-2.71351 dareadtau=22.22698 asym=1.8e-06
+Sp=-0.04271 q=0.56000 area=13.98529 vol=3.03764 twom_R=0.56485 willmore=2.25981 torsion=0.29397 shear=5.71780 theta2=6.70543 entropy=-0.10044 iso=0.38151 theta_out_min=-2.95621 dareadtau=22.68084 asym=2.4e-06
+Sp=-0.21041 q=0.74000 area=12.73570 vol=2.57372 twom_R=0.58467 willmore=2.33641 torsion=0.33042 shear=4.46517 theta2=6.89489 entropy=-0.10364 iso=0.36266 theta_out_min=-3.19891 dareadtau=19.93447 asym=2.9e-06
+Sp=-0.37812 q=1.04000 area=11.59087 vol=2.18836 twom_R=0.60502 willmore=2.40285 torsion=0.37467 shear=3.18826 theta2=7.06222 entropy=-0.11710 iso=0.34781 theta_out_min=-3.44162 dareadtau=14.81166 asym=3.3e-06
+Sp=-0.51228 q=1.36640 area=10.75699 vol=1.92879 twom_R=0.62099 willmore=2.44993 torsion=0.41282 shear=2.17856 theta2=7.18225 entropy=-0.15036 iso=0.33803 theta_out_min=-3.63578 dareadtau=9.46351 asym=3.6e-06
+Sp=-0.62967 q=1.71500 area=10.08604 vol=1.73195 twom_R=0.63452 willmore=2.48736 torsion=0.44702 shear=1.31483 theta2=7.27842 entropy=-0.25421 iso=0.33065 theta_out_min=-3.80567 dareadtau=4.11403 asym=3.5e-06
+Sp=-0.69675 q=1.94060 area=9.72620 vol=1.63063 twom_R=0.64202 willmore=2.50735 torsion=0.46665 shear=0.83174 theta2=7.33003 entropy=-0.49293 iso=0.32684 theta_out_min=-3.90275 dareadtau=0.83946 asym=2.0e-06
+Sp=-0.71336 q=1.99940 area=9.63969 vol=1.60671 twom_R=0.64385 willmore=2.51215 torsion=0.47151 shear=0.71345 theta2=7.34245 entropy=-0.64775 iso=0.32594 theta_out_min=-3.92678 dareadtau=0.00842 asym=2.7e-07
+Sp=-0.71352 q=1.99999 area=9.63883 vol=1.60647 twom_R=0.64387 willmore=2.51220 torsion=0.47155 shear=0.71227 theta2=7.34257 entropy=-0.64990 iso=0.32593 theta_out_min=-3.92702 dareadtau=7.1e-05 asym=1.2e-07

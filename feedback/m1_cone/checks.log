@@ -1,0 +1,19 @@
+1 metric in (u,V,y): [[0, -2, 0, 0], [-2, 0, 0, 0], [0, 0, V**2, 0], [0, 0, 0, V**2]]
+1 L_K m for K=V^2 d_V+V X d_X+X^2/4 d_U : [[0, -4*V, 0, 0], [-4*V, 0, 0, 0], [0, 0, 2*V, 0], [0, 0, 0, 2*V]]
+1 L_Y m for Y=V d_X+X/2 d_U: [[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]]
+2 dU hVV = 2*Derivative(hVX(U, V, X, Y), X) + 2*Derivative(hVY(U, V, X, Y), Y) - Derivative(hXX(U, V, X, Y), V) - Derivative(hYY(U, V, X, Y), V)
+2 dU hVX = Derivative(hUV(U, V, X, Y), X) - Derivative(hUX(U, V, X, Y), V) + Derivative(hXX(U, V, X, Y), X) + 2*Derivative(hXY(U, V, X, Y), Y) - Derivative(hYY(U, V, X, Y), X)
+3 ratio N(M)/N(1) * sqrt(M); columns M=1,4,16,64 (bounded = gain M^-1/2)
+   [1.    0.76  0.469 0.249]
+   [1.    0.931 0.641 0.356]
+   [1.    0.813 0.507 0.268]
+   [1.    0.53  0.195 0.079]
+   [1.    0.689 0.406 0.216]
+   [1.    0.54  0.243 0.118]
+4 beta 0 int D^2/4pi = 1.0  mean du/dtau = 1.0 >=1
+4 beta 0.5 int D^2/4pi = 1.0  mean du/dtau = 1.1547 >=1
+4 beta 0.9 int D^2/4pi = 1.0  mean du/dtau = 2.2942 >=1
+4 beta 0.99 int D^2/4pi = 1.0  mean du/dtau = 7.0888 >=1
+5 |A|~delta^1: tau integral of |A|^{-1/2} d delta converges: True
+5 |A|~delta^2: tau integral of |A|^{-1/2} d delta converges: False
+5 |A|~delta^3: tau integral of |A|^{-1/2} d delta converges: False

@@ -1,0 +1,39 @@
+  4 lam 0.935786 (lam* 0.125000) X 10.39 b 0.91166 A_C 1.0000 cons 2e-15 naked N 0 wind 1.0000 rates [-0.5324  1.    ]
+  8 lam 0.846056 (lam* 0.125000) X 11.17 b 0.78897 A_C 1.0000 cons 2e-15 naked N 0 wind 1.0000 rates [-0.5165  1.    ]
+ 12 lam 0.758725 (lam* 0.125000) X 12.10 b 0.67067 A_C 1.0000 cons 2e-15 naked N 0 wind 1.0000 rates [-0.4987  1.    ]
+ 16 lam 0.674849 (lam* 0.125000) X 13.19 b 0.55844 A_C 1.0000 cons 6e-16 naked N 0 wind 1.0000 rates [-0.4788  1.    ]
+ 20 lam 0.595829 (lam* 0.125000) X 14.49 b 0.45443 A_C 1.0000 cons 1e-15 naked N 0 wind 1.0000 rates [-0.4572  1.    ]
+ 24 lam 0.523287 (lam* 0.125000) X 16.00 b 0.36103 A_C 1.0000 cons 9e-16 naked N 0 wind 1.0000 rates [-0.4341  1.    ]
+ 28 lam 0.458704 (lam* 0.125000) X 17.73 b 0.28027 A_C 1.0000 cons 2e-15 naked N 0 wind 1.0000 rates [-0.4103  1.    ]
+ 32 lam 0.402921 (lam* 0.125000) X 19.66 b 0.21314 A_C 1.0000 cons 3e-15 naked N 0 wind 1.0000 rates [-0.3868  1.    ]
+ 36 lam 0.355885 (lam* 0.125000) X 21.76 b 0.15922 A_C 1.0000 cons 2e-15 naked N 0 wind 1.0000 rates [-0.3644  1.    ]
+ 40 lam 0.316801 (lam* 0.125000) X 23.98 b 0.11705 A_C 1.0000 cons 1e-15 naked N 0 wind 1.0000 rates [-0.3435  1.    ]
+ 44 lam 0.284512 (lam* 0.125000) X 26.30 b 0.08470 A_C 1.0000 cons 2e-15 naked N 0 wind 1.0000 rates [-0.3245  1.    ]
+ 48 lam 0.257824 (lam* 0.125000) X 28.69 b 0.06023 A_C 1.0000 cons 1e-15 naked N 0 wind 1.0000 rates [-0.3073  1.    ]
+ 52 lam 0.235681 (lam* 0.125000) X 31.14 b 0.04198 A_C 1.0000 cons 8e-16 naked N 0 wind 1.0000 rates [-0.2919  1.    ]
+ 56 lam 0.217217 (lam* 0.125000) X 33.62 b 0.02856 A_C 1.0000 cons 5e-15 naked N 0 wind 1.0000 rates [-0.2781  1.    ]
+ 60 lam 0.201747 (lam* 0.125000) X 36.14 b 0.01887 A_C 1.0000 cons 2e-15 naked N 0 wind 1.0000 rates [-0.2659  1.    ]
+ 64 lam 0.188736 (lam* 0.125000) X 38.68 b 0.01204 A_C 1.0000 cons 5e-15 naked N 0 wind 1.0000 rates [-0.255  1.   ]
+ 68 lam 0.177772 (lam* 0.125000) X 41.25 b 0.00736 A_C 1.0000 cons 4e-15 naked N 0 wind 1.0000 rates [-0.2454  1.    ]
+ 72 lam 0.168537 (lam* 0.125000) X 43.83 b 0.00429 A_C 1.0000 cons 2e-14 naked N 0 wind 1.0000 rates [-0.2369  1.    ]
+ 76 lam 0.160780 (lam* 0.125000) X 46.44 b 0.00236 A_C 1.0000 cons 1e-14 naked N 0 wind 1.0000 rates [-0.2296  1.    ]
+ 80 lam 0.154300 (lam* 0.125000) X 49.05 b 0.00122 A_C 1.0000 cons 2e-14 naked N 0 wind 1.0000 rates [-0.2232  1.    ]
+ 84 lam 0.148929 (lam* 0.125000) X 51.68 b 0.00059 A_C 1.0000 cons 7e-15 naked N 0 wind 1.0000 rates [-0.2178  1.    ]
+ 88 lam 0.144519 (lam* 0.125000) X 54.31 b 0.00026 A_C 1.0000 cons 8e-15 naked N 0 wind 1.0000 rates [-0.2133  1.    ]
+ 92 lam 0.140934 (lam* 0.125000) X 56.96 b 0.00011 A_C 1.0000 cons 2e-15 naked N 0 wind 1.0000 rates [-0.2096  1.    ]
+ 96 lam 0.138047 (lam* 0.125000) X 59.61 b 0.00004 A_C 1.0000 cons 6e-15 naked N 0 wind 1.0000 rates [-0.2065  1.    ]
+100 lam 0.135737 (lam* 0.125000) X 62.27 b 0.00002 A_C 1.0000 cons 7e-15 naked N 0 wind 1.0000 rates [-0.204  1.   ]
+104 lam 0.133896 (lam* 0.125000) X 64.94 b 0.00001 A_C 1.0000 cons 1e-15 naked N 0 wind 1.0000 rates [-0.202  1.   ]
+108 lam 0.132429 (lam* 0.125000) X 67.62 b 0.00000 A_C 1.0000 cons 1e-14 naked N 0 wind 1.0000 rates [-0.2004  1.    ]
+112 lam 0.131258 (lam* 0.125000) X 70.30 b 0.00000 A_C 1.0000 cons 4e-15 naked N 1 wind 2.0000 rates [-0.1991  1.    ]
+116 lam 0.130318 (lam* 0.125000) X 72.98 b 0.00000 A_C 1.0000 cons 7e-15 naked N 1 wind 2.0000 rates [-0.1981  1.    ]
+Traceback (most recent call last):
+  File "<repo>/feedback/stable_naked/cont.py", line 46, in <module>
+    main()
+    ~~~~^^
+  File "<repo>/feedback/stable_naked/cont.py", line 28, in main
+    sgn=None if t is None else t[-1]; dX=None if t is None else t[-2]; v=newton(g2,regrid(G,v,g2),al,lam); G=g2; tt=(dX,sgn) if t is not None else None; t=None
+                                                                         ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/feedback/stable_naked/hom.py", line 45, in newton
+    raise RuntimeError('newton %.1e'%abs(d).max())
+RuntimeError: newton 6.5e-09

@@ -1,0 +1,7 @@
+x_C=r_C/(u_*-u) in [0.730,0.984]
+max|H_X| 23.47, so M >= 23.47
+M=4 m=16 log10 lower bound of the C^m norm: 23.2
+M=6 m=24 log10 lower bound of the C^m norm: 39.0
+M=8 m=32 log10 lower bound of the C^m norm: 56.0
+M=10 m=40 log10 lower bound of the C^m norm: 73.8
+M=11 m=44 log10 lower bound of the C^m norm: 83.0

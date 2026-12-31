@@ -1,0 +1,39 @@
+many_1601 late Rmax {'n': 25, 'ratio_min': 5.6542, 'ratio_max': 12.3906, 'slope': 1.0009, 'rms': 0.0181, 'half_wiggle': 0.3945, 'dlogf_min': 0.3248, 'dlogf_max': 1.8167, 'fd_min': 0.3665, 'fd_max': 1.8107}
+many_3201 late Rmax {'n': 25, 'ratio_min': 5.6563, 'ratio_max': 12.3902, 'slope': 1.0009, 'fd_min': 0.3684, 'fd_max': 1.8066}
+compact_1601 Rmax {'n': 49, 'ratio_min': 0.0695, 'ratio_max': 0.1506, 'slope': 1.0005, 'rms': 0.0216, 'half_wiggle': 0.394, 'dlogf_min': 0.3354, 'dlogf_max': 1.8149, 'fd_min': 0.3379, 'fd_max': 1.9024}
+compact_1601 MV {'n': 49, 'ratio_min': 0.1016, 'ratio_max': 0.148, 'slope': 0.9996, 'rms': 0.0242, 'half_wiggle': 0.1763, 'dlogf_min': 0.7937, 'dlogf_max': 1.2336, 'fd_min': 0.7691, 'fd_max': 1.276}
+compact_1601 Mlast {'n': 49, 'ratio_min': 0.1324, 'ratio_max': 0.1623, 'slope': 0.997, 'rms': 0.0239, 'half_wiggle': 0.0775, 'dlogf_min': 0.8924, 'dlogf_max': 1.1242, 'fd_min': 0.7882, 'fd_max': 1.1676}
+compact_3201 Rmax {'n': 17, 'ratio_min': 0.0701, 'ratio_max': 0.1496, 'slope': 1.0009, 'fd_min': 0.5373, 'fd_max': 1.5987}
+compact_3201 MV {'n': 17, 'ratio_min': 0.1075, 'ratio_max': 0.1433, 'slope': 0.9997, 'fd_min': 0.7839, 'fd_max': 1.247}
+compact_3201 Mlast {'n': 17, 'ratio_min': 0.1336, 'ratio_max': 0.163, 'slope': 0.9986, 'fd_min': 0.8884, 'fd_max': 1.0868}
+gauss_1601 Rmax {'n': 49, 'ratio_min': 0.0254, 'ratio_max': 0.0595, 'slope': 0.9999, 'rms': 0.0214, 'half_wiggle': 0.4005, 'dlogf_min': 0.3256, 'dlogf_max': 1.8325, 'fd_min': 0.3655, 'fd_max': 1.9601}
+gauss_1601 MV {'n': 49, 'ratio_min': 0.0379, 'ratio_max': 0.0557, 'slope': 1.0019, 'rms': 0.0103, 'half_wiggle': 0.1704, 'dlogf_min': 0.8006, 'dlogf_max': 1.2699, 'fd_min': 0.7879, 'fd_max': 1.2823}
+gauss_1601 Mlast {'n': 49, 'ratio_min': 0.0503, 'ratio_max': 0.0608, 'slope': 1.0007, 'rms': 0.0128, 'half_wiggle': 0.0778, 'dlogf_min': 0.8967, 'dlogf_max': 1.1125, 'fd_min': 0.8568, 'fd_max': 1.1293}
+gauss_3201 Rmax {'n': 17, 'ratio_min': 0.0269, 'ratio_max': 0.0595, 'slope': 0.9999, 'fd_min': 0.5023, 'fd_max': 1.5797}
+gauss_3201 MV {'n': 17, 'ratio_min': 0.0379, 'ratio_max': 0.0557, 'slope': 1.0019, 'fd_min': 0.8323, 'fd_max': 1.1772}
+gauss_3201 Mlast {'n': 17, 'ratio_min': 0.0505, 'ratio_max': 0.0609, 'slope': 1.0021, 'fd_min': 0.8678, 'fd_max': 1.1156}
+many_1601 Rmax {'n': 31, 'ratio_min': 0.0028, 'ratio_max': 12.186, 'slope': 0.2403, 'rms': 0.632, 'half_wiggle': 0.5073, 'dlogf_min': 0.0369, 'dlogf_max': 2.0745, 'fd_min': 0.0, 'fd_max': 1.8107}
+many_1601 MV {'n': 31, 'ratio_min': 8.4566, 'ratio_max': 12.2729, 'slope': 1.0025, 'rms': 0.005, 'half_wiggle': 0.178, 'dlogf_min': 0.7755, 'dlogf_max': 1.2726, 'fd_min': 0.778, 'fd_max': 1.2815}
+many_1601 Mlast {'n': 31, 'ratio_min': 11.0782, 'ratio_max': 13.3122, 'slope': 1.001, 'rms': 0.0101, 'half_wiggle': 0.0804, 'dlogf_min': 0.8886, 'dlogf_max': 1.1184, 'fd_min': 0.8176, 'fd_max': 1.1335}
+many_3201 Rmax {}
+many_3201 Mlast {}
+mixed_1601 Rmax {'n': 49, 'ratio_min': 0.0159, 'ratio_max': 0.0349, 'slope': 1.0001, 'rms': 0.019, 'half_wiggle': 0.395, 'dlogf_min': 0.3242, 'dlogf_max': 1.823, 'fd_min': 0.3637, 'fd_max': 1.8385}
+mixed_1601 MV {'n': 49, 'ratio_min': 0.0218, 'ratio_max': 0.0343, 'slope': 1.0019, 'rms': 0.0173, 'half_wiggle': 0.1836, 'dlogf_min': 0.7883, 'dlogf_max': 1.3021, 'fd_min': 0.7697, 'fd_max': 1.3589}
+mixed_1601 Mlast {'n': 49, 'ratio_min': 0.0306, 'ratio_max': 0.0375, 'slope': 0.9987, 'rms': 0.0143, 'half_wiggle': 0.0848, 'dlogf_min': 0.8702, 'dlogf_max': 1.1267, 'fd_min': 0.8087, 'fd_max': 1.1856}
+mixed_3201 Rmax {}
+mixed_3201 MV {}
+mixed_3201 Mlast {}
+pointwise |log f(3201)/f(1601)|, delta in [8e-11, 1.1e-2] (many: 1.1e-5): max, median, n
+gauss scan Rmax 0.0009 0.0003 17
+gauss scan MV 0.0002 0.0000 17
+gauss scan Mlast 0.0775 0.0232 17
+compact scan Rmax 0.0011 0.0005 17
+compact scan MV 0.0000 0.0000 17
+compact scan Mlast 0.0607 0.0162 17
+many scan Rmax 0.1809 0.1809 6
+many late Rmax 0.0048 0.0006 31
+many scan MV 0.0007 0.0005 6
+many scan Mlast 0.0467 0.0141 6
+mixed scan Rmax 0.0011 0.0003 9
+mixed scan MV 0.0001 0.0000 9
+mixed scan Mlast 0.0337 0.0100 9

@@ -1,0 +1,8 @@
+n=0 al=0 start lam 1.00000 ne 10 real rates in (0.01,1e5): [1.] winding box Re .05..60, |Im|<60: 5.0000, largest phase step 1.15
+n=0 al=0 start lam 1.00000 ne 14 real rates in (0.01,1e5): [1.] winding box Re .05..60, |Im|<60: 3.0000, largest phase step 0.64
+n=0 al=.03 start lam 1.00000 ne 10 real rates in (0.01,1e5): [1.] winding box Re .05..60, |Im|<60: 5.0000, largest phase step 1.34
+n=0 al=.03 start lam 1.00000 ne 14 real rates in (0.01,1e5): [1.00000000e+00 3.38895382e+04 4.54049421e+04 9.25120552e+04] winding box Re .05..60, |Im|<60: 3.0000, largest phase step 0.63
+pts/0_0.03.npz lam 0.12865 ne 47 real rates in (0.01,1e5): [1.] winding box Re .05..60, |Im|<60: 1.0000, largest phase step 1.13
+pts/0_0.03.npz lam 0.12865 ne 65 real rates in (0.01,1e5): [1.] winding box Re .05..60, |Im|<60: 3.0000, largest phase step 1.17
+pts/0_0.15.npz lam 0.12514 ne 47 real rates in (0.01,1e5): [1.] winding box Re .05..60, |Im|<60: 1.0000, largest phase step 1.13
+pts/0_0.15.npz lam 0.12514 ne 65 real rates in (0.01,1e5): [1.] winding box Re .05..60, |Im|<60: 3.0000, largest phase step 1.53

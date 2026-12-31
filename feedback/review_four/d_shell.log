@@ -1,0 +1,5 @@
+n 2 threshold A^2/(2bn^2) [1.3675] proved lower bound 0.3125
+n 4 threshold A^2/(2bn^2) [1.443] proved lower bound 0.7734
+n 7 threshold A^2/(2bn^2) [1.4692] proved lower bound 1.0496
+n 20 threshold A^2/(2bn^2) [1.4897] proved lower bound 1.3312
+n 100 threshold A^2/(2bn^2) [1.498] proved lower bound 1.4652

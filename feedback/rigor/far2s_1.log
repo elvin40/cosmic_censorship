@@ -1,0 +1,11 @@
+tail contribution 0.0011503539687857634 |2 S Xi G2(w,.)| <= 24.595187123878098 gamma1 8.558139534892284 K2 138.07726610107656 C 1.180555555557917
+hand bound for m0>=2197 or n0>=4825 : 0.8659
+field 2 mrel 0 nrel 0 sg  1: evaluated 2400, list 1712
+field 2 mrel 0 nrel 0 sg -1: evaluated 4800, list 3534
+field 2 mrel 0 nrel 1 sg  1: evaluated 6922, list 3713
+field 2 mrel 0 nrel 1 sg -1: evaluated 9930, list 4059
+field 2 mrel 1 nrel 0 sg  1: evaluated 11634, list 4085
+field 2 mrel 1 nrel 0 sg -1: evaluated 13404, list 4121
+field 2 mrel 1 nrel 1 sg  1: evaluated 15294, list 4183
+field 2 mrel 1 nrel 1 sg -1: evaluated 17392, list 4263
+DONE theta 0.95 blocks 17392 list 4263 max m 72 max n 189 time 488

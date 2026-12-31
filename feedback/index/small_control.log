@@ -1,0 +1,23 @@
+  it 0 residual 3.89e-03 step 1.94e-03 P 3.940445201 kap 0.513557279
+  it 1 residual 4.65e-05 step 4.34e-05 P 3.948155004 kap 0.513370154
+  it 2 residual 3.24e-08 step 7.15e-09 P 3.948139175 kap 0.513367942
+  it 3 residual 2.66e-14 step 7.12e-14 P 3.948139190 kap 0.513367942
+rising/st/ref_E_28.json nt 57 nx 61 P 3.948139 k 0.513368 <a> 0.549976 e 1.2221 shift rate 0.45002 12s
+  shift 0.10: 0.74630 +0.00000i  time tail 4e-03 x tail 6e-03
+  shift 0.10: 0.45393 +0.00000i  time tail 4e-03 x tail 6e-03
+  shift 0.10: 0.00000 +0.00000i  time tail 4e-03 x tail 4e-03
+  shift 0.10: -0.00000 +0.00000i  time tail 1e-08 x tail 1e-08
+  shift 0.10: -0.95583 -0.21014i  time tail 4e-03 x tail 5e-03
+  shift 0.10: -0.95583 +0.21014i  time tail 4e-03 x tail 5e-03
+  shift 0.10: -1.03296 +0.00000i  time tail 9e-03 x tail 3e-02
+  shift 0.10: -1.10888 +0.00000i  time tail 8e-03 x tail 3e-02
+  shift 0.50: 0.74630 +0.00000i  time tail 4e-03 x tail 6e-03
+  shift 0.50: 0.45393 +0.00000i  time tail 4e-03 x tail 6e-03
+  shift 0.50: 0.00000 +0.00000i  time tail 4e-03 x tail 4e-03
+  shift 0.50: 0.00000 +0.00000i  time tail 2e-08 x tail 2e-08
+  shift 0.50: -0.95583 -0.21014i  time tail 4e-03 x tail 5e-03
+  shift 0.50: -0.95583 +0.21014i  time tail 4e-03 x tail 5e-03
+  shift 0.50: -1.03296 +0.00000i  time tail 9e-03 x tail 3e-02
+  shift 0.50: -1.10888 +0.00000i  time tail 8e-03 x tail 3e-02
+done 14s
+$PY index/small.py rising/st/ref_E_28.json 57 6 11 0.1,0.5  15.62s user 0.20s system 111% cpu 14.216 total

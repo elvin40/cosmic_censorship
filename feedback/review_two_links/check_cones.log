@@ -1,0 +1,6 @@
+1. min over r=infinity of dtheta/dtheta_*, sin ratio: 0.7072 at a=1.000, theta_*=0.02 (claimed >= 0.40)
+2. r=2e+02: sup|det/det_R-1|=0.0121  sup|t_theta|=1.23  sup|phi_v|=0.0001  sup|t_theta phi_v|=0.0001
+2. r=2e+03: sup|det/det_R-1|=0.0206  sup|t_theta|=3.26  sup|phi_v|=0.0001  sup|t_theta phi_v|=0.0003
+3. r=2e+02: sup|det/det_R-1|=0.0104 while sup|t_theta phi_v|=0.236
+3. r=2e+03: sup|det/det_R-1|=0.0191 while sup|t_theta phi_v|=0.618
+timeout 110 ../.venv/bin/python check_cones.py  19.72s user 0.14s system 99% cpu 19.862 total

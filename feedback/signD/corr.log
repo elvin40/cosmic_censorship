@@ -1,0 +1,32 @@
+<repo>/feedback/barrier/gen.py:27: RuntimeWarning: overflow encountered in exp
+  gb=g-q*x; m=q*x/gb; mx=q/gb; R=s.T@mx; gam=np.exp(-e*R); rho=-np.expm1(-e*R)/e; p=gam*mx
+<repo>/feedback/barrier/gen.py:27: RuntimeWarning: overflow encountered in expm1
+  gb=g-q*x; m=q*x/gb; mx=q/gb; R=s.T@mx; gam=np.exp(-e*R); rho=-np.expm1(-e*R)/e; p=gam*mx
+<repo>/feedback/barrier/gen.py:27: RuntimeWarning: invalid value encountered in multiply
+  gb=g-q*x; m=q*x/gb; mx=q/gb; R=s.T@mx; gam=np.exp(-e*R); rho=-np.expm1(-e*R)/e; p=gam*mx
+<repo>/feedback/barrier/gen.py:28: RuntimeWarning: invalid value encountered in multiply
+  px=gam*(1/gb)*np.r_[0,(q[1:]/x[1:])]; px[0]=gam[0]*tx[0]**2/3*1.                # p/x ; limit m/x^2 -> tx^2/3
+<repo>/feedback/barrier/gen.py:27: RuntimeWarning: overflow encountered in exp
+  gb=g-q*x; m=q*x/gb; mx=q/gb; R=s.T@mx; gam=np.exp(-e*R); rho=-np.expm1(-e*R)/e; p=gam*mx
+<repo>/feedback/barrier/gen.py:27: RuntimeWarning: overflow encountered in expm1
+  gb=g-q*x; m=q*x/gb; mx=q/gb; R=s.T@mx; gam=np.exp(-e*R); rho=-np.expm1(-e*R)/e; p=gam*mx
+<repo>/feedback/barrier/gen.py:27: RuntimeWarning: invalid value encountered in multiply
+  gb=g-q*x; m=q*x/gb; mx=q/gb; R=s.T@mx; gam=np.exp(-e*R); rho=-np.expm1(-e*R)/e; p=gam*mx
+<repo>/feedback/barrier/gen.py:28: RuntimeWarning: invalid value encountered in multiply
+  px=gam*(1/gb)*np.r_[0,(q[1:]/x[1:])]; px[0]=gam[0]*tx[0]**2/3*1.                # p/x ; limit m/x^2 -> tx^2/3
+<repo>/feedback/barrier/gen.py:33: RuntimeWarning: invalid value encountered in multiply
+  A=r1*(s.D-beta*np.eye(s.G.N))+np.diag(2*c['p']-c['rho'])
+<repo>/feedback/barrier/gen.py:33: RuntimeWarning: invalid value encountered in subtract
+  A=r1*(s.D-beta*np.eye(s.G.N))+np.diag(2*c['p']-c['rho'])
+<repo>/feedback/barrier/gen.py:34: RuntimeWarning: invalid value encountered in multiply
+  B=(x**2*dpx)[:,None]*tq
+<repo>/feedback/barrier/gen.py:36: RuntimeWarning: invalid value encountered in multiply
+  mdx=(1+c['m'])[:,None]*(Gd-lgb)/s.xs[:,None]; mdx[0]=0; Rd=s.T@mdx; gd=-(e*c['gam'])[:,None]*Rd; rd=c['gam'][:,None]*Rd
+<repo>/feedback/barrier/gen.py:37: RuntimeWarning: invalid value encountered in multiply
+  pd=gd*c['mx'][:,None]+c['gam'][:,None]*mdx
+<repo>/feedback/barrier/gen.py:37: RuntimeWarning: invalid value encountered in add
+  pd=gd*c['mx'][:,None]+c['gam'][:,None]*mdx
+<repo>/feedback/barrier/gen.py:38: RuntimeWarning: invalid value encountered in subtract
+  M=s.D@(c['th'][:,None]*pd-c['w'][:,None]*rd)
+<repo>/feedback/signD/core.py:19: RuntimeWarning: divide by zero encountered in log
+  t=b.t0+(k+.5)*b.H/nt; r.append((1+b.co(t)['m']+(np.log(b.co(t+h)['gam'])-np.log(b.co(t-h)['gam']))/2/h).max()/2)

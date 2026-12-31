@@ -1,0 +1,10 @@
+c-prolate 1  D=   3.142 A= 12.566 l= 6.2832 lam=  2.00000 mu=   1.00000 B/lam0^2= 0.7500 W/lam=  16.000 dlam= -3.19999 pred= -3.19999
+c-prolate 3  D=   6.682 A= 30.894 l= 6.2832 lam=  0.35785 mu=   0.27965 B/lam0^2= 0.8713 W/lam=  14.796 dlam= -0.56604 pred= -0.56604
+c-prolate 10 D=  20.320 A= 99.151 l= 6.2832 lam=  0.03521 mu=   0.03102 B/lam0^2= 0.9038 W/lam=  14.598 dlam= -0.05493 pred= -0.05493
+c-prolate 30 D=  60.143 A=296.249 l= 6.2832 lam=  0.00395 mu=   0.00352 B/lam0^2= 0.9080 W/lam=  14.578 dlam= -0.00614 pred= -0.00614
+c-prolate 100 D= 200.055 A=987.015 l= 6.2832 lam=  0.00036 mu=   0.00032 B/lam0^2= 0.9085 W/lam=  14.575 dlam= -0.00055 pred= -0.00055
+dumbbell 0.8 D=   5.257 A= 28.475 l= 7.5398 lam=  0.61947 mu=   0.40464 B/lam0^2= 0.8474 W/lam=  14.487 dlam= -0.99601 pred= -0.99601
+dumbbell 0.6 D=   5.065 A= 22.984 l= 5.6549 lam=  0.59087 mu=   0.42681 B/lam0^2= 0.8941 W/lam=  13.114 dlam= -0.95586 pred= -0.95586
+dumbbell 0.4 D=   4.961 A= 18.075 l= 3.7699 lam=  0.50881 mu=   0.36488 B/lam0^2= 0.8637 W/lam=  10.944 dlam= -0.83121 pred= -0.83121
+dumbbell 0.2 D=   4.949 A= 13.509 l= 1.8850 lam=  0.35893 mu=   0.02132 B/lam0^2= 0.1772 W/lam=   6.944 dlam= -0.60022 pred= -0.60022
+all assertions passed

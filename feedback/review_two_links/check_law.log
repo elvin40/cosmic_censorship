@@ -1,0 +1,7 @@
+1. mass M: |t|^g e^{Psi} one side, 0 other       distance from the class: 2.0e-01
+1. threshold coordinate p=1, wiggle              distance from the class: 1.7e-01
+1. p=1, no wiggle, unequal sides                 distance from the class: 5.0e-02
+1. p=1, no wiggle, equal sides (time shift)      distance from the class: 1.7e-15
+1. p=2, equal sides (rate = varsigma/2)          distance from the class: 3.7e-16
+1. p=2, odd: t|t|                                distance from the class: 4.3e-02
+2. Weierstrass a=1/2, 200 points, r=2^-4..2^-23: osc/r^a in [2.35, 9.34]

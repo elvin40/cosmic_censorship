@@ -1,0 +1,6 @@
+orbit 0 constraint error 2.2e-11 log N1N2N3 end -707.2 passes of q through 1.9 (upward): 10
+orbit 1 constraint error 1.1e-11 log N1N2N3 end -709.1 passes of q through 1.9 (upward): 7
+orbit 2 constraint error 7.4e-12 log N1N2N3 end -718.0 passes of q through 1.9 (upward): 1
+orbit 3 constraint error 3.0e-12 log N1N2N3 end -707.1 passes of q through 1.9 (upward): 43
+40 orbits: largest increment of log N1N2N3 toward the singularity 0.00e+00 (theorem <=0); largest increment of log HV 0.048 (>0 only where R>0)
+chain u: [1.618034, 1.618034, 1.618034, 1.618034]

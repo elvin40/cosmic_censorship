@@ -1,0 +1,2 @@
+equation residual 0
+identity dL/ds + L + 2 t^3 int U_R^2 + t^4*flux = 0 ; flux at C of (U_t+U_R)^2

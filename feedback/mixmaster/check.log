@@ -1,0 +1,22 @@
+1. null tidal form = d(e,e)-d(w,w): max error 3.3e-16
+   d_i-d_j=(p_i-p_j)p_k: True
+2. Kasner u=5/2, at rest                      eps=.05: -0.00430  eps=.025: -0.00430
+2. Kasner u=5/2, boosted, generic direction   eps=.05: -0.00138  eps=.025: -0.00140
+2. Kasner u=5/2, middle axis transverse       eps=.05: +0.00560  eps=.025: +0.00560
+2. control u=1, boost 1 along the axis        eps=.05: +0.00163  eps=.025: +0.00163
+2. control u=1, boost 10 along the axis       eps=.05: +0.00004  eps=.025: +0.00004
+2. control u=1, boost 40 along the axis       eps=.05: +0.00000  eps=.025: +0.00000
+2. control flat (1,0,0)                       eps=.05: -0.00000  eps=.025: +0.00000
+3. constraint/L^2 at end: 3.1e-07, steps 397, ln(volume) from -1.6 to -961.4
+   successive maxima (axis, a_max): [(1, 0.96), (3, 0.66), (2, 0.22), (1, 0.2), (2, 0.19), (1, 0.17), (2, 0.16), (1, 0.14), (2, 0.12), (1, 0.089), (2, 0.048)]
+   epochs: u, (V/t), largest |n_i|/theta
+     u=1.229  V'=0.602  n=3.1e-01  exponents [-0.3277  0.5956  0.7321]
+     u=8.473  V'=0.223  n=3.2e-02  exponents [-0.104   0.1165  0.9875]
+     u=7.404  V'=0.177  n=6.6e-03  exponents [-0.1171  0.1329  0.9842]
+     u=6.405  V'=0.135  n=4.6e-03  exponents [-0.1323  0.1529  0.9793]
+     u=5.405  V'=0.0996  n=2.6e-03  exponents [-0.1517  0.1798  0.9719]
+     u=4.405  V'=0.0694  n=1.1e-03  exponents [-0.1775  0.2179  0.9597]
+     u=3.405  V'=0.0447  n=5.2e-04  exponents [-0.2128  0.2753  0.9375]
+     u=2.405  V'=0.0257  n=6.2e-05  exponents [-0.2617  0.3705  0.8912]
+     u=1.405  V'=0.0122  n=2.1e-06  exponents [-0.3208  0.5491  0.7717]
+     u=2.468  V'=0.00439  n=1.3e-08  exponents [-0.2582  0.3628  0.8954]

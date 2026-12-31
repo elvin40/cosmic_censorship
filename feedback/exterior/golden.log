@@ -1,0 +1,4 @@
+sum p 1 sum p^2 1
+max |Ricci| at a point 6.09848796346018870909199035434e-42
+end exponents [1/4 - sqrt(5)/4, 1/2, 1/4 + sqrt(5)/4] [1/4 + sqrt(5)/4, 1/4 - sqrt(5)/4, 1/2] [0, 0, 0]
+trapped radius 2/(1-p3) = 10.4721359549996

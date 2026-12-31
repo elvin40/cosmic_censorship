@@ -1,0 +1,35 @@
+gauge Re w4_10 = 0.0 (must be 0)
+data/sol1_64x140.pkl norm 65/64 11/10 
+ RIGOROUS: delta 7.917e-16 K1 2.095e+01 K2 2.495e+02 c 3.488e+03 Y 1.976e-13 
+ RIGOROUS: the argument closes if beta <= 1.905e+04
+ NOT RIGOROUS: beta = 2.810e+02 gives h = 2.176e-04 and radius R = 1.110e-10
+ reference values: 2K 3.44545240222782134997159607997  <a> 0.386144725172413718278893894127
+ with this beta: 2K in [3.44545240 +/- 3.63e-9]  <a> in [0.386144725 +/- 8.26e-10]  e in [0.62904848 +/- 5.65e-9]
+gauge Re w4_10 = 0.0 (must be 0)
+data/sol1_64x140.pkl norm 65/64 5/4 
+ RIGOROUS: delta 7.252e-11 K1 8.889e+00 K2 1.069e+02 c 8.496e+02 Y 7.756e-09 
+ RIGOROUS: the argument closes if beta <= 1.948e+02
+ NOT RIGOROUS: beta = 1.660e+02 gives h = 7.264e-01 and radius R = 2.575e-06
+ reference values: 2K 3.44545240222782134997159607997  <a> 0.386144725172413718278893894127
+ with this beta: 2K in [3.4455 +/- 8.00e-5]  <a> in [0.3861 +/- 5.99e-5]  e in [0.6290 +/- 8.88e-5]
+gauge Re w4_10 = 0.0 (must be 0)
+data/sol2_180x280.pkl norm 65/64 11/10 
+ RIGOROUS: delta 5.514e-21 K1 2.095e+01 K2 2.023e+02 c 2.827e+03 Y 1.116e-18 
+ RIGOROUS: the argument closes if beta <= 8.903e+06
+ NOT RIGOROUS: beta = 1.517e+05 gives h = 2.903e-04 and radius R = 3.385e-13
+ reference values: 2K 7.69630852251415843787699025180  <a> 0.661013492894914581241046316389
+ with this beta: 2K in [7.69630852251 +/- 8.42e-12]  <a> in [0.661013492895 +/- 8.26e-13]  e in [1.9499699222 +/- 3.12e-11]
+gauge Re w4_10 = 0.0 (must be 0)
+data/sol2_180x280.pkl norm 51/50 23/20 
+ RIGOROUS: delta 1.911e-15 K1 1.426e+01 K2 1.381e+02 c 1.468e+03 Y 2.639e-13 
+ RIGOROUS: the argument closes if beta <= 2.540e+04
+ NOT RIGOROUS: beta = 5.500e+04 gives h = 4.687e+00 and radius R = 2.903e-08
+ reference values: 2K 7.69630852251415843787699025180  <a> 0.661013492894914581241046316389
+ with this beta: 2K in [7.696309 +/- 8.43e-7]  <a> in [0.6610135 +/- 7.06e-8]  e in [1.949970 +/- 6.31e-7]
+gauge Re w4_10 = 0.0 (must be 0)
+data/sol2_180x280.pkl norm 51/50 6/5 
+ RIGOROUS: delta 3.847e-10 K1 1.091e+01 K2 1.060e+02 c 9.489e+02 Y 4.077e-08 
+ RIGOROUS: the argument closes if beta <= 8.039e+01
+ NOT RIGOROUS: beta = 5.500e+04 gives h = 4.681e+05 and radius R = 4.484e-03
+ reference values: 2K 7.69630852251415843787699025180  <a> 0.661013492894914581241046316389
+ with this beta: 2K in [7.7 +/- 0.0601]  <a> in [0.7 +/- 0.0489]  e in [2e+0 +/- 0.134]

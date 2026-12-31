@@ -1,0 +1,75 @@
+T 4.17 M 64 deg 24
+  (1-x)omega f_x^2       mass part sv 157 3.1 1.6, |P0| 9.1, second sv of P 3.5, cos(u,axis) 0.79 cos(u,mode) 1.00 cos(axis,mode) 0.78 cos(axis,left) 0.94 | mu 0.66 p 8.7 p1 6.0 ratio 2.36 rate 2.62 | split of P itself: ratio 7.82 rate 2.66
+     other terms removed: scattering part sv [114.7   3.7   2.7]  ray part sv [88.2  4.8  1.8]
+  f_x^2                  mass part sv 193 4.2 2.9, |P0| 14.4, second sv of P 6.9, cos(u,axis) 0.83 cos(u,mode) 1.00 cos(axis,mode) 0.83 cos(axis,left) 0.73 | mu 0.54 p 14.7 p1 8.7 ratio 1.17 rate 2.51 | split of P itself: ratio 2.72 rate 2.62
+  (1-x) f_x^2            mass part sv 204 5.2 3.7, |P0| 17.1, second sv of P 9.0, cos(u,axis) 0.83 cos(u,mode) 1.00 cos(axis,mode) 0.83 cos(axis,left) 0.69 | mu 0.51 p 17.7 p1 10.4 ratio 0.87 rate nan | split of P itself: ratio 1.80 rate 2.58
+  x^2 f_x^2              mass part sv 157 3.4 1.4, |P0| 8.7, second sv of P 2.8, cos(u,axis) 0.76 cos(u,mode) 1.00 cos(axis,mode) 0.75 cos(axis,left) 0.95 | mu 0.65 p 8.2 p1 5.6 ratio 2.56 rate 2.63 | split of P itself: ratio 10.64 rate 2.66
+  (1-x)^2 omega f_x^2    mass part sv 160 3.1 1.9, |P0| 10.0, second sv of P 4.7, cos(u,axis) 0.82 cos(u,mode) 1.00 cos(axis,mode) 0.81 cos(axis,left) 0.93 | mu 0.65 p 9.7 p1 6.7 ratio 2.04 rate 2.61 | split of P itself: ratio 5.24 rate 2.65
+  L2 of dh               mass part sv 105 5.7 3.4, |P0| 8.3, second sv of P 6.7, cos(u,axis) 0.71 cos(u,mode) 1.00 cos(axis,mode) 0.70 cos(axis,left) 0.66 | mu 0.97 p 8.9 p1 7.2 ratio 2.86 rate 2.63 | split of P itself: ratio 21.91 rate 2.67
+T 4.17 M 96 deg 48
+  (1-x)omega f_x^2       mass part sv 160 3.1 1.7, |P0| 9.3, second sv of P 4.2, cos(u,axis) 0.78 cos(u,mode) 1.00 cos(axis,mode) 0.78 cos(axis,left) 0.94 | mu 0.64 p 8.9 p1 6.0 ratio 2.30 rate 2.62 | split of P itself: ratio 7.08 rate 2.66
+  f_x^2                  mass part sv 200 4.5 3.8, |P0| 15.1, second sv of P 9.5, cos(u,axis) 0.82 cos(u,mode) 1.00 cos(axis,mode) 0.82 cos(axis,left) 0.73 | mu 0.52 p 15.5 p1 8.8 ratio 1.11 rate 2.50 | split of P itself: ratio 2.31 rate 2.61
+  (1-x) f_x^2            mass part sv 210 5.5 4.8, |P0| 17.9, second sv of P 12.3, cos(u,axis) 0.82 cos(u,mode) 1.00 cos(axis,mode) 0.82 cos(axis,left) 0.68 | mu 0.50 p 18.6 p1 10.5 ratio 0.83 rate nan | split of P itself: ratio 1.53 rate 2.56
+  x^2 f_x^2              mass part sv 160 3.4 1.5, |P0| 8.9, second sv of P 3.5, cos(u,axis) 0.75 cos(u,mode) 1.00 cos(axis,mode) 0.75 cos(axis,left) 0.94 | mu 0.64 p 8.4 p1 5.6 ratio 2.48 rate 2.63 | split of P itself: ratio 9.42 rate 2.66
+  (1-x)^2 omega f_x^2    mass part sv 163 3.1 2.1, |P0| 10.2, second sv of P 5.5, cos(u,axis) 0.81 cos(u,mode) 1.00 cos(axis,mode) 0.80 cos(axis,left) 0.93 | mu 0.63 p 10.0 p1 6.7 ratio 1.99 rate 2.61 | split of P itself: ratio 4.82 rate 2.65
+  L2 of dh               mass part sv 105 5.7 3.7, |P0| 8.4, second sv of P 7.0, cos(u,axis) 0.71 cos(u,mode) 1.00 cos(axis,mode) 0.70 cos(axis,left) 0.66 | mu 0.97 p 9.0 p1 7.2 ratio 2.85 rate 2.63 | split of P itself: ratio 20.67 rate 2.67
+T 4.51 M 64 deg 24
+  (1-x)omega f_x^2       mass part sv 156 3.8 1.1, |P0| 5.3, second sv of P 3.1, cos(u,axis) 0.77 cos(u,mode) 1.00 cos(axis,mode) 0.77 cos(axis,left) 0.96 | mu 0.65 p 5.3 p1 2.3 ratio 6.47 rate 2.66 | split of P itself: ratio 20.61 rate 2.67
+     other terms removed: scattering part sv [105.8   3.2   1.9]  ray part sv [84.7  6.3  0.7]
+  f_x^2                  mass part sv 163 6.2 2.3, |P0| 12.5, second sv of P 6.8, cos(u,axis) 0.90 cos(u,mode) 1.00 cos(axis,mode) 0.89 cos(axis,left) 0.83 | mu 0.63 p 11.1 p1 7.9 ratio 1.62 rate 2.58 | split of P itself: ratio 3.06 rate 2.62
+  (1-x) f_x^2            mass part sv 169 7.0 3.0, |P0| 14.9, second sv of P 8.7, cos(u,axis) 0.92 cos(u,mode) 1.00 cos(axis,mode) 0.91 cos(axis,left) 0.79 | mu 0.61 p 13.8 p1 10.0 ratio 1.18 rate 2.51 | split of P itself: ratio 1.96 rate 2.59
+  x^2 f_x^2              mass part sv 173 3.8 1.0, |P0| 5.1, second sv of P 2.6, cos(u,axis) 0.76 cos(u,mode) 1.00 cos(axis,mode) 0.76 cos(axis,left) 0.94 | mu 0.58 p 5.1 p1 1.8 ratio 7.25 rate 2.66 | split of P itself: ratio 29.99 rate 2.67
+  (1-x)^2 omega f_x^2    mass part sv 141 4.1 1.5, |P0| 5.8, second sv of P 4.2, cos(u,axis) 0.80 cos(u,mode) 1.00 cos(axis,mode) 0.80 cos(axis,left) 0.98 | mu 0.72 p 5.9 p1 3.1 ratio 5.18 rate 2.65 | split of P itself: ratio 12.34 rate 2.66
+  L2 of dh               mass part sv 108 5.3 2.8, |P0| 8.1, second sv of P 6.7, cos(u,axis) 0.72 cos(u,mode) 1.00 cos(axis,mode) 0.72 cos(axis,left) 0.72 | mu 0.94 p 8.1 p1 6.5 ratio 3.08 rate 2.63 | split of P itself: ratio 14.78 rate 2.67
+T 4.85 M 64 deg 24
+  (1-x)omega f_x^2       mass part sv 214 2.1 1.2, |P0| 9.4, second sv of P 2.9, cos(u,axis) 0.87 cos(u,mode) 1.00 cos(axis,mode) 0.86 cos(axis,left) 0.81 | mu 0.49 p 9.3 p1 4.7 ratio 2.27 rate 2.63 | split of P itself: ratio 7.84 rate 2.66
+     other terms removed: scattering part sv [127.8   3.    2.2]  ray part sv [73.6  5.7  0.8]
+  f_x^2                  mass part sv 127 5.2 2.5, |P0| 7.9, second sv of P 5.4, cos(u,axis) 0.68 cos(u,mode) 1.00 cos(axis,mode) 0.69 cos(axis,left) 0.88 | mu 0.82 p 8.5 p1 4.7 ratio 3.75 rate 2.65 | split of P itself: ratio 11.67 rate 2.66
+  (1-x) f_x^2            mass part sv 120 6.8 3.4, |P0| 8.4, second sv of P 7.7, cos(u,axis) 0.68 cos(u,mode) 1.00 cos(axis,mode) 0.70 cos(axis,left) 0.85 | mu 0.86 p 10.1 p1 5.5 ratio 3.29 rate 2.65 | split of P itself: ratio 10.82 rate 2.66
+  x^2 f_x^2              mass part sv 243 1.8 1.0, |P0| 10.1, second sv of P 2.2, cos(u,axis) 0.87 cos(u,mode) 1.00 cos(axis,mode) 0.87 cos(axis,left) 0.73 | mu 0.43 p 10.0 p1 4.8 ratio 1.96 rate 2.62 | split of P itself: ratio 8.91 rate 2.66
+  (1-x)^2 omega f_x^2    mass part sv 183 2.6 1.6, |P0| 8.8, second sv of P 4.2, cos(u,axis) 0.85 cos(u,mode) 1.00 cos(axis,mode) 0.85 cos(axis,left) 0.90 | mu 0.58 p 8.8 p1 4.7 ratio 2.71 rate 2.64 | split of P itself: ratio 6.47 rate 2.65
+  L2 of dh               mass part sv 118 5.9 2.8, |P0| 7.9, second sv of P 6.0, cos(u,axis) 0.90 cos(u,mode) 1.00 cos(axis,mode) 0.90 cos(axis,left) 0.86 | mu 0.88 p 8.8 p1 6.7 ratio 2.84 rate 2.64 | split of P itself: ratio 8.99 rate 2.66
+T 5.19 M 64 deg 24
+  (1-x)omega f_x^2       mass part sv 242 2.2 1.6, |P0| 12.5, second sv of P 3.8, cos(u,axis) 0.85 cos(u,mode) 1.00 cos(axis,mode) 0.85 cos(axis,left) 0.69 | mu 0.43 p 12.3 p1 5.9 ratio 1.49 rate 2.58 | split of P itself: ratio 7.10 rate 2.66
+     other terms removed: scattering part sv [149.2   3.8   3.1]  ray part sv [104.6   3.2   1.4]
+  f_x^2                  mass part sv 141 4.1 2.8, |P0| 9.3, second sv of P 5.2, cos(u,axis) 0.73 cos(u,mode) 1.00 cos(axis,mode) 0.73 cos(axis,left) 0.90 | mu 0.74 p 9.7 p1 5.6 ratio 2.81 rate 2.64 | split of P itself: ratio 6.10 rate 2.65
+  (1-x) f_x^2            mass part sv 132 5.2 3.6, |P0| 10.3, second sv of P 7.1, cos(u,axis) 0.71 cos(u,mode) 1.00 cos(axis,mode) 0.71 cos(axis,left) 0.89 | mu 0.78 p 11.4 p1 6.2 ratio 2.61 rate 2.64 | split of P itself: ratio 4.73 rate 2.64
+  x^2 f_x^2              mass part sv 266 1.9 1.4, |P0| 13.2, second sv of P 3.0, cos(u,axis) 0.83 cos(u,mode) 1.00 cos(axis,mode) 0.83 cos(axis,left) 0.62 | mu 0.39 p 13.1 p1 6.0 ratio 1.32 rate 2.55 | split of P itself: ratio 8.28 rate 2.66
+  (1-x)^2 omega f_x^2    mass part sv 214 2.7 2.1, |P0| 11.8, second sv of P 5.2, cos(u,axis) 0.85 cos(u,mode) 1.00 cos(axis,mode) 0.85 cos(axis,left) 0.78 | mu 0.49 p 11.7 p1 5.8 ratio 1.73 rate 2.60 | split of P itself: ratio 5.64 rate 2.65
+  L2 of dh               mass part sv 115 6.1 3.5, |P0| 7.7, second sv of P 6.1, cos(u,axis) 0.87 cos(u,mode) 1.00 cos(axis,mode) 0.87 cos(axis,left) 0.77 | mu 0.91 p 8.4 p1 6.2 ratio 3.19 rate 2.65 | split of P itself: ratio 9.88 rate 2.66
+T 5.19 M 96 deg 48
+  (1-x)omega f_x^2       mass part sv 243 2.2 1.7, |P0| 12.5, second sv of P 4.3, cos(u,axis) 0.84 cos(u,mode) 1.00 cos(axis,mode) 0.85 cos(axis,left) 0.69 | mu 0.43 p 12.4 p1 5.9 ratio 1.48 rate 2.58 | split of P itself: ratio 6.93 rate 2.66
+  f_x^2                  mass part sv 141 4.2 2.9, |P0| 9.4, second sv of P 6.2, cos(u,axis) 0.73 cos(u,mode) 1.00 cos(axis,mode) 0.73 cos(axis,left) 0.90 | mu 0.74 p 9.8 p1 5.6 ratio 2.79 rate 2.64 | split of P itself: ratio 5.75 rate 2.65
+  (1-x) f_x^2            mass part sv 133 5.2 3.8, |P0| 10.4, second sv of P 8.3, cos(u,axis) 0.71 cos(u,mode) 1.00 cos(axis,mode) 0.71 cos(axis,left) 0.89 | mu 0.78 p 11.5 p1 6.2 ratio 2.59 rate 2.64 | split of P itself: ratio 4.47 rate 2.64
+  x^2 f_x^2              mass part sv 267 1.9 1.5, |P0| 13.3, second sv of P 3.4, cos(u,axis) 0.83 cos(u,mode) 1.00 cos(axis,mode) 0.83 cos(axis,left) 0.62 | mu 0.39 p 13.1 p1 6.0 ratio 1.32 rate 2.55 | split of P itself: ratio 8.10 rate 2.66
+  (1-x)^2 omega f_x^2    mass part sv 214 2.7 2.2, |P0| 11.9, second sv of P 5.8, cos(u,axis) 0.85 cos(u,mode) 1.00 cos(axis,mode) 0.85 cos(axis,left) 0.78 | mu 0.49 p 11.7 p1 5.9 ratio 1.72 rate 2.60 | split of P itself: ratio 5.47 rate 2.65
+  L2 of dh               mass part sv 115 6.1 3.5, |P0| 7.7, second sv of P 6.2, cos(u,axis) 0.87 cos(u,mode) 1.00 cos(axis,mode) 0.87 cos(axis,left) 0.77 | mu 0.91 p 8.4 p1 6.3 ratio 3.19 rate 2.65 | split of P itself: ratio 9.73 rate 2.66
+T 5.53 M 64 deg 24
+  (1-x)omega f_x^2       mass part sv 178 2.7 2.0, |P0| 11.7, second sv of P 4.1, cos(u,axis) 0.83 cos(u,mode) 1.00 cos(axis,mode) 0.83 cos(axis,left) 0.84 | mu 0.57 p 11.6 p1 6.2 ratio 1.83 rate 2.59 | split of P itself: ratio 8.30 rate 2.65
+     other terms removed: scattering part sv [115.6   4.6   3.4]  ray part sv [82.8  3.7  1.5]
+  f_x^2                  mass part sv 141 3.7 3.4, |P0| 11.6, second sv of P 6.7, cos(u,axis) 0.78 cos(u,mode) 1.00 cos(axis,mode) 0.79 cos(axis,left) 0.90 | mu 0.72 p 12.1 p1 8.0 ratio 1.79 rate 2.59 | split of P itself: ratio 4.66 rate 2.64
+  (1-x) f_x^2            mass part sv 144 4.7 4.2, |P0| 13.5, second sv of P 8.9, cos(u,axis) 0.77 cos(u,mode) 1.00 cos(axis,mode) 0.78 cos(axis,left) 0.84 | mu 0.71 p 14.6 p1 9.4 ratio 1.40 rate 2.56 | split of P itself: ratio 3.12 rate 2.62
+  x^2 f_x^2              mass part sv 185 2.8 1.8, |P0| 11.9, second sv of P 3.2, cos(u,axis) 0.81 cos(u,mode) 1.00 cos(axis,mode) 0.81 cos(axis,left) 0.80 | mu 0.55 p 11.7 p1 6.1 ratio 1.78 rate 2.59 | split of P itself: ratio 10.78 rate 2.66
+  (1-x)^2 omega f_x^2    mass part sv 169 2.6 2.5, |P0| 11.9, second sv of P 5.5, cos(u,axis) 0.84 cos(u,mode) 1.00 cos(axis,mode) 0.84 cos(axis,left) 0.88 | mu 0.60 p 11.9 p1 6.6 ratio 1.81 rate 2.59 | split of P itself: ratio 5.74 rate 2.64
+  L2 of dh               mass part sv 107 5.8 3.7, |P0| 7.7, second sv of P 6.4, cos(u,axis) 0.80 cos(u,mode) 1.00 cos(axis,mode) 0.80 cos(axis,left) 0.68 | mu 0.95 p 8.8 p1 6.4 ratio 3.19 rate 2.64 | split of P itself: ratio 14.48 rate 2.66
+self-similar, map over H: split of the map itself against split of the mass part
+  k2 0.3333 1H ratio mass split -2.72, own split -0.13
+  k2 0.3333 2H ratio mass split -2.01, own split -1.74
+  k2 0.3333 3H ratio mass split -1.02, own split -4.40
+  k2 0.3333 4H ratio mass split -1.02, own split -3.68
+  k2 0.5761 1H ratio mass split 0.08, own split 0.58
+  k2 0.5761 2H ratio mass split 0.23, own split 2.74
+  k2 0.5761 3H ratio mass split 0.60, own split 10.48
+  k2 0.5761 4H ratio mass split 2.14, own split 80.53
+  k2 0.6969 1H ratio mass split 0.15, own split 0.61
+  k2 0.6969 2H ratio mass split 0.62, own split 3.34
+  k2 0.6969 3H ratio mass split 2.60, own split 11.49
+  k2 0.6969 4H ratio mass split 12.68, own split 64.28
+  k2 0.7656 1H ratio mass split 0.16, own split 0.66
+  k2 0.7656 2H ratio mass split 0.95, own split 2.87
+  k2 0.7656 3H ratio mass split 6.05, own split 7.93
+  k2 0.7656 4H ratio mass split 20.41, own split 20.47
+  k2 0.8094 1H ratio mass split 0.17, own split 0.68
+  k2 0.8094 2H ratio mass split 1.28, own split 2.27
+  k2 0.8094 3H ratio mass split 9.21, own split 5.45
+  k2 0.8094 4H ratio mass split 15.50, own split 12.73

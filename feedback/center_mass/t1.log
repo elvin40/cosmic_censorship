@@ -1,0 +1,43 @@
+eps 0.0 n 64 R/Rmax 0.5 h 0.02 dmu/dtau: difference quotient 0.00050154 formula 0.00050007
+eps 0.0 n 64 R/Rmax 0.5 h 0.005 dmu/dtau: difference quotient 0.00050016 formula 0.00050007
+eps 0.0 n 64 R/Rmax 0.8 h 0.02 dmu/dtau: difference quotient 0.02139878 formula 0.02118704
+eps 0.0 n 64 R/Rmax 0.8 h 0.005 dmu/dtau: difference quotient 0.02120020 formula 0.02118704
+eps 0.0 n 64 R/Rmax 0.95 h 0.02 dmu/dtau: difference quotient 0.33135395 formula 0.30909969
+eps 0.0 n 64 R/Rmax 0.95 h 0.005 dmu/dtau: difference quotient 0.31038815 formula 0.30909969
+eps 0.0 n 128 R/Rmax 0.5 h 0.02 dmu/dtau: difference quotient 0.00049993 formula 0.00049846
+eps 0.0 n 128 R/Rmax 0.5 h 0.005 dmu/dtau: difference quotient 0.00049855 formula 0.00049846
+eps 0.0 n 128 R/Rmax 0.8 h 0.02 dmu/dtau: difference quotient 0.02127834 formula 0.02106835
+eps 0.0 n 128 R/Rmax 0.8 h 0.005 dmu/dtau: difference quotient 0.02108139 formula 0.02106835
+eps 0.0 n 128 R/Rmax 0.95 h 0.02 dmu/dtau: difference quotient 0.32667902 formula 0.30505266
+eps 0.0 n 128 R/Rmax 0.95 h 0.005 dmu/dtau: difference quotient 0.30630752 formula 0.30505266
+eps 1.0 n 64 R/Rmax 0.5 h 0.02 dmu/dtau: difference quotient 0.00103552 formula 0.00103247
+eps 1.0 n 64 R/Rmax 0.5 h 0.005 dmu/dtau: difference quotient 0.00103266 formula 0.00103247
+eps 1.0 n 64 R/Rmax 0.8 h 0.02 dmu/dtau: difference quotient 0.04449800 formula 0.04406417
+eps 1.0 n 64 R/Rmax 0.8 h 0.005 dmu/dtau: difference quotient 0.04409113 formula 0.04406417
+eps 1.0 n 64 R/Rmax 0.95 h 0.02 dmu/dtau: difference quotient 0.61365250 formula 0.58149348
+eps 1.0 n 64 R/Rmax 0.95 h 0.005 dmu/dtau: difference quotient 0.58338756 formula 0.58149348
+eps 1.0 n 128 R/Rmax 0.5 h 0.02 dmu/dtau: difference quotient 0.00103230 formula 0.00102926
+eps 1.0 n 128 R/Rmax 0.5 h 0.005 dmu/dtau: difference quotient 0.00102945 formula 0.00102926
+eps 1.0 n 128 R/Rmax 0.8 h 0.02 dmu/dtau: difference quotient 0.04425706 formula 0.04382663
+eps 1.0 n 128 R/Rmax 0.8 h 0.005 dmu/dtau: difference quotient 0.04385338 formula 0.04382663
+eps 1.0 n 128 R/Rmax 0.95 h 0.02 dmu/dtau: difference quotient 0.60628203 formula 0.57488470
+eps 1.0 n 128 R/Rmax 0.95 h 0.005 dmu/dtau: difference quotient 0.57673700 formula 0.57488470
+eps 2.0 n 64 R/Rmax 0.5 h 0.02 dmu/dtau: difference quotient 0.00413055 formula 0.00411709
+eps 2.0 n 64 R/Rmax 0.5 h 0.005 dmu/dtau: difference quotient 0.00411793 formula 0.00411709
+eps 2.0 n 64 R/Rmax 0.8 h 0.02 dmu/dtau: difference quotient 0.23879781 formula 0.23605835
+eps 2.0 n 64 R/Rmax 0.8 h 0.005 dmu/dtau: difference quotient 0.23622860 formula 0.23605835
+eps 2.0 n 64 R/Rmax 0.95 h 0.02 dmu/dtau: difference quotient 3.98512962 formula 3.09762176
+eps 2.0 n 64 R/Rmax 0.95 h 0.005 dmu/dtau: difference quotient 3.02769027 formula 3.09762176
+eps 2.0 n 128 R/Rmax 0.5 h 0.02 dmu/dtau: difference quotient 0.00373828 formula 0.00372638
+eps 2.0 n 128 R/Rmax 0.5 h 0.005 dmu/dtau: difference quotient 0.00372713 formula 0.00372638
+eps 2.0 n 128 R/Rmax 0.8 h 0.02 dmu/dtau: difference quotient 0.19933675 formula 0.19718920
+eps 2.0 n 128 R/Rmax 0.8 h 0.005 dmu/dtau: difference quotient 0.19732271 formula 0.19718920
+eps 2.0 n 128 R/Rmax 0.95 h 0.02 dmu/dtau: difference quotient 2.42610457 formula 2.40075075
+eps 2.0 n 128 R/Rmax 0.95 h 0.005 dmu/dtau: difference quotient 2.40603982 formula 2.40075075
+small cone R 0.02 90m/(24R^5) 1.28340736878366
+small cone R 0.04 90m/(24R^5) 1.68306310122052
+small cone R 0.08 90m/(24R^5) 3.1548617468804996
+eta 0.5 psi [0.0031 0.0092 0.0153 0.0276 0.0522 0.1012] theta s/2 [1.     1.     1.     0.9999 0.9991 0.9908] mu 0.37962138826421177 s at first ray 0.37498411980548807
+eta 0.3 psi [0.0031 0.0092 0.0153 0.0276 0.0522 0.1012] theta s/2 [ 1.      0.9979  0.9859  0.8985  0.4312 -1.1423] mu 12.161146862187618 s at first ray 0.4548586222673953
+eta 0.1 psi [0.0031 0.0092 0.0153 0.0276 0.0522 0.1012] theta s/2 [  -39.9226  -106.6963  -220.2395  -435.0865  -862.0303 -1659.2997] mu 4824.124924277147 s at first ray 0.4902625901355714
+eta 0.05 psi [0.0031 0.0092 0.0153 0.0276 0.0522 0.1012] theta s/2 [ -1674.4704  -5604.5713  -9629.3441 -17534.5718 -32658.6203 -60240.7237] mu 166322.1680296603 s at first ray 0.4908791469624093

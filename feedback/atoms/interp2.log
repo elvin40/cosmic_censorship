@@ -1,0 +1,5 @@
+chart a=1 N 201 pairs 120 targets 10: r: worst step/total -8.60e-03 (seed 97 target 0 total 1.0e-11), pairs with step<-1e-3: 4; smallest total 0.0e+00 | lam(V,V): worst -3.73e-02 (seed 0), pairs below -1e-3: 3
+chart a=1 N 401 pairs 120 targets 10: r: worst step/total -8.49e-03 (seed 97 target 0 total 1.0e-11), pairs with step<-1e-3: 4; smallest total -5.6e-17 | lam(V,V): worst -3.80e-02 (seed 0), pairs below -1e-3: 3
+chart a=0.5 N 201 pairs 120 targets 10: r: worst step/total -2.69e-03 (seed 17 target 9 total 2.6e-03), pairs with step<-1e-3: 4; smallest total 0.0e+00 | lam(V,V): worst -3.75e-03 (seed 0), pairs below -1e-3: 4
+chart a=0 N 201 pairs 120 targets 10: r: worst step/total -3.06e-02 (seed 76 target 4 total 1.1e-06), pairs with step<-1e-3: 19; smallest total 0.0e+00 | lam(V,V): worst -3.75e-02 (seed 34), pairs below -1e-3: 23
+arbitrary cone states, min (2 r_m - r_1 - r_2)/increment (negative = violation) at Y=.05,.25,.5,.75 and lam(V,V): [-1.         -1.         -1.         -0.99999997 -0.2247029 ] number of violations [35 30 38 28 21] of 240

@@ -1,0 +1,32 @@
+<repo>/feedback/independent/adv2.py:28: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  pb=cp.Problem(cp.Minimize((cost/sc)@A),con);pb.solve(solver=cp.CLARABEL);return pb.value if pb.status[:7]=='optimal' else None
+Traceback (most recent call last):
+  File "<repo>/feedback/independent/adv2.py", line 42, in <module>
+    b=cma(lambda p:ob(P.ev(p)),rng.normal(size=13),.7,ne,rng);o=dict(key=[kind,seed],best=b[0],p=list(b[1]),fine=[])
+  File "<repo>/feedback/independent/adv.py", line 37, in cma
+    e,U=np.linalg.eigh(C);e=np.sqrt(np.maximum(e,1e-14));Z=rng.normal(size=(lam,n));Y=Z*e@U.T;X=np.clip(m+sg*Y,-6,6);fs=np.array([f(x) for x in X]);k+=lam;o=np.argsort(fs)
+                                                                                                                                  ~^^^
+  File "<repo>/feedback/independent/adv2.py", line 42, in <lambda>
+    b=cma(lambda p:ob(P.ev(p)),rng.normal(size=13),.7,ne,rng);o=dict(key=[kind,seed],best=b[0],p=list(b[1]),fine=[])
+                      ~~~~^^^
+  File "<repo>/feedback/independent/adv2.py", line 36, in ev
+    return [(K[m],None if mode=='dust' else solve(s.v,h,w[m],s.w0[m],s.li[m],s.lj[m]),solve(s.v,h,w[m],s.w0[m],s.li[m],s.lj[m],True)) for m in range(3)],x
+                                                                                      ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/feedback/independent/adv2.py", line 28, in solve
+    pb=cp.Problem(cp.Minimize((cost/sc)@A),con);pb.solve(solver=cp.CLARABEL);return pb.value if pb.status[:7]=='optimal' else None
+                                                ~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/feedback/.venv/lib/python3.13/site-packages/cvxpy/problems/problem.py", line 697, in solve
+    return solve_func(self, *args, **kwargs)
+  File "<repo>/feedback/.venv/lib/python3.13/site-packages/cvxpy/problems/problem.py", line 1155, in _solve
+    self.unpack_results(solution, solving_chain, inverse_data)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/feedback/.venv/lib/python3.13/site-packages/cvxpy/problems/problem.py", line 1462, in unpack_results
+    raise error.SolverError(
+    ...<2 lines>...
+            "information.")
+cvxpy.error.SolverError: Solver 'CLARABEL' failed. Try another solver, or solve with verbose=True for more information.
+['center', 0] -297.8624 [(17, np.float64(-297.8624), [[1.789, 4.996, 4.996], [0.953, 5.313, 5.313], [0.416, -297.862, -297.862]]), (33, np.float64(-252.7215), [[1.273, 1.803, 1.803], [0.83, 3.802, 3.802], [0.382, -252.721, -249.774]]), (49, np.float64(-335.3552), [[1.202, 1.432, 1.432], [0.804, 3.451, 3.451], [0.373, -335.355, -335.356]])] 136
+['ray', 0] 0.6773 [(17, np.float64(0.6773), [[0.518, 0.713, 0.844], [0.507, 0.689, 0.816], [0.498, 0.677, 0.802]]), (33, np.float64(0.8661), [[0.223, 0.893, 1.009], [0.216, 0.875, 1.014], [0.211, 0.866, 1.038]]), (49, np.float64(0.801), [[0.143, 0.819, 1.004], [0.138, 0.807, 1.012], [0.134, 0.801, 1.019]])] 170
+<repo>/feedback/independent/adv2.py:28: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  N=len(v);KK,L,NU,R=background(v,H);dv=np.diff(v);cells=[(k,c) for k in range(li) for c in range(k,lj)];ia={x:n for n,x in enumerate([(i,c) for i in range(li+1) for c in range(i,lj)])};ib={x:n for n,x in enumerate([(j,k) for k in range(li) for j in range(k+1,lj+1)])};off=[x for x in cells if x[1]>x[0]]
+['unif', 1] -74961.2387 [(17, np.float64(-74961.2387), [[0.0, 0.0, 0.0], [0.0, 0.0, 0.0], [1.702, -74961.239, -70394.16]]), (33, np.float64(0.7562), [[0.225, 0.757, 1.016], [0.225, 0.756, 1.072], [0.224, 0.885, 1.076]]), (49, np.float64(0.7549), [[0.193, 0.756, 1.009], [0.193, 0.755, 1.061], [0.192, 0.868, 1.073]])] 205

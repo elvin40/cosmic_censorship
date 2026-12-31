@@ -1,0 +1,18 @@
+n 2 s-gap 0.2000 r=.05: spatial 0.0707 timelike | r=1/(8n): timelike
+n 3 s-gap 0.1500 r=.05: spatial 0.0707 timelike | r=1/(8n): timelike
+n 6 s-gap 0.0857 r=.05: spatial 0.0707 timelike | r=1/(8n): timelike
+n 9 s-gap 0.0600 r=.05: spatial 0.0707 NOT timelike | r=1/(8n): timelike
+n 10 s-gap 0.0545 r=.05: spatial 0.0707 NOT timelike | r=1/(8n): timelike
+n 3 anchor error/eps [np.float64(20.1), np.float64(25.4), np.float64(22.0)]
+n 10 anchor error/eps [np.float64(170.5), np.float64(191.4), np.float64(143.8)]
+axis only: rapidity/sqrt(eps) [np.float64(1.414), np.float64(1.414), np.float64(1.414)]
+mode 1 |M| 0.993 |M^-1| 1.56
+mode 10 |M| 2.53 |M^-1| 3.97
+mode 100 |M| 7.98 |M^-1| 12.5
+mode 1000 |M| 25.2 |M^-1| 39.6
+fixed-angle strip: min(vol+1-height)=1.0000
+interval strip: min=0.00e+00 at |v|= [1.]
+p [-0.333  0.667  0.667] height exponent 1.667 volume exponent 2.0 excluded
+p [0.333 0.333 0.333] height exponent 1.333 volume exponent 2.0 excluded
+p [0.05 0.05 0.9 ] height exponent 1.9 volume exponent 2.0 excluded
+p [1 0 0] height exponent 2 volume exponent 2 not excluded

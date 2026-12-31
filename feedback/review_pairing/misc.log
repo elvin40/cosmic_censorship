@@ -1,0 +1,9 @@
+2w 500 formula 0.166662 evolution 0.166671
+2w 1000 formula 0.166665 evolution 0.166668
+2w 2000 formula 0.166666 evolution 0.166667
+osc 500 formula 0.611565 evolution 0.611568
+osc 1000 formula 0.611569 evolution 0.611571
+osc 2000 formula 0.611570 evolution 0.611571
+pulse 500 formula 0.057731 evolution 0.057730
+pulse 1000 formula 0.057731 evolution 0.057731
+pulse 2000 formula 0.057731 evolution 0.057731

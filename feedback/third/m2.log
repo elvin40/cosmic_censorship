@@ -1,0 +1,41 @@
+tails 4.219682140548164e-15 4.6135769658461676e-05 8.30694855365874e-11
+   it  0 res 9.380e-03 lin 2.1e-03 step 2.79e-01 lam 0.25 P 7.69630852 smin 3.3e-03 steps 174
+   it  1 res 8.088e-03 lin 2.7e-03 step 1.02e-01 lam 0.5 P 7.67783952 smin 6.4e-03 steps 165
+   it  2 res 6.323e-03 lin 2.8e-03 step 6.13e-02 lam 1 P 7.65769798 smin 8.0e-03 steps 150
+   it  3 res 3.887e-03 lin 2.8e-03 step 5.65e-02 lam 1 P 7.66069774 smin 6.6e-03 steps 146
+   it  4 res 3.066e-03 lin 2.5e-03 step 4.51e-02 lam 0.5 P 7.63117559 smin 6.7e-03 steps 147
+   it  5 res 2.904e-03 lin 2.5e-03 step 4.57e-02 lam 0.5 P 7.63412616 smin 6.3e-03 steps 148
+   it  6 res 2.750e-03 lin 2.4e-03 step 4.83e-02 lam 0.25 P 7.62959980 smin 6.5e-03 steps 148
+   it  7 res 2.657e-03 lin 2.4e-03 step 5.02e-02 lam 0.25 P 7.62907111 smin 7.0e-03 steps 148
+   it  8 res 2.583e-03 lin 2.4e-03 step 5.10e-02 lam 0.125 P 7.62903638 smin 7.5e-03 steps 148
+   it  9 res 2.544e-03 lin 2.4e-03 step 5.13e-02 lam 0.125 P 7.62932077 smin 7.5e-03 steps 148
+   it 10 res 2.511e-03 lin 2.4e-03 step 5.16e-02 lam 0.0625 P 7.62975750 smin 7.5e-03 steps 148
+   it 11 res 2.495e-03 lin 2.4e-03 step 5.16e-02 lam 0.0312 P 7.63005357 smin 7.4e-03 steps 148
+   it 12 res 2.487e-03 lin 2.4e-03 step 5.16e-02 lam 0.0156 P 7.63022025 smin 7.3e-03 steps 148
+   it 13 res 2.483e-03 lin 2.4e-03 step 5.16e-02 lam 0.00781 P 7.63030811 smin 7.3e-03 steps 148
+   it 14 res 2.481e-03 lin 2.4e-03 step 5.16e-02 lam 0.00391 P 7.63035316 smin 7.3e-03 steps 148
+   it 15 res 2.480e-03 lin 2.4e-03 step 5.16e-02 lam 0.00391 P 7.63037595 smin 7.3e-03 steps 148
+   it 16 res 2.479e-03 lin 2.4e-03 step 5.15e-02 lam 0.00195 P 7.63039888 smin 7.3e-03 steps 148
+   it 17 res 2.479e-03 lin 2.4e-03 step 5.15e-02 lam 0.000977 P 7.63041041 smin 7.3e-03 steps 148
+RESULT M2 K 12 False res 2.48e-03 {'P': 7.6304104146, 'a': 0.657920884, 'amin': 0.33392462786, 'amax': 0.92236010819, 'mu': 0.5481579435, 'swing': 8.0005144681, 'tail0': 0.02038834908, 'tail1': 0.00065764564256}
+   it  0 res 3.105e-03 lin 7.9e-04 step 9.37e-02 lam 0.25 P 7.63041041 smin 4.3e-03 steps 172
+   it  1 res 2.552e-03 lin 7.3e-04 step 7.93e-02 lam 0.25 P 7.62563124 smin 4.2e-03 steps 172
+   it  2 res 2.193e-03 lin 6.7e-04 step 7.18e-02 lam 0.25 P 7.62485194 smin 4.1e-03 steps 172
+   it  3 res 1.964e-03 lin 6.3e-04 step 6.63e-02 lam 0.25 P 7.62634835 smin 4.0e-03 steps 172
+   it  4 res 1.823e-03 lin 6.1e-04 step 5.91e-02 lam 0.25 P 7.62916100 smin 4.1e-03 steps 172
+   it  5 res 1.703e-03 lin 6.0e-04 step 4.83e-02 lam 0.25 P 7.63229039 smin 4.4e-03 steps 172
+   it  6 res 1.519e-03 lin 6.1e-04 step 3.68e-02 lam 0.5 P 7.63517995 smin 4.4e-03 steps 172
+   it  7 res 1.223e-03 lin 6.1e-04 step 1.83e-02 lam 1 P 7.64038264 smin 4.3e-03 steps 171
+   it  8 res 6.862e-04 lin 6.1e-04 step 1.85e-02 lam 0.5 P 7.64521412 smin 4.5e-03 steps 171
+   it  9 res 6.501e-04 lin 6.1e-04 step 9.18e-03 lam 0.25 P 7.64557536 smin 4.6e-03 steps 171
+   it 10 res 6.328e-04 lin 6.1e-04 step 9.00e-03 lam 0.000977 P 7.64583330 smin 4.6e-03 steps 171
+RESULT M2 K 16 False res 6.33e-04 {'P': 7.6458332995, 'a': 0.65879587512, 'amin': 0.3338599978, 'amax': 0.91145486135, 'mu': 0.54913010685, 'swing': 8.0626517533, 'tail0': 0.0047809454997, 'tail1': 0.00011652534059}
+   it  0 res 5.695e-04 lin 6.7e-05 step 4.32e-02 lam 0.5 P 7.64583330 smin 3.7e-03 steps 184
+   it  1 res 5.207e-04 lin 4.9e-05 step 2.53e-02 lam 0.5 P 7.66842909 smin 3.7e-03 steps 181
+   it  2 res 3.841e-04 lin 3.9e-05 step 1.40e-02 lam 1 P 7.68118842 smin 3.7e-03 steps 177
+   it  3 res 1.559e-04 lin 3.6e-05 step 2.43e-03 lam 1 P 7.69540126 smin 3.7e-03 steps 175
+   it  4 res 3.761e-05 lin 3.6e-05 step 1.17e-04 lam 1 P 7.69582790 smin 3.7e-03 steps 175
+   it  5 res 3.647e-05 lin 3.6e-05 step 1.27e-05 lam 1 P 7.69593717 smin 3.7e-03 steps 175
+   it  6 res 3.647e-05 lin 3.6e-05 step 2.02e-06 lam 1 P 7.69593609 smin 3.7e-03 steps 175
+   it  7 res 3.647e-05 lin 3.6e-05 step 2.75e-07 lam 1 P 7.69593729 smin 3.7e-03 steps 175
+RESULT M2 K 24 True res 3.65e-05 {'P': 7.6959372358, 'a': 0.66099712864, 'amin': 0.33443365054, 'amax': 0.91319993683, 'mu': 0.54953742186, 'swing': 8.1933127635, 'tail0': 0.00017568581485, 'tail1': 7.669198063e-06}

@@ -1,0 +1,7 @@
+Kasner(-1,2,2)/3: coordinate volume of P at t=1: 34.0066 (BOTH_CONES: 34.0); s*E = 10.076 at every s; per unit log scale the spacetime integral is the same
+Schwarzschild interior M=1, slices r=const, P of one boundary point: r=0.3 s=8.126e-02 s*E_P=10.927
+Schwarzschild interior M=1, slices r=const, P of one boundary point: r=0.1 s=1.514e-02 s*E_P=10.342
+Schwarzschild interior M=1, slices r=const, P of one boundary point: r=0.03 s=2.461e-03 s*E_P=10.154
+Schwarzschild interior M=1, slices r=const, P of one boundary point: r=0.01 s=4.721e-04 s*E_P=10.101
+Schwarzschild interior M=1, slices r=const, P of one boundary point: r=0.003 s=7.749e-05 s*E_P=10.083
+Schwarzschild interior M=1, slices r=const, P of one boundary point: r=0.001 s=1.491e-05 s*E_P=10.078

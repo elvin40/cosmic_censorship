@@ -1,0 +1,27 @@
+k2=0.01: sigma*=-0.9798101071 omega/k2=2.01899 ingoing exponents r:0.9796 Psi:0.9897
+  center x=1e-03: rho/x=0.18659 w/x=-0.98243 rho_zz=0.0019 w_zz=0.0087 n/x^3=-0.00023 n/x^2=-2.29e-07
+  cone y=   -5: rho=+0.186933 rho_z=+0.192106 w=-0.968432 w_z=-0.956604 z*rho_zz=-3.02e-04 z*w_zz=-1.46e-03 ingoing amplitudes=+7.5e-04,-2.7e-06 (generic size 1.0e+00)
+  cone y=  -15: rho=+0.188228 rho_z=+0.192545 w=-0.974871 w_z=-0.954466 z*rho_zz=-1.12e-07 z*w_zz=-5.50e-07 ingoing amplitudes=-5.0e-08,-1.4e-08 (generic size 1.0e+00)
+  cone y=  -25: rho=+0.188229 rho_z=+0.192546 w=-0.974872 w_z=-0.954465 z*rho_zz=-1.27e-11 z*w_zz=-6.30e-11 ingoing amplitudes=-6.8e-12,-1.5e-12 (generic size 1.0e+00)
+  cone y=  -35: rho=+0.188229 rho_z=+0.192546 w=-0.974872 w_z=-0.954465 z*rho_zz=+7.60e-15 z*w_zz=+5.86e-14 ingoing amplitudes=-2.1e-13,-4.4e-14 (generic size 1.0e+00)
+  max rel residual of all four equations (2.18)-(2.21) linearized, incl. v-mass eq: 4.8e-03
+  gauge invariant I: mode max|I|/scale=0.997; exact gauge solution: 1.4e-14; translation T: 1.000
+  sigma=-1: r_in amplitude of T under the continued outgoing family = 0.195485; 2 k lam0 = 0.195485; of S = 0.987201; lam0(1+k2) = 0.987201
+k2=0.05: sigma*=-0.8962702006 omega/k2=2.07460 ingoing exponents r:0.8908 Psi:0.9434
+  center x=1e-03: rho/x=0.33284 w/x=-0.94297 rho_zz=0.0188 w_zz=0.0250 n/x^3=-0.00240 n/x^2=-2.40e-06
+  cone y=   -5: rho=+0.346270 rho_z=+0.385242 w=-0.913726 w_z=-0.859386 z*rho_zz=-2.47e-03 z*w_zz=-4.68e-03 ingoing amplitudes=-5.5e-04,-6.4e-04 (generic size 3.4e+00)
+  cone y=  -15: rho=+0.348875 rho_z=+0.388601 w=-0.919498 w_z=-0.852877 z*rho_zz=-5.85e-07 z*w_zz=-1.20e-06 ingoing amplitudes=-1.0e-07,-8.6e-08 (generic size 3.4e+00)
+  cone y=  -25: rho=+0.348875 rho_z=+0.388601 w=-0.919498 w_z=-0.852875 z*rho_zz=-4.67e-11 z*w_zz=-9.71e-11 ingoing amplitudes=-3.0e-12,-4.1e-12 (generic size 3.4e+00)
+  cone y=  -35: rho=+0.348875 rho_z=+0.388601 w=-0.919498 w_z=-0.852875 z*rho_zz=+8.96e-13 z*w_zz=+3.84e-12 ingoing amplitudes=-1.8e-13,-5.0e-13 (generic size 3.4e+00)
+  max rel residual of all four equations (2.18)-(2.21) linearized, incl. v-mass eq: 1.4e-02
+  gauge invariant I: mode max|I|/scale=0.971; exact gauge solution: 1.5e-15; translation T: 1.000
+  sigma=-1: r_in amplitude of T under the continued outgoing family = 0.399493; 2 k lam0 = 0.399493; of S = 0.937958; lam0(1+k2) = 0.937958
+k2=0.1: sigma*=-0.7896277009 omega/k2=2.10372 ingoing exponents r:0.7663 Psi:0.8774
+  center x=1e-03: rho/x=-0.38128 w/x=0.92446 rho_zz=-0.0468 w_zz=-0.0206 n/x^3=0.00676 n/x^2=6.76e-06
+  cone y=   -5: rho=-0.417673 rho_z=-0.507327 w=+0.894124 w_z=+0.826231 z*rho_zz=+4.95e-03 z*w_zz=+5.61e-03 ingoing amplitudes=+9.9e-04,+1.3e-03 (generic size 5.1e+01)
+  cone y=  -15: rho=-0.421111 rho_z=-0.513571 w=+0.899669 w_z=+0.818893 z*rho_zz=+7.19e-07 z*w_zz=+9.33e-07 ingoing amplitudes=+1.8e-08,+5.2e-08 (generic size 5.1e+01)
+  cone y=  -25: rho=-0.421111 rho_z=-0.513572 w=+0.899669 w_z=+0.818892 z*rho_zz=+3.38e-11 z*w_zz=+2.85e-11 ingoing amplitudes=+2.2e-13,+2.1e-12 (generic size 5.1e+01)
+  cone y=  -35: rho=-0.421111 rho_z=-0.513572 w=+0.899669 w_z=+0.818892 z*rho_zz=-9.22e-11 z*w_zz=-2.91e-10 ingoing amplitudes=+1.1e-13,+3.6e-12 (generic size 5.1e+01)
+  max rel residual of all four equations (2.18)-(2.21) linearized, incl. v-mass eq: 5.7e-02
+  gauge invariant I: mode max|I|/scale=0.896; exact gauge solution: 5.9e-16; translation T: 1.000
+  sigma=-1: r_in amplitude of T under the continued outgoing family = 0.506311; 2 k lam0 = 0.506311; of S = 0.880602; lam0(1+k2) = 0.880602

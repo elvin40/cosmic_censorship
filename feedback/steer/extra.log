@@ -1,0 +1,33 @@
+beam lensed at b=16.1, s^2=1.2: invariant mass 9.43e-03, focal line half-length 0.60, R/(2m)=31.8 (small-angle, independent of w)
+beam lensed at b=40.3, s^2=1.5: invariant mass 2.35e-03, focal line half-length 0.60, R/(2m)=127.5 (small-angle, independent of w)
+beam lensed at b=160, s^2=1.2: invariant mass 9.55e-05, focal line half-length 0.60, R/(2m)=3141.1 (small-angle, independent of w)
+shell: ring radius at beam 3; min R/(2m) at first focus; same at the focus caused by beam 3 (rings with zero length assumed: worst case)
+  d=1000 w=2 E3=1 s^2=0.7: ring 298.3, 16m2m3/R^2=0.000, first focus 125.5, second focus 44.6
+  d=1000 w=2 E3=1 s^2=0.8: ring 198.2, 16m2m3/R^2=0.000, first focus 96.1, second focus 26.6
+  d=1000 w=2 E3=1 s^2=1.2: ring 197.8, 16m2m3/R^2=0.001, first focus 42.7, second focus 26.7
+  d=1000 w=2 E3=1 s^2=1.5: ring 497.5, 16m2m3/R^2=0.000, first focus 27.3, second focus 109.4
+  d=1000 w=2 E3=1 s^2=2: ring 997.1, 16m2m3/R^2=0.000, first focus 15.4, second focus 1665227214.5
+  d=1000 w=2 E3=100 s^2=0.7: ring 298.3, 16m2m3/R^2=0.009, first focus 125.5, second focus 10.0
+  d=1000 w=2 E3=100 s^2=0.8: ring 198.2, 16m2m3/R^2=0.026, first focus 96.1, second focus inf
+  d=1000 w=2 E3=100 s^2=1.2: ring 197.8, 16m2m3/R^2=0.059, first focus 42.7, second focus inf
+  d=1000 w=2 E3=100 s^2=1.5: ring 497.5, 16m2m3/R^2=0.015, first focus 27.3, second focus inf
+  d=1000 w=2 E3=100 s^2=2: ring 997.1, 16m2m3/R^2=0.006, first focus 15.4, second focus 2.0
+  d=100 w=1 E3=1 s^2=0.7: ring 29.2, 16m2m3/R^2=0.009, first focus 6.3, second focus 2.3
+  d=100 w=1 E3=1 s^2=0.8: ring 19.1, 16m2m3/R^2=0.028, first focus 4.8, second focus 1.4
+  d=100 w=1 E3=1 s^2=1.2: ring 19.0, 16m2m3/R^2=0.064, first focus 2.1, second focus 1.5
+  d=100 w=1 E3=1 s^2=1.5: ring 49.0, 16m2m3/R^2=0.015, first focus 1.4, second focus 5.6
+  d=100 w=1 E3=1 s^2=2: ring 99.5, 16m2m3/R^2=0.006, first focus 0.8, second focus 31956.8
+  d=40 w=1 E3=1 s^2=0.7: ring 11.3, 16m2m3/R^2=0.062, first focus 2.5, second focus 1.1
+  d=40 w=1 E3=1 s^2=0.8: ring 7.2, 16m2m3/R^2=0.197, first focus 1.9, second focus 0.9
+  d=40 w=1 E3=1 s^2=1.2: ring 7.1, 16m2m3/R^2=0.457, first focus 0.9, second focus 0.9
+  d=40 w=1 E3=1 s^2=1.5: ring 19.5, 16m2m3/R^2=0.095, first focus 0.6, second focus 2.7
+  d=40 w=1 E3=1 s^2=2: ring 40.9, 16m2m3/R^2=0.038, first focus 0.3, second focus inf
+  d=20 w=1 E3=1 s^2=0.7: ring 5.4, 16m2m3/R^2=0.266, first focus 1.3, second focus 1.0
+  d=20 w=1 E3=1 s^2=0.8: ring 3.3, 16m2m3/R^2=0.935, first focus 1.0, second focus inf
+  d=20 w=1 E3=1 s^2=1.2: ring 3.3, 16m2m3/R^2=2.139, first focus 0.5, second focus 1.0
+  d=20 w=1 E3=1 s^2=1.5: ring 10.2, 16m2m3/R^2=0.344, first focus 0.3, second focus 2.4
+  d=20 w=1 E3=1 s^2=2: ring 23.7, 16m2m3/R^2=0.114, first focus 0.2, second focus inf
+  cone: w^2/(4EU)=0.810, psi=1: focal point at v=11.449171840368544 (beam at v=2.18)
+  cone: w^2/(4EU)=0.980, psi=1: focal point at v=109.31370098844368 (beam at v=2.18)
+  cone: w^2/(4EU)=1.020, psi=1: focal point at v=inf (beam at v=2.18)
+  cone: w^2/(4EU)=1.210, psi=1: focal point at v=inf (beam at v=2.18)

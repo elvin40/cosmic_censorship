@@ -1,0 +1,9 @@
+K 0.55 first wrong order w,Y: 7 7
+   error of the polynomial at xi=1/16: w -3.58e-15  Y -1.76e-15
+   passes needed: 17
+K 0.7 first wrong order w,Y: 7 7
+   error of the polynomial at xi=1/16: w -1.34e-14  Y -5.69e-15
+   passes needed: 17
+K 0.95 first wrong order w,Y: 7 7
+   error of the polynomial at xi=1/16: w -7.31e-14  Y -2.61e-14
+   passes needed: 17

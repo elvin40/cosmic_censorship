@@ -1,0 +1,60 @@
+1. EG b_max = 3.2190 mu at a = 0.6153 ; Yoshino-Rychkov .841*4 = 3.364 ; simulation limit 2.5*2 = 5.0
+   b = 0.008 mu: distance from each source to curve C >= 3.996 mu
+   b = 3.219 mu: distance from each source to curve C >= 1.289 mu
+2. dx/du / (-4E/d), d=100: thin 1.000000 ; w=3,tau=1: 1.000041 ; w=50,tau=10: 1.000414
+   created beam, angle 0.05: total kick*(rho/8E) = -1.000000000000
+   created beam, angle 0.50: total kick*(rho/8E) = -1.000000000000
+   created beam, angle 1.50: total kick*(rho/8E) = -1.000000000000
+   created beam, angle 2.50: total kick*(rho/8E) = -1.000000000000
+3. windows (lo,hi) in s^2, s12 = start of trapping by beams 1+2
+   E=(1, 1, 1) d=100 L=1000 b_c=3.22: lo 0.9615 hi 1.0417 s12 31.07
+   E=(1, 1, 1) d=100 L=1000 b_c=3.36: lo 0.9598 hi 1.0437 s12 29.73
+   E=(1, 1, 1) d=100 L=1000 b_c=5.00: lo 0.9414 hi 1.0663 s12 20.00
+   E=(1, 1, 1) d=100 L=1000 b_c=8.00: lo 0.9095 hi 1.1105 s12 12.50
+   E=(1, 1, 1) d=100 L=100 b_c=3.22: lo 0.7138 hi 1.6636 s12 31.07
+   E=(1, 1, 1) d=100 L=100 b_c=3.36: lo 0.7047 hi 1.7144 s12 29.73
+   E=(1, 1, 1) d=100 L=100 b_c=5.00: lo 0.6161 hi 2.5955 s12 20.00
+   E=(1, 1, 1) d=100 L=100 b_c=8.00: lo 0.5007 hi 8.2333 s12 12.50
+   E=(1, 1, 1) d=100 L=60 b_c=3.22: lo 0.5993 hi 2.9184 s12 31.07
+   E=(1, 1, 1) d=100 L=60 b_c=3.36: lo 0.5887 hi 3.1741 s12 29.73
+   E=(1, 1, 1) d=100 L=60 b_c=5.00: lo 0.4905 hi 9.0803 s12 20.00
+   E=(1, 1, 1) d=100 L=60 b_c=8.00: lo 0.3756 hi inf s12 12.50
+   E=(1, 1, 1) d=100 L=30 b_c=3.22: lo 0.4278 hi 13.5413 s12 31.07
+   E=(1, 1, 1) d=100 L=30 b_c=3.36: lo 0.4170 hi 14.1606 s12 29.73
+   E=(1, 1, 1) d=100 L=30 b_c=5.00: lo 0.3248 hi 18.2402 s12 20.00
+   E=(1, 1, 1) d=100 L=30 b_c=8.00: lo 0.2311 hi inf s12 12.50
+   E=(1, 1, 1) d=30 L=200 b_c=3.22: lo 0.9457 hi 1.0605 s12 9.32
+   E=(1, 1, 1) d=30 L=200 b_c=3.36: lo 0.9434 hi 1.0634 s12 8.92
+   E=(1, 1, 1) d=30 L=200 b_c=5.00: lo 0.9181 hi 1.0970 s12 6.00
+   E=(1, 1, 1) d=30 L=200 b_c=8.00: lo 0.8748 hi 1.1640 s12 3.75
+   E=(1, 1, 1) d=1000 L=10000 b_c=3.22: lo 0.9613 hi 1.0419 s12 310.66
+   E=(1, 1, 1) d=1000 L=10000 b_c=3.36: lo 0.9596 hi 1.0439 s12 297.27
+   E=(1, 1, 1) d=1000 L=10000 b_c=5.00: lo 0.9412 hi 1.0667 s12 200.00
+   E=(1, 1, 1) d=1000 L=10000 b_c=8.00: lo 0.9091 hi 1.1111 s12 125.00
+   E=(1, 1, 64) d=1000 L=200000 b_c=3.22: lo 0.9842 hi 1.0164 s12 310.66
+   E=(1, 1, 64) d=1000 L=200000 b_c=3.36: lo 0.9835 hi 1.0171 s12 297.27
+   E=(1, 1, 64) d=1000 L=200000 b_c=5.00: lo 0.9756 hi 1.0256 s12 200.00
+   E=(1, 1, 64) d=1000 L=200000 b_c=8.00: lo 0.9615 hi 1.0417 s12 125.00
+   random scan, b_c=5: 3932 geometries, 3011 have an upper edge below s12, 2508 satisfy 5 sqrt(E2E3) d < 8 E1 L
+   hoop ratio R/(2M); values <1 mean "trapping expected"
+   s^2=0.8   offset 16.1 = 4.02 x (5 s^2E) ; hoop {(1, 2): 15.593, (2, 3): 2.523, (1, 2, 3): 312.25}
+   s^2=1     offset 0.0 = 0.00 x (5 s^2E) ; hoop {(1, 2): 12.46, (2, 3): 0.016, (1, 2, 3): 249.709}
+   s^2=1.05  offset 4.0 = 0.77 x (5 s^2E) ; hoop {(1, 2): 11.863, (2, 3): 0.462, (1, 2, 3): 237.76}
+   s^2=1.2   offset 16.1 = 2.68 x (5 s^2E) ; hoop {(1, 2): 10.369, (2, 3): 1.657, (1, 2, 3): 207.954}
+   s^2=1.5   offset 40.3 = 5.37 x (5 s^2E) ; hoop {(1, 2): 8.274, (2, 3): 3.335, (1, 2, 3): 166.228}
+   s^2=2     offset 80.9 = 8.09 x (5 s^2E) ; hoop {(1, 2): 6.171, (2, 3): 5.024, (1, 2, 3): 124.442}
+   s^2=5     offset 336.5 = 13.46 x (5 s^2E) ; hoop {(1, 2): 2.308, (2, 3): 8.311, (1, 2, 3): 48.859}
+   s^2=20    offset 4364.3 = 43.64 x (5 s^2E) ; hoop {(1, 2): 0.137, (2, 3): 12.51, (1, 2, 3): 9.893}
+   tidal factors of beam 2 at beam 3, d=100,L=1000: radial 1+0.8s^2, tangential 1-0.8s^2 : zero at s^2 = 1.250
+4. axisymmetric arrangement: beam 1 on the axis bends the shell to the axis at distance L=d^2/8E1
+   E=(1,1,1) d=100 w=1 L=1248: trapped for s^2 in [0.9690,1.0340] one interval=True ; thin-shell formula [0.9615,1.0417] ; shell+beam 1 trap from s^2=25.00
+   E=(1,1,1) d=20 w=1 L=48: trapped for s^2 in [0.8680,1.1750] one interval=True ; thin-shell formula [0.8333,1.2500] ; shell+beam 1 trap from s^2=5.00
+   E=(1,1,1) d=10 w=0.6 L=10: trapped for s^2 in [0.7830,1.2660] one interval=True ; thin-shell formula [0.7143,1.6667] ; shell+beam 1 trap from s^2=2.50
+   E=(1,1,1) d=1000 w=2 L=124998: trapped for s^2 in [0.9980,1.0020] one interval=True ; thin-shell formula [0.9960,1.0040] ; shell+beam 1 trap from s^2=250.00
+   E=(1,1,100) d=1000 w=2 L=124998: trapped for s^2 in [0.9640,1.0390] one interval=True ; thin-shell formula [0.9615,1.0417] ; shell+beam 1 trap from s^2=250.00
+   ratio 16 m2 m3/R^2 for d=100:  {0.8: 0.024, 0.9: 0.111, 1: 16.0, 1.1: 0.163, 1.2: 0.052, 1.5: 0.014, 3: 0.003, 10: 0.001}
+5. first cone: no focal point behind a disc beam iff w^2 > 4 E U ; behind the shell iff d w > 2 E2 U2
+   arrangement A d=100 w=2 w1=40: V1<333.3 U2<83.3, U2V1/d^2 can reach 2.78 (needs >1)
+   arrangement B d=1000 w=2 w1=400: V1<33333.3 U2<833.3, U2V1/d^2 can reach 27.78 (needs >1)
+   narrow beams w<3E at distance 100E: U2V1/(d/2)^2 <= 2.02e-03 (needs >1)
+6. arrangement B fine grid: window [0.99708,1.00294]; 16m2m3/R^2 at s^2=.8,.99,1.01,1.2,1.5,2: [0.00025, 0.11907, 0.12365, 0.00056, 0.00014, 6e-05]

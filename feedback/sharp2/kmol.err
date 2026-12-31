@@ -1,0 +1,8 @@
+<repo>/feedback/sharp2/kmol.py:24: RuntimeWarning: invalid value encountered in divide
+  o=np.array(o);sl=np.r_[np.nan,np.diff(np.log(o[:,1]))/np.diff(np.log(o[:,0]))]
+<repo>/feedback/sharp2/kmol.py:24: RuntimeWarning: invalid value encountered in divide
+  o=np.array(o);sl=np.r_[np.nan,np.diff(np.log(o[:,1]))/np.diff(np.log(o[:,0]))]
+<repo>/feedback/sharp2/kmol.py:24: RuntimeWarning: invalid value encountered in divide
+  o=np.array(o);sl=np.r_[np.nan,np.diff(np.log(o[:,1]))/np.diff(np.log(o[:,0]))]
+<repo>/feedback/sharp2/kmol.py:24: RuntimeWarning: invalid value encountered in divide
+  o=np.array(o);sl=np.r_[np.nan,np.diff(np.log(o[:,1]))/np.diff(np.log(o[:,0]))]

@@ -1,0 +1,72 @@
+0.35_3.0 T 4.00 M 64 n 24 x1 0.40 margin -0.410 c 1.20 t 441 NOT invariant | a 27.9 c 60.56 B 119.9 D 279.4 ball radii None
+0.35_3.0 T 4.10 M 64 n 24 x1 0.60 margin -0.501 c 2.00 t 275 NOT invariant | a 28.3 c 70.18 B 98.0 D 255.3 ball radii None
+0.35_3.0 T 4.20 M 64 n 24 x1 0.80 margin -0.659 c 2.00 t 275 NOT invariant | a 35.1 c 86.71 B 100.7 D 257.1 ball radii None
+0.35_3.0 T 4.30 M 64 n 24 x1 0.80 margin -0.702 c 2.00 t 235 NOT invariant | a 44.3 c 104.86 B 93.1 D 225.3 ball radii None
+0.35_3.0 T 4.40 M 64 n 24 x1 0.80 margin -0.620 c 2.00 t 172 NOT invariant | a 57.4 c 118.73 B 91.0 D 191.1 ball radii None
+0.35_3.0 T 4.50 M 64 n 24 x1 0.60 margin -0.401 c 2.00 t 172 NOT invariant | a 68.2 c 114.87 B 73.1 D 123.5 ball radii None
+0.35_3.0 T 4.60 M 64 n 24 x1 0.45 margin +0.030 c 2.00 t 172 t-range 147..441 growth>=21.0 rate>=1.77 | a 73.5 c 91.61 B 46.8 D 59.2 ball radii None
+0.35_3.0 T 4.70 M 64 n 24 x1 0.45 margin +0.338 c 0.80 t 517 t-range 201..2127 growth>=46.1 rate>=2.22 | a 89.0 c 61.14 B 49.0 D 35.3 ball radii None
+0.35_3.0 T 4.80 M 64 n 24 x1 0.45 margin +0.402 c 0.50 t 707 t-range 275..2914 growth>=54.0 rate>=2.32 | a 96.3 c 38.83 B 52.6 D 23.3 ball radii None
+0.35_3.0 T 4.90 M 64 n 24 x1 1.00 margin +0.321 c 0.16 t 441 t-range 147..4670 growth>=68.3 rate>=2.45 | a 83.3 c 30.87 B 94.1 D 36.5 ball radii None
+0.35_3.0 T 5.00 M 64 n 24 x1 1.00 margin +0.103 c 0.05 t 1134 t-range 517..2914 growth>=54.0 rate>=2.32 | a 64.5 c 33.33 B 104.4 D 61.1 ball radii None
+0.35_3.0 T 5.10 M 64 n 24 x1 0.40 margin -0.161 c 0.05 t 604 NOT invariant | a 79.3 c 62.80 B 165.3 D 141.5 ball radii None
+0.35_3.0 T 5.20 M 64 n 24 x1 0.40 margin -0.223 c 2.00 t 377 NOT invariant | a 70.4 c 67.47 B 334.3 D 345.1 ball radii None
+0.35_3.0 T 5.30 M 64 n 24 x1 0.40 margin -0.286 c 2.00 t 441 NOT invariant | a 57.9 c 63.25 B 1067.2 D 1257.3 ball radii None
+0.35_3.0 T 5.40 M 64 n 24 x1 0.40 margin -0.367 c 2.00 t 441 NOT invariant | a 44.1 c 55.56 B 1311.9 D 1775.2 ball radii None
+0.35_3.0 T 5.50 M 64 n 24 x1 0.40 margin -0.423 c 2.00 t 441 NOT invariant | a 35.6 c 52.36 B 401.5 D 634.2 ball radii None
+0.35_3.0 T 5.60 M 64 n 24 x1 0.40 margin -0.438 c 0.05 t 707 NOT invariant | a 30.2 c 52.57 B 215.0 D 402.7 ball radii None
+0.35_3.0 T 5.70 M 64 n 24 x1 0.40 margin -0.417 c 0.80 t 441 NOT invariant | a 27.4 c 56.43 B 135.7 D 299.7 ball radii None
+0.35_3.0 T 4.55 M 64 n 24 x1 0.45 margin -0.099 c 2.00 t 275 NOT invariant | a 65.4 c 103.07 B 45.9 D 73.0 ball radii None
+0.35_3.0 T 4.60 M 64 n 24 x1 0.45 margin +0.030 c 2.00 t 172 t-range 147..441 growth>=21.0 rate>=1.77 | a 73.5 c 91.61 B 46.8 D 59.2 ball radii None
+0.35_3.0 T 4.65 M 64 n 24 x1 0.45 margin +0.202 c 1.20 t 322 t-range 172..1553 growth>=39.4 rate>=2.13 | a 82.2 c 75.97 B 47.9 D 45.6 ball radii None
+0.35_3.0 T 4.70 M 64 n 24 x1 0.45 margin +0.338 c 0.80 t 517 t-range 201..2127 growth>=46.1 rate>=2.22 | a 89.0 c 61.14 B 49.0 D 35.3 ball radii None
+0.35_3.0 T 4.75 M 64 n 24 x1 0.45 margin +0.359 c 0.80 t 517 t-range 201..2914 growth>=54.0 rate>=2.32 | a 93.8 c 48.39 B 50.2 D 28.0 ball radii None
+0.35_3.0 T 4.80 M 64 n 24 x1 0.45 margin +0.402 c 0.50 t 707 t-range 275..2914 growth>=54.0 rate>=2.32 | a 96.3 c 38.83 B 52.6 D 23.3 ball radii None
+0.35_3.0 T 4.85 M 64 n 24 x1 0.45 margin +0.359 c 0.24 t 969 t-range 377..2914 growth>=54.0 rate>=2.32 | a 96.6 c 33.53 B 57.4 D 21.4 ball radii None
+0.35_3.0 T 4.90 M 64 n 24 x1 0.45 margin +0.301 c 0.05 t 969 t-range 441..3410 growth>=58.4 rate>=2.36 | a 95.1 c 34.89 B 66.0 D 26.8 ball radii None
+0.35_3.0 T 4.95 M 64 n 24 x1 0.45 margin +0.150 c 0.05 t 969 t-range 377..3410 growth>=58.4 rate>=2.36 | a 92.5 c 41.57 B 79.2 D 40.3 ball radii None
+0.35_3.0 T 5.00 M 64 n 24 x1 0.45 margin -0.021 c 0.05 t 969 NOT invariant | a 88.4 c 50.52 B 101.9 D 65.5 ball radii None
+0.35_3.0 T 5.05 M 64 n 24 x1 0.45 margin -0.139 c 0.05 t 969 NOT invariant | a 83.2 c 57.09 B 134.2 D 102.2 ball radii None
+0.6_3.5 T 4.00 M 64 n 24 x1 0.45 margin -0.830 c 2.00 t 604 NOT invariant | a 59.4 c 108.92 B 45.5 D 84.1 ball radii None
+0.6_3.5 T 4.05 M 64 n 24 x1 0.45 margin -0.053 c 2.00 t 235 NOT invariant | a 67.0 c 101.14 B 46.1 D 70.3 ball radii None
+0.6_3.5 T 4.10 M 64 n 24 x1 0.45 margin +0.041 c 2.00 t 172 t-range 125..604 growth>=24.6 rate>=1.86 | a 75.5 c 88.43 B 47.0 D 56.1 ball radii None
+0.6_3.5 T 4.15 M 64 n 24 x1 0.45 margin +0.216 c 1.20 t 275 t-range 172..1553 growth>=39.4 rate>=2.13 | a 83.6 c 73.16 B 48.1 D 43.5 ball radii None
+0.6_3.5 T 4.20 M 64 n 24 x1 0.45 margin +0.354 c 0.80 t 517 t-range 201..2127 growth>=46.1 rate>=2.22 | a 90.2 c 58.17 B 49.2 D 33.5 ball radii None
+0.6_3.5 T 4.25 M 64 n 24 x1 0.45 margin +0.385 c 0.50 t 707 t-range 322..2127 growth>=46.1 rate>=2.22 | a 94.4 c 46.57 B 50.5 D 27.0 ball radii None
+0.6_3.5 T 4.30 M 64 n 24 x1 0.45 margin +0.390 c 0.50 t 707 t-range 275..3410 growth>=58.4 rate>=2.36 | a 96.5 c 37.46 B 53.3 D 22.6 ball radii None
+0.6_3.5 T 4.35 M 64 n 24 x1 0.45 margin +0.353 c 0.24 t 969 t-range 377..2914 growth>=54.0 rate>=2.32 | a 96.4 c 33.21 B 58.7 D 21.7 ball radii None
+0.6_3.5 T 4.40 M 64 n 24 x1 0.45 margin +0.277 c 0.05 t 969 t-range 377..3410 growth>=58.4 rate>=2.36 | a 94.6 c 36.08 B 68.6 D 29.2 ball radii None
+0.6_3.5 T 4.45 M 64 n 24 x1 0.45 margin +0.108 c 0.05 t 969 t-range 377..2914 growth>=54.0 rate>=2.32 | a 91.7 c 43.60 B 83.5 D 45.0 ball radii None
+0.6_3.5 T 4.50 M 64 n 24 x1 0.45 margin -0.053 c 0.05 t 969 NOT invariant | a 87.2 c 52.33 B 108.5 D 72.9 ball radii None
+0.6_3.5 T 4.55 M 64 n 24 x1 0.45 margin -0.161 c 0.05 t 969 NOT invariant | a 81.9 c 58.16 B 143.5 D 112.9 ball radii None
+0.6_3.5 T 4.60 M 64 n 24 x1 0.45 margin -0.243 c 0.05 t 969 NOT invariant | a 75.4 c 60.94 B 195.4 D 173.3 ball radii None
+0.6_3.5 T 4.65 M 64 n 24 x1 0.45 margin -0.310 c 0.05 t 969 NOT invariant | a 68.2 c 61.00 B 274.4 D 267.9 ball radii None
+0.35_3.0 T 4.86 M 48 n 16 x1 0.45 margin +0.388 c 0.24 t 969 t-range 377..3410 growth>=58.4 rate>=2.36 | a 96.4 c 33.22 B 55.9 D 20.5 ball radii None
+0.35_3.0 T 4.86 M 64 n 24 x1 0.45 margin +0.355 c 0.24 t 969 t-range 377..2914 growth>=54.0 rate>=2.32 | a 96.4 c 33.24 B 58.5 D 21.6 ball radii None
+0.35_3.0 T 4.86 M 64 n 32 x1 0.45 margin +0.339 c 0.24 t 969 t-range 377..2914 growth>=54.0 rate>=2.32 | a 96.4 c 33.24 B 59.7 D 22.2 ball radii None
+0.35_3.0 T 4.86 M 96 n 48 x1 0.45 margin +0.323 c 0.24 t 828 t-range 377..2914 growth>=54.0 rate>=2.32 | a 96.4 c 33.24 B 60.7 D 22.7 ball radii None
+0.35_3.0 T 4.86 M 128 n 64 x1 0.45 margin +0.312 c 0.24 t 828 t-range 377..2914 growth>=54.0 rate>=2.32 | a 96.4 c 33.24 B 61.3 D 22.9 ball radii None
+0.6_3.5 T 4.36 M 64 n 24 x1 0.45 margin +0.337 c 0.16 t 969 t-range 377..2914 growth>=54.0 rate>=2.32 | a 96.1 c 33.19 B 60.4 D 22.5 ball radii None
+0.6_3.5 T 4.36 M 96 n 48 x1 0.45 margin +0.306 c 0.16 t 969 t-range 377..2914 growth>=54.0 rate>=2.32 | a 96.1 c 33.20 B 62.7 D 23.4 ball radii None
+0.35_3.0 T 6.58 M 64 n 24 x1 0.45 margin +0.366 c 0.35 t 969 t-range 377..2914 growth>=54.0 rate>=2.32 | a 96.5 c 34.28 B 55.7 D 21.3 ball radii None
+0.35_3.0 T 4.86 M 64 n 24 x1 0.30 margin -0.834 c 2.00 t 441 NOT invariant | a 61.3 c 41.92 B 75.0 D 49.5 ball radii None
+0.35_3.0 T 4.86 M 64 n 24 x1 0.40 margin +0.043 c 0.80 t 707 t-range 441..1327 growth>=36.4 rate>=2.09 | a 86.6 c 32.24 B 56.0 D 21.4 ball radii None
+0.35_3.0 T 4.86 M 64 n 24 x1 0.50 margin +0.217 c 0.16 t 828 t-range 322..2914 growth>=54.0 rate>=2.32 | a 101.6 c 34.87 B 78.2 D 27.5 ball radii None
+0.35_3.0 T 4.86 M 64 n 24 x1 1.00 margin +0.328 c 0.16 t 275 t-range 107..3991 growth>=63.2 rate>=2.41 | a 91.6 c 32.39 B 95.8 D 34.2 ball radii None
+CONTROLS: self-similar backgrounds, no reflection (sign +1), axis h+const
+k2 0.3333 leading multipliers of the quotient [1.    0.102 0.102 0.034]
+  const 0 sign 1 x1 0.80 margin -0.969 c 2.00 t 2 NOT invariant | a -2.8 c 5.10 B 8.6 D 9.5 ball radii None
+  const 0.5 sign 1 x1 1.00 margin -0.551 c 0.05 t 12000 NOT invariant | a 1.8 c 0.38 B 4.1 D 3.2 ball radii None
+  const 1 sign 1 x1 1.00 margin -0.365 c 0.05 t 12000 NOT invariant | a 1.5 c 0.16 B 3.9 D 3.1 ball radii None
+  const 2 sign 1 x1 1.00 margin -0.278 c 0.05 t 12000 NOT invariant | a 1.2 c 0.07 B 3.8 D 3.0 ball radii None
+  const 4 sign 1 x1 1.00 margin -0.236 c 0.05 t 12000 NOT invariant | a 1.1 c 0.03 B 3.7 D 3.0 ball radii None
+  const -1 sign 1 x1 1.00 margin -0.077 c 0.05 t 12000 NOT invariant | a 0.4 c 0.02 B 3.5 D 3.0 ball radii None
+  const 1000 sign 1 x1 1.00 margin -0.198 c 0.05 t 12000 NOT invariant | a 1.0 c 0.00 B 3.6 D 3.0 ball radii None
+k2 0.5761 leading multipliers of the quotient [6.252 1.    0.409 0.164]
+  const 0 sign 1 x1 1.00 margin -0.716 c 2.00 t 9 NOT invariant | a 5.5 c 1.73 B 8.1 D 7.5 ball radii None
+  const 0.5 sign 1 x1 1.00 margin -0.608 c 2.00 t 2 NOT invariant | a 14.3 c 10.96 B 34.3 D 33.6 ball radii None
+  const 1 sign 1 x1 1.00 margin -0.600 c 2.00 t 1 NOT invariant | a -12.9 c 15.54 B 49.5 D 50.3 ball radii None
+  const 2 sign 1 x1 1.00 margin -0.644 c 2.00 t 4 NOT invariant | a -1.7 c 3.72 B 15.5 D 16.3 ball radii None
+  const 4 sign 1 x1 1.00 margin -0.678 c 2.00 t 5 NOT invariant | a -0.0 c 1.59 B 10.6 D 11.4 ball radii None
+  const -1 sign 1 x1 1.00 margin -0.090 c 0.05 t 12000 NOT invariant | a 2.9 c 3.60 B 3.9 D 4.1 ball radii None
+  const 1000 sign 1 x1 1.00 margin -0.725 c 2.00 t 9 NOT invariant | a 1.0 c 0.01 B 7.7 D 8.4 ball radii None

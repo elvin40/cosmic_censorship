@@ -1,0 +1,46 @@
+dq/dt: 0  B_s: 0  (qJ^2)-w q J^2-w B J^2: 0  (1-a)_s: 0
+largest ratio 12 unchanged in all three repeats 12 march(M=12) outcomes {'w1': 6, 'naked': 6}
+    8230 <a> 0.3067 m 0.3319 ratio 1.0824 ['naked', 'naked', 'naked'] w1
+    1271 <a> 0.2833 m 0.3046 ratio 1.0751 ['naked', 'naked', 'naked'] w1
+    6413 <a> 0.2943 m 0.3159 ratio 1.0732 ['naked', 'naked', 'naked'] naked
+    4915 <a> 0.2659 m 0.2833 ratio 1.0656 ['naked', 'naked', 'naked'] w1
+    4626 <a> 0.3091 m 0.3277 ratio 1.0600 ['naked', 'naked', 'naked'] naked
+    4508 <a> 0.1914 m 0.2003 ratio 1.0462 ['naked', 'naked', 'naked'] naked
+    5696 <a> 0.3921 m 0.4101 ratio 1.0458 ['naked', 'naked', 'naked'] w1
+    2801 <a> 0.2819 m 0.2945 ratio 1.0448 ['naked', 'naked', 'naked'] w1
+    5049 <a> 0.3074 m 0.3206 ratio 1.0428 ['naked', 'naked', 'naked'] naked
+    2996 <a> 0.3210 m 0.3344 ratio 1.0417 ['naked', 'naked', 'naked'] naked
+    4596 <a> 0.4304 m 0.4449 ratio 1.0339 ['naked', 'naked', 'naked'] w1
+    1132 <a> 0.3697 m 0.3794 ratio 1.0262 ['naked', 'naked', 'naked'] naked
+largest mean 8 unchanged in all three repeats 8 march(M=12) outcomes {'w1': 2, 'naked': 6}
+    5926 <a> 0.6858 m 0.5166 ratio 0.7532 ['naked', 'naked', 'naked'] naked
+    8449 <a> 0.4772 m 0.4798 ratio 1.0054 ['naked', 'naked', 'naked'] naked
+    2152 <a> 0.6422 m 0.4667 ratio 0.7267 ['naked', 'naked', 'naked'] w1
+    4295 <a> 0.4639 m 0.4606 ratio 0.9929 ['naked', 'naked', 'naked'] naked
+    3409 <a> 0.4565 m 0.4579 ratio 1.0031 ['naked', 'naked', 'naked'] naked
+    8690 <a> 0.4589 m 0.4535 ratio 0.9882 ['naked', 'naked', 'naked'] naked
+    2269 <a> 0.4538 m 0.4479 ratio 0.9870 ['naked', 'naked', 'naked'] naked
+    2273 <a> 0.4444 m 0.4476 ratio 1.0073 ['naked', 'naked', 'naked'] w1
+rays naked, march trapped 9 unchanged in all three repeats 9 march(M=12) outcomes {'w1': 2, 'naked': 7}
+    1811 <a> 0.3314 m 0.3279 ratio 0.9894 ['naked', 'naked', 'naked'] naked
+    2936 <a> 0.3339 m 0.1647 ratio 0.4934 ['naked', 'naked', 'naked'] naked
+    3025 <a> 0.5653 m 0.0000 ratio 0.0000 ['naked', 'naked', 'naked'] naked
+    3596 <a> 0.2705 m 0.2628 ratio 0.9718 ['naked', 'naked', 'naked'] w1
+    4194 <a> 0.5542 m 0.2422 ratio 0.4370 ['naked', 'naked', 'naked'] naked
+    4915 <a> 0.2659 m 0.2833 ratio 1.0656 ['naked', 'naked', 'naked'] w1
+    5049 <a> 0.3074 m 0.3206 ratio 1.0428 ['naked', 'naked', 'naked'] naked
+    5651 <a> 0.3565 m 0.3414 ratio 0.9576 ['naked', 'naked', 'naked'] naked
+    6748 <a> 0.2993 m 0.0000 ratio 0.0000 ['naked', 'naked', 'naked'] naked
+naked, .5<=<a><.88 150 unchanged in all three repeats 150 march(M=12) outcomes {'w1': 71, 'naked': 79}
+(H) 100 unchanged in all three repeats 100 march(M=12) outcomes {'trapped': 77, 'w1': 23}
+theta0>=1 without (H) 60 unchanged in all three repeats 60 march(M=12) outcomes {'w1': 39, 'trapped': 21}
+all, random 300 unchanged in all three repeats 299 march(M=12) outcomes {'w1': 143, 'naked': 102, 'trapped': 55}
+   changed: [(7114, np.float64(0.921), 'trapped', ['trapped', 'trapped', 'naked'])]
+sign-symmetric data, naked/total
+0.25 [('0.2-0.3', '51/51'), ('0.3-0.4', '38/38'), ('0.4-0.5', '33/33'), ('0.5-0.6', '36/36'), ('0.6-0.7', '34/34'), ('0.7-0.8', '36/36'), ('0.8-0.9', '23/23')]
+0.5 [('0.2-0.3', '58/58'), ('0.3-0.4', '38/38'), ('0.4-0.5', '41/41'), ('0.5-0.6', '35/35'), ('0.6-0.7', '36/36'), ('0.7-0.8', '31/31'), ('0.8-0.9', '23/23')]
+1 [('0.2-0.3', '48/48'), ('0.3-0.4', '44/44'), ('0.4-0.5', '33/33'), ('0.5-0.6', '38/38'), ('0.6-0.7', '29/29'), ('0.7-0.8', '35/35'), ('0.8-0.9', '35/35')]
+2 [('0.2-0.3', '58/58'), ('0.3-0.4', '39/39'), ('0.4-0.5', '33/33'), ('0.5-0.6', '27/27'), ('0.6-0.7', '31/31'), ('0.7-0.8', '28/28'), ('0.8-0.9', '21/21')]
+4 [('0.2-0.3', '59/63'), ('0.3-0.4', '33/39'), ('0.4-0.5', '16/31'), ('0.5-0.6', '10/33'), ('0.6-0.7', '5/28'), ('0.7-0.8', '7/23'), ('0.8-0.9', '4/29')]
+data without the symmetry, .49<<a><.51: naked 0 of 166
+excluded seeds 975 of these <a> above 0.93: 975 no periodic solution with 0<1-mu<=1: 0

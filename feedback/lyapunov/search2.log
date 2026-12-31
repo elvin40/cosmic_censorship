@@ -1,0 +1,20 @@
+{'rand': 41, 'near': 13, 'scales': 45, 'homo': 9} noise per feature (scaled, median, 95% of features, max): 8.6e-04 3.1e-03 4.0e-03
+features kept (noise<2e-3): 329 of 426
+eta 1e-05 positive control (degree 2 + int a_C dt), collapsing + loops: gamma 0.094, weight of the control 0.91
+eta 1e-05 degree 2             30 features | gamma: train 0.0021, all collapsing 0.0000, + loops 0.0000, + loops + periodic 0.0000 | train candidate: wrong-sign share: held-out median 0.003 max 0.288, 20 of 48 above 1%, loops 0.468..0.490 | 1s
+eta 1e-05 degree 4            122 features | gamma: train 0.0417, all collapsing 0.0178, + loops 0.0001, + loops + periodic 0.0000 | train candidate: wrong-sign share: held-out median 0.000 max 0.251, 5 of 48 above 1%, loops 0.498..0.500 | 8s
+eta 1e-05 degree 6            291 features | gamma: train 0.0575, all collapsing 0.0292, + loops 0.0001, + loops + periodic 0.0001 | train candidate: wrong-sign share: held-out median 0.000 max 0.264, 5 of 48 above 1%, loops 0.487..0.500 | 24s
+eta 1e-05 entropy              38 features | gamma: train 0.0016, all collapsing 0.0005, + loops 0.0000, + loops + periodic 0.0000 | train candidate: wrong-sign share: held-out median 0.001 max 0.241, 5 of 48 above 1%, loops 0.500..0.502 | 2s
+eta 1e-05 entropy + degree 2   68 features | gamma: train 0.0880, all collapsing 0.0183, + loops 0.0000, + loops + periodic 0.0000 | train candidate: wrong-sign share: held-out median 0.000 max 0.131, 4 of 48 above 1%, loops 0.479..0.500 | 3s
+eta 1e-04 positive control (degree 2 + int a_C dt), collapsing + loops: gamma 0.094, weight of the control 0.91
+eta 1e-04 degree 2             30 features | gamma: train 0.0043, all collapsing 0.0003, + loops 0.0001, + loops + periodic 0.0000 | train candidate: wrong-sign share: held-out median 0.009 max 0.385, 23 of 48 above 1%, loops 0.468..0.489 | 1s
+eta 1e-04 degree 4            122 features | gamma: train 0.0486, all collapsing 0.0199, + loops 0.0006, + loops + periodic 0.0002 | train candidate: wrong-sign share: held-out median 0.000 max 0.249, 4 of 48 above 1%, loops 0.498..0.500 | 5s
+eta 1e-04 degree 6            291 features | gamma: train 0.0649, all collapsing 0.0312, + loops 0.0008, + loops + periodic 0.0006 | train candidate: wrong-sign share: held-out median 0.000 max 0.265, 5 of 48 above 1%, loops 0.487..0.500 | 14s
+eta 1e-04 entropy              38 features | gamma: train 0.0020, all collapsing 0.0008, + loops 0.0001, + loops + periodic 0.0000 | train candidate: wrong-sign share: held-out median 0.032 max 0.555, 33 of 48 above 1%, loops 0.500..0.503 | 1s
+eta 1e-04 entropy + degree 2   68 features | gamma: train 0.0903, all collapsing 0.0185, + loops 0.0004, + loops + periodic 0.0001 | train candidate: wrong-sign share: held-out median 0.000 max 0.103, 3 of 48 above 1%, loops 0.480..0.500 | 3s
+eta 1e-03 positive control (degree 2 + int a_C dt), collapsing + loops: gamma 0.095, weight of the control 0.91
+eta 1e-03 degree 2             30 features | gamma: train 0.0089, all collapsing 0.0020, + loops 0.0012, + loops + periodic 0.0003 | train candidate: wrong-sign share: held-out median 0.019 max 0.238, 35 of 48 above 1%, loops 0.465..0.487 | 1s
+eta 1e-03 degree 4            122 features | gamma: train 0.0720, all collapsing 0.0259, + loops 0.0053, + loops + periodic 0.0012 | train candidate: wrong-sign share: held-out median 0.000 max 0.237, 5 of 48 above 1%, loops 0.498..0.502 | 4s
+eta 1e-03 degree 6            291 features | gamma: train 0.0907, all collapsing 0.0395, + loops 0.0062, + loops + periodic 0.0035 | train candidate: wrong-sign share: held-out median 0.000 max 0.267, 5 of 48 above 1%, loops 0.492..0.500 | 10s
+eta 1e-03 entropy              38 features | gamma: train 0.0035, all collapsing 0.0015, + loops 0.0009, + loops + periodic 0.0003 | train candidate: wrong-sign share: held-out median 0.005 max 0.460, 9 of 48 above 1%, loops 0.500..0.511 | 1s
+eta 1e-03 entropy + degree 2   68 features | gamma: train 0.0969, all collapsing 0.0196, + loops 0.0033, + loops + periodic 0.0006 | train candidate: wrong-sign share: held-out median 0.000 max 0.095, 3 of 48 above 1%, loops 0.481..0.500 | 2s

@@ -1,0 +1,9 @@
+free Newton from the rising state: stall [0.00036, 0.00024, 0.00014, 0.00011, 9.4e-05, 8.6e-05, 7.9e-05, 7.4e-05, 7e-05, 6.7e-05, 6.5e-05, 6.3e-05]
+  end nt 160 P 13.3197 <a> 0.80184 e 4.046 c 5.023e-05 rate min -1.75145 amax 0.9969
+  end nt 240 P 13.3197 <a> 0.80184 e 4.046 c 4.973e-05 rate min -1.75150 amax 0.9969
+constrained K 24 stall
+   nt 192 P 14.0803 <a> 0.81300 e 4.348 c 3.637e-04 rate min 0.00173 amax 0.9982
+   nt 288 P 14.0803 <a> 0.81300 e 4.348 c 3.613e-04 rate min 0.00168 amax 0.9982
+constrained K 28 stall
+   nt 224 P 14.0803 <a> 0.81300 e 4.348 c 3.629e-04 rate min 0.00170 amax 0.9982
+   nt 336 P 14.0803 <a> 0.81300 e 4.348 c 3.616e-04 rate min 0.00168 amax 0.9982

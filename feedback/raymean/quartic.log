@@ -1,0 +1,10 @@
+v a4.py <A4>/K2^2 1.3333275520982253
+v^2 a4.py <A4>/K2^2 1.176070104350734
+h=v formula 24 1.340700255250761 exact 4/3
+h=v formula 48 1.335183697244236 exact 4/3
+limit problem (int E^2 dropped: lower order in the scale) ratio 2 min <A4>/K2^2 = 0.91233
+limit problem (int E^2 dropped: lower order in the scale) ratio 1.5 min <A4>/K2^2 = 0.90340
+limit problem (int E^2 dropped: lower order in the scale) ratio 1.3 min <A4>/K2^2 = 0.90083
+[1,100) cells 24 min 0.91897
+[1,300) cells 36 min 0.90934
+[1,3000) cells 44 min 0.90263

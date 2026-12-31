@@ -1,0 +1,10 @@
+eps 0 R= 3  max sqrt(G)theta_+ = -0.348315  max sqrt(G)theta_- = -1.681648 ; proved bound theta_+ <= -0.333333
+eps 3/10 R= 3  max sqrt(G)theta_+ = -0.333562  max sqrt(G)theta_- = -1.666895 ; proved bound theta_+ <= -0.333333
+eps 1 R= 3  max sqrt(G)theta_+ = -0.333354  max sqrt(G)theta_- = -1.666687 ; proved bound theta_+ <= -0.333333
+eps 5 R= 3  max sqrt(G)theta_+ = -0.333334  max sqrt(G)theta_- = -1.666668 ; proved bound theta_+ <= -0.333333
+eps 50 R= 3  max sqrt(G)theta_+ = -0.333333  max sqrt(G)theta_- = -1.666667 ; proved bound theta_+ <= -0.333333
+g 1 R= 3  max sqrt(G)theta_+ = -0.348315  max sqrt(G)theta_- = -1.681648 ; proved bound theta_+ <= -0.333333
+g 2 R= 5  max sqrt(G)theta_+ = -0.294278  max sqrt(G)theta_- = -1.863360 ; proved bound theta_+ <= -0.200000
+g 3 R= 7  max sqrt(G)theta_+ = -0.312375  max sqrt(G)theta_- = -1.989657 ; proved bound theta_+ <= -0.142857
+g 4 R= 9  max sqrt(G)theta_+ = -0.295987  max sqrt(G)theta_- = -2.037400 ; proved bound theta_+ <= -0.111111
+g 5 R= 11  max sqrt(G)theta_+ = -0.318400  max sqrt(G)theta_- = -2.102520 ; proved bound theta_+ <= -0.090909

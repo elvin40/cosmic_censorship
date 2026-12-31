@@ -1,0 +1,57 @@
+## 64 36 -5 22 .004 2 flat
+CONTROL flat, nu=.5: |B| computed 8.75000004 exact 8.75000000
+## 64 36 -5 22 .004 2 axial
+  axial l 2 nu 0.673176-1.672554i checks phi_UV 8.3e-11 Raych 2.3e-10
+  mean (log W)_U/(-p0) = 0.999998475 -> 1-a+
+  singular branch F_sing=|u|^(p0(1+nu)) B(U): max|B| 1.4738826 min|B| 1.2627100 (mode normalised: max|F r-scaled| on N =1)
+RESULT N 64 n 36 z1 -5.00 zmax 22.0 h 0.0040 axial l=2 nu 0.6731756-1.6725540i a+ 1.471041e-06 max|B2| 132.24350664 rms B 1.36721766 rms F_H 0.00313081
+## 128 48 -5 22 .002 2 axial
+  axial l 2 nu 0.673176-1.672554i checks phi_UV 8.3e-11 Raych 2.3e-10
+  mean (log W)_U/(-p0) = 0.999998535 -> 1-a+
+  singular branch F_sing=|u|^(p0(1+nu)) B(U): max|B| 1.4736490 min|B| 1.2623152 (mode normalised: max|F r-scaled| on N =1)
+RESULT N 128 n 48 z1 -5.00 zmax 22.0 h 0.0020 axial l=2 nu 0.6731755-1.6725542i a+ 1.471042e-06 max|B2| 132.27044206 rms B 1.36699720 rms F_H 0.00043704
+## 128 48 -6 22 .002 2 axial
+  axial l 2 nu 0.673176-1.672554i checks phi_UV 6.3e-11 Raych 2.2e-10
+  mean (log W)_U/(-p0) = 0.999998579 -> 1-a+
+  singular branch F_sing=|u|^(p0(1+nu)) B(U): max|B| 1.4736446 min|B| 1.2623081 (mode normalised: max|F r-scaled| on N =1)
+RESULT N 128 n 48 z1 -6.00 zmax 22.0 h 0.0020 axial l=2 nu 0.6731755-1.6725542i a+ 1.471043e-06 max|B2| 132.27097679 rms B 1.36699719 rms F_H 0.00056815
+## 128 48 -4.5 24 .002 2 axial
+  axial l 2 nu 0.673176-1.672554i checks phi_UV 3.3e-09 Raych 3.4e-09
+  mean (log W)_U/(-p0) = 0.999998508 -> 1-a+
+  singular branch F_sing=|u|^(p0(1+nu)) B(U): max|B| 1.4736250 min|B| 1.2623271 (mode normalised: max|F r-scaled| on N =1)
+RESULT N 128 n 48 z1 -4.50 zmax 24.0 h 0.0020 axial l=2 nu 0.6731755-1.6725542i a+ 1.471041e-06 max|B2| 132.25904589 rms B 1.36699723 rms F_H 0.00043817
+## 192 60 -5 24 .0013 2 axial
+  axial l 2 nu 0.673176-1.672554i checks phi_UV 8.3e-11 Raych 2.3e-10
+  mean (log W)_U/(-p0) = 0.999998539 -> 1-a+
+  singular branch F_sing=|u|^(p0(1+nu)) B(U): max|B| 1.4736201 min|B| 1.2622839 (mode normalised: max|F r-scaled| on N =1)
+RESULT N 192 n 60 z1 -5.00 zmax 24.0 h 0.0013 axial l=2 nu 0.6731755-1.6725542i a+ 1.471042e-06 max|B2| 132.26419988 rms B 1.36697920 rms F_H 0.00065865
+## 64 36 -5 22 .004 3 axial
+  axial l 3 nu 0.955624-0.665785i checks phi_UV 8.3e-11 Raych 2.3e-10
+  mean (log W)_U/(-p0) = 0.999998475 -> 1-a+
+  singular branch F_sing=|u|^(p0(1+nu)) B(U): max|B| 1.5745481 min|B| 1.3163945 (mode normalised: max|F r-scaled| on N =1)
+RESULT N 64 n 36 z1 -5.00 zmax 22.0 h 0.0040 axial l=3 nu 0.9556241-0.6657845i a+ 1.471041e-06 max|B2| 309.58919377 rms B 1.44612159 rms F_H 0.09066587
+## 128 48 -5 22 .002 3 axial
+  axial l 3 nu 0.955625-0.665784i checks phi_UV 8.3e-11 Raych 2.3e-10
+  mean (log W)_U/(-p0) = 0.999998535 -> 1-a+
+  singular branch F_sing=|u|^(p0(1+nu)) B(U): max|B| 1.5745989 min|B| 1.3164025 (mode normalised: max|F r-scaled| on N =1)
+RESULT N 128 n 48 z1 -5.00 zmax 22.0 h 0.0020 axial l=3 nu 0.9556252-0.6657839i a+ 1.471042e-06 max|B2| 309.58065817 rms B 1.44608525 rms F_H 0.00085481
+## 64 36 -5 22 .004 2 test
+  test l 2 nu 0.640690-0.960035i checks phi_UV 8.3e-11 Raych 2.3e-10
+  mean (log W)_U/(-p0) = 0.999998475 -> 1-a+
+  singular branch F_sing=|u|^(p0(1+nu)) B(U): max|B| 1.3891081 min|B| 1.1795658 (mode normalised: max|F r-scaled| on N =1)
+RESULT N 64 n 36 z1 -5.00 zmax 22.0 h 0.0040 test l=2 nu 0.6406898-0.9600351i a+ 1.471041e-06 max|B2| 174.42852375 rms B 1.28508285 rms F_H 0.00109068
+## 128 48 -5 22 .002 2 test
+  test l 2 nu 0.640690-0.960035i checks phi_UV 8.3e-11 Raych 2.3e-10
+  mean (log W)_U/(-p0) = 0.999998535 -> 1-a+
+  singular branch F_sing=|u|^(p0(1+nu)) B(U): max|B| 1.3890888 min|B| 1.1795252 (mode normalised: max|F r-scaled| on N =1)
+RESULT N 128 n 48 z1 -5.00 zmax 22.0 h 0.0020 test l=2 nu 0.6406896-0.9600351i a+ 1.471042e-06 max|B2| 174.42420461 rms B 1.28505811 rms F_H 0.00004483
+## 64 36 -5 22 .004 1 test
+  test l 1 nu 0.371266-0.408919i checks phi_UV 8.3e-11 Raych 2.3e-10
+  mean (log W)_U/(-p0) = 0.999998475 -> 1-a+
+  singular branch F_sing=|u|^(p0(1+nu)) B(U): max|B| 1.2954077 min|B| 1.1098239 (mode normalised: max|F r-scaled| on N =1)
+RESULT N 64 n 36 z1 -5.00 zmax 22.0 h 0.0040 test l=1 nu 0.3712658-0.4089192i a+ 1.471041e-06 max|B2| 64.60624302 rms B 1.18335872 rms F_H 0.01312813
+## 128 48 -5 22 .002 1 test
+  test l 1 nu 0.371266-0.408919i checks phi_UV 8.3e-11 Raych 2.3e-10
+  mean (log W)_U/(-p0) = 0.999998535 -> 1-a+
+  singular branch F_sing=|u|^(p0(1+nu)) B(U): max|B| 1.2953670 min|B| 1.1097833 (mode normalised: max|F r-scaled| on N =1)
+RESULT N 128 n 48 z1 -5.00 zmax 22.0 h 0.0020 test l=1 nu 0.3712658-0.4089192i a+ 1.471042e-06 max|B2| 64.60743034 rms B 1.18331880 rms F_H 0.01312334

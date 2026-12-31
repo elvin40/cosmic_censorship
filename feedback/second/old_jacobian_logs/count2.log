@@ -1,0 +1,12 @@
+sol/thr_two.npz K 10 rates 0.1 0.45 winding -0.0000 largest unexplained phase 0.47 points 72
+  pole circle at (0.3861+1.8236j) winding -1.0000 largest step 0.08
+  number of modes = 1.0000
+sol/second_K48.npz K 12 rates 0.08 0.72 winding -1.0000 largest unexplained phase 0.49 points 92
+  pole circle at (0.661+0.8165j) winding -1.0000 largest step 0.08
+  pole circle at (0.322+0.8165j) winding -1.0000 largest step 0.08
+  number of modes = 1.0000
+sol/second_K48.npz K 16 rates 0.08 0.72 winding -1.0000 largest unexplained phase 0.48 points 88
+  pole circle at (0.661+0.8164j) winding -1.0000 largest step 0.08
+  pole circle at (0.322+0.8164j) winding -1.0000 largest step 0.08
+  number of modes = 1.0000
+DONE

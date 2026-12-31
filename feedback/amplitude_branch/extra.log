@@ -1,0 +1,5 @@
+K=0.576 eps 0.86510 leading rate 0.999962
+K=0.576 eps 0.86525 leading rate 1.000038
+K=0.576 eps 0.86540 leading rate 1.000113
+('s1el', 200, 7, 12, 0.05) response law for eps 0,0.4,1: max defect 6.8e-06, size 0.44
+('s2a', 200, 10, 12, 0.03) response law for eps 0,0.4,1: max defect 1.2e-07, size 0.70

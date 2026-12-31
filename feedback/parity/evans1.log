@@ -1,0 +1,6 @@
+sol/thr_two.npz K 10 P 3.44545265
+ kernel test |M(0)k|/(|M(0)||k|) = 3.9e-06
+ E'(0): numerical/predicted = 0.99993120 sign E'(0) -1.0
+ <a> 0.386145, simple pole of E at 1+<a>
+ signs of E(z)(z-1-<a>): 0.10:+1 0.30:+1 0.55:+1 0.70:-1 1.00:-1 1.30:-1 1.38:-1 1.39:-1 1.50:-1 2.00:-1 2.60:-1 2.75:+1 3.00:+1 4.00:+1 6.00:+1 9.00:+1
+ sign changes on this list 2  (-1)^changes*sign(E at the right end) = sign E(0+): True

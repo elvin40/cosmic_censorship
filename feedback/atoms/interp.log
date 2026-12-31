@@ -1,0 +1,16 @@
+60 pairs
+rule a 0 p 1 K(V,V)    worst step/total -0.034, pairs with step < -1e-3: 8, seed 53 | rule a 0 p 1 -r(.5,1)  worst step/total -0.000, pairs with step < -1e-3: 0, seed 49
+rule a 0 p 0 K(V,V)    worst step/total -0.007, pairs with step < -1e-3: 1, seed 17 | rule a 0 p 0 -r(.5,1)  worst step/total -0.686, pairs with step < -1e-3: 54, seed 23
+rule a 0 p -1 K(V,V)    worst step/total -0.394, pairs with step < -1e-3: 53, seed 23 | rule a 0 p -1 -r(.5,1)  worst step/total -1.301, pairs with step < -1e-3: 54, seed 23
+rule a 1 p 1 K(V,V)    worst step/total -0.080, pairs with step < -1e-3: 2, seed 0 | rule a 1 p 1 -r(.5,1)  worst step/total -0.000, pairs with step < -1e-3: 0, seed 49
+rule a 0.5 p 0.5 K(V,V)    worst step/total -0.038, pairs with step < -1e-3: 1, seed 0 | rule a 0.5 p 0.5 -r(.5,1)  worst step/total -0.343, pairs with step < -1e-3: 54, seed 23
+rule a 2 p 2 K(V,V)    worst step/total -0.138, pairs with step < -1e-3: 10, seed 22 | rule a 2 p 2 -r(.5,1)  worst step/total -0.043, pairs with step < -1e-3: 1, seed 55
+rule a -1 p -1 K(V,V)    worst step/total nan, pairs with step < -1e-3: 52, seed 0 | rule a -1 p -1 -r(.5,1)  worst step/total -1.301, pairs with step < -1e-3: 54, seed 23
+rule a 1 p 0 K(V,V)    worst step/total -0.629, pairs with step < -1e-3: 1, seed 0 | rule a 1 p 0 -r(.5,1)  worst step/total -0.686, pairs with step < -1e-3: 54, seed 23
+rule a 1 p 2 K(V,V)    worst step/total -0.063, pairs with step < -1e-3: 6, seed 34 | rule a 1 p 2 -r(.5,1)  worst step/total 0.000, pairs with step < -1e-3: 0, seed 13
+rule a 0.5 p 1 K(V,V)    worst step/total -0.007, pairs with step < -1e-3: 2, seed 0 | rule a 0.5 p 1 -r(.5,1)  worst step/total -0.000, pairs with step < -1e-3: 0, seed 49
+rule a 0.5 p 0 K(V,V)    worst step/total -0.092, pairs with step < -1e-3: 1, seed 0 | rule a 0.5 p 0 -r(.5,1)  worst step/total -0.686, pairs with step < -1e-3: 54, seed 23
+rule a -0.5 p 0 K(V,V)    worst step/total -0.074, pairs with step < -1e-3: 11, seed 53 | rule a -0.5 p 0 -r(.5,1)  worst step/total -0.686, pairs with step < -1e-3: 54, seed 23
+rule a -0.5 p 1 K(V,V)    worst step/total -0.165, pairs with step < -1e-3: 17, seed 53 | rule a -0.5 p 1 -r(.5,1)  worst step/total -0.018, pairs with step < -1e-3: 2, seed 55
+rule a 2 p 1 K(V,V)    worst step/total -0.385, pairs with step < -1e-3: 8, seed 0 | rule a 2 p 1 -r(.5,1)  worst step/total -0.022, pairs with step < -1e-3: 1, seed 55
+rule a -1 p 1 K(V,V)    worst step/total -0.332, pairs with step < -1e-3: 26, seed 53 | rule a -1 p 1 -r(.5,1)  worst step/total -0.069, pairs with step < -1e-3: 4, seed 23

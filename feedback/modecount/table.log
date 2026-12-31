@@ -1,0 +1,22 @@
+2 lX 0.0 H 3.848 mean Z 8.110 Z/H 2.107 sd/mean 0.053 N(0)=4.46 determinant [2.47 1.59 0.87 0.25] Bessel zeros [2.52 1.61 0.88 0.26]
+2 lX 0.12 H 3.848 mean Z 7.744 Z/H 2.012 sd/mean 0.058 N(0)=4.35 determinant [2.37 1.5  0.8  0.19] Bessel zeros [2.41 1.52 0.81 0.19]
+   meas-det [0.51 0.26 0.31] H*mean 1.39 | meas-Bessel [0.46 0.24 0.31] H*mean 1.30
+   period step 2H-step if two zeros per solution: 3.751; upper end 1+c log L = 3.65
+2 lX 0.24 H 3.848 mean Z 7.366 Z/H 1.914 sd/mean 0.065 N(0)=4.24 determinant [2.26 1.41 0.72 0.13] Bessel zeros [2.31 1.43 0.73 0.13]
+3 lX 0.0 H 5.662 mean Z 12.034 Z/H 2.125 sd/mean 0.042 N(0)=6.48 determinant [ 2.76  2.08  1.52  1.02  0.58  0.18 -0.2 ] Bessel zeros [2.82 2.11 1.53 1.04 0.59 0.18]
+3 lX 0.12 H 5.662 mean Z 11.673 Z/H 2.061 sd/mean 0.044 N(0)=6.37 determinant [ 2.69  2.01  1.46  0.97  0.53  0.13 -0.24] Bessel zeros [2.75 2.04 1.47 0.98 0.54 0.14]
+   meas-det [0.4  0.18 0.22 0.16 0.18] H*mean 1.29 | meas-Bessel [0.34 0.15 0.21 0.15 0.17] H*mean 1.15
+   period step 2H-step if two zeros per solution: 3.701; upper end 1+c log L = 3.71
+3 lX 0.24 H 5.662 mean Z 11.303 Z/H 1.996 sd/mean 0.049 N(0)=6.26 determinant [ 2.61  1.95  1.4   0.92  0.49  0.09 -0.27] Bessel zeros [2.67 1.97 1.41 0.93 0.49 0.1 ]
+4 lX 0.0 H 7.506 mean Z 15.934 Z/H 2.123 sd/mean 0.032 N(0)=8.50 determinant [ 2.9   2.35  1.89  1.48  1.1   0.76  0.44  0.14 -0.15 -0.25] Bessel zeros [2.98 2.39 1.91 1.49 1.11 0.77 0.45 0.14]
+4 lX 0.12 H 7.506 mean Z 15.573 Z/H 2.075 sd/mean 0.034 N(0)=8.39 determinant [ 2.85  2.3   1.84  1.43  1.06  0.72  0.41  0.11 -0.17 -0.29] Bessel zeros [2.93 2.34 1.86 1.45 1.07 0.73 0.41 0.11]
+   meas-det [0.36 0.14 0.17 0.13 0.14 0.11 0.12] H*mean 1.26 | meas-Bessel [0.29 0.11 0.15 0.11 0.13 0.1  0.12] H*mean 1.08
+   period step 2H-step if two zeros per solution: 3.687; upper end 1+c log L = 3.73
+4 lX 0.24 H 7.506 mean Z 15.205 Z/H 2.026 sd/mean 0.037 N(0)=8.28 determinant [ 2.8   2.25  1.79  1.39  1.02  0.68  0.37  0.08 -0.2 ] Bessel zeros [2.87 2.28 1.81 1.4  1.03 0.69 0.38 0.08]
+5 lX 0.0 H 9.366 mean Z 18.809 Z/H 2.008 sd/mean 0.026 N(0)=10.23 determinant [ 2.86  2.4   2.01  1.67  1.35  1.06  0.79  0.53  0.28  0.05 -0.02 -0.17
+ -0.25] Bessel zeros [2.96 2.45 2.04 1.69 1.36 1.07 0.79 0.53 0.28 0.05]
+5 lX 0.12 H 9.366 mean Z 18.432 Z/H 1.968 sd/mean 0.028 N(0)=10.12 determinant [ 2.83  2.36  1.98  1.63  1.32  1.03  0.75  0.5   0.26  0.02 -0.05 -0.2
+ -0.27] Bessel zeros [2.91 2.41 2.   1.65 1.33 1.03 0.76 0.5  0.26 0.03]
+   meas-det [0.32 0.11 0.14 0.09 0.11 0.07 0.1  0.05] H*mean 1.16 | meas-Bessel [0.24 0.06 0.12 0.08 0.11 0.07 0.09 0.05] H*mean 0.95
+   period step 2H-step if two zeros per solution: 3.797; upper end 1+c log L = 3.59
+5 lX 0.24 H 9.366 mean Z 18.050 Z/H 1.927 sd/mean 0.032 N(0)=10.00 determinant [ 2.78  2.32  1.94  1.59  1.28  0.99  0.72  0.47  0.23  0.   -0.08 -0.22] Bessel zeros [2.86 2.36 1.96 1.61 1.29 1.   0.73 0.47 0.23 0.  ]

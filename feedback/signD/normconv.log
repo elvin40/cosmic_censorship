@@ -1,0 +1,24 @@
+path 1 d=0.0500 Dl=0.200 largest three [5.114 1.301 1.   ] half sum 3.208
+path 1 d=0.0500 Dl=0.130 largest three [11.388  3.853  1.034] half sum 7.620
+path 1 d=0.0250 Dl=0.130 largest three [5.199 1.289 1.028] half sum 3.244
+path 1 d=0.0250 Dl=0.065 largest three [20.803  4.746  1.183] half sum 12.774
+path 1 d=0.0125 Dl=0.065 largest three [5.388 1.352 1.079] half sum 3.370
+path 1 d=0.0125 Dl=0.035 largest three [25.214  5.137  1.283] half sum 15.175
+path 0.8 d=0.0500 Dl=0.200 largest three [3.506 1.273 0.912] half sum 2.390
+path 0.8 d=0.0500 Dl=0.130 largest three [16.592  3.175  0.956] half sum 9.883
+path 0.8 d=0.0250 Dl=0.130 largest three [3.534 1.062 0.924] half sum 2.298
+path 0.8 d=0.0250 Dl=0.065 largest three [31.515  3.404  1.017] half sum 17.459
+path 0.8 d=0.0125 Dl=0.065 largest three [3.592 1.095 0.951] half sum 2.344
+path 0.8 d=0.0125 Dl=0.035 largest three [38.242  3.518  1.064] half sum 20.880
+css 0.57613 d=0.0500 Dl=0.200 largest three [1.427 1.156 0.855] half sum 1.292
+css 0.57613 d=0.0500 Dl=0.130 largest three [27.02   1.207  0.851] half sum 14.114
+css 0.57613 d=0.0250 Dl=0.130 largest three [1.234 0.851 0.786] half sum 1.042
+css 0.57613 d=0.0250 Dl=0.065 largest three [51.24   1.224  0.869] half sum 26.232
+css 0.57613 d=0.0125 Dl=0.065 largest three [1.238 0.869 0.786] half sum 1.053
+css 0.57613 d=0.0125 Dl=0.035 largest three [61.908  1.233  0.884] half sum 31.571
+css 0.3333333333 d=0.0500 Dl=0.200 largest three [1.416 0.861 0.763] half sum 1.139
+css 0.3333333333 d=0.0500 Dl=0.130 largest three [28.954  0.863  0.757] half sum 14.909
+css 0.3333333333 d=0.0250 Dl=0.130 largest three [0.874 0.758 0.661] half sum 0.816
+css 0.3333333333 d=0.0250 Dl=0.065 largest three [54.86   0.873  0.784] half sum 27.866
+css 0.3333333333 d=0.0125 Dl=0.065 largest three [0.878 0.784 0.663] half sum 0.831
+css 0.3333333333 d=0.0125 Dl=0.035 largest three [66.235  0.879  0.805] half sum 33.557

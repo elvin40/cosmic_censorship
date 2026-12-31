@@ -1,0 +1,39 @@
+dust wide 0 evals 3000 nan -> nan [(nan, 0.0003003), (nan, 0.0001466), (nan, 0.0001466)]
+dust cos 0 evals 4080 nan -> nan [(nan, 0.00625), (nan, 0.003125), (nan, 0.003125)]
+dust logc 0 evals 2966 nan -> nan [(nan, 0.001617), (nan, 0.0007951), (nan, 0.0007951)]
+dust rough 0 evals 2951 2.035 -> 1.719 [(1.72, 0.9844), (1.716, 0.9844), (1.716, 0.9844)]
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "<python>", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ~~~~^^^^^^^^^^^^^^^
+  File "<repo>/feedback/review_pairing/weakd.py", line 13, in run
+    t,b,sd,B=a;g=np.random.default_rng(sd+5);n=26 if b=='wide' else len(base(b,lin(4)));c=g.normal(size=n);f=lambda c:o(t,b,c,160)[0];y=f(c);y0=y;s=.3;T=time.time();k=0
+                                                                                                                                        ~^^^
+  File "<repo>/feedback/review_pairing/weakd.py", line 13, in <lambda>
+    t,b,sd,B=a;g=np.random.default_rng(sd+5);n=26 if b=='wide' else len(base(b,lin(4)));c=g.normal(size=n);f=lambda c:o(t,b,c,160)[0];y=f(c);y0=y;s=.3;T=time.time();k=0
+                                                                                                                      ~^^^^^^^^^^^
+  File "<repo>/feedback/review_pairing/weakd.py", line 11, in o
+    l,e,K=small(v,h,n);return (l-1)/K,e
+          ~~~~~^^^^^^^
+  File "<repo>/feedback/review_pairing/hsearch.py", line 22, in small
+    D=1/np.sqrt(np.diag(W));H=H*D[:,None]*D;W=W*D[:,None]*D;w,U=np.linalg.eigh(W);m=w>1e-9*w[-1];T=U[:,m]/np.sqrt(w[m]);l,Q=np.linalg.eigh(T.T@H@T);K,g,_=grad(v,h,0*v);y=T.T@(D*(B@g));c=float(y@np.linalg.solve(T.T@H@T,y));d=(D*(T@Q[:,0]))@B
+                                                                ~~~~~~~~~~~~~~^^^
+  File "<repo>/feedback/pairing/.venv/lib/python3.14/site-packages/numpy/linalg/_linalg.py", line 1654, in eigh
+    w, vt = gufunc(a, signature=signature)
+            ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/feedback/pairing/.venv/lib/python3.14/site-packages/numpy/linalg/_linalg.py", line 150, in _raise_linalgerror_eigenvalues_nonconvergence
+    raise LinAlgError("Eigenvalues did not converge")
+numpy.linalg.LinAlgError: Eigenvalues did not converge
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<repo>/feedback/review_pairing/weakd.py", line 22, in <module>
+    for r in p.imap_unordered(run,Q): fh.write(json.dumps(r)+'\n');fh.flush();print(r['t'],r['b'],r['sd'],'evals',r['k'],'%.4g -> %.4g'%(r['y0'],r['y']),[tuple(float('%.4g'%q) for q in z) for z in r['re']],flush=True)
+             ~~~~~~~~~~~~~~~~^^^^^^^
+  File "<python>", line 873, in next
+    raise value
+numpy.linalg.LinAlgError: Eigenvalues did not converge

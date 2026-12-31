@@ -1,0 +1,7 @@
+D 4 of 60 random data, violation somewhere: {'R3': 1, 'S3': 0, 'c2': 4, 'c2neg': 0, 'Qneg': 0, 'c1': 0}
+D 6 of 60 random data, violation somewhere: {'R3': 20, 'S3': 0, 'c2': 2, 'c2neg': 0, 'Qneg': 0, 'c1': 0}
+D 8 of 60 random data, violation somewhere: {'R3': 23, 'S3': 0, 'c2': 5, 'c2neg': 0, 'Qneg': 0, 'c1': 0}
+D 12 of 60 random data, violation somewhere: {'R3': 19, 'S3': 5, 'c2': 6, 'c2neg': 0, 'Qneg': 1, 'c1': 0}
+D 16 of 60 random data, violation somewhere: {'R3': 18, 'S3': 6, 'c2': 6, 'c2neg': 0, 'Qneg': 0, 'c1': 0}
+D 18 of 60 random data, violation somewhere: {'R3': 18, 'S3': 7, 'c2': 6, 'c2neg': 0, 'Qneg': 0, 'c1': 0}
+D 20 of 60 random data, violation somewhere: {'R3': 18, 'S3': 7, 'c2': 8, 'c2neg': 0, 'Qneg': 1, 'c1': 0}

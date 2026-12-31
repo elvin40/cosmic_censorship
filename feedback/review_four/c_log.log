@@ -1,0 +1,16 @@
+0.3 eps 1e-06 N 401 core 1e-06 s* 1.03687239 code -1 Kmax 137.582 at 1-v=0.0e+00 | min kappa/(2(e^K-1)) -1.26213 at 1-y=1.72e-07 1-v=0.00e+00 | at last ray 0.0000
+0.3 eps 1e-06 N 801 core 1e-06 s* 1.03684218 code -1 Kmax 39.411 at 1-v=0.0e+00 | min kappa/(2(e^K-1)) 1.00077 at 1-y=7.80e-01 1-v=7.64e-01 | at last ray -0.0000
+0.3 eps 1e-06 N 1601 core 1e-06 s* 1.03687126 code 1582 Kmax 4.196 at 1-v=1.8e-07 | min kappa/(2(e^K-1)) -57.75536 at 1-y=1.93e-07 1-v=1.07e-08 | at last ray nan
+0.3 eps 1e-06 N 1601 core 1e-08 s* 1.03683013 code -1 Kmax 6.591 at 1-v=0.0e+00 | min kappa/(2(e^K-1)) 1.00087 at 1-y=7.57e-01 1-v=7.48e-01 | at last ray 373.2650
+0.3 eps 1e-04 N 401 core 1e-06 s* 1.03687239 code -1 Kmax 4.528 at 1-v=0.0e+00 | min kappa/(2(e^K-1)) 1.00081 at 1-y=7.91e-01 1-v=7.58e-01 | at last ray 49.2492
+0.3 eps 1e-04 N 801 core 1e-06 s* 1.03684218 code -1 Kmax 4.312 at 1-v=0.0e+00 | min kappa/(2(e^K-1)) 1.00077 at 1-y=7.80e-01 1-v=7.64e-01 | at last ray 38.7480
+0.3 eps 1e-04 N 1601 core 1e-06 s* 1.03687126 code -1 Kmax 4.502 at 1-v=0.0e+00 | min kappa/(2(e^K-1)) 1.00075 at 1-y=7.75e-01 1-v=7.66e-01 | at last ray 46.6782
+0.3 eps 1e-04 N 1601 core 1e-08 s* 1.03683013 code -1 Kmax 4.248 at 1-v=0.0e+00 | min kappa/(2(e^K-1)) 1.00087 at 1-y=7.57e-01 1-v=7.48e-01 | at last ray 36.2721
+1.5 eps 1e-06 N 401 core 1e-06 s* 1.00855607 code 380 Kmax 4.010 at 1-v=9.0e-07 | min kappa/(2(e^K-1)) 1.00455 at 1-y=7.91e-01 1-v=7.58e-01 | at last ray nan
+1.5 eps 1e-06 N 801 core 1e-06 s* 1.00850763 code 788 Kmax 4.679 at 1-v=2.4e-07 | min kappa/(2(e^K-1)) 1.00432 at 1-y=7.80e-01 1-v=7.64e-01 | at last ray nan
+1.5 eps 1e-06 N 1601 core 1e-06 s* 1.00849312 code -1 Kmax 1729.100 at 1-v=0.0e+00 | min kappa/(2(e^K-1)) -368.89118 at 1-y=4.27e-08 1-v=1.07e-08 | at last ray -0.0000
+1.5 eps 1e-06 N 1601 core 1e-08 s* 1.00848967 code -1 Kmax 6.651 at 1-v=0.0e+00 | min kappa/(2(e^K-1)) 1.00494 at 1-y=7.57e-01 1-v=7.48e-01 | at last ray 339.0168
+1.5 eps 1e-04 N 401 core 1e-06 s* 1.00855607 code -1 Kmax 4.872 at 1-v=0.0e+00 | min kappa/(2(e^K-1)) 1.00455 at 1-y=7.91e-01 1-v=7.58e-01 | at last ray 58.2447
+1.5 eps 1e-04 N 801 core 1e-06 s* 1.00850763 code -1 Kmax 4.424 at 1-v=0.0e+00 | min kappa/(2(e^K-1)) 1.00432 at 1-y=7.80e-01 1-v=7.64e-01 | at last ray 36.9953
+1.5 eps 1e-04 N 1601 core 1e-06 s* 1.00849312 code -1 Kmax 4.343 at 1-v=0.0e+00 | min kappa/(2(e^K-1)) 1.00421 at 1-y=7.75e-01 1-v=7.66e-01 | at last ray 34.1438
+1.5 eps 1e-04 N 1601 core 1e-08 s* 1.00848967 code -1 Kmax 4.325 at 1-v=0.0e+00 | min kappa/(2(e^K-1)) 1.00494 at 1-y=7.57e-01 1-v=7.48e-01 | at last ray 33.5600

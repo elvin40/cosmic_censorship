@@ -1,0 +1,21 @@
+A. rate from kss.py: k2, lam/2k2, (lam/2k2-1)/k2
+  0.003 1.0029537 0.985  match 5.0e-08
+  0.01 1.0094946 0.949  match 2.0e-11
+  0.03 1.0254082 0.847  match 1.6e-12
+B. independent solver
+  tuned amplitude-1 = -6.4e-05
+  k2=0.02 dw bump near center                rate/2k2: dA 1.0176, dE 1.0177; kss 1.0180; <a>/k2 1.00004, E: 1.0623 -> 1.0624; amplification of dE 18.4
+  tuned amplitude-1 = -6.4e-05
+  k2=0.02 zero-mean, d phi = const at cone   rate/2k2: dA 1.0176, dE 1.0177; kss 1.0180; <a>/k2 1.00004, E: 1.0623 -> 1.0624; amplification of dE 2.7
+  tuned amplitude-1 = -6.0e-05
+  k2=0.05 dw bump near center                rate/2k2: dA 1.0370, dE 1.0370; kss 1.0373; <a>/k2 1.00003, E: 1.1636 -> 1.1637; amplification of dE 20.7
+  tuned amplitude-1 = -6.0e-05
+  k2=0.05 zero-mean, d phi = const at cone   rate/2k2: dA 1.0371, dE 1.0369; kss 1.0373; <a>/k2 1.00003, E: 1.1636 -> 1.1637; amplification of dE 6.3
+  tuned amplitude-1 = -5.8e-05
+  k2=0.10 dw bump near center                rate/2k2: dA 1.0520, dE 1.0515; kss 1.0519; <a>/k2 1.00004, E: 1.3481 -> 1.3482; amplification of dE 22.7
+  tuned amplitude-1 = -5.8e-05
+  k2=0.10 zero-mean, d phi = const at cone   rate/2k2: dA 1.0583, dE 1.0480; kss 1.0519; <a>/k2 1.00004, E: 1.3481 -> 1.3482; amplification of dE 11.3
+  tuned amplitude-1 = -7.3e-05
+  k2=0.30 dw bump near center                rate/2k2: dA 1.0072, dE 1.0123; kss 1.0112; <a>/k2 1.00011, E: 2.2093 -> 2.2097; amplification of dE 17.1
+  tuned amplitude-1 = -7.3e-05
+  k2=0.30 zero-mean, d phi = const at cone   rate/2k2: dA 1.0540, dE 1.0136; kss 1.0112; <a>/k2 1.00011, E: 2.2093 -> 2.2097; amplification of dE 7.9

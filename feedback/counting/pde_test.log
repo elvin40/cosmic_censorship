@@ -1,0 +1,33 @@
+zeros on (0,r_c): T | phi_u at fixed r (poles of Z) | <dr,dphi> (zeros of Z) | d_u h
+4.000 [0.338] [0.207] [0.2]
+4.107 [0.282] [0.175] [0.172]
+4.216 [0.235] [0.142] [0.144]
+4.323 [0.193] [0.107 0.814] [0.117]
+4.431 [0.153] [0.067 0.674] [0.09]
+4.538 [0.112] [0.015 0.568] [0.063 0.875]
+4.648 [0.063] [0.487] [0.034 0.614]
+4.755 [] [0.434] [0.505]
+4.860 [] [0.405] [0.444]
+4.968 [] [0.388] [0.403]
+5.078 [] [0.371] [0.371]
+5.184 [] [0.35] [0.342]
+5.293 [] [0.325] [0.314]
+5.401 [0.766] [0.298] [0.286]
+5.507 [0.529] [0.269] [0.257]
+5.615 [0.413] [0.238] [0.229]
+T 4.10 r/rc (0.1, 0.2): residual Z~r^2 8.5e-01 | control r^1 8.5e-01 r^3 8.5e-01 | phi_u, A one sign: (np.True_, np.False_)
+T 4.10 r/rc (0.25, 0.33): residual Z~r^2 1.0e+00 | control r^1 1.0e+00 r^3 1.0e+00 | phi_u, A one sign: (np.False_, np.True_)
+T 4.10 r/rc (0.45, 0.6): residual Z~r^2 5.7e-04 | control r^1 2.1e-01 r^3 1.7e-01 | phi_u, A one sign: (np.True_, np.True_)
+T 4.10 r/rc (0.75, 0.95): residual Z~r^2 5.9e-03 | control r^1 3.4e-01 r^3 2.6e-01 | phi_u, A one sign: (np.True_, np.True_)
+T 4.50 r/rc (0.1, 0.2): residual Z~r^2 1.0e+00 | control r^1 1.0e+00 r^3 1.0e+00 | phi_u, A one sign: (np.False_, np.True_)
+T 4.50 r/rc (0.25, 0.33): residual Z~r^2 3.4e-06 | control r^1 2.8e-01 r^3 2.7e-01 | phi_u, A one sign: (np.True_, np.True_)
+T 4.50 r/rc (0.45, 0.6): residual Z~r^2 1.1e+00 | control r^1 1.1e+00 r^3 1.1e+00 | phi_u, A one sign: (np.True_, np.False_)
+T 4.50 r/rc (0.75, 0.95): residual Z~r^2 1.4e-05 | control r^1 2.4e-01 r^3 2.6e-01 | phi_u, A one sign: (np.True_, np.True_)
+T 4.90 r/rc (0.1, 0.2): residual Z~r^2 6.3e-09 | control r^1 2.6e-01 r^3 2.1e-01 | phi_u, A one sign: (np.True_, np.True_)
+T 4.90 r/rc (0.25, 0.33): residual Z~r^2 2.4e-09 | control r^1 5.6e-02 r^3 5.3e-02 | phi_u, A one sign: (np.True_, np.True_)
+T 4.90 r/rc (0.45, 0.6): residual Z~r^2 1.1e-08 | control r^1 2.4e-01 r^3 2.6e-01 | phi_u, A one sign: (np.True_, np.True_)
+T 4.90 r/rc (0.75, 0.95): residual Z~r^2 1.4e-08 | control r^1 1.7e-01 r^3 2.1e-01 | phi_u, A one sign: (np.True_, np.True_)
+T 5.30 r/rc (0.1, 0.2): residual Z~r^2 1.4e-04 | control r^1 2.6e-01 r^3 2.5e-01 | phi_u, A one sign: (np.True_, np.True_)
+T 5.30 r/rc (0.25, 0.33): residual Z~r^2 1.2e+00 | control r^1 1.2e+00 r^3 1.1e+00 | phi_u, A one sign: (np.True_, np.False_)
+T 5.30 r/rc (0.45, 0.6): residual Z~r^2 9.6e-07 | control r^1 9.7e-02 r^3 8.8e-02 | phi_u, A one sign: (np.True_, np.True_)
+T 5.30 r/rc (0.75, 0.95): residual Z~r^2 5.2e-06 | control r^1 1.3e-01 r^3 1.1e-01 | phi_u, A one sign: (np.True_, np.True_)

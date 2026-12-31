@@ -1,0 +1,4 @@
+G 0.01 minimize I[g=1]/(kE) -> I[1] -7447  slope 10.94  A 546.3  total 1.971e+238
+G 0.01 minimize int(g-1)P1 M/(eps k E) -> I[1] 0.5003  slope -0.04621  A 0.0002616  total 0.4995
+G 1.0 minimize I[g=1]/(kE) -> I[1] -1.253e+06  slope 0.5039  A 1.94e+04  total inf
+G 1.0 minimize int(g-1)P1 M/(eps k E) -> I[1] 0.7006  slope 0.07736  A 0.06447  total 0.6989

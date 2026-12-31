@@ -1,0 +1,6 @@
+refa mu 0.168307079002 grid min of j 0.109366 at tau 3.5732 xi 0.4926
+Lipschitz sums 0.247 5.441 grid error 0.00721 rounding 3.3e-10 reference error 3.5e-07
+LOWER BOUND j >= 0.1022
+control: max 2m/r in the past cone 0.53283 ; on the cone 0.33480
+../rigor/data/sol2_96x112.npz mu 0.207613226664 grid min of j -0.142047 at tau 2.6524 xi 0.3971
+../rigor/data/sol3_128x160.npz mu 0.209361492893 grid min of j -0.233488 at tau 3.1547 xi 0.3059

@@ -1,0 +1,12 @@
+{'k0': 1.0, 'kappa': 1.0, 'J1': 3.0, 'log10_1_over_delta': 7.1595, 'I0_over_Q': 1.2935, 'Q': 0.9091, 'rem_at_1': 13.554, 'predicted_slope': -0.789}
+{'k0': 1.0, 'kappa': 1.0, 'J1': 10.0, 'log10_1_over_delta': 86.207, 'I0_over_Q': -0.91292, 'Q': 0.99011, 'rem_at_1': 150.0, 'predicted_slope': -2.63}
+{'k0': 1.0, 'kappa': 1.0, 'J1': 30.0, 'log10_1_over_delta': 781.08, 'I0_over_Q': -6.2271, 'Q': 0.99889, 'rem_at_1': 1350.0, 'predicted_slope': -7.89}
+{'k0': 1.0, 'kappa': 1.0, 'J1': 100.0, 'log10_1_over_delta': 8685.2, 'I0_over_Q': -24.649, 'Q': 0.9999, 'rem_at_1': 15000.0, 'predicted_slope': -26.3}
+{'k0': 0.1, 'kappa': 0.1, 'J1': 9.4868, 'log10_1_over_delta': 781.08, 'I0_over_Q': 0.28945, 'Q': 0.98917, 'rem_at_1': 135.0, 'predicted_slope': -0.789}
+{'k0': 0.1, 'kappa': 0.1, 'J1': 31.623, 'log10_1_over_delta': 8685.2, 'I0_over_Q': -1.5618, 'Q': 0.999, 'rem_at_1': 1500.0, 'predicted_slope': -2.63}
+{'k0': 0.1, 'kappa': 0.1, 'J1': 94.868, 'log10_1_over_delta': 78172.0, 'I0_over_Q': -6.8239, 'Q': 0.99989, 'rem_at_1': 13500.0, 'predicted_slope': -7.89}
+{'k0': 0.1, 'kappa': 0.1, 'J1': 316.23, 'log10_1_over_delta': 868590.0, 'I0_over_Q': -25.233, 'Q': 0.99999, 'rem_at_1': 150000.0, 'predicted_slope': -26.3}
+{'k0': 0.01, 'kappa': 0.01, 'J1': 30.0, 'log10_1_over_delta': 78172.0, 'I0_over_Q': 0.21859, 'Q': 0.99889, 'rem_at_1': 1350.0, 'predicted_slope': -0.789}
+{'k0': 0.01, 'kappa': 0.01, 'J1': 100.0, 'log10_1_over_delta': 868590.0, 'I0_over_Q': -1.623, 'Q': 0.9999, 'rem_at_1': 15000.0, 'predicted_slope': -2.63}
+{'k0': 0.01, 'kappa': 0.01, 'J1': 300.0, 'log10_1_over_delta': 7817300.0, 'I0_over_Q': -6.8829, 'Q': 0.99999, 'rem_at_1': 135000.0, 'predicted_slope': -7.89}
+{'k0': 0.01, 'kappa': 0.01, 'J1': 1000.0, 'log10_1_over_delta': 86859000.0, 'I0_over_Q': -25.292, 'Q': 1.0, 'rem_at_1': 1500000.0, 'predicted_slope': -26.3}

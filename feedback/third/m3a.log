@@ -1,0 +1,23 @@
+tails 9.126590856934765e-15 6.468020462169347e-05 1.7546295507319888e-10
+   it  0 res 5.931e-03 lin 4.1e-05 step 4.40e-02 lam 1 P 11.32240180 smin 2.4e-04 steps 164
+   it  1 res 2.592e-03 lin 4.7e-05 step 5.87e-02 lam 1 P 11.32263334 smin 3.5e-04 steps 137
+   it  2 res 1.711e-03 lin 4.3e-05 step 3.41e-02 lam 1 P 11.32702918 smin 3.3e-04 steps 122
+   it  3 res 8.163e-04 lin 4.2e-05 step 2.45e-02 lam 1 P 11.33150608 smin 4.1e-04 steps 119
+   it  4 res 2.885e-04 lin 4.1e-05 step 8.62e-03 lam 1 P 11.33120806 smin 4.1e-04 steps 117
+   it  5 res 6.443e-05 lin 4.1e-05 step 3.37e-03 lam 1 P 11.33241950 smin 4.1e-04 steps 118
+   it  6 res 4.099e-05 lin 4.1e-05 step 1.41e-03 lam 0.0312 P 11.33328414 smin 4.1e-04 steps 118
+   it  7 res 4.097e-05 lin 4.1e-05 step 1.38e-03 lam 0.0312 P 11.33327878 smin 4.1e-04 steps 118
+   it  8 res 4.094e-05 lin 4.1e-05 step 1.35e-03 lam 0.0312 P 11.33327372 smin 4.1e-04 steps 118
+   it  9 res 4.092e-05 lin 4.1e-05 step 1.31e-03 lam 0.0312 P 11.33326894 smin 4.1e-04 steps 118
+   it 10 res 4.090e-05 lin 4.1e-05 step 1.29e-03 lam 0.0312 P 11.33326442 smin 4.1e-04 steps 118
+   it 11 res 4.089e-05 lin 4.1e-05 step 1.26e-03 lam 0.0312 P 11.33326015 smin 4.1e-04 steps 118
+   it 12 res 4.087e-05 lin 4.1e-05 step 1.23e-03 lam 0.0312 P 11.33325612 smin 4.1e-04 steps 118
+   it 13 res 4.085e-05 lin 4.1e-05 step 1.20e-03 lam 0.0312 P 11.33325232 smin 4.1e-04 steps 118
+   it 14 res 4.084e-05 lin 4.1e-05 step 1.18e-03 lam 0.0312 P 11.33324873 smin 4.1e-04 steps 118
+   it 15 res 4.082e-05 lin 4.1e-05 step 1.15e-03 lam 0.0312 P 11.33324535 smin 4.1e-04 steps 118
+   it 16 res 4.081e-05 lin 4.1e-05 step 1.13e-03 lam 0.0312 P 11.33324215 smin 4.1e-04 steps 118
+   it 17 res 4.080e-05 lin 4.1e-05 step 1.11e-03 lam 0.0312 P 11.33323914 smin 4.1e-04 steps 118
+   it 18 res 4.079e-05 lin 4.1e-05 step 1.09e-03 lam 0.0312 P 11.33323630 smin 4.1e-04 steps 118
+   it 19 res 4.077e-05 lin 4.1e-05 step 1.06e-03 lam 0.0312 P 11.33323362 smin 4.1e-04 steps 118
+RESULT M3a K 24 False res 4.08e-05 {'P': 11.333231099, 'a': 0.7678507563, 'amin': 0.33377761187, 'amax': 0.99350176088, 'mu': 0.5549474391, 'swing': 11.600946578, 'tail0': 0.00029495532825, 'tail1': 6.4684602473e-06}
+   it  0 res 1.933e-03 lin 2.0e-05 step 3.03e-02 lam 0.5 P 11.33323110 smin 3.5e-04 steps 228

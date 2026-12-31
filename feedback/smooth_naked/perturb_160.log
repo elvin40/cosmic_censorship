@@ -1,0 +1,12 @@
+N 160 T0 state: R/rc 1.562 overlaps (growing; time shift) [(np.float64(-0.03249358491938293), np.float64(-0.9282983034725469)), (np.float64(1.2923852937399625), np.float64(-0.25548319764218475))] alpha from left vector -0.035003
+eps 0.001 alpha* -0.03631006, minus linear -1.307e-03, over eps -1.307 sides (-1, 1) stored 1137 final R 2.75e-08 42s
+eps 0.003 alpha* -0.04013272, minus linear -5.129e-03, over eps -1.710 sides (-1, 1) stored 837 final R 7.99e-08 35s
+eps 0.01 alpha* -0.05397191, minus linear -1.897e-02, over eps -1.897 sides (-1, 1) stored 864 final R 2.63e-07 31s
+eps 0.03 alpha* -0.09744283, minus linear -6.244e-02, over eps -2.081 sides (-1, 1) stored 489 final R 2.12e-07 24s
+eps -0.003 alpha* -0.02932440, minus linear 5.679e-03, over eps -1.893 sides (1, -1) stored 224 final R 4.54e-05 25s
+eps -0.01 alpha* -0.03357606, minus linear 1.427e-03, over eps -0.143 sides (1, -1) stored 642 final R 1.53e-05 27s
+eps -0.03 alpha* 0.00362210, minus linear 3.863e-02, over eps -1.288 sides (1, -1) stored 702 final R 9.99e-06 31s
+N 160 T0 state: R/rc 1.562 overlaps (growing; time shift) [(np.float64(-0.03249358491938293), np.float64(-0.9282983034725469)), (np.float64(1.2923852937399625), np.float64(-0.25548319764218475))] alpha from left vector -0.035003
+eps -0.003 alpha* -0.02885433, minus linear 6.149e-03, over eps -2.050 sides (-1, 1) stored 763 final R 5.93e-07 29s
+eps -0.01 alpha* -0.01641077, minus linear 1.859e-02, over eps -1.859 sides (-1, 1) stored 502 final R 1.06e-07 26s
+eps -0.03 alpha* 0.01325249, minus linear 4.826e-02, over eps -1.609 sides (-1, 1) stored 345 final R 2.71e-06 35s

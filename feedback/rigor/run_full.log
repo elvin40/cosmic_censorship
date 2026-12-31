@@ -1,0 +1,3 @@
+needed 88879 missing 0 Z 0.95 B 59773.40020331029 COMPLETE
+needed 11118 missing 0 Z 0.95 B 688.8574430367163 COMPLETE
+then: .venv/bin/python nk.py data/sol2_190x380.pkl 1.005 1.15 1,3,.3,1.1 Z B   with Z and B of the first line

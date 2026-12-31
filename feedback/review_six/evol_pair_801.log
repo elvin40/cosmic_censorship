@@ -1,0 +1,19 @@
+pair 801 threshold 1.200940792107 critical ray 4.2004333
+  -log(V-y) in [0,1]: min S -0.882 max S 2.751
+  -log(V-y) in [1,2]: min S -0.841 max S 2.199
+  -log(V-y) in [2,3]: min S -0.878 max S 1.665
+  -log(V-y) in [3,4]: min S -0.515 max S 1.460
+  -log(V-y) in [4,5]: min S 0.486 max S 0.486
+  -log(V-y) in [5,6]: min S 0.606 max S 0.606
+  largest decrease of K_c for -log(V-y)>1.5: 0.228
+  exponent on critical ray, 1e-9..1e-3: 0.1822 rms 6.5e-02
+  exponent on critical ray, 1e-9..1e-4: 0.1911 rms 5.2e-02
+  exponent on critical ray, 1e-9..1e-5: 0.2019 rms 4.4e-02
+  V-y 0.4039 s_y/s0-1 7.15e-06 rho 0.116 trapped ray (v-V)/(V-y) 0.03
+  V-y 0.1992 s_y/s0-1 3.43e-07 rho 0.121 trapped ray (v-V)/(V-y) 0.12
+  V-y 0.1006 s_y/s0-1 3.93e-08 rho 0.069 trapped ray (v-V)/(V-y) 0.13
+  V-y 0.0496 s_y/s0-1 1.43e-09 rho 0.165 trapped ray (v-V)/(V-y) 0.20
+  V-y 0.0242 s_y/s0-1 4.33e-10 rho 0.117 trapped ray (v-V)/(V-y) 0.56
+  V-y 0.0125 s_y/s0-1 8.91e-11 rho 0.356 trapped ray (v-V)/(V-y) 1.08
+  V-y 0.0064 s_y/s0-1 2.15e-11: no trapped sphere resolved before s_y
+  V-y 0.0064 s_y/s0-1 2.15e-11: no trapped sphere resolved before s_y

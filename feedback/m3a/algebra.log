@@ -1,0 +1,10 @@
+(1) max deviation of Q from 2 w^4 <E,E'>: 6.7e-16
+(2) sup |V:Q(W2,W3)|/|p1|, W3 with the same covector as W2 (N>>nu), h in wave gauge; and the same without the gauge condition
+  angle     1: numerator 1.44e+00 (over angle^2: 1.44); numerator/(p1.w2): 3.12; no gauge: 1.20
+  angle   0.3: numerator 2.43e-01 (over angle^2: 2.70); numerator/(p1.w2): 5.43; no gauge: 1.64
+  angle   0.1: numerator 2.91e-02 (over angle^2: 2.91); numerator/(p1.w2): 5.82; no gauge: 1.61
+  angle  0.03: numerator 2.38e-03 (over angle^2: 2.64); numerator/(p1.w2): 5.28; no gauge: 1.51
+  angle  0.01: numerator 2.99e-04 (over angle^2: 2.99); numerator/(p1.w2): 5.98; no gauge: 1.78
+(3) near-null triples: min |w1.w2|/|q|^2 with |w_i^2|<=lam, |q|^2>=8 lam
+  lam=0.01: 0.385  (claim >= 3/8)
+  lam=0.0001: 0.386  (claim >= 3/8)

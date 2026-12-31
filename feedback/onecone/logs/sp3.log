@@ -1,0 +1,47 @@
+opt eps 4e-59 G 1.0 box -2.0 5.0 core 0.4557 second code 0.4562 0.4557 A 13.8
+opt eps 6e-27 G 0.3 box -8.0 3.0 core 0.2702 second code 0.2704 0.2702 A 13.8
+opt eps 4e-59 G 0.01 box -4.0 3.0 core 0.4872 second code 0.4990 0.4879 A 4.999
+opt eps 4e-59 G 0.1 box -4.0 3.0 core 0.3354 second code 0.3373 0.3355 A 13.8
+opt eps 6e-27 G 1.0 box -4.0 3.0 core 0.2944 second code 0.2946 0.2944 A 13.8
+opt eps 6e-27 G 1.0 box -4.0 3.0 core 0.3178 second code 0.3179 0.3178 A 30.49
+opt eps 4e-59 G 1.0 box -4.0 3.0 core 0.3108 second code 0.3112 0.3108 A 30.5
+opt eps 4e-59 G 1.0 box -4.0 3.0 core 0.3075 second code 0.3080 0.3075 A 99.99
+hop eps 4e-59 G 0.3 box -9.0 3.0 core 0.2700 second code 0.2710 0.2701 A 33.17
+hop eps 4e-59 G 1.0 box -3.0 5.0 core 0.2855 second code 0.2860 0.2856 A 30.54
+hop eps 4e-59 G 1.0 box -6.0 4.0 core 0.2612 second code 0.2617 0.2613 A 100
+hop eps 6e-27 G 1.0 box -4.0 3.0 core 0.2703 second code 0.2704 0.2703 A 13.86
+hop eps 4e-59 G 1.0 box -4.0 3.0 core 0.2744 second code 0.2749 0.2745 A 99.98
+hop eps 1e-120 G 1.0 box -5.0 3.0 core 0.2688 second code 0.2708 0.2689 A 300
+hop eps 6e-27 G 1.0 box -6.0 4.0 core 0.2610 second code 0.2611 0.2610 A 13.8
+prof x 0.7 dir own G 0.278 A 91.4 ratio 41.36 | at G=1 A 203 ratio 34.98
+prof x 0.7 theta+0 chi own G 0.000284 A 25.5 ratio 489.9 | at G=1 A 2.75e+04 ratio nan
+prof x 0.7 theta+0.03 chi own G 3.7e-05 A 26.9 ratio 3242 | at G=1 A 2.43e+05 ratio nan
+prof x 0.7 theta-0.03 chi own G 0.000778 A 24.3 ratio 430.6 | at G=1 A 9.49e+03 ratio nan
+prof x 0.7 theta+0.1 chi own G 0.000414 A 30.8 ratio 461.6 | at G=1 A 2.28e+04 ratio nan
+prof x 0.7 theta-0.1 chi own G 0.00293 A 22.1 ratio 354.3 | at G=1 A 2.32e+03 ratio nan
+prof x 0.7 theta+1 chi own G 0.242 A 161 ratio 42.55 | at G=1 A 391 ratio 34.97
+prof x 0.7 theta-1 chi own G 0.318 A 73.1 ratio 40.33 | at G=1 A 149 ratio 34.99
+prof x 0.7 dir own G 0.344 A 118 ratio 38.54 | at G=1 A 228 ratio 33.38
+prof x 0.7 theta+0 chi own G 0.000117 A 40.4 ratio 706.5 | at G=1 A 1.05e+05 ratio nan
+prof x 0.7 theta+0.03 chi own G 2.25e-06 A 42.8 ratio 2.238e+05 | at G=1 A 7.76e+06 ratio nan
+prof x 0.7 theta-0.03 chi own G 0.000518 A 38.2 ratio 450.3 | at G=1 A 2.26e+04 ratio nan
+prof x 0.7 theta+0.1 chi own G 0.000846 A 49.1 ratio 429.9 | at G=1 A 1.79e+04 ratio nan
+prof x 0.7 theta-0.1 chi own G 0.0026 A 34 ratio 364.7 | at G=1 A 4.06e+03 ratio nan
+prof x 0.7 theta+1 chi own G 0.317 A 234 ratio 39.13 | at G=1 A 477 ratio 33.34
+prof x 0.7 theta-1 chi own G 0.374 A 82.8 ratio 38 | at G=1 A 152 ratio 33.41
+prof x 0.8 dir own G 2.32 A 322 ratio 19.96 | at G=1 A 198 ratio 24.13
+prof x 0.8 theta+0 chi own G 0.000424 A 61.8 ratio 641.8 | at G=1 A 4.6e+04 ratio nan
+prof x 0.8 theta+0.03 chi own G 2.04e-05 A 65 ratio 2.863e+04 | at G=1 A 1.76e+06 ratio nan
+prof x 0.8 theta-0.03 chi own G 0.00178 A 59.2 ratio 408 | at G=1 A 1.06e+04 ratio nan
+prof x 0.8 theta+0.1 chi own G 0.00277 A 74.8 ratio 331 | at G=1 A 8.94e+03 ratio nan
+prof x 0.8 theta-0.1 chi own G 0.00902 A 55.3 ratio 216.1 | at G=1 A 2.06e+03 ratio nan
+prof x 0.8 theta+1 chi own G 2.1 A 482 ratio 20.34 | at G=1 A 313 ratio 24.06
+prof x 0.8 theta-1 chi own G 2.57 A 287 ratio 19.58 | at G=1 A 167 ratio 24.2
+prof x 0.6 dir own G 0.337 A 99.1 ratio 37.52 | at G=1 A 194 ratio 31.62
+prof x 0.6 theta+0 chi own G 0.000517 A 25.9 ratio 429.4 | at G=1 A 1.57e+04 ratio nan
+prof x 0.6 theta+0.03 chi own G 0.000133 A 27.2 ratio 825.3 | at G=1 A 7.05e+04 ratio nan
+prof x 0.6 theta-0.03 chi own G 0.00119 A 24.7 ratio 393.5 | at G=1 A 6.46e+03 ratio nan
+prof x 0.6 theta+0.1 chi own G 0.00033 A 31 ratio 498.7 | at G=1 A 3.05e+04 ratio nan
+prof x 0.6 theta-0.1 chi own G 0.00392 A 22.8 ratio 317 | at G=1 A 1.82e+03 ratio nan
+prof x 0.6 theta+1 chi own G 0.282 A 166 ratio 38.81 | at G=1 A 365 ratio 31.46
+prof x 0.6 theta-1 chi own G 0.399 A 84.1 ratio 36.42 | at G=1 A 148 ratio 31.75

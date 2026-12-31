@@ -1,0 +1,25 @@
+{
+ "k2": "1/10000",
+ "sigma": "-1/1",
+ "sha256": {
+  "cert.py": "64aaf2eebbc6eefa50cd35efbcf4ee460fdc84d0264b415442e407767cbf099b",
+  "fields.py": "8f8089aed7061acb49c7c207d19d769df074dbf53754e027ae9c9fedf860a6bd"
+ },
+ "prec_bits": 512,
+ "steps": 944,
+ "seconds": 146,
+ "log_t_e": "[-45.07303522573191105471908071604316893411 +/- 2.67e-39]",
+ "all_contain_zero": true,
+ "residual_balls": {
+  "colb r": "[+/- 5.26e-37]",
+  "colb th r": "[+/- 5.26e-37]",
+  "colb m": "[+/- 4.98e-35]",
+  "colb thW - rho W": "[+/- 1.16e-34]",
+  "colb W - cola r": "[+/- 8.98e-37]",
+  "cola th r - rho r": "[+/- 1.15e-34]",
+  "cola W - Phi r": "[+/- 4.95e-35]",
+  "cola thW - rho(Phi+H) r": "[+/- 5.18e-35]",
+  "cola m - g/(2(1+g)) r": "[+/- 1.27e-35]"
+ },
+ "cola_r": "[0.999914492779254076864870946647403748 +/- 1.52e-37]"
+}

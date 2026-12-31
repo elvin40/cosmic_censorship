@@ -1,0 +1,25 @@
+n K kappa | gamma'(0) | 2(1+K)lam0^(k+1) c'(K) | ratio | c(K_n)
+0 0.33333333 0.5000 | 18.849586 | 18.849595 | 0.9999995 | 3.8e-09 (l1=4) mismatch -3.2e-10
+0 0.33333333 0.5000 | 18.849586 | 18.849595 | 0.9999995 | 3.8e-09 (l1=5) mismatch -2.1e-10
+1 0.57613198 1.3592 | 123.926166 | 123.926310 | 0.9999988 | 5.3e-07 (l1=4) mismatch -4.9e-10
+1 0.57613198 1.3592 | 123.926191 | 123.926310 | 0.9999990 | 5.4e-07 (l1=5) mismatch -1.3e-10
+2 0.69687900 2.2990 | 492.553153 | 492.555602 | 0.9999950 | 2.0e-05 (l1=4) mismatch -1.0e-10
+2 0.69687900 2.2990 | 492.553750 | 492.555603 | 0.9999962 | 2.0e-05 (l1=5) mismatch -1.1e-11
+3 0.76558957 3.2660 | 1388.071362 | 1388.098330 | 0.9999806 | 4.0e-04 (l1=4) mismatch -1.0e-11
+3 0.76558957 3.2660 | 1388.073865 | 1388.098639 | 0.9999822 | 6.2e-04 (l1=5) mismatch -6.1e-13
+4 0.80935102 4.2452 | 3148.605492 | 3148.793162 | 0.9999404 | 7.6e-03 (l1=4) mismatch -8.7e-13
+Traceback (most recent call last):
+  File "<repo>/feedback/naked_mode/identity.py", line 12, in <module>
+    h=1e-4; cp=(cof(K+h,l1,M)-cof(K-h,l1,M))/(2*h)
+                ~~~^^^^^^^^^^
+  File "<repo>/feedback/naked_mode/identity.py", line 6, in cof
+    w1,p1,_,_=interior(K,[1.],l1,8000); return match(K,w1,p1,M)[1]
+                                               ~~~~~^^^^^^^^^^^
+  File "<repo>/feedback/naked_mode/evans.py", line 103, in match
+    d=np.linalg.solve(J,f);c-=d[0];tau-=d[1]
+  File "<repo>/feedback/pairing/.venv/lib/python3.14/site-packages/numpy/linalg/_linalg.py", line 463, in solve
+    r = gufunc(a, b, signature=signature)
+  File "<repo>/feedback/pairing/.venv/lib/python3.14/site-packages/numpy/linalg/_linalg.py", line 144, in _raise_linalgerror_singular
+    raise LinAlgError("Singular matrix")
+numpy.linalg.LinAlgError: Singular matrix
+$P identity.py  124.09s user 0.60s system 94% cpu 2:11.32 total

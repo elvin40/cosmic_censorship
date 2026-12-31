@@ -1,0 +1,16 @@
+s1el nx 105 H 1.7228 kappa 0.3862 residual 5.5e-04 rates(arg/pi): 2.6740(0.00) 0.6139(0.00) -0.0000(1.00) -0.0000(0.00) -0.8908(1.00) -1.6422(0.84) -1.6422(-0.84) -1.8268(0.64)
+  integral: delta0 0.349; minimum over all starts -0.0000; starts with a negative value 0 of 34, share of times <= 0.000
+s2r nx 162 H 3.8482 kappa 0.6610 residual 1.8e-06 rates(arg/pi): 2.8774(0.00) 1.7614(0.00) 1.1129(0.00) 0.3390(0.00) -0.0000(1.00) -0.0000(0.00) -0.7142(0.00) -0.7917(1.00)
+  integral: delta0 0.395; minimum over all starts -0.0000; starts with a negative value 0 of 34, share of times <= 0.000
+s3a nx 127 H 5.6625 kappa 0.7677 residual 7.0e-05 rates(arg/pi): 3.0924(0.00) 2.1910(0.00) 1.6791(0.00) 1.1277(0.00) 0.7125(0.00) 0.2324(0.00) 0.0001(0.00) -0.0000(1.00)
+  integral: delta0 0.377; minimum over all starts -0.0097; starts with a negative value 2 of 34, share of times <= 0.012
+s4a nx 137 H 7.5058 kappa 0.8245 residual 5.5e-04 rates(arg/pi): 3.2123(0.00) 2.4432(0.00) 2.0127(0.00) 1.5588(0.00) 1.2034(0.00) 0.8282(0.00) 0.5278(0.00) 0.2368(0.00)
+  integral: delta0 0.373; minimum over all starts -0.0470; starts with a negative value 2 of 34, share of times <= 0.018
+s5t nx 171 H 9.3659 kappa 0.8594 residual 8.4e-03 rates(arg/pi): 3.1473(0.00) 2.4725(0.00) 2.1196(0.00) 1.7227(0.00) 1.4309(0.00) 1.1032(0.00) 0.8538(0.00) 0.5878(0.00)
+  integral: delta0 0.372; minimum over all starts -0.0606; starts with a negative value 1 of 34, share of times <= 0.017
+D2_34_113 nx 121 H 9.2274 kappa 0.7304 residual 4.4e-02 rates(arg/pi): 2.5580(0.00) 1.4735(0.00) 1.1832(0.00) 0.5538(0.00) 0.2695(0.00) 0.0003(0.00) -0.0058(0.00) -0.1946(0.65)
+  integral: delta0 0.386; minimum over all starts -0.0000; starts with a negative value 0 of 33, share of times <= 0.000
+s51_81 nx 161 H 5.6452 kappa 0.8049 residual 2.6e-02 rates(arg/pi): 2.3159(0.00) 1.3095(0.00) 0.8700(0.00) 0.5593(0.00) 0.3470(0.00) 0.1944(0.00) 0.0000(0.00) 0.0000(0.00)
+  integral: delta0 0.397; minimum over all starts -0.0046; starts with a negative value 1 of 32, share of times <= 0.010
+s61_81 nx 161 H 6.0825 kappa 0.8371 residual 4.2e-02 rates(arg/pi): 2.2746(0.00) 1.3644(0.00) 0.9606(0.00) 0.6774(0.00) 0.4529(0.00) 0.2939(0.00) 0.1643(0.00) 0.0001(0.00)
+  integral: delta0 0.432; minimum over all starts -0.0063; starts with a negative value 1 of 32, share of times <= 0.010

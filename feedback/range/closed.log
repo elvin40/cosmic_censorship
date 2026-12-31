@@ -1,0 +1,25 @@
+packet fine: min ratio 0.9949 fails on (np.float64(11.193254749555845), np.float64(15.471316694381112))
+pulse frozen on [0,0.25] size of change 0.00015788536915974953 one-pair s1/s*=541.28 no inner condition valid for all s/s* >= 3.078
+pulse frozen on [0,0.25] size of change 0.00015788536915974953 one-pair s1/s*=541.28 inner regular valid for all s/s* >= 3.300
+pair frozen on [0,0.20] size of change 0.0008009827521174087 one-pair s1/s*=316.47 no inner condition valid for all s/s* >= 4.027
+pair frozen on [0,0.20] size of change 0.0008009827521174087 one-pair s1/s*=316.47 inner regular valid for all s/s* >= 4.275
+packet frozen on [0,0.25] size of change 0.013000259840762711 one-pair s1/s*=366.36 no inner condition valid for all s/s* >= 15.430
+packet frozen on [0,0.25] size of change 0.013000259840762711 one-pair s1/s*=366.36 inner regular valid for all s/s* >= 17.045
+step frozen on [0,0.40] size of change 6.14211344857063e-06 one-pair s1/s*=44.95 no inner condition valid for all s/s* >= 2.173
+step frozen on [0,0.40] size of change 6.14211344857063e-06 one-pair s1/s*=44.95 inner regular valid for all s/s* >= 2.307
+<repo>/feedback/range/closed.py:29: RuntimeWarning: invalid value encountered in sqrt
+  S=np.log(Q/c);v=(np.sqrt(c+1)+np.sqrt((1+e)*(S+1/c)/2)+np.sqrt(np.log(1+1/e)))**2;return np.where(S>=0,v,np.inf).min()
+exact step: s_plus = 2.3052783720195293 at r2 1.0857142857142856
+r1/d, Theorem 5 bound of 2D/d, two-sphere criterion (T), largest possible value r2/d
+6.0e-01 11.581 1.6 1.6
+1.0e+00 10.597 1.928 2
+3.0e+00 11.252 2.791 4
+1.0e+01 15.993 3.892 11
+3.0e+01 18.261 4.959 31
+1.0e+02 20.355 6.151 101
+1.0e+03 23.825 8.45 1001.0
+1.0e+04 26.905 10.752 10001.0
+1.0e+06 32.424 15.357 1000001.0
+1.0e+10 42.123 24.567 10000000001.0
+1.0e+20 63.041 46.593 1e+20
+1.0e+40 99.494 92.645 1e+40

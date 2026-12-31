@@ -1,0 +1,11 @@
+order 6: {'equations': 4410, 'unknowns': 6420, 'admissible theta jets': 4, 'rank of theta jets to degree 0': 1, 'rank of theta jets to degree 1': 4, 'rank of theta jets to degree 2': 4, 'constant theta allowed': False}
+dimension 4
+t^(-2/3) admissible: True
+y t^(-2/3) admissible: True
+z t^(-2/3) admissible: True
+1-(y^2+z^2)/(3 t^(2/3)) admissible: True
+control: 1 admissible: False
+control: x t^(-2/3) admissible: False
+control: t^(-1/3) admissible: False
+control: 1-(y^2+z^2)/(2 t^(2/3)) admissible: False
+slice term d/dt: 0  bulk per d log t: -2*P*V  flux through N = bulk (slice terms cancel)

@@ -1,0 +1,44 @@
+[m] H (Shannon, dlog x)            0.149/0.471 0.079/0.251 0.142/0.491 loops 0.494 | up 15 down 82 | excursion over a period of echoing 1, (2,1): 0.39 0.92 | loops: |end-start|/excursion max 0.031
+[m] H_2 (Renyi)                    0.121/0.478 0.079/0.221 0.036/0.430 loops 0.488 | up 11 down 86 | excursion over a period of echoing 1, (2,1): 0.46 0.87 | loops: |end-start|/excursion max 0.072
+[m] H_1/2 (Renyi)                  0.111/0.492 0.104/0.324 0.212/0.480 loops 0.498 | up 21 down 76 | excursion over a period of echoing 1, (2,1): 0.27 0.91 | loops: |end-start|/excursion max 0.014
+[m] H bands (dyadic)               0.135/0.481 0.114/0.386 0.246/0.491 loops 0.499 | up 20 down 77 | excursion over a period of echoing 1, (2,1): 1.22 1.88 | loops: |end-start|/excursion max 0.004
+[m] Fisher                         0.038/0.483 0.297/0.454 0.000/0.489 loops 0.493 | up 88 down 9 | excursion over a period of echoing 1, (2,1): 0.51 1.10 | loops: |end-start|/excursion max 0.005
+[m] KL(p|dx)                       0.163/0.475 0.147/0.429 0.135/0.485 loops 0.494 | up 82 down 15 | excursion over a period of echoing 1, (2,1): 1.55 1.90 | loops: |end-start|/excursion max 0.034
+[m] KL(p|K=1/3)                    0.000/0.388 0.015/0.308 0.001/0.355 loops 0.498 | up 0 down 97 | excursion over a period of echoing 1, (2,1): 5.55 6.08 | loops: |end-start|/excursion max 0.017
+[m] KL(K=1/3|p)                    0.000/0.442 0.026/0.403 0.000/0.413 loops 0.497 | up 0 down 97 | excursion over a period of echoing 1, (2,1): 16.22 5.96 | loops: |end-start|/excursion max 0.021
+[m] JS(p,K=1/3)                    0.000/0.388 0.030/0.304 0.000/0.352 loops 0.497 | up 0 down 97 | excursion over a period of echoing 1, (2,1): 3.58 3.62 | loops: |end-start|/excursion max 0.019
+[m] KL(p|echo 1, best phase)       0.151/0.493 0.102/0.249 0.111/0.468 loops 0.494 | up 82 down 15 | excursion over a period of echoing 1, (2,1): 0.00 0.29 | loops: |end-start|/excursion max 0.033
+[m] JS(p,echo 1, best phase)       0.135/0.492 0.117/0.269 0.202/0.460 loops 0.497 | up 79 down 18 | excursion over a period of echoing 1, (2,1): 0.00 0.38 | loops: |end-start|/excursion max 0.016
+[m] share of band 0                0.142/0.496 0.095/0.414 0.241/0.475 loops 0.499 | up 77 down 20 | excursion over a period of echoing 1, (2,1): 5.17 5.89 | loops: |end-start|/excursion max 0.004
+[m] share of band 1                0.142/0.476 0.130/0.410 0.237/0.476 loops 0.499 | up 20 down 77 | excursion over a period of echoing 1, (2,1): 5.59 8.52 | loops: |end-start|/excursion max 0.004
+[m] share of band 2                0.180/0.454 0.125/0.481 0.319/0.492 loops 0.499 | up 25 down 72 | excursion over a period of echoing 1, (2,1): 31.89 42.28 | loops: |end-start|/excursion max 0.003
+[m] share of band 3                0.165/0.469 0.158/0.471 0.341/0.483 loops 0.499 | up 28 down 69 | excursion over a period of echoing 1, (2,1): 53.73 76.22 | loops: |end-start|/excursion max 0.003
+[m] share of band 4                0.157/0.494 0.136/0.460 0.358/0.487 loops 0.499 | up 29 down 68 | excursion over a period of echoing 1, (2,1): 66.64 85.33 | loops: |end-start|/excursion max 0.005
+[m] share of band 5                0.156/0.498 0.137/0.453 0.339/0.490 loops 0.497 | up 32 down 65 | excursion over a period of echoing 1, (2,1): 65.53 80.07 | loops: |end-start|/excursion max 0.018
+[m] share of band 6                0.155/0.489 0.136/0.451 0.331/0.492 loops 0.497 | up 34 down 63 | excursion over a period of echoing 1, (2,1): 63.84 75.35 | loops: |end-start|/excursion max 0.025
+[m] share of band 7                0.155/0.488 0.135/0.450 0.330/0.487 loops 0.497 | up 34 down 63 | excursion over a period of echoing 1, (2,1): 62.53 72.28 | loops: |end-start|/excursion max 0.028
+[t] H (Shannon, dlog x)            0.128/0.485 0.083/0.480 0.205/0.445 loops 0.496 | up 18 down 79 | excursion over a period of echoing 1, (2,1): 0.55 1.07 | loops: |end-start|/excursion max 0.023
+[t] H_2 (Renyi)                    0.133/0.461 0.054/0.341 0.087/0.480 loops 0.490 | up 12 down 85 | excursion over a period of echoing 1, (2,1): 0.61 1.07 | loops: |end-start|/excursion max 0.059
+[t] H_1/2 (Renyi)                  0.149/0.455 0.148/0.399 0.255/0.497 loops 0.498 | up 24 down 73 | excursion over a period of echoing 1, (2,1): 0.59 1.13 | loops: |end-start|/excursion max 0.011
+[t] H bands (dyadic)               0.169/0.495 0.109/0.423 0.276/0.487 loops 0.499 | up 24 down 73 | excursion over a period of echoing 1, (2,1): 1.11 2.00 | loops: |end-start|/excursion max 0.004
+[t] Fisher                         0.051/0.490 0.266/0.414 0.000/0.447 loops 0.489 | up 88 down 9 | excursion over a period of echoing 1, (2,1): 0.34 0.73 | loops: |end-start|/excursion max 0.029
+[t] KL(p|dx)                       0.134/0.499 0.168/0.331 0.182/0.447 loops 0.495 | up 78 down 19 | excursion over a period of echoing 1, (2,1): 1.51 2.13 | loops: |end-start|/excursion max 0.027
+[t] KL(p|K=1/3)                    0.000/0.406 0.000/0.307 0.000/0.374 loops 0.499 | up 0 down 97 | excursion over a period of echoing 1, (2,1): 2.88 3.94 | loops: |end-start|/excursion max 0.009
+[t] KL(K=1/3|p)                    0.000/0.449 0.000/0.403 0.000/0.423 loops 0.498 | up 0 down 97 | excursion over a period of echoing 1, (2,1): 14.35 5.69 | loops: |end-start|/excursion max 0.011
+[t] JS(p,K=1/3)                    0.000/0.404 0.000/0.301 0.000/0.371 loops 0.499 | up 0 down 97 | excursion over a period of echoing 1, (2,1): 2.25 2.77 | loops: |end-start|/excursion max 0.010
+[t] KL(p|echo 1, best phase)       0.120/0.488 0.061/0.263 0.170/0.454 loops 0.496 | up 81 down 16 | excursion over a period of echoing 1, (2,1): 0.00 0.18 | loops: |end-start|/excursion max 0.024
+[t] JS(p,echo 1, best phase)       0.114/0.495 0.106/0.352 0.249/0.472 loops 0.499 | up 76 down 21 | excursion over a period of echoing 1, (2,1): 0.00 0.24 | loops: |end-start|/excursion max 0.009
+[t] share of band 0                0.139/0.495 0.088/0.439 0.277/0.496 loops 0.499 | up 76 down 21 | excursion over a period of echoing 1, (2,1): 1.98 2.42 | loops: |end-start|/excursion max 0.003
+[t] share of band 1                0.132/0.499 0.113/0.430 0.263/0.491 loops 0.499 | up 23 down 74 | excursion over a period of echoing 1, (2,1): 3.80 6.64 | loops: |end-start|/excursion max 0.003
+[t] share of band 2                0.168/0.473 0.177/0.493 0.334/0.485 loops 0.500 | up 29 down 68 | excursion over a period of echoing 1, (2,1): 18.47 20.54 | loops: |end-start|/excursion max 0.002
+[t] share of band 3                0.167/0.492 0.178/0.482 0.345/0.494 loops 0.499 | up 32 down 65 | excursion over a period of echoing 1, (2,1): 26.75 36.17 | loops: |end-start|/excursion max 0.003
+[t] share of band 4                0.169/0.486 0.191/0.471 0.329/0.496 loops 0.500 | up 34 down 63 | excursion over a period of echoing 1, (2,1): 26.95 37.00 | loops: |end-start|/excursion max 0.006
+[t] share of band 5                0.168/0.499 0.191/0.465 0.329/0.498 loops 0.497 | up 36 down 61 | excursion over a period of echoing 1, (2,1): 25.12 33.84 | loops: |end-start|/excursion max 0.019
+[t] share of band 6                0.167/0.491 0.171/0.464 0.323/0.500 loops 0.497 | up 38 down 59 | excursion over a period of echoing 1, (2,1): 24.07 33.62 | loops: |end-start|/excursion max 0.026
+[t] share of band 7                0.167/0.490 0.171/0.468 0.322/0.500 loops 0.497 | up 38 down 59 | excursion over a period of echoing 1, (2,1): 23.60 33.28 | loops: |end-start|/excursion max 0.029
+[m] KL(p_t|p_{t-1})                0.000/0.495 0.239/0.470 0.000/0.466 loops 0.499 | up 2 down 95 | excursion over a period of echoing 1, (2,1): 1.29 1.85 | loops: |end-start|/excursion max 0.009
+[m] KL(p_{t-1}|p_t)                0.000/0.495 0.221/0.478 0.001/0.484 loops 0.499 | up 2 down 95 | excursion over a period of echoing 1, (2,1): 3.77 2.76 | loops: |end-start|/excursion max 0.007
+[m] JS(p_t,p_{t-1})                0.000/0.493 0.188/0.466 0.001/0.470 loops 0.499 | up 2 down 95 | excursion over a period of echoing 1, (2,1): 1.48 1.76 | loops: |end-start|/excursion max 0.009
+[t] KL(p_t|p_{t-1})                0.000/0.489 0.142/0.461 0.000/0.451 loops 0.499 | up 2 down 95 | excursion over a period of echoing 1, (2,1): 0.72 1.50 | loops: |end-start|/excursion max 0.006
+[t] KL(p_{t-1}|p_t)                0.000/0.493 0.143/0.471 0.000/0.478 loops 0.499 | up 2 down 95 | excursion over a period of echoing 1, (2,1): 2.00 2.22 | loops: |end-start|/excursion max 0.005
+[t] JS(p_t,p_{t-1})                0.000/0.489 0.179/0.457 0.000/0.460 loops 0.499 | up 2 down 95 | excursion over a period of echoing 1, (2,1): 0.86 1.34 | loops: |end-start|/excursion max 0.006

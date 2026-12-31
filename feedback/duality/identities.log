@@ -1,0 +1,10 @@
+A |W|^2=8(|E|^2-|B|^2): True
+A I = c1 rho^2+c2 sigma^2..: first fit with (rho^2-sigma^2, alpha.alphab, beta.betab): [{c1: 3/2, c2: 1/4, c3: 2}]
+A J fit with (rho sigma, *alpha.alphab, *beta.betab): [{c1: -3/2, c2: 1/8, c3: 1}]
+B F.F/vol on Kasner+e*mode, frame of slices: 8*e/(3*t**(14/3)) - 16*I/(27*t**4)   (E^2=8/27 t^-4, 2iE.B with E.B=e*2/3... )
+B same on Kasner, boosted frame: -16*I/(27*t**4)
+C sqrt(g)*Euler - 8 (a'b'c')' = 0
+D a=2m/(r beta)= 4*r**2/(T**2 + r**2)  momentum constraint  -a_t + 2 r Fr Ft= 0  (0 for one sign:) -16*T*r**2/(T**2 + r**2)**2
+D Euler density at order beta^2, times t^4: 0  at u=0: 0
+D integral over the slice, 0<u<1, weight 4 pi u^2: 0
+../.venv/bin/python identities.py  2.16s user 0.05s system 99% cpu 2.219 total

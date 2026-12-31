@@ -1,0 +1,6 @@
+eps=0: gain 3.000000(k) + +0.000000(lapse, sign P=+) ; loss (two sign conventions of P) [2.00096306 2.00096306]; shear q=|sigma_P|^2/2: max 0.0900 at x=0.16, x=.3..: [0.0894 0.0667 0.0088 0.0013], m(x=.5) 0.9003
+eps=3/10: gain 2.929838(k) + +0.000000(lapse, sign P=+) ; loss (two sign conventions of P) [1.93075217 1.93075217]; shear q=|sigma_P|^2/2: max 0.0900 at x=0.16, x=.3..: [0.0895 0.0682 0.0094 0.0014], m(x=.5) 0.9003
+eps=1: gain 2.574247(k) + -0.000000(lapse, sign P=+) ; loss (two sign conventions of P) [1.57489654 1.57489654]; shear q=|sigma_P|^2/2: max 0.0900 at x=0.16, x=.3..: [0.09   0.0852 0.0151 0.0023], m(x=.5) 0.9000
+eps=2: gain 2.314232(k) + +0.000000(lapse, sign P=+) ; loss (two sign conventions of P) [1.31507132 1.31507132]; shear q=|sigma_P|^2/2: max 0.1787 at x=1.14, x=.3..: [0.0917 0.1606 0.0289 0.0056], m(x=.5) 0.8992
+eps=3: gain 2.229745(k) + +0.000000(lapse, sign P=+) ; loss (two sign conventions of P) [1.22462969 1.22462969]; shear q=|sigma_P|^2/2: max 0.4481 at x=1.13, x=.3..: [0.0945 0.3672 0.0405 0.012 ], m(x=.5) 0.8978
+eps=5: gain 2.173274(k) + -0.000000(lapse, sign P=+) ; loss (two sign conventions of P) [1.16737191 1.16737191]; shear q=|sigma_P|^2/2: max 2.0865 at x=1.05, x=.3..: [0.1041 1.9495 0.0067 0.0089], m(x=.5) 0.8932

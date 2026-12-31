@@ -1,0 +1,19 @@
+lam=2 v0=25 transmitted/initial=0.9998
+lam=2 v0=50 transmitted/initial=0.9995
+lam=2 v0=100 transmitted/initial=0.9994
+lam=2 v0=200 transmitted/initial=0.9994
+lam=8 v0=25 transmitted/initial=1.0000
+lam=8 v0=50 transmitted/initial=1.0000
+lam=8 v0=100 transmitted/initial=1.0000
+lam=8 v0=200 transmitted/initial=1.0000
+lam=24 v0=25 transmitted/initial=1.0000
+lam=24 v0=50 transmitted/initial=1.0000
+lam=24 v0=100 transmitted/initial=1.0000
+lam=24 v0=200 transmitted/initial=1.0000
+100.0 radiation part 1.2821802392751225 static part 3.6019841549198652
+1000.0 radiation part 0.5714432251027496 static part 3.8735711367011185
+10000.0 radiation part 0.2286721564529332 static part 3.9600010573560205
+100000.0 radiation part 0.08723404828538804 static part 3.987350022728887
+eps 0.01 time to expansion -1: 30.6 2/kappa*log(1/eps) = 36.8
+eps 0.0001 time to expansion -1: 67.5 2/kappa*log(1/eps) = 73.7
+eps 1e-06 time to expansion -1: 104.3 2/kappa*log(1/eps) = 110.5

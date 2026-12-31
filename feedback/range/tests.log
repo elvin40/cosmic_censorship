@@ -1,0 +1,22 @@
+linear supersolution True max K true 0.1875, majorant 0.8528; true<=majorant: True
+pulse supersolution False max K true 0.0619, majorant 1.4509; true<=majorant: True
+pair supersolution False max K true 0.0488, majorant 1.5216; true<=majorant: True
+packet supersolution False max K true 0.0415, majorant 1.3954; true<=majorant: True
+step supersolution False max K true 0.1609, majorant 1.3960; true<=majorant: True
+Theorem 1, 30 random slopes with q=2: largest 2|theta| r1/r over cones = 2.0207244243419815 (bound 2)
+linear largest ratio of (T) on regular runs 0.457
+pulse largest ratio of (T) on regular runs 0.472
+pair largest ratio of (T) on regular runs 0.469
+packet largest ratio of (T) on regular runs 0.461
+step largest ratio of (T) on regular runs 0.470
+r1/d 1 (T): 1.928 control value 2.219 p=1.10 c=0.49
+r1/d 2 (T): 2.451 control value 2.483 p=1.20 c=0.42
+r1/d 3.3 (T): 2.873 control value 2.693 p=1.20 c=0.42
+r1/d 6 (T): 3.412 control value 2.941 p=1.35 c=0.35
+r1/d 10 (T): 3.892 control value 3.170 p=1.35 c=0.36
+r1/d 20 (T): 4.562 control value 3.480 p=1.50 c=0.31
+linear (T)/2 first holds at s/s* = 1.1
+pulse (T)/2 first holds at s/s* = 1.45
+pair (T)/2 first holds at s/s* = 1.73
+packet (T)/2 first holds at s/s* = 2.29
+step (T)/2 first holds at s/s* = 1.21

@@ -1,0 +1,6 @@
+w 1e-03 s 0.303591 k^2 0.0922 V 1.659847 longest nondecreasing: length 3.68 from L=0.36 rise of K_c 3.66 (max K 4.91, err 9.8e-04)
+   resolved to L=6.61; min slope after the window -0.53; K_c at L=0.5,1,2,..:  [0.   0.01 0.04 0.17 3.64 4.39 4.43] nu/V-V0 6.0e-02
+w 1e-04 s 0.252801 k^2 0.0639 V 1.604797 longest nondecreasing: length 6.46 from L=0.36 rise of K_c 3.92 (max K 4.83, err 2.7e-04)
+   resolved to L=8.72; min slope after the window -0.30; K_c at L=0.5,1,2,..:  [0.   0.   0.02 0.05 0.1  0.21 2.13 3.87 4.08] nu/V-V0 4.8e-03
+w 1e-05 s 0.220991 k^2 0.0488 V 1.600489 longest nondecreasing: length 8.67 from L=0.37 rise of K_c 4.07 (max K 4.93, err 6.1e-04)
+   resolved to L=10.78; min slope after the window -0.33; K_c at L=0.5,1,2,..:  [0.   0.   0.01 0.04 0.07 0.12 0.18 0.28 0.66 4.06 4.24] nu/V-V0 4.9e-04

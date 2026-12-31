@@ -1,0 +1,37 @@
+pulse 801 c 3.004369 thr 1.128445969852 n extrema 8 values [ 1.761 -2.201  2.171 -2.203  2.169 -2.082  0.415 -0.019]
+   extrema 1-5: period (2 x spacing) 3.4399, rms 1.4e-03
+   extrema 2-6: period (2 x spacing) 3.2480, rms 9.2e-02
+   extrema 3-7: period (2 x spacing) 0.0000, rms 6.6e-09
+pulse 1601 c 3.004369 thr 1.128445951315 n extrema 8 values [ 1.762 -2.201  2.171 -2.203  2.17  -2.182  1.251 -0.018]
+   extrema 1-5: period (2 x spacing) 3.4428, rms 9.2e-04
+   extrema 2-6: period (2 x spacing) 3.4007, rms 2.2e-02
+   extrema 3-7: period (2 x spacing) 0.0000, rms 2.6e-09
+pulse 3201 c 3.004369 thr 1.128445949825 n extrema 8 values [ 1.762 -2.201  2.171 -2.203  2.17  -2.186  1.346 -0.018]
+   extrema 1-5: period (2 x spacing) 3.4429, rms 9.5e-04
+   extrema 2-6: period (2 x spacing) 3.4089, rms 1.8e-02
+   extrema 3-7: period (2 x spacing) 0.0000, rms 6.7e-09
+pulse max |dphi/dU| at center, dispersing fit from 1e-10 to 1e-3, 29 points: exponent 0.3739
+pulse max |dphi/dU| at center, dispersing fit from 1e-08 to 1e-3, 21 points: exponent 0.3741
+pulse radius of the first trapped sphere on the grid fit from 1e-10 to 1e-3, 29 points: exponent 0.3709
+pulse radius of the first trapped sphere on the grid fit from 1e-08 to 1e-3, 21 points: exponent 0.3700
+  trapped radii [('1e-02', '1.14e-01'), ('1e-03', '6.82e-02'), ('1e-04', '2.27e-02'), ('1e-05', '1.16e-02'), ('1e-06', '4.65e-03'), ('1e-07', '2.10e-03'), ('1e-08', '7.42e-04'), ('1e-09', '4.07e-04'), ('1e-10', '1.20e-04')]
+pair 801 c 4.050103 thr 1.200940776566 n extrema 8 values [ 1.373 -1.709  2.192 -2.171  2.202 -2.138  1.076  0.014]
+   extrema 1-5: period (2 x spacing) 3.4265, rms 7.8e-03
+   extrema 2-6: period (2 x spacing) 3.3780, rms 3.2e-02
+   extrema 3-7: period (2 x spacing) 0.0000, rms 7.9e-09
+pair 1601 c 4.050103 thr 1.200940912413 n extrema 8 values [ 1.373 -1.709  2.192 -2.171  2.202 -2.169  1.998 -0.215]
+   extrema 1-5: period (2 x spacing) 3.4273, rms 8.0e-03
+   extrema 2-6: period (2 x spacing) 3.4378, rms 2.8e-03
+   extrema 3-7: period (2 x spacing) 3.1272, rms 1.4e-01
+pair 3201 c 4.050103 thr 1.200940916940 n extrema 9 values [ 1.373 -1.709  2.192 -2.171  2.202 -2.17   2.111 -0.554  0.018]
+   extrema 1-5: period (2 x spacing) 3.4274, rms 8.0e-03
+   extrema 2-6: period (2 x spacing) 3.4416, rms 9.6e-04
+   extrema 3-7: period (2 x spacing) 3.2903, rms 7.4e-02
+pair max |dphi/dU| at center, dispersing fit from 1e-10 to 1e-3, 29 points: exponent 0.3738
+pair max |dphi/dU| at center, dispersing fit from 1e-08 to 1e-3, 21 points: exponent 0.3744
+pair radius of the first trapped sphere on the grid fit from 1e-10 to 1e-3, 29 points: exponent 0.3840
+pair radius of the first trapped sphere on the grid fit from 1e-08 to 1e-3, 21 points: exponent 0.3709
+  trapped radii [('1e-02', '2.60e-01'), ('1e-03', '9.86e-02'), ('1e-04', '4.26e-02'), ('1e-05', '1.52e-02'), ('1e-06', '7.51e-03'), ('1e-07', '3.13e-03'), ('1e-08', '1.42e-03'), ('1e-09', '4.21e-04'), ('1e-10', '2.04e-04')]
+$PY crit.py  431.61s user 1.63s system 78% cpu 9:08.53 total
+
+[exited with code 0]

@@ -1,0 +1,8 @@
+(c) P 601 ('0.0017', 0.003975262591734209, 0.00497564851249852, 'fraction<0 0.0000') share of labels with d/dy<0: 0.181, most negative -0.181
+(c) P 1201 ('0.0012', 0.004392959663528204, 0.00485336977846595, 'fraction<0 0.0000') share of labels with d/dy<0: 0.192, most negative -0.147
+(c) Q 601 ('0.0015', 0.004039701601579257, 0.00499518930595145, 'fraction<0 0.0000') share of labels with d/dy<0: 0.150, most negative -0.216
+(c) Q 1201 ('0.0011', 0.004375059314663689, 0.004864665974467637, 'fraction<0 0.0000') share of labels with d/dy<0: 0.155, most negative -0.165
+(d) 0 301 share of labels with d/dy<0: 0.300, most negative -0.037
+(d) 0 601 share of labels with d/dy<0: 0.312, most negative -0.036
+(d) 1 301 share of labels with d/dy<0: 0.400, most negative -0.042
+(d) 1 601 share of labels with d/dy<0: 0.403, most negative -0.041

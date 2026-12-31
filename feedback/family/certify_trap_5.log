@@ -1,0 +1,14 @@
+eps 5.0 c 0.5393193716300062 p [-4.213, 0.027, -0.005, 0.008, 1.532, 0.068, 4.193, -0.011, -0.04, -0.273, 0.045]
+  tube-to-disc family al in[0,pi]   -aa              lower bound 0.03595  grid min 0.03595 max 0.0447 spectral tail 6.7e-13
+  tube-to-disc family al in[0,pi]   -det             lower bound 0.6374  grid min 0.6374 max 1.7 spectral tail 5.0e-13
+  tube-to-disc family al in[0,pi]   ta               lower bound 397.5  grid min 397.5 max 4.7e+03 spectral tail 4.3e-12
+  tube-to-disc family al in[0,pi]   |H|^2 timelike   lower bound 1.097  grid min 1.097 max 26.8 spectral tail 7.6e-12
+  upper discs                       -aa              lower bound 0.03595  grid min 0.03595 max 4 spectral tail 8.9e-14
+  upper discs                       -det             lower bound 0.6386  grid min 0.6386 max 14.8 spectral tail 3.6e-13
+  upper discs                       ta               lower bound 22.32  grid min 22.42 max 2.35e+04 spectral tail 4.0e-12
+  upper discs                       |H|^2 timelike   lower bound 1.129  grid min 1.141 max 2.5e+03 spectral tail 1.8e-10
+  lower discs                       -aa              lower bound 0.03595  grid min 0.03595 max 4 spectral tail 8.9e-14
+  lower discs                       -det             lower bound 0.6386  grid min 0.6386 max 14.8 spectral tail 3.6e-13
+  lower discs                       ta               lower bound 22.32  grid min 22.42 max 2.35e+04 spectral tail 4.0e-12
+  lower discs                       |H|^2 timelike   lower bound 1.129  grid min 1.141 max 2.5e+03 spectral tail 1.8e-10
+  ALL POSITIVE

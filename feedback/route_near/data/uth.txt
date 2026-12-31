@@ -1,0 +1,1 @@
+-J_u*L/4 + J_u/2 + U*V_r*exp(-2*be) - U_r*V*be_r*r*exp(-2*be) + 2*U_r*V*exp(-2*be) + U_r*be_u*r**2*exp(-2*be) + U_rr*V*r*exp(-2*be)/2 - U_ru*r**2*exp(-2*be)/2 - b_u + be_r*v/r - 2*p*ph_u + v_r/(2*r) - v/(2*r**2)

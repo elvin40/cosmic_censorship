@@ -1,0 +1,69 @@
+run_160_-0.003.npz u* 2.792074406055805 echo half periods [1.7748] R/rc 1.58..2.45
+ValueError: zero-size array to reduction operation maximum which has no identity
+run_160_-0.01.npz u* 2.7819570200179724 echo half periods [] R/rc 7.77..16934774006036923308473265369510896278671891635975152058484960159120165365153126834982426341983254100600936925783146113119272509792206737707681419174291515541012887304317581787862748949331888419842849949390400938122432517995571382802354290321843813690977489713595144863046972941342849504108297060352.00
+ValueError: zero-size array to reduction operation maximum which has no identity
+run_160_-0.03.npz u* 2.7819585133764915 echo half periods [] R/rc 7.75..17061854967444837041208622309457726805013663609161803845120835686404203796948161349305380239327593847142090489424641117160083191755300613313821243540585234592155340110219636192804046175670184544722290284070249077003812147726261166715884345396996758350410292703809082105295459283595271848879458353152.00
+ValueError: zero-size array to reduction operation maximum which has no identity
+run_160_0.001.npz u* 2.7921139337534626 echo half periods [1.7058 1.726  1.7238] R/rc 1.53..2.64
+   t0 5.14 <a> 0.3849 <a theta0> -0.0644 mu(C) 0.212..0.334 theta0 -0.460..0.416 | max mu inside 0.5326 outside 0.3338
+   t0 6.86 <a> 0.3834 <a theta0> 0.0640 mu(C) 0.210..0.333 theta0 -0.411..0.460 | max mu inside 0.5328 outside 0.3324
+   t0 8.58 <a> 0.3753 <a theta0> -0.0584 mu(C) 0.208..0.329 theta0 -0.455..0.413 | max mu inside 0.5333 outside 0.3287
+   T 9.06 coefficient (out,in), residual, max|theta|: deg 8: 1.4e-07 1.9e-07 4e-08 0.60 | deg 12: 2.6e-08 6.5e-08 2e-08 0.60 | deg 16: 1.3e-07 7.1e-08 2e-08 0.60 | control, add 1e-3 outside: 1.000e-03 6.5e-08
+   T 9.75 coefficient (out,in), residual, max|theta|: deg 8: 2.4e-08 6.1e-08 3e-08 0.50 | deg 12: 1.5e-07 1.7e-07 2e-08 0.50 | deg 16: 1.5e-07 1.7e-07 2e-08 0.50 | control, add 1e-3 outside: 9.999e-04 1.7e-07
+   T 10.35 coefficient (out,in), residual, max|theta|: deg 8: 3.1e-07 3.0e-07 4e-08 0.32 | deg 12: 2.1e-07 2.1e-07 2e-08 0.32 | deg 16: 6.5e-08 3.4e-08 2e-08 0.32 | control, add 1e-3 outside: 1.000e-03 2.1e-07
+run_160_0.003.npz u* 2.7921730989291684 echo half periods [1.6726 1.734  1.7227] R/rc 1.54..2.63
+   t0 5.11 <a> 0.3842 <a theta0> -0.0642 mu(C) 0.212..0.334 theta0 -0.457..0.416 | max mu inside 0.5325 outside 0.3340
+   t0 6.84 <a> 0.3856 <a theta0> 0.0651 mu(C) 0.212..0.334 theta0 -0.413..0.462 | max mu inside 0.5328 outside 0.3336
+   t0 8.56 <a> 0.3823 <a theta0> -0.0636 mu(C) 0.211..0.332 theta0 -0.459..0.411 | max mu inside 0.5330 outside 0.3321
+   T 9.03 coefficient (out,in), residual, max|theta|: deg 8: 2.0e-07 2.1e-07 4e-08 0.60 | deg 12: 1.1e-07 1.6e-07 3e-08 0.60 | deg 16: 2.3e-07 3.4e-07 2e-08 0.60 | control, add 1e-3 outside: 1.000e-03 1.6e-07
+   T 9.72 coefficient (out,in), residual, max|theta|: deg 8: 1.7e-07 1.8e-07 5e-08 0.51 | deg 12: 2.4e-07 3.3e-07 3e-08 0.51 | deg 16: 1.1e-07 3.6e-07 2e-08 0.51 | control, add 1e-3 outside: 1.000e-03 3.3e-07
+   T 10.32 coefficient (out,in), residual, max|theta|: deg 8: 1.2e-07 5.1e-07 6e-08 0.32 | deg 12: 1.3e-07 2.6e-07 3e-08 0.32 | deg 16: 1.2e-07 9.6e-08 2e-08 0.32 | control, add 1e-3 outside: 1.000e-03 2.6e-07
+run_160_0.01.npz u* 2.792400450829268 echo half periods [1.5645 1.7717] R/rc 1.51..2.78
+ValueError: zero-size array to reduction operation maximum which has no identity
+run_160_0.03.npz u* 2.792994363157942 echo half periods [1.3471 1.8886 1.7244 1.7227 1.7227 1.7207] R/rc 1.45..3.35
+   t0 10.09 <a> 0.3895 <a theta0> 0.0680 mu(C) 0.213..0.336 theta0 -0.413..0.465 | max mu inside 0.5328 outside 0.3359
+   t0 11.81 <a> 0.3939 <a theta0> -0.0708 mu(C) 0.215..0.338 theta0 -0.468..0.412 | max mu inside 0.5328 outside 0.3379
+   t0 13.53 <a> 0.4075 <a theta0> 0.0825 mu(C) 0.218..0.344 theta0 -0.392..0.477 | max mu inside 0.5321 outside 0.3441
+   T 14.00 coefficient (out,in), residual, max|theta|: deg 8: 1.8e-08 2.3e-07 3e-08 0.61 | deg 12: 8.5e-08 2.0e-07 2e-08 0.61 | deg 16: 1.2e-07 1.7e-07 2e-08 0.61 | control, add 1e-3 outside: 1.000e-03 2.0e-07
+   T 14.72 coefficient (out,in), residual, max|theta|: deg 8: 1.6e-07 9.7e-08 4e-08 0.54 | deg 12: 1.8e-07 3.0e-07 2e-08 0.54 | deg 16: 1.7e-07 2.1e-07 2e-08 0.54 | control, add 1e-3 outside: 9.998e-04 3.0e-07
+   T 15.30 coefficient (out,in), residual, max|theta|: deg 8: 9.2e-08 3.1e-07 6e-08 0.32 | deg 12: 9.1e-08 1.8e-07 4e-08 0.32 | deg 16: 2.1e-07 7.6e-08 2e-08 0.32 | control, add 1e-3 outside: 1.000e-03 1.8e-07
+run_200_-0.003.npz u* 2.792074314684908 echo half periods [1.7747] R/rc 1.57..4.35
+ValueError: zero-size array to reduction operation maximum which has no identity
+run_200_-0.01.npz u* 2.792057557684756 echo half periods [1.8919] R/rc 1.59..3.54
+ValueError: zero-size array to reduction operation maximum which has no identity
+run_200_-0.03.npz u* 2.7819574270506453 echo half periods [] R/rc 7.88..17321553183713989122619249164872240767960522195817476786249555261519910475784993657547795375300674289975492279766849505258114978804558384199992584096229614243573476371385773724071611322186828388451323265810773504023295364212097862994679940073060756358855231566095557426446404912988215506607387181056.00
+ValueError: zero-size array to reduction operation maximum which has no identity
+run_200_0.001.npz u* 2.7921140151810717 echo half periods [1.7057 1.726  1.7224 1.7228 1.7227 1.7189] R/rc 1.56..4.78
+   t0 10.31 <a> 0.3911 <a theta0> 0.0696 mu(C) 0.214..0.337 theta0 -0.411..0.466 | max mu inside 0.5327 outside 0.3367
+   t0 12.03 <a> 0.3982 <a theta0> -0.0740 mu(C) 0.217..0.340 theta0 -0.471..0.410 | max mu inside 0.5328 outside 0.3401
+   t0 13.76 <a> 0.4192 <a theta0> 0.0908 mu(C) 0.221..0.350 theta0 -0.386..0.486 | max mu inside 0.5314 outside 0.3500
+   T 14.22 coefficient (out,in), residual, max|theta|: deg 8: 1.4e-07 6.8e-08 4e-08 0.62 | deg 12: 1.1e-07 1.8e-07 4e-08 0.62 | deg 16: 1.1e-07 2.9e-07 3e-08 0.62 | control, add 1e-3 outside: 1.000e-03 1.8e-07
+   T 14.93 coefficient (out,in), residual, max|theta|: deg 8: 4.4e-07 4.5e-07 6e-08 0.57 | deg 12: 1.7e-07 2.4e-07 3e-08 0.57 | deg 16: 3.7e-07 1.7e-07 3e-08 0.57 | control, add 1e-3 outside: 1.000e-03 2.4e-07
+   T 15.54 coefficient (out,in), residual, max|theta|: deg 8: 4.1e-07 2.4e-07 4e-08 0.33 | deg 12: 1.6e-07 6.5e-08 3e-08 0.33 | deg 16: 1.1e-07 7.6e-08 3e-08 0.33 | control, add 1e-3 outside: 9.999e-04 6.5e-08
+run_200_0.003.npz u* 2.7921731644385557 echo half periods [1.6726 1.734  1.7221 1.7235] R/rc 1.54..4.21
+   t0 6.82 <a> 0.3874 <a theta0> 0.0694 mu(C) 0.212..0.335 theta0 -0.403..0.463 | max mu inside 0.5327 outside 0.3342
+   t0 8.54 <a> 0.3858 <a theta0> -0.0688 mu(C) 0.212..0.334 theta0 -0.463..0.405 | max mu inside 0.5327 outside 0.3339
+   t0 10.26 <a> 0.3845 <a theta0> 0.0676 mu(C) 0.212..0.333 theta0 -0.403..0.461 | max mu inside 0.5330 outside 0.3330
+   T 10.73 coefficient (out,in), residual, max|theta|: deg 8: 2.2e-07 1.4e-07 5e-08 0.59 | deg 12: 1.6e-07 9.7e-08 3e-08 0.59 | deg 16: 7.7e-08 2.1e-07 2e-08 0.59 | control, add 1e-3 outside: 9.999e-04 9.7e-08
+   T 11.45 coefficient (out,in), residual, max|theta|: deg 8: 2.6e-07 2.1e-07 6e-08 0.51 | deg 12: 1.6e-07 2.5e-07 4e-08 0.51 | deg 16: 4.9e-08 3.6e-07 3e-08 0.51 | control, add 1e-3 outside: 9.999e-04 2.5e-07
+   T 12.04 coefficient (out,in), residual, max|theta|: deg 8: 2.0e-07 4.6e-07 7e-08 0.31 | deg 12: 2.6e-07 2.5e-07 4e-08 0.31 | deg 16: 7.2e-08 4.9e-08 3e-08 0.31 | control, add 1e-3 outside: 9.999e-04 2.5e-07
+run_200_0.01.npz u* 2.792135651253308 echo half periods [1.5649] R/rc 1.56..4.44
+ValueError: zero-size array to reduction operation maximum which has no identity
+run_200_0.03.npz u* 2.79233680955509 echo half periods [1.3475] R/rc 1.59..5.05
+ValueError: zero-size array to reduction operation maximum which has no identity
+run_160_-0.003.npz u* 2.7919989470396542 echo half periods [1.774  1.7178] R/rc 1.50..2.68
+   t0 3.46 <a> 0.3973 <a theta0> 0.0576 mu(C) 0.212..0.337 theta0 -0.417..0.469 | max mu inside 0.5328 outside 0.3374
+   t0 5.19 <a> 0.3866 <a theta0> -0.0692 mu(C) 0.211..0.334 theta0 -0.468..0.405 | max mu inside 0.5327 outside 0.3343
+   t0 6.91 <a> 0.3793 <a theta0> 0.0628 mu(C) 0.210..0.331 theta0 -0.411..0.458 | max mu inside 0.5332 outside 0.3309
+   T 7.38 coefficient (out,in), residual, max|theta|: deg 8: 2.4e-07 3.2e-08 4e-08 0.59 | deg 12: 1.6e-07 2.0e-07 3e-08 0.59 | deg 16: 1.9e-07 2.7e-07 2e-08 0.59 | control, add 1e-3 outside: 9.999e-04 2.0e-07
+   T 8.09 coefficient (out,in), residual, max|theta|: deg 8: 1.7e-07 2.0e-07 3e-08 0.50 | deg 12: 1.2e-07 2.9e-07 2e-08 0.50 | deg 16: 7.6e-08 2.8e-07 2e-08 0.50 | control, add 1e-3 outside: 1.000e-03 2.9e-07
+   T 8.68 coefficient (out,in), residual, max|theta|: deg 8: 2.6e-07 1.5e-07 4e-08 0.31 | deg 12: 7.1e-08 2.2e-07 3e-08 0.31 | deg 16: 1.7e-07 9.8e-09 2e-08 0.31 | control, add 1e-3 outside: 1.000e-03 2.2e-07
+run_160_-0.01.npz u* 2.791815893876511 echo half periods [1.8913 1.7402 1.7281 1.7223 1.7228 1.7217] R/rc 1.60..2.70
+   t0 10.50 <a> 0.3885 <a theta0> 0.0693 mu(C) 0.213..0.336 theta0 -0.408..0.464 | max mu inside 0.5328 outside 0.3355
+   t0 12.22 <a> 0.3916 <a theta0> -0.0711 mu(C) 0.214..0.337 theta0 -0.466..0.407 | max mu inside 0.5328 outside 0.3367
+   t0 13.94 <a> 0.4003 <a theta0> 0.0786 mu(C) 0.216..0.341 theta0 -0.394..0.472 | max mu inside 0.5324 outside 0.3405
+   T 14.42 coefficient (out,in), residual, max|theta|: deg 8: 2.9e-07 3.1e-07 4e-08 0.61 | deg 12: 1.7e-07 2.3e-07 3e-08 0.61 | deg 16: 2.2e-07 3.0e-07 3e-08 0.61 | control, add 1e-3 outside: 9.998e-04 2.3e-07
+   T 15.12 coefficient (out,in), residual, max|theta|: deg 8: 8.3e-08 2.1e-07 4e-08 0.55 | deg 12: 3.4e-07 3.6e-07 2e-08 0.55 | deg 16: 1.6e-07 4.3e-07 4e-08 0.55 | control, add 1e-3 outside: 9.998e-04 3.6e-07
+   T 15.72 coefficient (out,in), residual, max|theta|: deg 8: 2.0e-07 3.8e-07 6e-08 0.31 | deg 12: 3.9e-07 2.3e-07 3e-08 0.31 | deg 16: 3.1e-07 1.7e-07 2e-08 0.31 | control, add 1e-3 outside: 1.000e-03 2.3e-07
+run_160_-0.03.npz u* 2.7916280411461902 echo half periods [2.0492 2.082 ] R/rc 1.34..3.52
+ValueError: zero-size array to reduction operation maximum which has no identity

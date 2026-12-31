@@ -1,0 +1,10 @@
+1 N 400 H 1.722726 <a> 0.386145 beta 0.6290 | S min -1.0407 mean 0.6290 max 2.2465 share<0 0.354 | largest decrease of K_c 0.2439 | max 1-x at stop 2.7e-06
+2b N 400 H 3.848154 <a> 0.661013 beta 1.9500 | S min -1.2218 mean 1.9500 max 4.6077 share<0 0.197 | largest decrease of K_c 0.1957 | max 1-x at stop 4.5e-06
+3 N 400 H 5.662459 <a> 0.767681 beta 3.3044 | S min -1.2467 mean 3.3044 max 7.4605 share<0 0.114 | largest decrease of K_c 0.1218 | max 1-x at stop 5.9e-06
+2 N 400 H 3.848154 <a> 0.661013 beta 1.9500 | S min -1.2219 mean 1.9500 max 4.6077 share<0 0.197 | largest decrease of K_c 0.1957 | max 1-x at stop 4.5e-06
+3b N 400 H 5.662483 <a> 0.767682 beta 3.3044 | S min -1.2885 mean 3.3044 max 7.4743 share<0 0.114 | largest decrease of K_c 0.1226 | max 1-x at stop 5.9e-06
+1 N 800 H 1.722726 <a> 0.386145 beta 0.6290 | S min -1.0408 mean 0.6290 max 2.2465 share<0 0.354 | largest decrease of K_c 0.2439 | max 1-x at stop 2.7e-06
+2b N 800 H 3.848154 <a> 0.661013 beta 1.9500 | S min -1.2220 mean 1.9500 max 4.6078 share<0 0.198 | largest decrease of K_c 0.1957 | max 1-x at stop 4.5e-06
+2 N 800 H 3.848154 <a> 0.661013 beta 1.9500 | S min -1.2220 mean 1.9500 max 4.6078 share<0 0.198 | largest decrease of K_c 0.1957 | max 1-x at stop 4.5e-06
+3 N 800 H 5.662459 <a> 0.767681 beta 3.3044 | S min -1.2470 mean 3.3044 max 7.4605 share<0 0.113 | largest decrease of K_c 0.1219 | max 1-x at stop 5.9e-06
+3b N 800 H 5.662483 <a> 0.767682 beta 3.3044 | S min -1.2885 mean 3.3044 max 7.4747 share<0 0.113 | largest decrease of K_c 0.1226 | max 1-x at stop 5.9e-06

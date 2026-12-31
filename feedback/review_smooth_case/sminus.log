@@ -1,0 +1,4 @@
+C 2.17632748 closest to S- : mu 0.503812 at log z 17.65, max mu up to there 0.5038, end (rho,X)=[-0.      0.8479] mu 1.0000
+C 2.17732748 closest to S- : mu 0.499968 at log z 25.72, max mu up to there 0.5000, end (rho,X)=[-0.     -2.0908] mu 1.0000
+C 2.17832748 closest to S- : mu 0.462101 at log z 17.50, max mu up to there 0.4630, end (rho,X)=[ 0.   -2.09] mu 1.0000
+mu(S-) formula: g=(1+k)/2+(1-k)/2=1, mu=1/2

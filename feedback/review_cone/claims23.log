@@ -1,0 +1,29 @@
+CLAIM 2 (own ray code, 1600 rays). phi_u(cone) at start 1.608; min|phi_u| on slice 1.608
+  V bump at 0.93 width 0.040: V before min -0.0000 max 1.000; image min -6.349 at x=0.815, max 0.0000
+  V bump at 0.93 width 0.020: V before min 0.0000 max 1.000; image min -6.101 at x=0.814, max 0.0000
+  V bump at 0.97 width 0.015: V before min 0.0000 max 0.999; image min -5.800 at x=0.916, max 0.0000
+  V bump at 0.98 width 0.010: V before min 0.0000 max 0.998; image min -5.712 at x=0.944, max 0.0000
+  growing component of V bumps (both signs => no power of P maps {V>=0} into itself or its negative): [(np.float64(0.1), -2611.15), (np.float64(0.15), -1555.95), (np.float64(0.2), -934.21), (np.float64(0.25), -386.98), (np.float64(0.3), 318.65), (np.float64(0.35), 1396.99), (np.float64(0.4), 2476.56), (np.float64(0.45), 2502.36), (np.float64(0.5), 1539.65), (np.float64(0.55), 538.01), (np.float64(0.6), -65.88), (np.float64(0.65), -342.36), (np.float64(0.7), -395.32), (np.float64(0.75), -241.55), (np.float64(0.8), -50.03), (np.float64(0.85), 41.59), (np.float64(0.9), 34.06), (np.float64(0.95), -2.02)]
+  cone dh_r>=0: data derivatives min [-0.0]; image derivatives min [-44.64] max [3.24]
+     growing component of members of the cone: [(0.1, 4.044), (0.3, 5.437), (0.5, -0.949), (0.7, -0.082), (0.9, 0.003)]
+  cone dh_r>=0 and dh_rr>=0: data derivatives min [0.0, 0.0]; image derivatives min [-0.59, -3.66] max [-0.0, 0.82]
+     growing component of members of the cone: [(0.1, 0.671), (0.3, 0.138), (0.5, -0.045), (0.7, -0.004), (0.9, 0.0)]
+CLAIM 3
+  k2 0.33333 N 48 Newton 2e-12 | identity rel err 8.0e-11 | min alpha 4.0e-04, |phi_u| in 0.31..1.22, zeros of phi_u 0 | negative directions, degree 12 16 22: [0, 0, 0] | zeros of the lambda=1 solution 0 + tail 0 | rates>1 (REVIEW_COUNTING): 0
+  k2 0.33333 N 64 Newton 5e-12 | identity rel err 5.6e-11 | min alpha 2.2e-04, |phi_u| in 0.31..1.22, zeros of phi_u 0 | negative directions, degree 12 16 22: [0, 0, 0] | zeros of the lambda=1 solution 0 + tail 0 | rates>1 (REVIEW_COUNTING): 0
+  k2 0.57613 N 48 Newton 3e-12 | identity rel err 1.1e-09 | min alpha 2.7e-04, |phi_u| in 0.43..1.28, zeros of phi_u 0 | negative directions, degree 12 16 22: [1, 1, 1] | zeros of the lambda=1 solution 0 + tail 1 | rates>1 (REVIEW_COUNTING): 1
+  k2 0.57613 N 64 Newton 3e-12 | identity rel err 8.9e-12 | min alpha 1.5e-04, |phi_u| in 0.43..1.28, zeros of phi_u 0 | negative directions, degree 12 16 22: [1, 1, 1] | zeros of the lambda=1 solution 0 + tail 1 | rates>1 (REVIEW_COUNTING): 1
+  k2 0.69688 N 48 Newton 2e-11 | identity rel err 1.5e-08 | min alpha 2.0e-04, |phi_u| in 0.50..1.36, zeros of phi_u 0 | negative directions, degree 12 16 22: [1, 1, 1] | zeros of the lambda=1 solution 1 + tail 0 | rates>1 (REVIEW_COUNTING): 1
+  k2 0.69688 N 64 Newton 2e-09 | identity rel err 2.0e-09 | min alpha 1.1e-04, |phi_u| in 0.50..1.36, zeros of phi_u 0 | negative directions, degree 12 16 22: [1, 1, 1] | zeros of the lambda=1 solution 1 + tail 0 | rates>1 (REVIEW_COUNTING): 1
+  k2 0.76559 N 48 Newton 8e-08 | identity rel err 1.3e-07 | min alpha 1.6e-04, |phi_u| in 0.55..1.43, zeros of phi_u 0 | negative directions, degree 12 16 22: [1, 1, 1] | zeros of the lambda=1 solution 1 + tail 0 | rates>1 (REVIEW_COUNTING): 1
+  k2 0.76559 N 64 Newton 5e-10 | identity rel err 2.0e-10 | min alpha 9.1e-05, |phi_u| in 0.55..1.44, zeros of phi_u 0 | negative directions, degree 12 16 22: [1, 1, 1] | zeros of the lambda=1 solution 1 + tail 0 | rates>1 (REVIEW_COUNTING): 1
+  k2 0.86151 N 48 Newton 5e-10 | identity rel err 5.1e-07 | min alpha 1.1e-04, |phi_u| in 0.64..1.60, zeros of phi_u 0 | negative directions, degree 12 16 22: [2, 2, 2] | zeros of the lambda=1 solution 1 + tail 1 | rates>1 (REVIEW_COUNTING): 2
+  k2 0.86151 N 64 Newton 4e-04 | identity rel err 4.6e-03 | min alpha 6.1e-05, |phi_u| in 0.63..1.58, zeros of phi_u 0 | negative directions, degree 12 16 22: [2, 2, 2] | zeros of the lambda=1 solution 1 + tail 1 | rates>1 (REVIEW_COUNTING): 2
+threshold solution
+  T 4.86: E has 2 negative directions modulo translation (degree<18); best margin -0.229 at t 7.9; explicit f with E(f)<=0 and E(Pf)>0 found: (np.float64(-0.0003012211249782157), np.float64(5.381374060746827), np.float64(0.0037318100190192327))
+  T 4.95: E has 2 negative directions modulo translation (degree<18); best margin -0.249 at t 6.2; explicit f with E(f)<=0 and E(Pf)>0 found: (np.float64(-0.00024050120605637455), np.float64(5.023973661352734), np.float64(0.12569379797691102))
+  T 4.50 zeros of phi_u at x = [0.126]
+  T 5.00 zeros of phi_u at x = []
+  T 5.36 zeros of phi_u at x = [0.95]
+  T 5.42 zeros of phi_u at x = [0.706]
+  T 5.60 zeros of phi_u at x = [0.424]

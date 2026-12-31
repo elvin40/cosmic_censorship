@@ -1,0 +1,36 @@
+ellipsoid R=0.9 Z=0.7 eps 0 c 0 n 16 a in [-0.015,0.365] th_out in [-4.955,7.772] th_in max -0.978 
+   lhs 17.4038176 rhs 17.4038175 | charge 2.5e-11 | area law 3.1e-10 | (1/4pi)int|zeta|^2 0.3240, (1/8pi)int a|chi|^2 0.0370
+ellipsoid R=0.9 Z=0.7 eps 0 c 0 n 24 a in [-0.015,0.370] th_out in [-4.943,7.833] th_in max -0.983 
+   lhs 17.4038179 rhs 17.4038179 | charge 2.5e-11 | area law -1.1e-10 | (1/4pi)int|zeta|^2 0.3240, (1/8pi)int a|chi|^2 0.0370
+ellipsoid R=1.1 Z=1.2 eps 0 c 0 n 16 a in [-0.003,0.877] th_out in [-2.577,2.714] th_in max -0.766 
+   lhs 12.5326422 rhs 12.5326420 | charge 6.5e-11 | area law -2.0e-10 | (1/4pi)int|zeta|^2 0.3088, (1/8pi)int a|chi|^2 0.2908
+ellipsoid R=1.1 Z=1.2 eps 0 c 0 n 24 a in [-0.003,0.893] th_out in [-2.570,2.755] th_in max -0.765 
+   lhs 12.5326417 rhs 12.5326417 | charge 6.4e-11 | area law 2.5e-10 | (1/4pi)int|zeta|^2 0.3088, (1/8pi)int a|chi|^2 0.2908
+ellipsoid R=0.9 Z=0.7 eps 0.3 c 0 n 16 a in [-0.016,0.365] th_out in [-4.955,7.920] th_in max -0.978 
+   lhs 17.1267452 rhs 17.1267449 | charge 2.2e-11 | area law 8.9e-10 | (1/4pi)int|zeta|^2 0.3343, (1/8pi)int a|chi|^2 0.0376
+ellipsoid R=0.9 Z=0.7 eps 0.3 c 0 n 24 a in [-0.016,0.370] th_out in [-4.943,7.942] th_in max -0.971 
+   lhs 17.1267447 rhs 17.1267447 | charge 2.2e-11 | area law -1.2e-10 | (1/4pi)int|zeta|^2 0.3343, (1/8pi)int a|chi|^2 0.0376
+ellipsoid R=1.1 Z=1.2 eps 0.3 c 0 n 16 a in [-0.004,0.877] th_out in [-2.577,3.161] th_in max -0.772 
+   lhs 12.9021124 rhs 12.9021120 | charge 4.6e-11 | area law -9.1e-10 | (1/4pi)int|zeta|^2 0.3189, (1/8pi)int a|chi|^2 0.2679
+ellipsoid R=1.1 Z=1.2 eps 0.3 c 0 n 24 a in [-0.004,0.893] th_out in [-2.570,3.201] th_in max -0.772 
+   lhs 12.9021112 rhs 12.9021112 | charge 4.5e-11 | area law 2.6e-10 | (1/4pi)int|zeta|^2 0.3189, (1/8pi)int a|chi|^2 0.2679
+ellipsoid R=0.9 Z=0.7 eps 0.3 c 0.03 n 16 a in [-0.016,0.365] th_out in [-4.955,8.044] th_in max -0.989 
+   lhs 17.1232829 rhs 17.1232824 | charge 2.2e-11 | area law 2.3e-09 | (1/4pi)int|zeta|^2 0.3344, (1/8pi)int a|chi|^2 0.0374
+ellipsoid R=0.9 Z=0.7 eps 0.3 c 0.03 n 24 a in [-0.016,0.370] th_out in [-4.943,8.053] th_in max -0.983 
+   lhs 17.1232820 rhs 17.1232820 | charge 2.2e-11 | area law -1.2e-10 | (1/4pi)int|zeta|^2 0.3344, (1/8pi)int a|chi|^2 0.0374
+ellipsoid R=1.1 Z=1.2 eps 0.3 c 0.03 n 16 a in [-0.004,0.877] th_out in [-2.577,3.298] th_in max -0.786 
+   lhs 12.9105114 rhs 12.9105110 | charge 4.5e-11 | area law -3.2e-10 | (1/4pi)int|zeta|^2 0.3189, (1/8pi)int a|chi|^2 0.2675
+ellipsoid R=1.1 Z=1.2 eps 0.3 c 0.03 n 24 a in [-0.004,0.893] th_out in [-2.570,3.332] th_in max -0.786 
+   lhs 12.9105100 rhs 12.9105100 | charge 4.5e-11 | area law 2.6e-10 | (1/4pi)int|zeta|^2 0.3189, (1/8pi)int a|chi|^2 0.2675
+ellipsoid R=0.9 Z=0.7 eps 1 c 0.3 n 16 a in [-0.083,0.368] th_out in [-4.955,10.324] th_in max -0.639 
+   lhs 12.9652355 rhs 12.9652649 | charge 1.0e-08 | area law -1.9e-05 | (1/4pi)int|zeta|^2 0.4712, (1/8pi)int a|chi|^2 0.0413
+ellipsoid R=0.9 Z=0.7 eps 1 c 0.3 n 24 a in [-0.084,0.371] th_out in [-4.943,10.368] th_in max -0.632 
+   lhs 12.9653309 rhs 12.9653310 | charge 1.3e-11 | area law -5.0e-08 | (1/4pi)int|zeta|^2 0.4712, (1/8pi)int a|chi|^2 0.0413
+ellipsoid R=1.1 Z=1.2 eps 1 c 0.3 n 16 a in [-0.200,0.887] th_out in [-2.580,6.068] th_in max -0.448 
+   lhs 9.4793089 rhs 9.4796370 | charge -2.3e-06 | area law -1.9e-04 | (1/4pi)int|zeta|^2 0.4711, (1/8pi)int a|chi|^2 0.2334
+ellipsoid R=1.1 Z=1.2 eps 1 c 0.3 n 24 a in [-0.199,0.898] th_out in [-2.578,6.031] th_in max -0.439 
+   lhs 9.4802210 rhs 9.4802227 | charge -1.6e-10 | area law -9.2e-07 | (1/4pi)int|zeta|^2 0.4711, (1/8pi)int a|chi|^2 0.2334
+large eps 0 c 0 n 40 a in [0.044,55.511] th_out in [-0.838,0.598] th_in max -0.710 
+   lhs -183.5853750 rhs -183.5857331 | charge 1.4e-09 | area law -7.1e-03 | (1/4pi)int|zeta|^2 0.2583, (1/8pi)int a|chi|^2 8.3504
+large eps 0.3 c 0.03 n 40 a in [0.061,55.626] th_out in [-0.584,0.599] th_in max -0.680 
+   lhs -109.9833163 rhs -109.9836745 | charge 3.3e-10 | area law -7.1e-03 | (1/4pi)int|zeta|^2 0.2661, (1/8pi)int a|chi|^2 5.3803

@@ -1,0 +1,9 @@
+one 0.9 41 v=2.25 r*(0,v): weights 1.063478 Goursat 1.061581 v=2.62 r*(0,v): weights 0.370254 Goursat 0.370373 min r* 4.43e-03
+one 0.9 81 v=2.25 r*(0,v): weights 1.060732 Goursat 1.060276 v=2.62 r*(0,v): weights 0.369669 Goursat 0.369716 min r* 1.07e-03
+one 0.9 161 v=2.25 r*(0,v): weights 1.060143 Goursat 1.060037 v=2.62 r*(0,v): weights 0.369554 Goursat 0.369571 min r* 2.62e-04
+two 0.95 41 v=2.25 r*(0,v): weights 0.999247 Goursat 0.996376 v=2.62 r*(0,v): weights 0.353183 Goursat 0.353040 min r* 4.77e-03
+two 0.95 81 v=2.25 r*(0,v): weights 0.993148 Goursat 0.992431 v=2.62 r*(0,v): weights 0.351668 Goursat 0.351637 min r* 1.19e-03
+two 0.95 161 v=2.25 r*(0,v): weights 0.991684 Goursat 0.991504 v=2.62 r*(0,v): weights 0.351307 Goursat 0.351301 min r* 3.00e-04
+lin 0.9 41 v=2.25 r*(0,v): weights 0.685179 Goursat 0.681838 v=2.62 r*(0,v): weights 0.274787 Goursat 0.272784 min r* 3.28e-03
+lin 0.9 81 v=2.25 r*(0,v): weights 0.684909 Goursat 0.684065 v=2.62 r*(0,v): weights 0.274258 Goursat 0.273751 min r* 8.22e-04
+lin 0.9 161 v=2.25 r*(0,v): weights 0.685470 Goursat 0.685257 v=2.62 r*(0,v): weights 0.274394 Goursat 0.274267 min r* 2.06e-04

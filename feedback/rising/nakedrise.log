@@ -1,0 +1,65 @@
+width 0.8 k 0.60 P 3.0 <a> 0.014 e 0.01 min rate -0.000 c 1.14 amax 0.018 future cone reached eta 1.0e+08
+width 0.8 k 0.60 P 4.5 <a> 0.044 e 0.05 min rate 0.007 c 1.30 amax 0.060 future cone reached eta 1.0e+08
+width 0.8 k 0.60 P 6.5 <a> 0.095 e 0.10 min rate 0.023 c 1.52 amax 0.140 future cone reached eta 1.0e+08
+width 0.8 k 0.60 P 9.0 <a> 0.150 e 0.18 min rate 0.039 c 1.69 amax 0.234 future cone reached eta 1.0e+08
+width 0.8 k 0.60 P 13.0 <a> 0.209 e 0.26 min rate 0.050 c 1.70 amax 0.317 future cone reached eta 1.0e+08
+width 0.8 k 0.75 P 3.0 <a> 0.022 e 0.02 min rate -0.001 c 1.18 amax 0.027 future cone reached eta 1.0e+08
+width 0.8 k 0.75 P 4.5 <a> 0.068 e 0.07 min rate 0.011 c 1.39 amax 0.092 future cone reached eta 1.0e+08
+width 0.8 k 0.75 P 6.5 <a> 0.146 e 0.17 min rate 0.034 c 1.69 amax 0.217 future cone reached eta 1.0e+08
+width 0.8 k 0.75 P 9.0 <a> 0.231 e 0.30 min rate 0.057 c 1.91 amax 0.362 future cone reached eta 1.0e+08
+width 0.8 k 0.75 P 13.0 <a> 0.321 e 0.47 min rate 0.076 c 2.07 amax 0.488 future cone reached eta 1.0e+08
+width 0.8 k 0.90 P 3.0 <a> 0.032 e 0.03 min rate -0.001 c 1.22 amax 0.039 future cone reached eta 1.0e+08
+width 0.8 k 0.90 P 4.5 <a> 0.097 e 0.11 min rate 0.015 c 1.48 amax 0.132 future cone reached eta 1.0e+08
+width 0.8 k 0.90 P 6.5 <a> 0.205 e 0.26 min rate 0.045 c 1.86 amax 0.309 future cone reached eta 1.0e+08
+width 0.8 k 0.90 P 9.0 <a> 0.324 e 0.48 min rate 0.076 c 2.19 amax 0.509 future cone reached eta 1.0e+08
+width 0.8 k 0.90 P 13.0 <a> 0.450 e 0.82 min rate 0.100 c 3.61 amax 0.679 future cone reached eta 1.0e+08
+width 0.8 k 1.05 P 3.0 <a> 0.043 e 0.04 min rate -0.002 c 1.26 amax 0.053 future cone reached eta 1.0e+08
+width 0.8 k 1.05 P 4.5 <a> 0.130 e 0.15 min rate 0.018 c 1.58 amax 0.177 future cone reached eta 1.0e+08
+width 0.8 k 1.05 P 6.5 <a> 0.272 e 0.37 min rate 0.055 c 2.04 amax 0.410 future cone reached eta 1.0e+08
+width 0.8 k 1.05 P 9.0 <a> 0.424 e 0.74 min rate 0.089 c 2.81 amax 0.663 future cone reached eta 1.0e+08
+width 0.8 k 1.05 P 13.0 <a> 0.583 e 1.40 min rate 0.115 c 5.82 amax 0.859 step limit eta 5.4e-01
+width 1.6 k 0.60 P 3.0 <a> 0.004 e 0.00 min rate -0.000 c 1.08 amax 0.005 future cone reached eta 1.0e+08
+width 1.6 k 0.60 P 4.5 <a> 0.017 e 0.02 min rate 0.003 c 1.17 amax 0.022 future cone reached eta 1.0e+08
+width 1.6 k 0.60 P 6.5 <a> 0.045 e 0.05 min rate 0.010 c 1.34 amax 0.066 future cone reached eta 1.0e+08
+width 1.6 k 0.60 P 9.0 <a> 0.088 e 0.10 min rate 0.019 c 1.51 amax 0.141 future cone reached eta 1.0e+08
+width 1.6 k 0.60 P 13.0 <a> 0.150 e 0.18 min rate 0.027 c 1.57 amax 0.248 future cone reached eta 1.0e+08
+width 0.5 k 1.20 P 5.0 <a> 0.289 e 0.41 min rate 0.039 c 2.00 amax 0.417 future cone reached eta 1.0e+08
+width 0.5 k 1.20 P 6.5 <a> 0.422 e 0.73 min rate 0.073 c 2.51 amax 0.644 future cone reached eta 1.0e+08
+width 0.5 k 1.20 P 8.0 <a> 0.529 e 1.13 min rate 0.096 c 3.16 amax 0.812 future cone reached eta 1.0e+08
+width 0.5 k 1.20 P 9.5 <a> 0.612 e 1.58 min rate 0.108 c 3.98 amax 0.914 future cone reached eta 1.0e+08
+width 0.5 k 1.40 P 5.0 <a> 0.365 e 0.58 min rate 0.027 c 2.09 amax 0.528 future cone reached eta 1.0e+08
+width 0.5 k 1.40 P 6.5 <a> 0.517 e 1.07 min rate 0.045 c 2.25 amax 0.776 future cone reached eta 1.0e+08
+width 0.5 k 1.40 P 8.0 <a> 0.626 e 1.67 min rate 0.042 c 2.73 amax 0.921 future cone reached eta 1.0e+08
+width 0.5 k 1.40 P 9.5 <a> 0.700 e 2.33 min rate 0.026 c 3.44 amax 0.981 future cone reached eta 1.0e+08
+width 0.5 k 1.60 P 5.0 <a> 0.432 e 0.76 min rate -0.006 c 1.86 amax 0.621 future cone reached eta 1.0e+08
+width 0.5 k 1.60 P 6.5 <a> 0.580 e 1.38 min rate -0.028 c 1.63 amax 0.843 -
+width 0.5 k 1.60 P 8.0 <a> 0.670 e 2.03 min rate -0.073 c 1.20 amax 0.934 -
+width 0.5 k 1.60 P 9.5 <a> 0.725 e 2.64 min rate -0.113 c 0.37 amax 0.963 -
+width 0.8 k 1.20 P 5.0 <a> 0.210 e 0.27 min rate 0.031 c 1.82 amax 0.297 future cone reached eta 1.0e+08
+width 0.8 k 1.20 P 6.5 <a> 0.342 e 0.52 min rate 0.061 c 2.27 amax 0.517 future cone reached eta 1.0e+08
+width 0.8 k 1.20 P 8.0 <a> 0.458 e 0.84 min rate 0.082 c 2.94 amax 0.708 future cone reached eta 1.0e+08
+width 0.8 k 1.20 P 9.5 <a> 0.552 e 1.23 min rate 0.095 c 3.86 amax 0.842 future cone reached eta 1.0e+08
+width 0.8 k 1.40 P 5.0 <a> 0.273 e 0.38 min rate 0.031 c 1.97 amax 0.388 future cone reached eta 1.0e+08
+width 0.8 k 1.40 P 6.5 <a> 0.434 e 0.77 min rate 0.056 c 2.54 amax 0.653 future cone reached eta 1.0e+08
+width 0.8 k 1.40 P 8.0 <a> 0.565 e 1.30 min rate 0.064 c 2.97 amax 0.849 future cone reached eta 1.0e+08
+width 0.8 k 1.40 P 9.5 <a> 0.660 e 1.94 min rate 0.055 c 4.18 amax 0.953 future cone reached eta 1.0e+08
+width 0.8 k 1.60 P 5.0 <a> 0.337 e 0.51 min rate 0.023 c 2.08 amax 0.480 future cone reached eta 1.0e+08
+width 0.8 k 1.60 P 6.5 <a> 0.515 e 1.06 min rate 0.029 c 2.25 amax 0.759 future cone reached eta 1.0e+08
+width 0.8 k 1.60 P 8.0 <a> 0.639 e 1.77 min rate 0.003 c 2.66 amax 0.914 future cone reached eta 1.0e+08
+width 0.8 k 1.60 P 9.5 <a> 0.713 e 2.49 min rate -0.036 c 2.23 amax 0.963 -
+width 0.6 k 1.00 P 11.0 <a> 0.510 e 1.04 min rate 0.120 c 4.06 amax 0.773 future cone reached eta 1.0e+08
+width 0.6 k 1.10 P 11.0 <a> 0.590 e 1.44 min rate 0.122 c 4.93 amax 0.879 future cone reached eta 1.0e+08
+width 0.6 k 1.20 P 11.0 <a> 0.660 e 1.94 min rate 0.108 c 5.42 amax 0.955 future cone reached eta 1.0e+08
+width 0.6 k 1.30 P 11.0 <a> 0.712 e 2.47 min rate 0.073 c 5.88 amax 0.993 future cone reached eta 1.0e+08
+width 0.6 k 1.00 P 13.0 <a> 0.569 e 1.32 min rate 0.131 c 5.86 amax 0.831 STOP max mu 0.71859 min mu 0.190 eta 6.0e-01
+width 0.6 k 1.10 P 13.0 <a> 0.656 e 1.90 min rate 0.131 c 6.95 amax 0.933 step limit eta 9.3e-01
+width 0.6 k 1.20 P 13.0 <a> 0.725 e 2.64 min rate 0.108 c 9.29 amax 0.993 future cone reached eta 1.0e+08
+width 0.6 k 1.30 P 13.0 <a> 0.769 e 3.34 min rate 0.060 c 7.48 amax 1.009 future cone reached eta 1.0e+08
+width 0.6 k 1.00 P 16.0 <a> 0.635 e 1.74 min rate 0.142 c 8.81 amax 0.876 STOP max mu 0.67123 min mu 0.308 eta 1.7e-01
+width 0.6 k 1.10 P 16.0 <a> 0.726 e 2.65 min rate 0.137 c 14.42 amax 0.968 step limit eta 5.3e-01
+width 0.6 k 1.20 P 16.0 <a> 0.790 e 3.77 min rate 0.103 c 17.05 amax 1.007 STOP max mu 0.70903 min mu 0.211 eta 3.3e-01
+width 0.6 k 1.30 P 16.0 <a> 0.823 e 4.65 min rate 0.043 c 5.14 amax 1.006 STOP max mu 0.69243 min mu 0.229 eta 5.5e-01
+width 0.6 k 1.00 P 20.0 <a> 0.695 e 2.28 min rate 0.150 c 15.68 amax 0.905 STOP max mu 0.63045 min mu 0.217 eta 6.6e-02
+width 0.6 k 1.10 P 20.0 <a> 0.788 e 3.72 min rate 0.140 c 32.67 amax 0.986 STOP max mu 0.64259 min mu 0.311 eta 1.2e-01
+width 0.6 k 1.20 P 20.0 <a> 0.844 e 5.40 min rate 0.095 c 24.20 amax 1.006 STOP max mu 0.59948 min mu 0.314 eta 5.3e-02
+width 0.6 k 1.30 P 20.0 <a> 0.864 e 6.37 min rate 0.030 c 0.33 amax 1.001 STOP max mu 0.63234 min mu 0.280 eta 3.3e-02

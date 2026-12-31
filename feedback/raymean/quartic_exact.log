@@ -1,0 +1,10 @@
+v <A4>= 1/432 K2= 1/24 Var A2= 1/720 int E^2= 1/720 ratio 1.33333333333333
+v**2 <A4>= 2017/283500 K2= 7/90 Var A2= 382/127575 int E^2= 382/127575 ratio 1.17609329446064
+mu 362/519 kappa 3/10
+two fields mu 4231/4658 kappa 1/30
+constant one field 13/20
+qP [15/8, 15/32, 107/64000] qe [15/8, 15/8, 1/320] e at rho^0 [1/60, 1/3600] coef U^2g^2 1/270
+q4 remainder b**2*(7000*U**2 - 21056*U*b + 15959*b**2)/11200
+all exact checks passed; kappa 1/60 c 1/120
+one field: exact identity and positivity verified, kappa = 3/10 , W4 >= kappa/2 K2^2; mu = 362/519
+two fields: exact identity and positivity verified, kappa = 1/30 , E1 >= kappa K2(f) K2(h); mu = 4231/4658

@@ -1,0 +1,12 @@
+1. Kasner: growth exponent of I(t) ~ t^-q, predicted q=1+p_max
+  u=1.0: q=1.667 predicted 1.667 frame err 2.5e-16
+  u=1.5: q=1.788 predicted 1.789 frame err 1.1e-15
+  u=2.0: q=1.857 predicted 1.857 frame err 8.2e-16
+  u=3.0: q=1.923 predicted 1.923 frame err 4.9e-16
+  u=6.0: q=1.977 predicted 1.977 frame err 5.5e-16
+2. min over triples of p3-2p1 (worst-case method needs <1): 1.0066333706160508  max of -1-p1 (quadratic-remainder form needs <0): -0.6666666666666667
+3. delta 0.0 end exponents [0. 0. 1.] sum sq 1.0
+3. delta 0.02 end exponents [-0.00985  0.00995  0.9999 ] sum sq 1.0
+3. delta 0.1 end exponents [-0.04643  0.0487   0.99773] sum sq 1.0
+4. Kerr kappa_-/kappa_+ for a/M [0.1  0.5  0.9  0.99] [398.    13.93   2.55   1.33]
+5. (1-x^2)P_l' solves the degree-0 wave equation, l=1..5: ok

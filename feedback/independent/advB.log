@@ -1,0 +1,3 @@
+<repo>/feedback/independent/adv.py:31: RuntimeWarning: divide by zero encountered in divide
+  if t=='J': m=(K>.01)&(K<2.5);return ((e-1)/K)[m].min() if m.any() else 50.
+['ray', 1, 'J', 12] 0.0394 [{'N': 321, 'val': -1.2383138369654912e+173, 'label': [0.437702445054156, 0.6838406180449668], 'K': 0.0, 'q': 1.0, 'x': 0.998, 'qmin': 1.0001, 'Kmax': 1.8803}, {'N': 641, 'val': -2.224749786939616e+200, 'label': [0.437702445054156, 0.437702445054156], 'K': 0.0, 'q': 1.0, 'x': 0.998, 'qmin': 1.0001, 'Kmax': 1.8783}] 3382

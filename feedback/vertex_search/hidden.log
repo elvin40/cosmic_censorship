@@ -1,0 +1,15 @@
+g_1 al=pi/2 at rho1=1.4813 (N equator at rho=1); min margin 0.324; cylinder: W_eta/W-W_rho/W=0.3249>0; disc contraction on axis 4.000
+g_2 al=pi/2 at rho1=1.4161 (N equator at rho=1); min margin 0.015; cylinder: W_eta/W-W_rho/W=0.0169>0; disc contraction on axis 10.899
+g_3 al=pi/2 at rho1=1.3566 (N equator at rho=1); min margin 0.000; cylinder: W_eta/W-W_rho/W=0.0004>0; disc contraction on axis 17.746
+g_4 al=pi/2 at rho1=1.3310 (N equator at rho=1); min margin 0.000; cylinder: W_eta/W-W_rho/W=0.0000>0; disc contraction on axis 24.583
+g_5 al=pi/2 at rho1=1.3152 (N equator at rho=1); min margin 0.000; cylinder: W_eta/W-W_rho/W=0.0000>0; disc contraction on axis 31.416
+g_6 al=pi/2 at rho1=1.3047 (N equator at rho=1); min margin 0.000; cylinder: W_eta/W-W_rho/W=0.0000>0; disc contraction on axis 38.248
+g_7 al=pi/2 at rho1=1.2969 (N equator at rho=1); min margin 0.000; cylinder: W_eta/W-W_rho/W=0.0000>0; disc contraction on axis 45.079
+g_8 al=pi/2 at rho1=1.2917 (N equator at rho=1); min margin 0.000; cylinder: W_eta/W-W_rho/W=0.0000>0; disc contraction on axis 51.909
+g_eps=0.1 al=pi/2 at rho1=1.4872 (N equator at rho=1); min margin 0.327; cylinder: W_eta/W-W_rho/W=0.3276>0; disc contraction on axis 4.000
+g_eps=0.3 al=pi/2 at rho1=1.5309 (N equator at rho=1); min margin 0.347; cylinder: W_eta/W-W_rho/W=0.3468>0; disc contraction on axis 4.000
+g_eps=0.6 al=pi/2 at rho1=1.6370 (N equator at rho=1); min margin 0.381; cylinder: W_eta/W-W_rho/W=0.3891>0; disc contraction on axis 4.000
+g_eps=1 al=pi/2 at rho1=1.7768 (N equator at rho=1); min margin 0.393; cylinder: W_eta/W-W_rho/W=0.4372>0; disc contraction on axis 4.000
+g_eps=2 al=pi/2 at rho1=2.0213 (N equator at rho=1); min margin 0.396; cylinder: W_eta/W-W_rho/W=0.5053>0; disc contraction on axis 4.000
+g_eps=5 al=pi/2 at rho1=2.3319 (N equator at rho=1); min margin 0.394; cylinder: W_eta/W-W_rho/W=0.5712>0; disc contraction on axis 4.000
+g_eps=20 al=pi/2 at rho1=2.6528 (N equator at rho=1); min margin 0.392; cylinder: W_eta/W-W_rho/W=0.6230>0; disc contraction on axis 4.000

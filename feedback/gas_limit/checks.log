@@ -1,0 +1,15 @@
+1. focal length: exact vacuum plane wave F''=hF, G''=-hG, h=A nu cos(nu u); dust limit pi/(sqrt2 A)
+  nu=  10 focal lengths F,G = 2.2049 2.2030  dust limit 2.2214
+  nu=  40 focal lengths F,G = 2.2194 2.2213  dust limit 2.2214
+  nu= 160 focal lengths F,G = 2.2214 2.2213  dust limit 2.2214
+  nu= 640 focal lengths F,G = 2.2214 2.2214  dust limit 2.2214
+2. persistence of theta<0: solution of -v''+b(x,v)+K v=0 on a circle, reached from above
+  lam=0.04: normal: min v=-0.0335 max theta-excess=+0.670 upstep=0e+00; slow phase: min v=-0.0312 max theta-excess=+0.625 upstep=0e+00; oblique: min v=-0.0337 max theta-excess=+0.675 upstep=0e+00; two waves: min v=-0.0331 max theta-excess=+0.661 upstep=0e+00
+  lam=0.02: normal: min v=-0.0222 max theta-excess=+0.444 upstep=0e+00; slow phase: min v=-0.0251 max theta-excess=+0.501 upstep=0e+00; oblique: min v=-0.0241 max theta-excess=+0.481 upstep=0e+00; two waves: min v=-0.0259 max theta-excess=+0.518 upstep=0e+00
+  lam=0.01: normal: min v=+0.0384 max theta-excess=-0.767 upstep=0e+00; slow phase: min v=-0.0172 max theta-excess=+0.343 upstep=2e-17; oblique: min v=-0.0079 max theta-excess=+0.158 upstep=0e+00; two waves: min v=-0.0154 max theta-excess=+0.308 upstep=0e+00
+  lam=0.005: normal: min v=+0.0484 max theta-excess=-0.968 upstep=0e+00; slow phase: min v=+0.0078 max theta-excess=-0.157 upstep=6e-16; oblique: min v=-0.0030 max theta-excess=+0.061 upstep=0e+00; two waves: min v=-0.0040 max theta-excess=+0.080 upstep=0e+00
+3. free gas f<=F0, |x|<=R, E<=P at t=0: V*d*l on late cones ~ v^-2: solid angle of directions at distance t
+  t=10: solid angle*t^2/pi = 1.000000
+  t=40: solid angle*t^2/pi = 1.000000
+  t=160: solid angle*t^2/pi = 1.000000
+4. brightness: s^2 rho <= C s^(2-4 kappa): exponents {0: 2, 0.25: 1.0, 0.5: 0.0, 0.6666666666666666: -0.6666666666666665}

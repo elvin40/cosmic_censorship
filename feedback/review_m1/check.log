@@ -1,0 +1,18 @@
+1. e*du/(m*dtau), u=(t-r)/2
+  gamma 1.0 radial out: 0.5
+  gamma 1.5 radial out: 0.28647
+  gamma 3.0 radial out: 0.25736
+  gamma 10.0 radial out: 0.25063
+  gamma 100.0 radial out: 0.25001
+  => infimum 1/4 (not 1/2): m tau <= 4 e du; equality in the limit for one radial particle that crosses the strip
+2. null shell cap half-angle 0.5 m/E= 0.34449 m/(E a)= 0.689 ; T(L,d_t)=0 exactly
+2. null shell cap half-angle 0.1 m/E= 0.07064 m/(E a)= 0.7064 ; T(L,d_t)=0 exactly
+2. null shell cap half-angle 0.01 m/E= 0.00707 m/(E a)= 0.7071 ; T(L,d_t)=0 exactly
+3. A.B+B.A = tr(AB) id : ok, so -1/2 trchi + trchi = +1/2 trchi
+4. tr chi for r=K+f s: 2*f/(K + f*s) ; f=1: 2/(K + s) ; scaled original normals f=K: 2/(s + 1) ; difference *s^2 -> (-2*K + 2*f)/f
+5. {'UU': 1/M, 'UX': 1/sqrt(M), 'UV': 1, 'XX': 1, 'VX': sqrt(M), 'VV': M}
+6. (3.3) equals -2*gauge condition: True True
+7. beam 0.01 1 1 focus 13.1649 bound 13.5
+7. beam 0.1 0.5 2 focus 1.2418 bound 2.3125
+7. beam 0.001 0.05 1 focus 0.8781 bound 1.3125
+8. Hoelder step ok

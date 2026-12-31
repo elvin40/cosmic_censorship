@@ -1,0 +1,4 @@
+first shell crossing t=3007 label a=1500 areal radius=1197 2m/R=0.0020
+labels 0.5..900 with a crossing before trapping (up to that time): []
+label 10 trapped at t=34.5
+trace of the crossing past set contains ball of radius >= 1711

@@ -1,0 +1,35 @@
+1 bump V=exp(-((x-x0)/s)^2) at T=4.86: value of image at its negative peak, compared with positive max
+  M 96 (x0,s,min,at x,max): [(0.93, 0.08, -7.019, 0.82, 0.0), (0.93, 0.04, -6.35, 0.81, 0.0), (0.93, 0.02, -6.106, 0.81, 0.001), (0.9, 0.08, -7.542, 0.75, 0.0), (0.9, 0.04, -6.681, 0.74, 0.0), (0.9, 0.02, -6.327, 0.74, 0.044), (0.8, 0.08, -10.058, 0.56, 0.0), (0.8, 0.04, -8.374, 0.56, 0.0), (0.8, 0.02, -7.417, 0.55, 0.965), (0.6, 0.08, -6.522, 0.28, 13.758), (0.6, 0.04, -10.262, 0.29, 3.202), (0.6, 0.02, -9.96, 0.29, 0.471)]
+  M 128 (x0,s,min,at x,max): [(0.93, 0.08, -7.019, 0.82, 0.0), (0.93, 0.04, -6.35, 0.81, 0.0), (0.93, 0.02, -6.104, 0.81, 0.0), (0.9, 0.08, -7.542, 0.75, 0.0), (0.9, 0.04, -6.681, 0.74, 0.0), (0.9, 0.02, -6.358, 0.74, 0.0), (0.8, 0.08, -10.058, 0.56, -0.0), (0.8, 0.04, -8.374, 0.56, -0.0), (0.8, 0.02, -7.626, 0.55, 0.025), (0.6, 0.08, -6.522, 0.28, 13.758), (0.6, 0.04, -10.262, 0.29, 3.201), (0.6, 0.02, -10.246, 0.28, 1.016)]
+2 finer sampling
+  T 4.86 cone samples 24 r1 max 0.0732 med 0.0634, rinf 0.0742
+  T 4.86 cone samples 72 r1 max 0.0642 med 0.0548, rinf 0.0651
+  T 4.86 center samples 24 r1 max 0.4396 med 0.2133, rinf 0.2101
+  T 4.86 center samples 72 r1 max 0.7239 med 0.2066, rinf 0.2014
+  T 4.3 cone samples 24 r1 max 0.0790 med 0.0706, rinf 0.0800
+  T 4.3 cone samples 72 r1 max 0.0742 med 0.0661, rinf 0.0751
+  T 4.3 center samples 24 r1 max 0.4566 med 0.3139, rinf 0.2950
+  T 4.3 center samples 72 r1 max 0.4687 med 0.2922, rinf 0.2763
+3 homogeneous collapse, map over a half echo time, same NNLS test
+  k2 0.333 grid 50 dh_r>=0, dh_rr>=0    r1 max 4.5e-06 med 0.0e+00; f=x+x^2 in cone True, -(x+x^2) False
+  k2 0.333 grid 50 dh_r>=0              r1 max 2.0e-04 med 5.7e-06; f=x+x^2 in cone True, -(x+x^2) False
+  k2 0.333 grid 50 w>=0                 r1 max 8.3e-01 med 7.3e-01; f=x+x^2 in cone False, -(x+x^2) False
+  k2 0.333 grid 50 V>=0                 r1 max 9.9e-01 med 9.9e-01; f=x+x^2 in cone False, -(x+x^2) False
+  k2 0.333 grid 150 dh_r>=0, dh_rr>=0    r1 max 1.5e-11 med 0.0e+00; f=x+x^2 in cone True, -(x+x^2) False
+  k2 0.333 grid 150 dh_r>=0              r1 max 5.1e-09 med 4.3e-15; f=x+x^2 in cone True, -(x+x^2) False
+  k2 0.333 grid 150 w>=0                 r1 max 7.6e-01 med 7.2e-01; f=x+x^2 in cone False, -(x+x^2) False
+  k2 0.333 grid 150 V>=0                 r1 max 9.9e-01 med 9.9e-01; f=x+x^2 in cone False, -(x+x^2) False
+  k2 0.576 grid 50 dh_r>=0, dh_rr>=0    r1 max 4.8e-01 med 0.0e+00; f=x+x^2 in cone True, -(x+x^2) False
+  k2 0.576 grid 50 dh_r>=0              r1 max 6.1e-01 med 1.4e-06; f=x+x^2 in cone True, -(x+x^2) False
+  k2 0.576 grid 50 w>=0                 r1 max 6.7e-01 med 6.1e-01; f=x+x^2 in cone False, -(x+x^2) False
+  k2 0.576 grid 50 V>=0                 r1 max 9.9e-01 med 9.9e-01; f=x+x^2 in cone True, -(x+x^2) False
+  k2 0.576 grid 150 dh_r>=0, dh_rr>=0    r1 max 4.9e-01 med 0.0e+00; f=x+x^2 in cone True, -(x+x^2) False
+  k2 0.576 grid 150 dh_r>=0              r1 max 6.1e-01 med 7.4e-15; f=x+x^2 in cone True, -(x+x^2) False
+  k2 0.576 grid 150 w>=0                 r1 max 6.2e-01 med 6.0e-01; f=x+x^2 in cone False, -(x+x^2) False
+  k2 0.576 grid 150 V>=0                 r1 max 9.9e-01 med 9.8e-01; f=x+x^2 in cone True, -(x+x^2) False
+4 sign changes of V (400 random smooth data, deg 12), before -> after
+  T 4.3 mean 1.92 -> 0.14; increased in 8 of 400; largest increase 1
+  T 4.86 mean 2.49 -> 0.14; increased in 0 of 400; largest increase 0
+  T 5.2 mean 2.12 -> 0.10; increased in 0 of 400; largest increase 0
+5 local factor c(x)=exp int (g-gb)/(2r) du along rays and c/sqrt(Y')
+  initial x that stays inside: >0.430; c(cone) 1.942 max c 4.463; L2 factor max c*sqrt(dX1/dx0) 4.994

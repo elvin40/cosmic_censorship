@@ -1,0 +1,10 @@
+<repo>/feedback/review_four/b_attack.py:46: RuntimeWarning: invalid value encountered in divide
+  if m=='G': S0,S1,S2=SS[:,0],SS[:,1],SS[:,2];w=np.where(M&(L0>1e-9),(1-S1**2/(4*S0*np.maximum(S2,1e-300)))/np.maximum(L0,1e-9),1e9);w=np.where(M&(S2<=0),-1e3,w)
+<repo>/feedback/review_four/b_attack.py:46: RuntimeWarning: invalid value encountered in divide
+  if m=='G': S0,S1,S2=SS[:,0],SS[:,1],SS[:,2];w=np.where(M&(L0>1e-9),(1-S1**2/(4*S0*np.maximum(S2,1e-300)))/np.maximum(L0,1e-9),1e9);w=np.where(M&(S2<=0),-1e3,w)
+<repo>/feedback/review_four/b_attack.py:46: RuntimeWarning: invalid value encountered in divide
+  if m=='G': S0,S1,S2=SS[:,0],SS[:,1],SS[:,2];w=np.where(M&(L0>1e-9),(1-S1**2/(4*S0*np.maximum(S2,1e-300)))/np.maximum(L0,1e-9),1e9);w=np.where(M&(S2<=0),-1e3,w)
+<repo>/feedback/review_four/b_attack.py:46: RuntimeWarning: invalid value encountered in divide
+  if m=='G': S0,S1,S2=SS[:,0],SS[:,1],SS[:,2];w=np.where(M&(L0>1e-9),(1-S1**2/(4*S0*np.maximum(S2,1e-300)))/np.maximum(L0,1e-9),1e9);w=np.where(M&(S2<=0),-1e3,w)
+<python> UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown: {'/mp-q1os37hf', '/mp-n_0d1x8e', '/mp-epdl0dsp', '/mp-2vibj519', '/mp-vqvyzias', '/mp-jaqc3eig'}
+  warnings.warn(

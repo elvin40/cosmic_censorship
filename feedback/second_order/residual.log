@@ -1,0 +1,9 @@
+nu/mu=1e0  max nan  99% nan  max*(nu/mu)^(1/2) nan
+nu/mu=1e1  max 1.385e+00  99% 6.106e-01  max*(nu/mu)^(1/2) 4.381
+nu/mu=1e2  max 6.852e-01  99% 3.227e-01  max*(nu/mu)^(1/2) 6.852
+nu/mu=1e3  max 4.647e-01  99% 1.694e-01  max*(nu/mu)^(1/2) 14.697
+nu/mu=1e4  max 2.052e-01  99% 8.781e-02  max*(nu/mu)^(1/2) 20.520
+nu/mu=1e5  max 1.424e-01  99% 4.775e-02  max*(nu/mu)^(1/2) 45.018
+nu/mu=1e6  max 6.023e-02  99% 2.162e-02  max*(nu/mu)^(1/2) 60.225
+nu/mu=1e7  max 3.935e-02  99% 1.457e-02  max*(nu/mu)^(1/2) 124.437
+nu/mu=1e8  max 2.556e+00  99% 1.840e-01  max*(nu/mu)^(1/2) 25556.043

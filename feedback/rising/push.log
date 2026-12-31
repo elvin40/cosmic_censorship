@@ -1,0 +1,30 @@
+L_33  
+    K8 P 12.9125 e 3.905 c 1.08e-04 raw 3.2e-07 rate min 0.0691 tail 4e-04
+    K12 P 12.8429 e 3.878 c 9.57e-05 raw 2.9e-07 rate min 0.0137 tail 1e-04
+    K16 P 12.8429 e 3.878 c 9.57e-05 raw 2.9e-07 rate min 0.0137 tail 0e+00
+    K20 P 12.8429 e 3.878 c 9.57e-05 raw 2.9e-07 rate min 0.0137 tail 0e+00
+    K28 P 12.8429 e 3.878 c 9.57e-05 raw 2.8e-07 rate min 0.0137 tail 0e+00
+T_31  
+    K8 P 12.7489 e 3.844 c 9.94e-05 raw 3.2e-07 rate min 0.0451 tail 2e-04
+    K12 P 12.7160 e 3.831 c 9.47e-05 raw 3.1e-07 rate min 0.0305 tail 4e-05
+    K16 P 12.6907 e 3.821 c 9.16e-05 raw 3.0e-07 rate min 0.0007 tail 6e-05
+    K20 P 12.6907 e 3.821 c 9.17e-05 raw 3.0e-07 rate min 0.0007 tail 0e+00
+    K28 P 12.6907 e 3.821 c 9.17e-05 raw 2.9e-07 rate min 0.0007 tail 0e+00
+L_23  
+    K8 P 12.8214 e 3.871 c 1.00e-04 raw 3.1e-07 rate min 0.0567 tail 3e-04
+    K12 P 12.7609 e 3.848 c 9.14e-05 raw 2.9e-07 rate min 0.0043 tail 6e-05
+    K16 P 12.7609 e 3.848 c 9.15e-05 raw 2.8e-07 rate min 0.0043 tail 0e+00
+    K20 P 12.7609 e 3.848 c 9.18e-05 raw 2.8e-07 rate min 0.0043 tail 0e+00
+    K28 P 12.7609 e 3.848 c 9.19e-05 raw 2.8e-07 rate min 0.0043 tail 0e+00
+L_44  
+    K8 P 12.8571 e 3.884 c 1.17e-04 raw 3.4e-07 rate min 0.0580 tail 6e-04
+    K12 P 12.8056 e 3.864 c 1.05e-04 raw 3.2e-07 rate min 0.0238 tail 4e-05
+    K16 P 12.8056 e 3.864 c 1.05e-04 raw 3.2e-07 rate min 0.0238 tail 0e+00
+    K20 P 12.8056 e 3.864 c 1.05e-04 raw 3.2e-07 rate min 0.0238 tail 0e+00
+    K28 P 12.8312 e 3.874 c 9.72e-05 raw 2.9e-07 rate min 0.0110 tail 1e-04
+L_19  
+    K8 P 18.7345 e 6.062 c 4.62e-03 raw 6.7e-07 rate min 0.0108 tail 9e-04
+    K12 P 18.4783 e 5.972 c 3.75e-03 raw 7.0e-07 rate min 0.0001 tail 5e-04
+    K16 P 17.5800 e 5.656 c 2.48e-03 raw 7.9e-07 rate min 0.0000 tail 5e-04
+    K20 P 17.5800 e 5.656 c 2.53e-03 raw 8.1e-07 rate min 0.0000 tail 0e+00
+    K28 P 17.5800 e 5.656 c 2.52e-03 raw 8.0e-07 rate min 0.0000 tail 0e+00

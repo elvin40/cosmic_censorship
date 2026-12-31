@@ -1,0 +1,24 @@
+line tails 8.628287583258624e-09 0.0001639386869867234 H 5.660000186319123 a 0.7675777571666955
+   it  0 res 1.769e-03 lin 1.2e-05 step 1.57e-02 lam 1 P 11.32517841 smin 5.5e-04 steps 152
+   it  1 res 4.232e-04 lin 1.4e-05 step 8.98e-03 lam 1 P 11.32532489 smin 8.7e-04 steps 127
+   it  2 res 1.608e-04 lin 1.4e-05 step 3.86e-03 lam 1 P 11.32523242 smin 5.2e-04 steps 133
+   it  3 res 3.842e-05 lin 1.4e-05 step 1.69e-03 lam 1 P 11.32528057 smin 4.8e-04 steps 128
+   it  4 res 1.567e-05 lin 1.4e-05 step 8.89e-04 lam 1 P 11.32531485 smin 5.4e-04 steps 128
+   it  5 res 1.424e-05 lin 1.4e-05 step 7.35e-04 lam 1 P 11.32531489 smin 5.4e-04 steps 128
+   it  6 res 1.413e-05 lin 1.4e-05 step 5.57e-04 lam 1 P 11.32531381 smin 5.4e-04 steps 128
+   it  7 res 1.406e-05 lin 1.4e-05 step 3.25e-04 lam 1 P 11.32531424 smin 5.4e-04 steps 129
+   it  8 res 1.403e-05 lin 1.4e-05 step 1.64e-04 lam 1 P 11.32531506 smin 5.4e-04 steps 129
+   it  9 res 1.402e-05 lin 1.4e-05 step 7.38e-05 lam 1 P 11.32531562 smin 5.4e-04 steps 129
+   it 10 res 1.402e-05 lin 1.4e-05 step 3.27e-05 lam 1 P 11.32531587 smin 5.4e-04 steps 129
+   it 11 res 1.402e-05 lin 1.4e-05 step 1.43e-05 lam 1 P 11.32531597 smin 5.4e-04 steps 129
+   it 12 res 1.402e-05 lin 1.4e-05 step 6.03e-06 lam 1 P 11.32531601 smin 5.4e-04 steps 129
+   it 13 res 1.402e-05 lin 1.4e-05 step 2.82e-06 lam 1 P 11.32531605 smin 5.4e-04 steps 129
+   it 14 res 1.402e-05 lin 1.4e-05 step 9.47e-07 lam 1 P 11.32531605 smin 5.4e-04 steps 129
+K 32 True {'P': 11.32531603, 'a': 0.7676890706, 'amin': 0.3338758454, 'amax': 0.9915446847, 'mu': 0.5484836566, 'swing': 11.77339317, 'tail0': 0.0002777413544, 'tail1': 1.874672876e-06}
+   it  0 res 2.286e-05 lin 1.4e-06 step 6.37e-03 lam 0.000977 P 11.32531603 smin 7.5e-04 steps 450
+K 48 False {'P': 11.32531603, 'a': 0.7676890706, 'amin': 0.3339507643, 'amax': 0.9915467694, 'mu': 0.5484984679, 'swing': 11.77339317, 'tail0': 0.0, 'tail1': 0.0}
+   it  0 res 2.574e-05 lin 1.2e-07 step 6.91e-03 lam 0.25 P 11.32531603 smin 7.2e-04 steps 267
+   it  1 res 2.125e-05 lin 6.7e-08 step 5.18e-03 lam 0.0625 P 11.32521628 smin 6.0e-04 steps 272
+   it  2 res 2.003e-05 lin 5.9e-08 step 4.86e-03 lam 0.0312 P 11.32519909 smin 5.7e-04 steps 276
+   it  3 res 1.943e-05 lin 5.5e-08 step 4.70e-03 lam 0.000977 P 11.32519115 smin 5.6e-04 steps 276
+K 64 False {'P': 11.32519115, 'a': 0.7676865787, 'amin': 0.3338736409, 'amax': 0.991546685, 'mu': 0.5484289711, 'swing': 11.77292769, 'tail0': 1.010240613e-07, 'tail1': 3.360782996e-10}

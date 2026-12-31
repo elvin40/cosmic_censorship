@@ -1,0 +1,15 @@
+a 0.1 angle/pi at (r1-r-)/(r+-r-)=.5,.1,.01,0: [0.5    0.7952 0.9362 1.    ] quad .1: 0.7952
+a 0.6 angle/pi at (r1-r-)/(r+-r-)=.5,.1,.01,0: [0.5    0.7952 0.9362 1.    ] quad .1: 0.7952
+a 0.99 angle/pi at (r1-r-)/(r+-r-)=.5,.1,.01,0: [0.5    0.7952 0.9362 1.    ] quad .1: 0.7952
+Carter form: 0 0 0
+flat disc: intrinsic diameter 2. Upper bound for the wrinkled disc:
+ N 4 delta 0.3 2*radius 1.566 C*sqrt(delta): 0.775
+ N 4 delta 0.1 2*radius 0.996 C*sqrt(delta): 0.447
+ N 4 delta 0.01 2*radius 0.397 C*sqrt(delta): 0.141
+ N 4 delta 0.001 2*radius 0.201 C*sqrt(delta): 0.045
+ N 8 delta 0.3 2*radius 1.563 C*sqrt(delta): 0.775
+ N 8 delta 0.1 2*radius 0.987 C*sqrt(delta): 0.447
+ N 8 delta 0.01 2*radius 0.347 C*sqrt(delta): 0.141
+ N 8 delta 0.001 2*radius 0.146 C*sqrt(delta): 0.045
+exponents [-0.333  0.667  0.667] trace E 0.0 min |Psi0|^2+|Psi1|^2: 0.0
+exponents [-0.286  0.429  0.857] trace E 0.0 min |Psi0|^2+|Psi1|^2: 0.01499375

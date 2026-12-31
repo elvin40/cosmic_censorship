@@ -1,0 +1,43 @@
+flat c (0,) 16 end 10.000000000000002 trace res 4.978261658429492e-07 2.7779568664874226e-08 V/2r 9.237055564881301e-15 1.0000000000000002
+flat c (0,) 24 end 10.000000000000002 trace res 4.974727050901726e-07 2.84345234149614e-08 V/2r 1.98951966012828e-14 1.0000000000000004
+flat c (0.2,) 16 end 10.000000000000002 trace res 5.99106613717923e-07 9.795520321814749e-05 V/2r 0.0003235945385711147 1.000000810727483
+flat c (0.2,) 24 end 10.000000000000002 trace res 5.965292514962809e-07 1.618485530500578e-05 V/2r 3.184521920687188e-05 1.0000000408688092
+flat c (-0.3, 0.1) 16 end 10.000000000000002 trace res 1.207374107054016e-06 0.0012102130545655755 V/2r 0.00039017632981632735 1.0000008642064162
+flat c (-0.3, 0.1) 24 end 10.000000000000002 trace res 9.010074153317148e-07 9.433805962383886e-05 V/2r 9.613796682437223e-05 1.0000001104299456
+lam 0.1 20 end r_end 10000 theta*r/4 at end: pole 0.9998 eq 0.9998 res 7.0e-07 5.7e-14
+lam 0.1 28 end r_end 10000 theta*r/4 at end: pole 0.9998 eq 0.9998 res 7.0e-07 6.0e-14
+lam 0.3 20 end r_end 10000 theta*r/4 at end: pole 0.9998 eq 0.9998 res 1.1e-06 2.5e-12
+lam 0.3 28 end r_end 10000 theta*r/4 at end: pole 0.9998 eq 0.9998 res 1.1e-06 9.5e-14
+lam 0.5 20 end r_end 10000 theta*r/4 at end: pole 0.9998 eq 0.9998 res 1.6e-06 2.3e-10
+lam 0.5 28 end r_end 10000 theta*r/4 at end: pole 0.9998 eq 0.9998 res 1.6e-06 2.5e-13
+lam 0.8 20 end r_end 10000 theta*r/4 at end: pole 0.9998 eq 0.9995 res 2.6e-06 1.4e-08
+lam 0.8 28 end r_end 10000 theta*r/4 at end: pole 0.9998 eq 0.9995 res 2.7e-06 8.0e-11
+lam 1 20 end r_end 10000 theta*r/4 at end: pole 0.9998 eq 0.9988 res 3.4e-06 6.7e-08
+lam 1 28 end r_end 10000 theta*r/4 at end: pole 0.9998 eq 0.9988 res 3.5e-06 2.3e-09
+lam 1.2 20 end r_end 10000 theta*r/4 at end: pole 1.0007 eq 0.9966 res 4.2e-06 1.4e-06
+lam 1.2 28 end r_end 10000 theta*r/4 at end: pole 0.9998 eq 0.9968 res 4.2e-06 3.7e-08
+lam 1.5 20 end r_end 10000 theta*r/4 at end: pole 1.0088 eq 0.9848 res 5.3e-06 8.9e-05
+lam 1.5 28 end r_end 10000 theta*r/4 at end: pole 1.0000 eq 0.9883 res 5.4e-06 7.5e-07
+lam 2 20 fail r_end 18.777 theta*r/4 at end: pole 1.0931 eq -24.0128 res 7.3e-06 2.0e+02
+lam 2 28 fail r_end 21.881 theta*r/4 at end: pole 263270.0850 eq -372311.0894 res 7.4e-06 1.9e+13
+lam 3 20 fail r_end 1.7197 theta*r/4 at end: pole 1322913828.8262 eq 3392108899.7162 res 1.1e-05 2.5e+20
+lam 3 28 fail r_end 1.7203 theta*r/4 at end: pole -3787208259.5583 eq -14426098701.9090 res 1.1e-05 2.7e+21
+lam 5 20 focus r_end 0.61237 theta*r/4 at end: pole 43.9984 eq -2903.1670 res 2.3e-05 2.9e+05
+lam 5 28 focus r_end 0.6118 theta*r/4 at end: pole -22.1142 eq -2917.7670 res 2.3e-05 2.5e+05
+lam -0.1 20 end r_end 10000 theta*r/4 at end: pole 0.9998 eq 0.9998 res 8.8e-07 7.0e-14
+lam -0.1 28 end r_end 10000 theta*r/4 at end: pole 0.9998 eq 0.9998 res 8.7e-07 7.2e-14
+lam -0.3 20 end r_end 10000 theta*r/4 at end: pole 0.9998 eq 0.9998 res 1.7e-06 5.3e-13
+lam -0.3 28 end r_end 10000 theta*r/4 at end: pole 0.9998 eq 0.9998 res 1.6e-06 1.3e-13
+lam -0.5 20 end r_end 10000 theta*r/4 at end: pole 0.9998 eq 0.9998 res 2.4e-06 3.8e-11
+lam -0.5 28 end r_end 10000 theta*r/4 at end: pole 0.9998 eq 0.9998 res 2.4e-06 2.1e-13
+lam -1 20 end r_end 10000 theta*r/4 at end: pole 0.9998 eq 0.9996 res 4.4e-06 5.4e-09
+lam -1 28 end r_end 10000 theta*r/4 at end: pole 0.9998 eq 0.9996 res 4.4e-06 2.5e-11
+lam -1.5 20 end r_end 10000 theta*r/4 at end: pole 0.9994 eq 0.9980 res 6.3e-06 2.8e-07
+lam -1.5 28 end r_end 10000 theta*r/4 at end: pole 0.9998 eq 0.9982 res 6.5e-06 7.1e-09
+lam -2 20 end r_end 10000 theta*r/4 at end: pole 0.9882 eq 0.9862 res 8.3e-06 2.0e-05
+lam -2 28 end r_end 10000 theta*r/4 at end: pole 0.9997 eq 0.9921 res 8.3e-06 7.8e-07
+lam -3 20 fail r_end 880.64 theta*r/4 at end: pole 258286940.9586 eq -201976991.6445 res 1.2e-05 3.4e+16
+lam -3 28 fail r_end 2856.3 theta*r/4 at end: pole 70855092.1426 eq -1113866181.6918 res 1.2e-05 1.6e+17
+lam -5 20 fail r_end 2.5157 theta*r/4 at end: pole -9173784154.7841 eq 580503080.5604 res 2.0e-05 1.7e+21
+lam -5 28 fail r_end 2.4695 theta*r/4 at end: pole 3516236920.4851 eq -1172020192.6287 res 2.0e-05 1.7e+21
+timeout 550 ../.venv/bin/python ext.py  16.77s user 0.11s system 99% cpu 16.886 total

@@ -1,0 +1,16 @@
+flat n 0.5 modes 2 2 best g 0.500
+flat n 0.5 modes 4 4 best g 0.500
+flat n 0.8 modes 2 2 best g 0.797
+flat n 0.8 modes 4 4 best g 0.797
+flat n 0.9 modes 2 2 best g 0.898
+flat n 0.9 modes 4 4 best g 0.898
+flat n 1.0 modes 2 2 best g 0.996
+flat n 1.0 modes 4 4 best g 0.996
+solution 1 n 0.5 modes 2 2 best g 0.230
+solution 1 n 0.5 modes 4 4 best g 0.293
+solution 1 n 0.8 modes 2 2 best g 0.531
+solution 1 n 0.8 modes 4 4 best g 0.594
+solution 1 n 0.9 modes 2 2 best g 0.629
+solution 1 n 0.9 modes 4 4 best g 0.695
+solution 1 n 1.0 modes 2 2 best g 0.730
+solution 1 n 1.0 modes 4 4 best g 0.793

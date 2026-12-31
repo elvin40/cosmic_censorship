@@ -1,0 +1,10 @@
+flat d0,P=sinF solve the system: 0 0
+L d0-(c-2cos2F+sin^2 2F/d+2al d0)= 0
+zeta identity 0  bracket 0
+0.03 eta/(al d0) range on F in (.05,1.55): 0.0003 0.3555 min(sin^2F-d) 1.68e-06 P0 1.011731, bounds 1, 1.030
+0.0688 eta/(al d0) range on F in (.05,1.55): 0.0004 0.3510 min(sin^2F-d) 2.29e-06 P0 1.026821, bounds 1, 1.069
+0.1 eta/(al d0) range on F in (.05,1.55): 0.0004 0.3470 min(sin^2F-d) 2.03e-06 P0 1.038887, bounds 1, 1.100
+0.15 eta/(al d0) range on F in (.05,1.55): 0.0003 0.3745 min(sin^2F-d) 1.67e-06 P0 1.058096, bounds 1, 1.150
+0.2 eta/(al d0) range on F in (.05,1.55): 0.0004 0.3707 min(sin^2F-d) 2.20e-06 P0 1.077149, bounds 1, 1.200
+0.25 eta/(al d0) range on F in (.05,1.55): 0.0004 0.3661 min(sin^2F-d) 1.81e-06 P0 1.096028, bounds 1, 1.250
+0.3 eta/(al d0) range on F in (.05,1.55): 0.0003 0.3603 min(sin^2F-d) 1.50e-06 P0 1.114526, bounds 1, 1.300

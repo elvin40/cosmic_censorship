@@ -1,0 +1,6 @@
+branch 0 |contraction|: ['0.0642', '0.0232', '0.03', '0.148', '0.333']  |symmetrized cubic term|: ['0.0306', '0.0623', '7.79e-07', '10.1', '0.999']  sum of frequencies: 4.4e-16
+branch 1 |contraction|: ['5.62e-17', '8.59e-17', '1.08e-16', '1.39e-17', '2.41e-17']  |symmetrized cubic term|: ['8.37e-16', '1.46e-15', '1.12e-15', '6.57e-18', '6.3e-17']  sum of frequencies: 4.6e-16
+|xi1|/|xi2| ~ 1: sup|M| = 0.324, sup angle*|dM/dangle| = 0.254
+|xi1|/|xi2| ~ 0.1: sup|M| = 0.129, sup angle*|dM/dangle| = 0.165
+|xi1|/|xi2| ~ 0.01: sup|M| = 0.124, sup angle*|dM/dangle| = 0.233
+|xi1|/|xi2| ~ 0.001: sup|M| = 0.119, sup angle*|dM/dangle| = 0.251

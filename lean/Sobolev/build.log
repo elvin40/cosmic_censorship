@@ -1,0 +1,45 @@
+⚠ [18477/18529] Replayed Sobolev.Weight
+warning: Sobolev/Weight.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18492/18529] Replayed Spectral.Energy
+warning: Spectral/Energy.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18497/18529] Replayed Interior.Riesz
+warning: Interior/Riesz.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18503/18529] Replayed Interior.Statement
+warning: Interior/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18509/18529] Replayed Interior.Selection
+warning: Interior/Selection.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18519/18529] Built Sobolev.QuasiLinear (12s)
+warning: Sobolev/QuasiLinear.lean:198:0: automatically included section variable(s) unused in theorem `Sobolev.lip_of_deriv`:
+  [Fintype d]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype d] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [18521/18529] Built Sobolev.Example (9.6s)
+✔ [18523/18529] Built Sobolev.KleinGordon (6.7s)
+ℹ [18525/18529] Built Sobolev.Audit (35s)
+info: Sobolev/Audit.lean:24:0: 'Sobolev.levelHyp_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sobolev/Audit.lean:25:0: 'Sobolev.summable_w' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sobolev/Audit.lean:26:0: 'Sobolev.H.norm_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sobolev/Audit.lean:27:0: 'Sobolev.H.PA.algebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sobolev/Audit.lean:28:0: 'Sobolev.H.PA.two_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sobolev/Audit.lean:29:0: 'Sobolev.H.PA.shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sobolev/Audit.lean:30:0: 'Sobolev.H.Lam_mul_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sobolev/Audit.lean:31:0: 'Sobolev.H.emb_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sobolev/Audit.lean:32:0: 'Sobolev.J_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sobolev/Audit.lean:33:0: 'Sobolev.H.norm_ev_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sobolev/Audit.lean:34:0: 'Sobolev.H.ev_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sobolev/Audit.lean:35:0: 'Sobolev.H.hasDerivAt_ev' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sobolev/Audit.lean:36:0: 'Sobolev.H.mFourierCoeff_ev' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sobolev/Audit.lean:37:0: 'Sobolev.H.ev_ofCoef' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sobolev/Audit.lean:38:0: 'Sobolev.H.inner_eq_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sobolev/Audit.lean:39:0: 'Sobolev.H.coercive_of_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sobolev/Audit.lean:40:0: 'Sobolev.H.deriv_le2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sobolev/Audit.lean:41:0: 'Sobolev.H.energy_ineq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sobolev/Audit.lean:42:0: 'Sobolev.Coef.Hyp.energyHyp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sobolev/Audit.lean:43:0: 'Sobolev.Coef.Hyp.estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sobolev/Audit.lean:44:0: 'Sobolev.example_energyHyp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sobolev/Audit.lean:45:0: 'Sobolev.kg_flowHyp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sobolev/Audit.lean:46:0: 'Sobolev.kg_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [18527/18529] Built Sobolev (3.9s)
+Build completed successfully (18529 jobs).

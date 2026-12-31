@@ -1,0 +1,12 @@
+d 3 lam 6.72946 sup 2.3792 n 24 fail r_end 262.6 first r with theta<0: 122.7 at y=-0.06 min before 0.026 res 8.2e-06
+d 3 lam 6.72946 sup 2.3792 n 32 fail r_end 232.7 first r with theta<0: 104.9 at y=0.05 min before 0.007 res 8.2e-06
+d 3 lam 6.72946 sup 2.3792 n 40 fail r_end 224.5 first r with theta<0: 98.62 at y=-0.04 min before 0.007 res 9.6e-06
+d 3 lam 6.72946 sup 2.3792 n 48 fail r_end 220.6 first r with theta<0: 95.31 at y=-0.03 min before 0.008 res 1.1e-05
+d 1 lam 3.26622 sup 2.3096 n 24 fail r_end 71.2 first r with theta<0: 29.67 at y=-0.06 min before 0.045 res 1.1e-05
+d 1 lam 3.26622 sup 2.3096 n 32 fail r_end 69.86 first r with theta<0: 28.87 at y=-0.05 min before 0.033 res 1.3e-05
+d 1 lam 3.26622 sup 2.3096 n 40 fail r_end 69.42 first r with theta<0: 28.97 at y=0.04 min before 0.007 res 1.1e-05
+d 1 lam 3.26622 sup 2.3096 n 48 fail r_end 69.23 first r with theta<0: 28.84 at y=-0.03 min before 0.001 res 1.7e-05
+d 0.3 lam 2.04139 sup 2.2207 n 24 focus r_end 7.603 first r with theta<0: 6.375 at y=-0.19 min before 0.103 res 2.5e-04
+d 0.3 lam 2.04139 sup 2.2207 n 32 fail r_end 37.27 first r with theta<0: 16.84 at y=0.05 min before 0.023 res 4.0e-05
+d 0.3 lam 2.04139 sup 2.2207 n 40 fail r_end 37.25 first r with theta<0: 16.61 at y=0.04 min before 0.054 res 2.4e-05
+d 0.3 lam 2.04139 sup 2.2207 n 48 fail r_end 37.28 first r with theta<0: 16.51 at y=0.03 min before 0.063 res 3.0e-05

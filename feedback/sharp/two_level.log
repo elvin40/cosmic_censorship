@@ -1,0 +1,6 @@
+n 1.2 A_c(0) 1.8626 A_c second diff min -2.28e-03 max -2.03e-03 | in squares min 1.11e-03 max 1.18e-03
+n 2 A_c(0) 3.3076 A_c second diff min -9.74e-03 max -8.69e-03 | in squares min 1.71e-02 max 2.09e-02
+n 4 A_c(0) 6.7952 A_c second diff min -3.42e-02 max -2.02e-02 | in squares min 1.17e-01 max 2.06e-01
+n 7 A_c(0) 11.9991 A_c second diff min -8.21e-02 max -2.60e-02 | in squares min 3.78e-01 max 9.74e-01
+n 20 A_c(0) 34.5217 A_c second diff min -2.47e-01 max 3.62e-02 | in squares min 2.41e+00 max 1.40e+01
+n 100 A_c(0) 173.0881 A_c second diff min -1.48e+00 max 1.06e+00 | in squares min 2.79e+01 max 6.31e+02

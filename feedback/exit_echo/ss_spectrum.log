@@ -1,0 +1,23 @@
+k2=0.33332868 N=28 it=4 res=5.0e-15 wlaw=5.0e-03 a_C~0.3488 top: [ 1.    +0.j     -0.    +0.j     -1.097 +0.j     -1.5141+0.j
+ -1.5844-0.8323j] ess rates kappa-j(1-kappa): [np.float64(0.333), np.float64(-0.333), np.float64(-1.0), np.float64(-1.667)]
+k2=0.33333323 N=40 it=4 res=8.3e-15 wlaw=3.5e-05 a_C~0.3127 top: [ 1.    +0.j      0.    +0.j     -1.3251-0.0559j -1.3251+0.0559j
+ -2.2692+0.j    ] ess rates kappa-j(1-kappa): [np.float64(0.333), np.float64(-0.333), np.float64(-1.0), np.float64(-1.667)]
+k2=0.33333333 N=52 it=4 res=1.0e-14 wlaw=2.1e-07 a_C~0.3320 top: [ 1.    +0.j     -0.    +0.j     -1.3299+0.j     -1.3369+0.j
+ -2.6348-0.0238j] ess rates kappa-j(1-kappa): [np.float64(0.333), np.float64(-0.333), np.float64(-1.0), np.float64(-1.667)]
+k2=5.57211180 N=28 it=29 res=4.4e+46 wlaw=3.3e+50 a_C~0.0000 top: [4.63103032e+45+0.j 6.74830787e+44+0.j 2.29417039e+43+0.j
+ 2.15686823e+43+0.j 1.41466670e+43+0.j] ess rates kappa-j(1-kappa): [np.float64(5.572), np.float64(10.144), np.float64(14.716), np.float64(19.288)]
+k2=1.65409534 N=40 it=29 res=1.0e+60 wlaw=1.0e+64 a_C~0.0000 top: [5.62228084e+58+0.j 1.93012573e+58+0.j 5.08496819e+56+0.j
+ 4.67585817e+56+0.j 2.83423654e+56+0.j] ess rates kappa-j(1-kappa): [np.float64(1.654), np.float64(2.308), np.float64(2.962), np.float64(3.616)]
+k2=3094040.86532796 N=52 it=29 res=1.5e+60 wlaw=1.5e+64 a_C~0.0000 top: [3.84960053e+58+1.45703438e+58j 3.84960053e+58-1.45703438e+58j
+ 8.27347461e+56+0.00000000e+00j 7.00010686e+56+0.00000000e+00j
+ 4.21447253e+56+0.00000000e+00j] ess rates kappa-j(1-kappa): [np.float64(3094040.865), np.float64(6188080.731), np.float64(9282120.596), np.float64(12376160.461)]
+k2=0.69687374 N=28 it=11 res=9.8e-15 wlaw=5.3e-04 a_C~0.6991 top: [ 1.242 +0.j      1.    +0.j      0.6694+0.j      0.    +0.j
+ -0.3229+0.2134j] ess rates kappa-j(1-kappa): [np.float64(0.697), np.float64(0.394), np.float64(0.091), np.float64(-0.213)]
+k2=1.07262308 N=40 it=29 res=2.5e-14 wlaw=2.7e-08 a_C~0.7898 top: [3.0486-0.3261j 3.0486+0.3261j 3.0201-0.8435j 3.0201+0.8435j
+ 2.9561+0.j    ] ess rates kappa-j(1-kappa): [np.float64(1.073), np.float64(1.145), np.float64(1.218), np.float64(1.29)]
+k2=0.95761431 N=52 it=29 res=6.2e-09 wlaw=8.8e-08 a_C~0.7686 top: [2.4943+0.j     2.4885-0.4075j 2.4885+0.4075j 2.4344-0.8803j
+ 2.4344+0.8803j] ess rates kappa-j(1-kappa): [np.float64(0.958), np.float64(0.915), np.float64(0.873), np.float64(0.83)]
+k2=0.69693183 N=28 it=7 res=1.4e-14 wlaw=3.2e-03 a_C~0.7011 top: [ 1.2421+0.j      1.    +0.j      0.6692+0.j      0.    +0.j
+ -0.3917-0.0724j] ess rates kappa-j(1-kappa): [np.float64(0.697), np.float64(0.394), np.float64(0.091), np.float64(-0.212)]
+k2=0.69688553 N=40 it=8 res=1.3e-14 wlaw=2.7e-05 a_C~0.6879 top: [ 1.2421+0.j  1.    +0.j  0.6694+0.j  0.    +0.j -0.3603+0.j] ess rates kappa-j(1-kappa): [np.float64(0.697), np.float64(0.394), np.float64(0.091), np.float64(-0.212)]
+k2=0.69687899 N=52 it=9 res=1.7e-14 wlaw=1.4e-07 a_C~0.6954 top: [ 1.2421+0.j  1.    +0.j  0.6694+0.j -0.    +0.j -0.3586+0.j] ess rates kappa-j(1-kappa): [np.float64(0.697), np.float64(0.394), np.float64(0.091), np.float64(-0.212)]

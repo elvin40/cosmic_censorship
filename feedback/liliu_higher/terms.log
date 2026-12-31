@@ -1,0 +1,178 @@
+Lphi: Om2 Lapl phi                         exponent +0.000  power 0.500
+Lphi: eta dphi                             exponent -1.500  power 2.000
+Lphi: trchib- phiN                         exponent -1.750  power 1.000
+Lphi: trchi Lb-                            exponent -1.750  power 1.000
+Lphi: trchi- psi                           exponent -1.500  power 1.000
+Lphi: Om2- psi                             exponent -1.750  power 1.000
+chih: D eta                                exponent +0.000  power 0.500
+chih: eta eta                              exponent -1.500  power 2.000
+chih: trchi chibh                          exponent -1.750  power 1.000
+eta: chi etab                              exponent -1.500  power 1.000
+eta: trchi etab                            exponent -1.750  power 1.000
+eta: Lphi dphi                             exponent -1.500  power 1.000
+eta: beta                                  exponent +0.000  power 0.000
+etab: trchib eta                           exponent +0.000  power 0.000
+etab: chibh eta                            exponent -1.500  power 1.000
+etab: Lb dphi                              exponent +0.000  power 0.000
+etab: betab                                exponent +0.000  power 0.500
+chibh: D etab                              exponent +0.000  power 0.500
+chibh: etab^2                              exponent -1.500  power 2.000
+chibh: trchi chibh                         exponent -1.750  power 1.000
+chibh: trchib chih                         exponent +0.000  power 0.000
+trchib: K1                                 exponent +0.000  power 0.000
+trchib: K-                                 exponent -0.625  power 1.000
+trchib: trchi trchib                       exponent +0.000  power 0.000
+Lb: Lapl phi                               exponent +0.000  power 0.500
+Lb: etab dphi                              exponent -1.500  power 2.000
+Lb: trchib Lphi                            exponent +0.000  power 0.000
+Dtrchib: K-                                exponent -0.875  power 0.500
+Dtrchib: D etab                            exponent +0.000  power 0.000
+Dtrchib: trchi- trchib                     exponent -0.750  power 0.500
+Dtrchib: trchi trchib-                     exponent -1.000  power 0.500
+Dtrchib: etab^2                            exponent -1.750  power 1.500
+omega: eta etab                            exponent -1.500  power 2.000
+omega: etab^2                              exponent -1.500  power 2.000
+omega: K1                                  exponent +0.000  power 0.000
+omega: K-                                  exponent +0.000  power 0.500
+omega: trchi trchib                        exponent +0.000  power 0.000
+omega: chih chibh                          exponent -1.500  power 1.000
+omega: Lphi Lb                             exponent +0.000  power 0.000
+eta+: K-                                   exponent -0.625  power 0.500
+eta+: mu                                   exponent -0.500  power 0.500
+etab+: K-                                  exponent -0.625  power 0.500
+eta+: calE eta                             exponent +0.000  power 0.500
+chih+: Dtrchi                              exponent -1.500  power 1.000
+chih+: chih etab                           exponent -1.500  power 1.000
+chih+: beta                                exponent +0.000  power 0.000
+chibh+: Dtrchib                            exponent +0.000  power 0.000
+chibh+: betab                              exponent -0.625  power 0.500
+mub: trchib eta+                           exponent +0.000  power 0.000
+mub: Lb dphi+                              exponent +0.000  power 0.000
+Dtrchib+: Lb DLb                           exponent +0.000  power 0.000
+trchi'+: chih chih+                        exponent +0.000  power 0.000
+trchi'+: Lphi DLphi                        exponent +0.000  power 0.000
+betab zeroth order: D K-                   exponent -0.625  power 0.500
+betab zeroth order: etab K1                exponent -0.750  power 0.500
+betab zeroth order: etab K-                exponent -1.375  power 1.500
+betab zeroth order: chih chibh             exponent -0.500  power 0.500
+betab zeroth order: Dtrchi trchib          exponent -0.500  power 0.500
+betab zeroth order: trchi Dtrchib          exponent -0.750  power 0.500
+betab zeroth order: trchi trchib etab      exponent -0.750  power 0.500
+betab zeroth order: chibh beta             exponent -0.500  power 0.500
+betab zeroth order: dphi Lapl phi          exponent -0.500  power 1.000
+betab zeroth order: trchib Lphi dphi       exponent -0.500  power 0.500
+with the printed bound for mu, the term K- mu Dtrchib has exponent inf
+with the printed target for grad trchib in H^{n-1}, the term trchi- trchib has exponent inf
+63 lower-order and borderline terms; failing: []
+tau1 trchib- top*Lphi            C-exponent -1.250   power of delta/|u| 1.000
+tau1 trchib-*DLphi               C-exponent -1.250   power of delta/|u| 1.000
+tau1 chibh*DLphi                 C-exponent -1.250   power of delta/|u| 1.000
+tau1 DOm2 Lapl phi               C-exponent -1.250   power of delta/|u| 1.500
+tau1 eta dphi (n+1 on Om)        C-exponent -3.000   power of delta/|u| 3.000
+tau1 eta+ dphi                   C-exponent -1.250   power of delta/|u| 1.500
+tau1 eta dphi+                   C-exponent -1.250   power of delta/|u| 1.500
+tau1 trchi DLbphi                C-exponent -0.500   power of delta/|u| 1.000
+tau1 Dtrchi Lbphi                C-exponent -1.250   power of delta/|u| 1.000
+tau1 omega dphi+^2               C-exponent -1.250   power of delta/|u| 1.000
+tau1 comm Dchib Lphi             C-exponent -1.250   power of delta/|u| 1.000
+tau1 comm K1 dphi                C-exponent -1.500   power of delta/|u| 1.000
+tau1 comm K- dphi                C-exponent -2.125   power of delta/|u| 2.000
+tau1 comm Dchih+ dphi            C-exponent -1.250   power of delta/|u| 1.500
+tau1 comm Dtrchi+ dphi           C-exponent -3.000   power of delta/|u| 2.500
+tau1 comm trchi dphi+^2          C-exponent -1.500   power of delta/|u| 1.000
+tau1 comm chih dphi+^2           C-exponent -1.250   power of delta/|u| 1.000
+tau1 comm K1 Lphi                C-exponent -0.500   power of delta/|u| 0.500
+tau1 comm K-low Lphi             C-exponent -2.250   power of delta/|u| 1.500
+tau2 trchi DLb^2                 C-exponent -1.500   power of delta/|u| 1.000
+tau2 chih DLb^2                  C-exponent -1.250   power of delta/|u| 1.000
+tau2 omega DLb^2                 C-exponent -1.250   power of delta/|u| 1.000
+tau2 Dtrchi Lb                   C-exponent -1.250   power of delta/|u| 1.000
+tau2 DOm2                        C-exponent -1.250   power of delta/|u| 1.500
+tau2 Om+ etab dphi               C-exponent -3.000   power of delta/|u| 3.000
+tau2 etab+ dphi                  C-exponent -1.250   power of delta/|u| 1.500
+tau2 etab dphi+                  C-exponent -1.250   power of delta/|u| 1.500
+tau2 Dtrchib+ Lphi               C-exponent -1.250   power of delta/|u| 1.000
+tau2 Dtrchib+ dphi               C-exponent -1.250   power of delta/|u| 1.500
+tau2 chibh dphi+^2               C-exponent -1.250   power of delta/|u| 1.000
+tau2 comm chih Lb                C-exponent -1.250   power of delta/|u| 1.000
+tau2 comm K1 dphi                C-exponent -1.500   power of delta/|u| 1.000
+tau2 comm K- dphi                C-exponent -2.125   power of delta/|u| 2.000
+tau2 comm Dchibh+ dphi           C-exponent -1.250   power of delta/|u| 1.500
+tau2 comm K1 Lb-                 C-exponent -0.500   power of delta/|u| 0.500
+tau2 comm K-low Lb-              C-exponent -2.250   power of delta/|u| 1.500
+tau3 trchib- beta^2              C-exponent -1.250   power of delta/|u| 1.000
+tau3 chibh beta^2                C-exponent -1.250   power of delta/|u| 1.000
+tau3 eta K1 beta                 C-exponent -1.500   power of delta/|u| 1.000
+tau3 eta K- beta                 C-exponent -2.125   power of delta/|u| 2.000
+tau3 chih+ chibh                 C-exponent -1.250   power of delta/|u| 1.000
+tau3 chih chibh+                 C-exponent -0.250   power of delta/|u| 1.000
+tau3 Dtrchi trchib               C-exponent -1.250   power of delta/|u| 1.000
+tau3 trchi Dtrchib+              C-exponent -1.500   power of delta/|u| 1.000
+tau3 eta chi chib                C-exponent -1.250   power of delta/|u| 1.000
+tau3 chih betab                  C-exponent -1.125   power of delta/|u| 1.500
+tau3 dphi dphi+                  C-exponent -1.250   power of delta/|u| 1.500
+tau3 chih dphi Lb                C-exponent -1.250   power of delta/|u| 1.000
+tau3 eta dphi^2                  C-exponent -3.000   power of delta/|u| 3.000
+tau3 K- trchi K1                 C-exponent -1.625   power of delta/|u| 1.000
+tau3 K- chih K-                  C-exponent -3.000   power of delta/|u| 2.000
+tau3 K- chih etab+               C-exponent -2.125   power of delta/|u| 1.500
+tau3 K- chih etab^2              C-exponent -3.875   power of delta/|u| 3.000
+tau3 sig DLphi dphi              C-exponent -2.125   power of delta/|u| 2.000
+tau3 omega K-^2                  C-exponent -3.000   power of delta/|u| 2.000
+tau3 K- etab beta                C-exponent -2.125   power of delta/|u| 2.000
+tau3 comm K1 K- beta             C-exponent -1.375   power of delta/|u| 1.000
+tau3 comm K-low K- beta          C-exponent -2.125   power of delta/|u| 2.000
+tau4 omega betab^2               C-exponent -1.000   power of delta/|u| 1.000
+tau4 chih betab^2                C-exponent -1.000   power of delta/|u| 1.000
+tau4 eta K1 betab                C-exponent -0.375   power of delta/|u| 0.500
+tau4 eta K- betab                C-exponent -1.000   power of delta/|u| 1.500
+tau4 chih+ chibh                 C-exponent -0.125   power of delta/|u| 0.500
+tau4 chih chibh+                 C-exponent -0.125   power of delta/|u| 0.500
+tau4 Dtrchi trchib               C-exponent -0.125   power of delta/|u| 0.500
+tau4 trchi Dtrchib+              C-exponent -0.375   power of delta/|u| 0.500
+tau4 etab chi chib               C-exponent -0.125   power of delta/|u| 0.500
+tau4 chibh beta                  C-exponent -0.125   power of delta/|u| 0.500
+tau4 dphi dphi+                  C-exponent -0.125   power of delta/|u| 1.000
+tau4 trchib dphi Lphi            C-exponent -0.125   power of delta/|u| 0.500
+tau4 etab dphi^2                 C-exponent -1.875   power of delta/|u| 2.500
+tau4 K- trchib- K-               C-exponent -1.000   power of delta/|u| 1.000
+tau4 K- chibh eta+               C-exponent -0.125   power of delta/|u| 0.500
+tau4 K- trchib eta^2             C-exponent -0.125   power of delta/|u| 1.000
+tau4 sig DLb dphi                C-exponent -0.125   power of delta/|u| 1.000
+tau4 K- Dtrchib                  C-exponent -0.375   power of delta/|u| 0.500
+tau4 K- mu_a Dtrchib             C-exponent -2.375   power of delta/|u| 1.500
+tau4 K- mu_b Dtrchib             C-exponent -2.875   power of delta/|u| 2.500
+tau4 K- trchib Dmu               C-exponent -0.125   power of delta/|u| 0.500
+tau4 K- eta betab                C-exponent -1.000   power of delta/|u| 1.500
+tau4 comm K1 K- betab            C-exponent -0.250   power of delta/|u| 0.500
+tau4 comm K-low K- betab         C-exponent -1.000   power of delta/|u| 1.500
+mu trchi/u^2                     C-exponent +0.000   power of delta/|u| 0.000
+mu trchi mu                      C-exponent -1.500   power of delta/|u| 1.000
+mu chih+ eta                     C-exponent -0.500   power of delta/|u| 1.000
+mu chih eta+                     C-exponent -0.500   power of delta/|u| 0.500
+mu Dtrchi etab                   C-exponent -2.250   power of delta/|u| 2.000
+mu trchi etab+                   C-exponent -0.750   power of delta/|u| 0.500
+mu DLphi dphi                    C-exponent -0.500   power of delta/|u| 1.000
+mu Lphi dphi+                    C-exponent -0.500   power of delta/|u| 0.500
+Dmu(relative C^1/2) Dtrchi/u^2   C-exponent -1.000   power of delta/|u| 0.500
+Dmu(relative C^1/2) trchi- mu    C-exponent -2.500   power of delta/|u| 1.500
+mub trchib-/u^2                  C-exponent -0.750   power of delta/|u| 0.500
+mub chibh+ etab                  C-exponent -1.500   power of delta/|u| 1.500
+mub chibh etab+                  C-exponent -1.500   power of delta/|u| 1.000
+mub Dtrchib+ eta                 C-exponent -1.500   power of delta/|u| 1.500
+mub DLb dphi                     C-exponent -1.500   power of delta/|u| 1.500
+trchi' etab chi^2                C-exponent -1.250   power of delta/|u| 1.000
+trchi' trchi Dtrchi              C-exponent -1.500   power of delta/|u| 1.000
+omb etab K1                      C-exponent -1.750   power of delta/|u| 1.000
+omb etab K-                      C-exponent -2.375   power of delta/|u| 2.000
+omb etab chi chib                C-exponent -1.500   power of delta/|u| 1.000
+omb eta^3                        C-exponent -3.250   power of delta/|u| 3.000
+omb eta eta+                     C-exponent -1.500   power of delta/|u| 1.500
+omb chibh beta                   C-exponent -1.500   power of delta/|u| 1.000
+omb dphi dphi+                   C-exponent -1.500   power of delta/|u| 1.500
+omb etab dphi^2                  C-exponent -3.250   power of delta/|u| 3.000
+omb trchib Lphi dphi             C-exponent -1.500   power of delta/|u| 1.000
+Dtrchib+ chibh chibh+            C-exponent -1.500   power of delta/|u| 1.000
+109 terms; worst ('mu trchi/u^2', 0.0, 0.0)
+not absorbed: []
+tau1 terms without positive power (needed for the logarithm): []

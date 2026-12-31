@@ -1,0 +1,5 @@
+h_phiphi = eta**2*rho**2*(epsilon**2*rho**6 + eta**6)/(epsilon**2*rho**4 + eta**4)
+det/W^2 = 1
+D - 0 : num x**3*y + 4 | den x**3*y + 1
+D - 1/2 : num x**3*y + 7 | den 2*(x**3*y + 1)
+D - 1 : num 3 | den x**3*y + 1

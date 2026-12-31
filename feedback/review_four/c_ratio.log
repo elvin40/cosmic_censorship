@@ -1,0 +1,21 @@
+critical ray 0.11228684086823051
+eps 1e-02 N 401 rho 0.41973 at y 0.172 v 1.393 P 0.1436 kappa 0.08332 | min kappa/(2(e^K-1)) 1.15674 code -1
+eps 1e-02 N 801 rho 0.41984 at y 0.174 v 1.385 P 0.1427 kappa 0.0828 | min kappa/(2(e^K-1)) 1.15674 code -1
+eps 1e-02 N 1601 rho 0.41987 at y 0.173 v 1.393 P 0.1436 kappa 0.08332 | min kappa/(2(e^K-1)) 1.15674 code -1
+eps 1e-02 N 3201 rho 0.41988 at y 0.173 v 1.389 P 0.1432 kappa 0.08306 | min kappa/(2(e^K-1)) 1.15674 code -1
+eps 1e-04 N 401 rho 0.92191 at y 0.277 v 2.251 P 1.944 kappa 0.1518 | min kappa/(2(e^K-1)) 1.24277 code -1
+eps 1e-04 N 801 rho 0.92193 at y 0.282 v 2.251 P 1.945 kappa 0.1518 | min kappa/(2(e^K-1)) 1.22598 code -1
+eps 1e-04 N 1601 rho 0.92193 at y 0.279 v 2.251 P 1.945 kappa 0.1518 | min kappa/(2(e^K-1)) 1.21895 code -1
+eps 1e-04 N 3201 rho 0.92193 at y 0.281 v 2.248 P 1.949 kappa 0.1522 | min kappa/(2(e^K-1)) 1.21535 code -1
+eps 1e-06 N 401 rho 0.99228 at y 0.419 v 2.260 P 33.32 kappa 0.2574 | min kappa/(2(e^K-1)) 1.26532 code -1
+eps 1e-06 N 801 rho 0.99228 at y 0.419 v 2.260 P 33.35 kappa 0.2575 | min kappa/(2(e^K-1)) 1.23923 code -1
+eps 1e-06 N 1601 rho 0.99228 at y 0.419 v 2.260 P 33.35 kappa 0.2575 | min kappa/(2(e^K-1)) 1.22793 code -1
+eps 1e-06 N 3201 rho 0.99228 at y 0.419 v 2.260 P 33.35 kappa 0.2575 | min kappa/(2(e^K-1)) 1.22257 code -1
+eps 1e-08 N 401 rho 0.99556 at y 0.448 v 2.239 P 597.4 kappa 2.652 | min kappa/(2(e^K-1)) 1.28114 code -1
+eps 1e-08 N 801 rho 0.99906 at y 0.635 v 2.228 P 612 kappa 0.5735 | min kappa/(2(e^K-1)) 1.24633 code -1
+eps 1e-08 N 1601 rho 0.99915 at y 0.642 v 2.233 P 608.8 kappa 0.519 | min kappa/(2(e^K-1)) 1.23152 code -1
+eps 1e-08 N 3201 rho 0.99915 at y 0.642 v 2.231 P 611.4 kappa 0.5186 | min kappa/(2(e^K-1)) 1.22464 code -1
+eps 1e-09 N 401 rho 80176495653.03850 at y 0.122 v 0.153 P 1.54e+05 kappa -1.235e+16 | min kappa/(2(e^K-1)) -72168292891.56514 code 208
+eps 1e-09 N 801 rho 0.99406 at y 0.320 v 2.220 P 2862 kappa 16.99 | min kappa/(2(e^K-1)) 1.24938 code -1
+eps 1e-09 N 1601 rho 0.99969 at y 0.792 v 2.209 P 2648 kappa 0.8171 | min kappa/(2(e^K-1)) 1.23297 code -1
+eps 1e-09 N 3201 rho 0.99971 at y 0.805 v 2.206 P 2667 kappa 0.7743 | min kappa/(2(e^K-1)) 1.22539 code -1

@@ -1,0 +1,14 @@
+refa 40 64 size 8800 build 81 s
+  inverse 103 s
+  k2 1.100 |U^-1| = 280.6 at field 3 m 1 n 15 ; without the row of mu 278.3; median column 2.64
+  k2 1.250 |U^-1| = 165.5 at field 1 m 0 n 3 ; without the row of mu 164.9; median column 2.2
+data/sol2_160x200.npz 48 64 size 10592 build 108 s
+  inverse 140 s
+  k2 1.050 |U^-1| = 1.401e+06 at field 3 m 1 n 61 ; without the row of mu 1.401e+06; median column 6.96
+  k2 1.100 |U^-1| = 1.506e+05 at field 3 m 1 n 51 ; without the row of mu 1.506e+05; median column 5.16
+  k2 1.150 |U^-1| = 5.461e+04 at field 3 m 1 n 27 ; without the row of mu 5.461e+04; median column 4.6
+data/sol2_160x200.npz 64 80 size 17720 build 249 s
+  inverse 369 s
+  k2 1.050 |U^-1| = 1.606e+06 at field 3 m 1 n 77 ; without the row of mu 1.606e+06; median column 4.77
+  k2 1.100 |U^-1| = 1.517e+05 at field 3 m 1 n 51 ; without the row of mu 1.517e+05; median column 3.66
+  k2 1.150 |U^-1| = 5.494e+04 at field 3 m 1 n 27 ; without the row of mu 5.494e+04; median column 3.28

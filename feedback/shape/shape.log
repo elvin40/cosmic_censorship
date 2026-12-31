@@ -1,0 +1,76 @@
+CONTROL shift field times 1.01: distance of the two eigenvectors, weight x^l: 3.2e-08, rates -0.01739 -0.01739
+CONTROL shift field times 1.01: sol 1 polar l 2 M 200 mode rate -0.01739 phase/pi 0.2947 residual of the eigenvector 1.0e-13
+CONTROL shift field times 1.01:   u-theta residual over 20 times: max-norm ratio: max 1.5e-02 median 1.2e-02 | L2 ratio: max 1.4e-02 median 1.1e-02 | pointwise ratio: max 1.7e-02 median 1.5e-02
+CONTROL shift field times 1.01:   section of C: rms eps : cone displacement zeta : shear part L J/4 : field p = 1 : 9.424 : 8.497 : 3.333 ; sign changes of eps per period 4.67 ; fraction of t with eps>0 0.49 ; corr(eps,shear) -0.92 corr(eps,zeta) +0.93
+distance of the two eigenvectors, weight x^l: 3.2e-08, rates -0.01739 -0.01739
+sol 1 polar l 2 M 200 mode rate -0.01739 phase/pi 0.2947 residual of the eigenvector 1.0e-13
+  u-theta residual over 20 times: max-norm ratio: max 5.4e-08 median 9.3e-09 | L2 ratio: max 4.3e-08 median 5.1e-09 | pointwise ratio: max 1.2e-06 median 5.1e-08
+  section of C: rms eps : cone displacement zeta : shear part L J/4 : field p = 1 : 11.075 : 10.125 : 3.972 ; sign changes of eps per period 4.67 ; fraction of t with eps>0 0.49 ; corr(eps,shear) -0.95 corr(eps,zeta) +0.95
+distance of the two eigenvectors, weight x^l: 1.2e-06, rates -0.48104 -0.48104
+sol 1 polar l 3 M 200 mode rate -0.48104 phase/pi 0.3851 residual of the eigenvector 3.4e-13
+  u-theta residual over 20 times: max-norm ratio: max 4.4e-08 median 2.0e-08 | L2 ratio: max 2.8e-08 median 3.6e-09 | pointwise ratio: max 1.1e-06 median 4.4e-08
+  section of C: rms eps : cone displacement zeta : shear part L J/4 : field p = 1 : 14.029 : 13.421 : 5.075 ; sign changes of eps per period 7.33 ; fraction of t with eps>0 0.49 ; corr(eps,shear) -0.58 corr(eps,zeta) +0.63
+distance of the two eigenvectors, weight x^l: 2.0e-06, rates +0.60644 +0.60644
+sol 2 polar l 2 M 200 mode rate +0.60644 phase/pi 0.7590 residual of the eigenvector 2.1e-14
+  u-theta residual over 20 times: max-norm ratio: max 1.1e-04 median 6.4e-06 | L2 ratio: max 5.5e-05 median 4.1e-06 | pointwise ratio: max 7.5e-04 median 4.6e-05
+  section of C: rms eps : cone displacement zeta : shear part L J/4 : field p = 1 : 40.454 : 39.685 : 33.959 ; sign changes of eps per period 9.50 ; fraction of t with eps>0 0.49 ; corr(eps,shear) -0.76 corr(eps,zeta) +0.77
+distance of the two eigenvectors, weight x^l: 2.8e-05, rates +0.60644 +0.60644
+sol 2 polar l 2 M 260 mode rate +0.60644 phase/pi 0.7590 residual of the eigenvector 2.6e-14
+  u-theta residual over 20 times: max-norm ratio: max 2.9e-03 median 2.4e-05 | L2 ratio: max 2.5e-03 median 1.6e-05 | pointwise ratio: max 7.3e-02 median 2.2e-04
+  section of C: rms eps : cone displacement zeta : shear part L J/4 : field p = 1 : 40.448 : 39.679 : 33.952 ; sign changes of eps per period 9.50 ; fraction of t with eps>0 0.51 ; corr(eps,shear) -0.76 corr(eps,zeta) +0.77
+distance of the two eigenvectors, weight x^l: 2.0e-04, rates +0.27072 +0.27072
+sol 2 polar l 2 M 200 mode rate +0.27072 phase/pi 0.5365 residual of the eigenvector 4.0e-14
+  u-theta residual over 20 times: max-norm ratio: max 7.7e-05 median 5.6e-06 | L2 ratio: max 5.3e-05 median 4.0e-06 | pointwise ratio: max 2.2e-04 median 2.2e-05
+  section of C: rms eps : cone displacement zeta : shear part L J/4 : field p = 1 : 9.637 : 9.177 : 8.217 ; sign changes of eps per period 10.83 ; fraction of t with eps>0 0.50 ; corr(eps,shear) -0.42 corr(eps,zeta) +0.50
+distance of the two eigenvectors, weight x^l: 2.3e-03, rates +0.27066 +0.27071
+sol 2 polar l 2 M 260 mode rate +0.27071 phase/pi 0.5365 residual of the eigenvector 8.6e-14
+  u-theta residual over 20 times: max-norm ratio: max 3.3e-03 median 2.5e-05 | L2 ratio: max 3.1e-03 median 1.6e-05 | pointwise ratio: max 2.3e-02 median 6.7e-05
+  section of C: rms eps : cone displacement zeta : shear part L J/4 : field p = 1 : 9.636 : 9.175 : 8.215 ; sign changes of eps per period 10.83 ; fraction of t with eps>0 0.50 ; corr(eps,shear) -0.42 corr(eps,zeta) +0.50
+distance of the two eigenvectors, weight x^l: 2.7e-05, rates +0.47944 +0.47944
+sol 2 polar l 3 M 200 mode rate +0.47944 phase/pi 0.6329 residual of the eigenvector 8.9e-14
+  u-theta residual over 20 times: max-norm ratio: max 5.4e-05 median 4.0e-06 | L2 ratio: max 3.8e-05 median 2.1e-06 | pointwise ratio: max 6.2e-04 median 3.4e-05
+  section of C: rms eps : cone displacement zeta : shear part L J/4 : field p = 1 : 25.972 : 25.221 : 23.350 ; sign changes of eps per period 14.83 ; fraction of t with eps>0 0.50 ; corr(eps,shear) -0.74 corr(eps,zeta) +0.76
+distance of the two eigenvectors, weight x^l: 6.8e-05, rates +0.47946 +0.47944
+sol 2 polar l 3 M 260 mode rate +0.47944 phase/pi 0.6329 residual of the eigenvector 8.0e-14
+  u-theta residual over 20 times: max-norm ratio: max 1.0e-04 median 9.4e-06 | L2 ratio: max 5.8e-05 median 4.7e-06 | pointwise ratio: max 1.1e-03 median 8.2e-05
+  section of C: rms eps : cone displacement zeta : shear part L J/4 : field p = 1 : 25.957 : 25.206 : 23.335 ; sign changes of eps per period 14.83 ; fraction of t with eps>0 0.50 ; corr(eps,shear) -0.74 corr(eps,zeta) +0.76
+distance of the two eigenvectors, weight x^l: 1.0e-03, rates +0.26565 +0.26563
+sol 2 polar l 3 M 200 mode rate +0.26563 phase/pi 0.1750 residual of the eigenvector 2.0e-13
+  u-theta residual over 20 times: max-norm ratio: max 2.1e-05 median 4.2e-06 | L2 ratio: max 1.5e-05 median 1.4e-06 | pointwise ratio: max 1.1e-04 median 1.0e-05
+  section of C: rms eps : cone displacement zeta : shear part L J/4 : field p = 1 : 4.064 : 4.403 : 3.278 ; sign changes of eps per period 16.33 ; fraction of t with eps>0 0.50 ; corr(eps,shear) +0.44 corr(eps,zeta) -0.23
+distance of the two eigenvectors, weight x^l: 2.6e-03, rates +0.26563 +0.26563
+sol 2 polar l 3 M 260 mode rate +0.26563 phase/pi 0.1750 residual of the eigenvector 2.4e-13
+  u-theta residual over 20 times: max-norm ratio: max 4.5e-05 median 7.2e-06 | L2 ratio: max 2.8e-05 median 3.3e-06 | pointwise ratio: max 1.7e-04 median 2.4e-05
+  section of C: rms eps : cone displacement zeta : shear part L J/4 : field p = 1 : 4.065 : 4.403 : 3.279 ; sign changes of eps per period 16.33 ; fraction of t with eps>0 0.50 ; corr(eps,shear) +0.44 corr(eps,zeta) -0.23
+distance of the two eigenvectors, weight x^l: 1.1e-03, rates +0.38061 +0.38066
+sol 2 polar l 4 M 200 mode rate +0.38066 phase/pi 0.1142 residual of the eigenvector 2.9e-13
+  u-theta residual over 20 times: max-norm ratio: max 1.6e-04 median 2.2e-05 | L2 ratio: max 3.3e-05 median 2.6e-06 | pointwise ratio: max 2.0e-03 median 2.5e-04
+  section of C: rms eps : cone displacement zeta : shear part L J/4 : field p = 1 : 17.444 : 17.023 : 14.618 ; sign changes of eps per period 19.83 ; fraction of t with eps>0 0.50 ; corr(eps,shear) -0.40 corr(eps,zeta) +0.45
+distance of the two eigenvectors, weight x^l: 1.1e-03, rates +0.38068 +0.38065
+sol 2 polar l 4 M 260 mode rate +0.38065 phase/pi 0.1142 residual of the eigenvector 4.8e-13
+  u-theta residual over 20 times: max-norm ratio: max 1.3e-04 median 2.1e-05 | L2 ratio: max 5.4e-05 median 4.4e-06 | pointwise ratio: max 1.5e-03 median 1.8e-04
+  section of C: rms eps : cone displacement zeta : shear part L J/4 : field p = 1 : 17.442 : 17.019 : 14.615 ; sign changes of eps per period 19.83 ; fraction of t with eps>0 0.50 ; corr(eps,shear) -0.40 corr(eps,zeta) +0.45
+distance of the two eigenvectors, weight x^l: 1.9e-02, rates +0.22200 +0.22207
+sol 2 polar l 4 M 200 mode rate +0.22207 phase/pi 0.7420 residual of the eigenvector 7.8e-13
+  u-theta residual over 20 times: max-norm ratio: max 1.4e-04 median 1.2e-05 | L2 ratio: max 6.3e-06 median 1.3e-06 | pointwise ratio: max 7.0e-04 median 1.2e-04
+  section of C: rms eps : cone displacement zeta : shear part L J/4 : field p = 1 : 1.285 : 1.081 : 1.138 ; sign changes of eps per period 21.50 ; fraction of t with eps>0 0.50 ; corr(eps,shear) +0.24 corr(eps,zeta) +0.58
+distance of the two eigenvectors, weight x^l: 2.9e-02, rates +0.22206 +0.22207
+sol 2 polar l 4 M 260 mode rate +0.22207 phase/pi 0.7420 residual of the eigenvector 2.2e-12
+  u-theta residual over 20 times: max-norm ratio: max 3.7e-04 median 1.1e-05 | L2 ratio: max 1.2e-05 median 2.4e-06 | pointwise ratio: max 1.5e-03 median 8.4e-05
+  section of C: rms eps : cone displacement zeta : shear part L J/4 : field p = 1 : 1.282 : 1.080 : 1.135 ; sign changes of eps per period 21.50 ; fraction of t with eps>0 0.50 ; corr(eps,shear) +0.24 corr(eps,zeta) +0.58
+distance of the two eigenvectors, weight x^l: 1.3e-01, rates +0.76974 +0.77124
+sol 3 polar l 2 M 220 mode rate +0.77124 phase/pi 0.7311 residual of the eigenvector 3.6e-14
+  u-theta residual over 20 times: max-norm ratio: max 3.4e-02 median 1.3e-02 | L2 ratio: max 2.4e-02 median 6.8e-03 | pointwise ratio: max 1.4e-01 median 6.3e-02
+  section of C: rms eps : cone displacement zeta : shear part L J/4 : field p = 1 : 44.791 : 43.839 : 43.960 ; sign changes of eps per period 14.50 ; fraction of t with eps>0 0.50 ; corr(eps,shear) -0.95 corr(eps,zeta) +0.95
+distance of the two eigenvectors, weight x^l: 8.8e-02, rates +0.77360 +0.78627
+sol 3 polar l 2 M 280 mode rate +0.78627 phase/pi 0.6852 residual of the eigenvector 5.6e-14
+  u-theta residual over 20 times: max-norm ratio: max 2.0e+00 median 1.7e-01 | L2 ratio: max 1.4e+00 median 1.7e-01 | pointwise ratio: max 2.5e+00 median 1.0e+00
+  section of C: rms eps : cone displacement zeta : shear part L J/4 : field p = 1 : 45.074 : 44.121 : 44.290 ; sign changes of eps per period 15.33 ; fraction of t with eps>0 0.52 ; corr(eps,shear) -0.95 corr(eps,zeta) +0.95
+distance of the two eigenvectors, weight x^l: 3.8e-01, rates +0.85820 +0.85650
+sol 3 polar l 3 M 220 mode rate +0.85650 phase/pi 0.3981 residual of the eigenvector 1.8e-14
+  u-theta residual over 20 times: max-norm ratio: max 3.4e-01 median 2.1e-02 | L2 ratio: max 7.5e-03 median 2.7e-03 | pointwise ratio: max 3.4e-01 median 5.6e-02
+  section of C: rms eps : cone displacement zeta : shear part L J/4 : field p = 1 : 98.859 : 97.905 : 96.340 ; sign changes of eps per period 30.83 ; fraction of t with eps>0 0.51 ; corr(eps,shear) -0.95 corr(eps,zeta) +0.95
+distance of the two eigenvectors, weight x^l: 5.8e-01, rates +0.83436 +0.82944
+sol 3 polar l 3 M 280 mode rate +0.82944 phase/pi 0.0000 residual of the eigenvector 2.4e-14
+  u-theta residual over 20 times: max-norm ratio: max 2.0e-01 median 2.7e-02 | L2 ratio: max 1.6e-02 median 3.0e-03 | pointwise ratio: max 3.7e-01 median 4.4e-02
+  section of C: rms eps : cone displacement zeta : shear part L J/4 : field p = 1 : 96.929 : 95.975 : 94.833 ; sign changes of eps per period 40.00 ; fraction of t with eps>0 0.47 ; corr(eps,shear) -0.95 corr(eps,zeta) +0.96

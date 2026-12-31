@@ -1,0 +1,31 @@
+sign of D_n at c=1.01 max(G_n,T_n), steps .055/.04; "." = domain too short (n(1-a)H>X-2) ; columns beta=0 | .6 | .9, n=1,2,4,8,16
+path 0.4        r1 0.458/0.458 1-a 0.814 ess(0) 0.593  | + + + + . first n None | + + + + . first n None | + + + - . first n 8
+path 0.3        r1 0.250/0.250 1-a 0.888 ess(0) 0.556  | + + + + . first n None | + + + + . first n None | + + + + . first n None
+path 0.5        r1 0.729/0.729 1-a 0.736 ess(0) 0.632  | + + + + . first n None | + + - - . first n 4 | + + - - . first n 4
+path 0.6        r1 1.055/1.056 1-a 0.669 ess(0) 0.666  | + + - - - first n 4 | + - - - - first n 2 | + - - - - first n 2
+path 0.7        r1 1.423/1.426 1-a 0.625 ess(0) 0.688  | + - - - - first n 2 | - - - - - first n 1 | - - - - - first n 1
+path 0.9        r1 2.217/2.232 1-a 0.606 ess(0) 0.697  | - - - - - first n 1 | - - - - - first n 1 | - - - - - first n 1
+path 0.8        r1 1.816/1.823 1-a 0.606 ess(0) 0.697  | - - - - - first n 1 | - - - - - first n 1 | - - - - - first n 1
+path 0.95       r1 2.425/2.437 1-a 0.610 ess(0) 0.695  | - - - - - first n 1 | - - - - - first n 1 | - - - - - first n 1
+rough 8         r1 0.799/0.801 1-a 0.636 ess(0) 0.682  | + + + - . first n 8 | + - - - . first n 2 | + - - - . first n 2
+rough 1         r1 0.087/0.089 1-a 0.951 ess(0) 0.525  | + + + + . first n None | + + + + . first n None | + + + + . first n None
+rough 4         r1 0.487/0.500 1-a 0.848 ess(0) 0.576  | + + + + . first n None | + + + ? . first n None | + + + - . first n 8
+path 1          r1 2.660/2.641 1-a 0.615 ess(0) 0.692  | - - - - - first n 1 | - - - - - first n 1 | - - - - - first n 1
+rough 11        r1 1.283/1.284 1-a 0.517 ess(0) 0.741  | + - - - . first n 2 | - - - - . first n 1 | + - - - . first n 2
+rough 20        r1 0.874/0.874 1-a 0.641 ess(0) 0.680  | + + - - . first n 4 | + - - - . first n 2 | + - - - . first n 2
+rough 16        r1 0.481/0.492 1-a 0.833 ess(0) 0.584  | + + + + . first n None | + + + + . first n None | + + + - . first n 8
+rough 22        r1 1.487/1.526 1-a 0.648 ess(0) 0.676  | + - - - - first n 2 | + - - - - first n 2 | + - - - - first n 2
+rough 32        r1 0.855/0.855 1-a 0.636 ess(0) 0.682  | + + - - . first n 4 | + - - - . first n 2 | + - - - . first n 2
+rough 35        r1 1.481/1.480 1-a 0.473 ess(0) 0.764  | + - - - . first n 2 | + - - - . first n 2 | + - - - . first n 2
+long 3 1.8 0    r1 0.733/0.733 1-a 0.602 ess(0) 0.699  | + + + . . first n None | - - - . . first n 1 | + - - . . first n 2
+long 3 1.4 0    r1 0.472/0.472 1-a 0.748 ess(0) 0.626  | + + + . . first n None | + + - . . first n 4 | + - - . . first n 2
+long 3 1.8 .15  r1 0.803/0.803 1-a 0.568 ess(0) 0.716  | + + - . . first n 4 | - - - . . first n 1 | - - - . . first n 1
+long 4 1.4 0    r1 0.317/0.317 1-a 0.835 ess(0) 0.583  | + + . . . first n None | + + . . . first n None | + + . . . first n None
+css 0.2         r1 0.417/0.417 1-a 0.800 ess(0) 0.600  | + + + + + first n None | + + + + - first n 16 | + + + - - first n 8
+css 0.3         r1 0.607/0.607 1-a 0.700 ess(0) 0.650  | + + + + + first n None | + + - - - first n 4 | + + + - - first n 8
+long 4 1.8 0    r1 0.501/0.501 1-a 0.732 ess(0) 0.634  | + + . . . first n None | + - . . . first n 2 | + - . . . first n 2
+css 0.3333333333 r1 0.667/0.667 1-a 0.667 ess(0) 0.667  | + + + + + first n None | + - - - - first n 2 | + + - - - first n 4
+css 0.57613     r1 1.064/1.064 1-a 0.424 ess(0) 0.788  | - - - - - first n 1 | - - - - - first n 1 | + + - - - first n 4
+css 0.69688     r1 1.242/1.242 1-a 0.303 ess(0) 0.848  | - - - - - first n 1 | - - - - - first n 1 | + + - - - first n 4
+css 0.76559     r1 1.339/1.339 1-a 0.234 ess(0) 0.883  | - - - - - first n 1 | + - - - - first n 2 | + + - - - first n 4
+cases with D(-z)<=0 or sign D_n != sign D(z): 0

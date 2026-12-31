@@ -1,0 +1,3 @@
+gain 3  growth of energy per unit log scale 1  loss through N 2
+strain t*(tr k+sqrt6|S|) = 3
+largest p(1-p)<=1/4: slack = (u**2 - u - 1)**2/(4*(u**2 + u + 1)**2) , (u**2 + u - 1)**2/(4*(u**2 + u + 1)**2)

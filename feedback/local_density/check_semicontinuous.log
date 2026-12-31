@@ -1,0 +1,9 @@
+up scale 2^-4: 5% quantile -1.97  median 7.44
+up scale 2^-8: 5% quantile -2.09  median 29.57
+up scale 2^-12: 5% quantile -16.08  median 117.82
+up scale 2^-16: 5% quantile -98.10  median 456.91
+down scale 2^-4: 5% quantile -0.22  median 4.89
+down scale 2^-8: 5% quantile -1.18  median 22.04
+down scale 2^-12: 5% quantile -4.29  median 85.40
+down scale 2^-16: 5% quantile -10.72  median 337.93
+all assertions hold

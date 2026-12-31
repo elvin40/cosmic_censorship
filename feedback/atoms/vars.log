@@ -1,0 +1,18 @@
+321 increasing data: slope h' (sum)            min 0.366 max 1.000, negative 0, positive 160 of 160
+321 flux h'^2                                  min -1.000 max 1.000, negative 62, positive 75 of 137
+321 log h'                                     min 0.721 max 1.000, negative 0, positive 160 of 160
+321 log K in log h'                            min 0.416 max 13.207, negative 0, positive 160 of 160
+321 theta^2 (theta>=0)                         min 0.071 max 1.000, negative 0, positive 160 of 160
+321 theta (theta>=0)                           min 0.437 max 1.000, negative 0, positive 160 of 160
+321 K(int abs h')-K(h), rel                    min -0.009 max 9.000, negative 9, positive 151 of 160
+321 K(increasing rearrangement)-K(h), rel      min -0.979 max 9.000, negative 104, positive 54 of 160
+321 K(decreasing rearrangement)-K(h), rel      min -0.996 max 9.000, negative 123, positive 31 of 160
+641 increasing data: slope h' (sum)            min 0.366 max 1.000, negative 0, positive 160 of 160
+641 flux h'^2                                  min -1.000 max 1.000, negative 62, positive 75 of 137
+641 log h'                                     min 0.721 max 1.000, negative 0, positive 160 of 160
+641 log K in log h'                            min 0.416 max 13.208, negative 0, positive 160 of 160
+641 theta^2 (theta>=0)                         min 0.071 max 1.000, negative 0, positive 160 of 160
+641 theta (theta>=0)                           min 0.437 max 1.000, negative 0, positive 160 of 160
+641 K(int abs h')-K(h), rel                    min -0.008 max 9.000, negative 9, positive 151 of 160
+641 K(increasing rearrangement)-K(h), rel      min -0.979 max 9.000, negative 104, positive 54 of 160
+641 K(decreasing rearrangement)-K(h), rel      min -0.996 max 9.000, negative 123, positive 31 of 160

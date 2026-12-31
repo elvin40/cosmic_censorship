@@ -1,0 +1,28 @@
+candidates F0>0 109
+a1 a3 b3 Y th g0 g1 p = [-1.0493, -0.0245, -0.0052, 1.6021, 2.4192, 4.8934, -1.6151, 5.2347] | max_t b(h',h')=-0.798, min eig F0 = 0.488, max|L_1| 2.7
+   defects: L0h-h' 2.4e-15, L1h'-h'' 1.8e-07, law 1.8e-15
+   eps 0.00 multipliers [-1.e+00+0.j -2.e-05+0.j] rates [-0.     -3.4108]
+   eps 0.10 multipliers [-1.06273e+00+0.j -5.00000e-05+0.j] rates [ 0.0194 -3.1433]
+   eps 0.25 multipliers [-1.17812e+00+0.j -1.80000e-04+0.j] rates [ 0.0522 -2.7458]
+   eps 0.50 multipliers [-1.43827e+00+0.j -1.40000e-03+0.j] rates [ 0.1157 -2.0921]
+   eps 0.75 multipliers [-1.7129 +0.j -0.01118+0.j] rates [ 0.1713 -1.4305]
+   eps 0.90 multipliers [-1.61318+0.j -0.04587+0.j] rates [ 0.1522 -0.981 ]
+   eps 1.00 multipliers [-0.18222+0.j -1.     +0.j] rates [-0.5419  0.    ]
+a1 a3 b3 Y th g0 g1 p = [-0.5879, -0.0038, 0.036, 2.3509, 1.5149, 5.7507, -2.1029, 3.2448] | max_t b(h',h')=-1.232, min eig F0 = 0.209, max|L_1| 22.3
+   defects: L0h-h' 3.6e-15, L1h'-h'' 6.8e-07, law 4.6e-15
+   eps 0.00 multipliers [-1.+0.j -0.+0.j] rates [ 0.     -7.7377]
+   eps 0.10 multipliers [-1.11784+0.j  0.     +0.j] rates [ 0.0355 -7.0904]
+   eps 0.25 multipliers [-1.4102+0.j -0.    +0.j] rates [ 0.1094 -7.825 ]
+   eps 0.50 multipliers [-2.77764+0.j -0.     +0.j] rates [ 0.3252 -5.3915]
+   eps 0.75 multipliers [-1.004546e+01+0.j -2.000000e-05+0.j] rates [ 0.7344 -3.4194]
+   eps 0.90 multipliers [-2.538355e+01+0.j -7.600000e-04+0.j] rates [ 1.0294 -2.2854]
+   eps 1.00 multipliers [-0.38581+0.j -1.00001+0.j] rates [-0.3032  0.    ]
+a1 a3 b3 Y th g0 g1 p = [-0.8086, -0.0272, -0.0449, 1.3452, 2.8839, 4.2758, 2.5914, 2.027] | max_t b(h',h')=-1.068, min eig F0 = 0.496, max|L_1| 2.2
+   defects: L0h-h' 1.6e-15, L1h'-h'' 1.5e-07, law 1.9e-15
+   eps 0.00 multipliers [-1.0e+00+0.j -1.5e-04+0.j] rates [-0.     -2.8028]
+   eps 0.10 multipliers [-9.9197e-01+0.j -3.2000e-04+0.j] rates [-0.0026 -2.5567]
+   eps 0.25 multipliers [-0.95527+0.j -0.00106+0.j] rates [-0.0146 -2.1794]
+   eps 0.50 multipliers [-0.82721+0.j -0.00831+0.j] rates [-0.0604 -1.5249]
+   eps 0.75 multipliers [-0.66726+0.j -0.06973+0.j] rates [-0.1288 -0.8477]
+   eps 0.90 multipliers [-0.21491+0.j -0.68202+0.j] rates [-0.4894 -0.1218]
+   eps 1.00 multipliers [-0.31497+0.j -1.     +0.j] rates [-0.3677 -0.    ]

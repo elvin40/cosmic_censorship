@@ -1,0 +1,13 @@
+check 101 K4 sum 0.165799 evolution 0.167184; terms [-0.0249457   0.07917327  0.00273492  0.10883624]
+check 201 K4 sum 0.165716 evolution 0.166925; terms [-0.02492515  0.07913975  0.00274523  0.10875657]
+check 401 K4 sum 0.165685 evolution 0.166851; terms [-0.02491397  0.07912267  0.00275247  0.10872389]
+81 sin3 min eig of Hess (t1,t2,t3,t4,K4)/(K2 Hess K2): -6.980 0.667 -0.394 0.736 2.311
+81 osc min eig of Hess (t1,t2,t3,t4,K4)/(K2 Hess K2): -7.450 0.610 -0.410 1.521 2.695
+81 step min eig of Hess (t1,t2,t3,t4,K4)/(K2 Hess K2): -16.838 1.630 -0.736 -4.192 2.436
+81 edge min eig of Hess (t1,t2,t3,t4,K4)/(K2 Hess K2): -6.235 0.451 -0.472 0.460 2.082
+81 early min eig of Hess (t1,t2,t3,t4,K4)/(K2 Hess K2): -10.231 2.790 -0.540 -34.063 2.370
+161 sin3 min eig of Hess (t1,t2,t3,t4,K4)/(K2 Hess K2): -6.967 0.665 -0.393 0.737 2.309
+161 osc min eig of Hess (t1,t2,t3,t4,K4)/(K2 Hess K2): -7.432 0.607 -0.409 1.522 2.692
+161 step min eig of Hess (t1,t2,t3,t4,K4)/(K2 Hess K2): -16.766 1.630 -0.738 -4.197 2.438
+161 edge min eig of Hess (t1,t2,t3,t4,K4)/(K2 Hess K2): -6.239 0.448 -0.472 0.464 2.085
+161 early min eig of Hess (t1,t2,t3,t4,K4)/(K2 Hess K2): -10.040 2.791 -0.541 -34.085 2.373

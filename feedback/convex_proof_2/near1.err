@@ -1,0 +1,20 @@
+<repo>/feedback/convex_proof_2/near.py:17: RankWarning: Polyfit may be poorly conditioned
+  h=f(v+1e-300);t=EL.thr(v,h,1e-13);K=dn.run(v,h*t*(1-e))[2];i=np.nanargmax(K);p=np.polyfit(v[i-1:i+2]-v[i],K[i-1:i+2],2);c=v[i]-p[1]/2/p[0]
+<repo>/feedback/convex_proof_2/near.py:17: RankWarning: Polyfit may be poorly conditioned
+  h=f(v+1e-300);t=EL.thr(v,h,1e-13);K=dn.run(v,h*t*(1-e))[2];i=np.nanargmax(K);p=np.polyfit(v[i-1:i+2]-v[i],K[i-1:i+2],2);c=v[i]-p[1]/2/p[0]
+<repo>/feedback/convex_proof_2/near.py:17: RankWarning: Polyfit may be poorly conditioned
+  h=f(v+1e-300);t=EL.thr(v,h,1e-13);K=dn.run(v,h*t*(1-e))[2];i=np.nanargmax(K);p=np.polyfit(v[i-1:i+2]-v[i],K[i-1:i+2],2);c=v[i]-p[1]/2/p[0]
+<repo>/feedback/convex_proof_2/near.py:17: RankWarning: Polyfit may be poorly conditioned
+  h=f(v+1e-300);t=EL.thr(v,h,1e-13);K=dn.run(v,h*t*(1-e))[2];i=np.nanargmax(K);p=np.polyfit(v[i-1:i+2]-v[i],K[i-1:i+2],2);c=v[i]-p[1]/2/p[0]
+<repo>/feedback/convex_proof_2/near.py:17: RankWarning: Polyfit may be poorly conditioned
+  h=f(v+1e-300);t=EL.thr(v,h,1e-13);K=dn.run(v,h*t*(1-e))[2];i=np.nanargmax(K);p=np.polyfit(v[i-1:i+2]-v[i],K[i-1:i+2],2);c=v[i]-p[1]/2/p[0]
+<repo>/feedback/convex_proof_2/near.py:17: RankWarning: Polyfit may be poorly conditioned
+  h=f(v+1e-300);t=EL.thr(v,h,1e-13);K=dn.run(v,h*t*(1-e))[2];i=np.nanargmax(K);p=np.polyfit(v[i-1:i+2]-v[i],K[i-1:i+2],2);c=v[i]-p[1]/2/p[0]
+<repo>/feedback/convex_proof_2/near.py:17: RankWarning: Polyfit may be poorly conditioned
+  h=f(v+1e-300);t=EL.thr(v,h,1e-13);K=dn.run(v,h*t*(1-e))[2];i=np.nanargmax(K);p=np.polyfit(v[i-1:i+2]-v[i],K[i-1:i+2],2);c=v[i]-p[1]/2/p[0]
+<repo>/feedback/convex_proof_2/near.py:17: RankWarning: Polyfit may be poorly conditioned
+  h=f(v+1e-300);t=EL.thr(v,h,1e-13);K=dn.run(v,h*t*(1-e))[2];i=np.nanargmax(K);p=np.polyfit(v[i-1:i+2]-v[i],K[i-1:i+2],2);c=v[i]-p[1]/2/p[0]
+<repo>/feedback/convex_proof_2/near.py:17: RankWarning: Polyfit may be poorly conditioned
+  h=f(v+1e-300);t=EL.thr(v,h,1e-13);K=dn.run(v,h*t*(1-e))[2];i=np.nanargmax(K);p=np.polyfit(v[i-1:i+2]-v[i],K[i-1:i+2],2);c=v[i]-p[1]/2/p[0]
+<repo>/feedback/convex_proof_2/near.py:17: RankWarning: Polyfit may be poorly conditioned
+  h=f(v+1e-300);t=EL.thr(v,h,1e-13);K=dn.run(v,h*t*(1-e))[2];i=np.nanargmax(K);p=np.polyfit(v[i-1:i+2]-v[i],K[i-1:i+2],2);c=v[i]-p[1]/2/p[0]

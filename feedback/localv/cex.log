@@ -1,0 +1,32 @@
+P {'x': 0.9, 'B': 1.0, 's': 0.22, 'db': -35.0, 'eps': 6e-27, 'A': 1.7e-05, 'c': 0.0067} first cone, 1201 and 4801 points: -0.016587394409933738 -0.01655870054088266
+ N 601 all arrive True max|c| 1.7e-03 sup mu 0.4474 max K arrival 0.4499 min (V) rel -0.01640 labels with (V)<0: 0.006 min (V1) rel 0.0021 min Gn 1.4588
+    y/eps 1.03 v=1: (V) rel -0.01608 (V1) rel 0.3803 G 0.5913
+    y/eps 114 v=1: (V) rel -0.00538 (V1) rel 0.3592 G 0.6096
+    y/eps 1.05e+04 v=1: (V) rel 0.02056 (V1) rel 0.3525 G 0.6368
+    y/eps 9.68e+05 v=1: (V) rel 0.07143 (V1) rel 0.3748 G 0.6740
+ N 1201 all arrive True max|c| 9.7e-05 sup mu 0.4475 max K arrival 0.4500 min (V) rel -0.01649 labels with (V)<0: 0.006 min (V1) rel 0.0017 min Gn 1.3954
+    y/eps 1.03 v=1: (V) rel -0.01607 (V1) rel 0.3802 G 0.5914
+    y/eps 90.8 v=1: (V) rel -0.00619 (V1) rel 0.3600 G 0.6086
+    y/eps 1.05e+04 v=1: (V) rel 0.02066 (V1) rel 0.3525 G 0.6368
+    y/eps 9.68e+05 v=1: (V) rel 0.07160 (V1) rel 0.3749 G 0.6741
+ N 2401 all arrive True max|c| 6.2e-06 sup mu 0.4475 max K arrival 0.4500 min (V) rel -0.01652 labels with (V)<0: 0.006 min (V1) rel 0.0016 min Gn 1.3820
+    y/eps 1.03 v=1: (V) rel -0.01607 (V1) rel 0.3802 G 0.5914
+    y/eps 102 v=1: (V) rel -0.00576 (V1) rel 0.3595 G 0.6091
+    y/eps 1.05e+04 v=1: (V) rel 0.02067 (V1) rel 0.3525 G 0.6368
+    y/eps 9.68e+05 v=1: (V) rel 0.07161 (V1) rel 0.3749 G 0.6741
+Q {'x': 0.9, 'B': 1.0, 's': 0.22, 'db': -87.0, 'eps': 4e-59, 'A': 1.7e-05, 'c': 0.0067} first cone, 1201 and 4801 points: -0.02890459924455513 -0.028872199904476474
+ N 601 all arrive True max|c| 4.9e-02 sup mu 0.4451 max K arrival 0.4499 min (V) rel -0.02889 labels with (V)<0: 0.012 min (V1) rel 0.0020 min Gn 1.4694
+    y/eps 1.18 v=1: (V) rel -0.02889 (V1) rel 0.3802 G 0.5804
+    y/eps 74.6 v=1: (V) rel -0.02797 (V1) rel 0.3688 G 0.5854
+    y/eps 1.11e+04 v=1: (V) rel -0.02482 (V1) rel 0.3544 G 0.5936
+    y/eps 6.11e+05 v=1: (V) rel -0.02041 (V1) rel 0.3451 G 0.6011
+ N 1201 all arrive True max|c| 2.7e-03 sup mu 0.4474 max K arrival 0.4500 min (V) rel -0.02886 labels with (V)<0: 0.012 min (V1) rel 0.0017 min Gn 1.3978
+    y/eps 1.18 v=1: (V) rel -0.02882 (V1) rel 0.3768 G 0.5817
+    y/eps 123 v=1: (V) rel -0.02734 (V1) rel 0.3642 G 0.5877
+    y/eps 1.11e+04 v=1: (V) rel -0.02400 (V1) rel 0.3520 G 0.5953
+    y/eps 1.01e+06 v=1: (V) rel -0.01848 (V1) rel 0.3424 G 0.6039
+ N 2401 all arrive True max|c| 1.5e-04 sup mu 0.4475 max K arrival 0.4501 min (V) rel -0.02887 labels with (V)<0: 0.012 min (V1) rel 0.0016 min Gn 1.3826
+    y/eps 0.823 v=1: (V) rel -0.02884 (V1) rel 0.3773 G 0.5815
+    y/eps 95.9 v=1: (V) rel -0.02745 (V1) rel 0.3648 G 0.5874
+    y/eps 1.11e+04 v=1: (V) rel -0.02395 (V1) rel 0.3518 G 0.5954
+    y/eps 1.01e+06 v=1: (V) rel -0.01840 (V1) rel 0.3423 G 0.6040

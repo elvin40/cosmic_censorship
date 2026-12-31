@@ -1,0 +1,10 @@
+per.py window from 18: rate min 0.00889 mean 0.82753
+per.py window from 30: rate min 0.00283 mean 0.81463
+per.py window from 45: rate min 0.00239 mean 0.81303
+per.py window from 60: rate min 0.00235 mean 0.81293
+evolution phase 0.0 3201 trapped: label 1.47990 r 0.041812 (t=3.17) center label 0.2984 err 2e-03
+evolution phase 0.0 6401 trapped: label 1.48255 r 0.041915 (t=3.17) center label 0.2984 err 2e-04
+evolution phase 0.0 9601 trapped: label 1.48265 r 0.041922 (t=3.17) center label 0.2984 err 6e-05
+evolution phase 0.5 3201 trapped: label 0.82359 r 0.009617 (t=4.64) center label 0.0452 err 2e-03
+evolution phase 0.5 6401 trapped: label 0.97392 r 0.007929 (t=4.84) center label 0.0496 err 1e-04
+evolution phase 0.5 9601 trapped: label 1.14393 r 0.008257 (t=4.80) center label 0.0498 err 2e-05

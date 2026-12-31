@@ -1,0 +1,14 @@
+../crit_run_200_0.35_3.0.npz u* 2.792084895109297 echo half periods [1.2488 1.6457 1.7207 1.7222 1.7238 1.7229 1.7141] R/rc 1.26..14.47
+   t0 6.92 <a> 0.3965 <a theta0> 0.0689 mu(C) 0.215..0.338 theta0 -0.413..0.468 | max mu inside 0.5328 outside 0.3377
+   t0 8.64 <a> 0.4085 <a theta0> -0.0791 mu(C) 0.221..0.344 theta0 -0.477..0.403 | max mu inside 0.5328 outside 0.3428
+   t0 10.36 <a> 0.4409 <a theta0> 0.1059 mu(C) 0.224..0.361 theta0 -0.371..0.503 | max mu inside 0.5289 outside 0.3601
+   T 10.86 coefficient (out,in), residual, max|theta|: deg 8: 3.1e-05 2.7e-05 6e-06 0.66 | deg 12: 4.5e-05 2.4e-05 4e-06 0.66 | deg 16: 4.0e-05 2.3e-05 3e-06 0.66 | control, add 1e-3 outside: 1.038e-03 2.4e-05
+   T 11.54 coefficient (out,in), residual, max|theta|: deg 8: 5.7e-05 3.2e-05 5e-06 0.59 | deg 12: 2.6e-05 4.7e-05 4e-06 0.59 | deg 16: 2.4e-05 4.0e-05 4e-06 0.59 | control, add 1e-3 outside: 9.818e-04 4.7e-05
+   T 12.16 coefficient (out,in), residual, max|theta|: deg 8: 2.2e-05 6.3e-05 8e-06 0.38 | deg 12: 3.6e-05 4.0e-05 5e-06 0.38 | deg 16: 9.9e-06 2.2e-06 8e-07 0.38 | control, add 1e-3 outside: 9.769e-04 4.0e-05
+../crit_run_200_0.6_3.5.npz u* 3.5691434595607614 echo half periods [1.239  1.6378 1.7213 1.7229 1.7224 1.7217 1.7149] R/rc 1.04..14.21
+   t0 6.44 <a> 0.3967 <a theta0> 0.0625 mu(C) 0.216..0.339 theta0 -0.432..0.469 | max mu inside 0.5326 outside 0.3378
+   t0 8.16 <a> 0.4105 <a theta0> -0.0731 mu(C) 0.222..0.345 theta0 -0.479..0.431 | max mu inside 0.5320 outside 0.3447
+   t0 9.88 <a> 0.4526 <a theta0> 0.1097 mu(C) 0.225..0.365 theta0 -0.373..0.509 | max mu inside 0.5290 outside 0.3648
+   T 10.36 coefficient (out,in), residual, max|theta|: deg 8: 2.1e-05 3.1e-05 1e-05 0.67 | deg 12: 5.8e-05 3.1e-05 8e-06 0.67 | deg 16: 7.1e-05 2.0e-05 5e-06 0.67 | control, add 1e-3 outside: 1.057e-03 3.1e-05
+   T 11.02 coefficient (out,in), residual, max|theta|: deg 8: 6.8e-05 1.8e-05 6e-06 0.61 | deg 12: 4.5e-05 5.3e-05 4e-06 0.61 | deg 16: 3.4e-05 5.6e-05 5e-06 0.61 | control, add 1e-3 outside: 1.000e-03 5.3e-05
+   T 11.65 coefficient (out,in), residual, max|theta|: deg 8: 2.7e-05 8.9e-05 1e-05 0.38 | deg 12: 1.5e-05 3.6e-05 3e-06 0.38 | deg 16: 1.3e-05 1.8e-05 2e-06 0.38 | control, add 1e-3 outside: 1.014e-03 3.6e-05

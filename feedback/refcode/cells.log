@@ -1,0 +1,7 @@
+dn first cone, cells 1-5 [1.5    1.125  1.0556 1.0313 1.02  ] | 2 rays [1.5] 3 rays [1.5   1.125] 4 rays [1.5    1.125  1.0556]
+ratio/core first cone, cells 1-5 [1.5    1.125  1.0556 1.0313 1.02  ] | 2 rays [1.5] 3 rays [1.5   1.125] 4 rays [1.5    1.125  1.0556]
+s4 first cone, cells 1-5 [1. 1. 1. 1. 1.] | 2 rays [1.5] 3 rays [1. 1.] 4 rays [1. 1. 1.]
+scan/ev (geom; also red, lead/ev4) [0.75   0.9375 0.9722 0.9844 0.99  ] 1 ray off center [0.] 2 [0.75   0.9375]
+strong data slope*cell 3: max mu dn (2 rays) 0.3377, ev (2 rays off center) first sphere 0.3377 max 0.7301
+strong data slope*cell 10: max mu dn (2 rays) 0.5000, ev (2 rays off center) first sphere 0.5000 max 0.7500
+strong data slope*cell 100: max mu dn (2 rays) nan, ev (2 rays off center) first sphere nan max nan

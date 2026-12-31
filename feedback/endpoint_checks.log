@@ -1,0 +1,15 @@
+te=0.001 k2=0.02 A_inf=0.93913  D(-1) numeric=1.80085 formula=1.79672
+te=0.0001 k2=0.02 A_inf=0.93913  D(-1) numeric=1.79746 formula=1.79672
+te=1e-05 k2=0.02 A_inf=0.93913  D(-1) numeric=1.79690 formula=1.79672
+te=0.001 k2=0.1 A_inf=0.73158  D(-1) numeric=1.13996 formula=1.12819
+te=0.0001 k2=0.1 A_inf=0.73158  D(-1) numeric=1.13010 formula=1.12819
+te=1e-05 k2=0.1 A_inf=0.73158  D(-1) numeric=1.12850 formula=1.12819
+te=0.001 k2=0.2 A_inf=0.53624  D(-1) numeric=0.55280 formula=0.53764
+te=0.0001 k2=0.2 A_inf=0.53624  D(-1) numeric=0.54048 formula=0.53764
+te=1e-05 k2=0.2 A_inf=0.53624  D(-1) numeric=0.53817 formula=0.53764
+te=0.001 k2=0.3 A_inf=0.39261  D(-1) numeric=0.14328 formula=0.11933
+te=0.0001 k2=0.3 A_inf=0.39261  D(-1) numeric=0.12577 formula=0.11933
+te=1e-05 k2=0.3 A_inf=0.39261  D(-1) numeric=0.12107 formula=0.11933
+te=0.001 k2=0.33 A_inf=0.35729  D(-1) numeric=0.04248 formula=0.01178
+te=0.0001 k2=0.33 A_inf=0.35729  D(-1) numeric=0.02131 formula=0.01178
+te=1e-05 k2=0.33 A_inf=0.35729  D(-1) numeric=0.01475 formula=0.01178

@@ -1,0 +1,14 @@
+metric exp(-1 l/2): nonzero Ricci components with (2)-(5): []
+metric exp(+1 l/2): nonzero Ricci components with (2)-(5): [(0, 0, -exp(2*P(t, theta))*Derivative(Q(t, theta), t)**2 - Derivative(P(t, theta), t)**2), (0, 1, -exp(2*P(t, theta))*Derivative(Q(t, theta), t)*Derivative(Q(t, theta), theta) - Derivative(P(t, theta), t)*Derivative(P(t, theta), theta)), (1, 1, -exp(2*P(t, theta))*Derivative(Q(t, theta), theta)**2 - Derivative(P(t, theta), theta)**2)]
+d_h l_t - d_t l_h = (2/t)(P_h E2 + e^{2P} Q_h E3): True
+GE integrable iff (3): True
+e12' = d/dtheta e12: True
+(A,B) solves (2),(3): True True
+(P,Q) residuals of (2),(3): ['2.33e-61', '2.92e-61']
+tau | sqrtK, pot at theta=0, t, 4t | pot*e^{tau} at 4t | sqrtK, pot at t^(1/2), 0.05
+5 ('1.5089', '0.0') ('1.50216', '0.006912') ('1.4108', '0.09155') 13.5875 ('1.0034', '0.2634') ('1.23571', '0.2067')
+10 ('1.50006', '0.0') ('1.50002', '4.541e-5') ('1.49933', '0.0007255') 15.9811 ('1.00002', '0.2501') ('0.517835', '0.01753')
+20 ('1.5', '0.0') ('1.5', '2.061e-9') ('1.5', '3.298e-8') 16.0 ('1.0', '0.25') ('0.500001', '8.245e-7')
+40 ('1.5', '0.0') ('1.5', '4.248e-18') ('1.5', '6.797e-17') 16.0 ('1.0', '0.25') ('0.5', '1.699e-15')
+e^{2P1}Q1_tau = 2 b a_tau + b_tau - e^{2a} b^2 b_tau: True
+period of Q for q=sin, v=1/2, r=0: 0

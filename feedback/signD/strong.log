@@ -1,0 +1,26 @@
+{'name': 'long 0.5 2 0', 'd': 0.025, 'stat': 'ok', 'a': np.float64(0.194), 'CE': np.float64(1.419), 'supmu': np.float64(0.514), 'M': 2.0, 'r1': 4.933, 'arg': 0.0, 'lamQ': 3.293, 'lamh': 2.593, 'mincone': 0.164}
+{'name': 'long 0.5 2.4 0', 'd': 0.025, 'stat': 'ok', 'a': np.float64(0.192), 'CE': np.float64(9.271), 'supmu': np.float64(0.872), 'M': 2.4, 'r1': 7.171, 'arg': 3.142, 'lamQ': 2.49, 'lamh': 2.477, 'mincone': 0.167}
+{'name': 'long 0.5 3 0', 'd': 0.025, 'stat': 'ok', 'a': np.float64(0.207), 'CE': np.float64(1220.036), 'supmu': np.float64(0.829), 'M': 3.0, 'r1': 56.319, 'arg': 0.0, 'lamQ': -10763178839583.838, 'lamh': -3.649, 'mincone': 0.155}
+{'name': 'long 1 4 0', 'd': 0.025, 'stat': 'ok', 'a': np.float64(0.375), 'CE': np.float64(5.118), 'supmu': np.float64(0.898), 'M': 4.0, 'r1': 7.052, 'arg': 0.0, 'lamQ': 3.063, 'lamh': 2.66, 'mincone': 0.243}
+<repo>/feedback/barrier/gen.py:48: RuntimeWarning: invalid value encountered in add
+  a,b,c=l0[0]+ep*l0[1],lm[0]+ep*lm[1],l1[0]+ep*l1[1]; Y=P[j]; k1=a@Y; k2=b@(Y+dt/2*k1); k3=b@(Y+dt/2*k2); k4=c@(Y+dt*k3); P[j]=Y+dt/6*(k1+2*k2+2*k3+k4)
+{'name': 'long 1 3 0', 'd': 0.025, 'stat': 'ok', 'a': np.float64(0.37), 'CE': np.float64(2.557), 'supmu': np.float64(0.681), 'M': 3.0, 'r1': 4.216, 'arg': 3.142, 'lamQ': 2.907, 'lamh': 2.576, 'mincone': 0.262}
+{'name': 'long 1 2.4 0', 'd': 0.025, 'stat': 'ok', 'a': np.float64(0.372), 'CE': np.float64(1.197), 'supmu': np.float64(0.526), 'M': 2.4, 'r1': 3.614, 'arg': 0.0, 'lamQ': 3.307, 'lamh': 2.725, 'mincone': 0.262}
+{'name': 'long 2 4 0', 'd': 0.025, 'stat': "LinAlgError('Array must not contain infs or NaNs')"}
+{'name': 'long 2 2.4 0', 'd': 0.025, 'stat': 'ok', 'a': np.float64(0.629), 'CE': np.float64(0.975), 'supmu': np.float64(0.516), 'M': 2.4, 'r1': 1.86, 'arg': 0.0, 'lamQ': 2.811, 'lamh': 2.222, 'mincone': 0.332}
+{'name': 'long 2 2 0.4', 'd': 0.025, 'stat': 'ok', 'a': np.float64(0.617), 'CE': np.float64(1.004), 'supmu': np.float64(0.526), 'M': 2.758, 'r1': 1.964, 'arg': 0.0, 'lamQ': 2.963, 'lamh': 2.152, 'mincone': 0.342}
+{'name': 'long 2 3 0', 'd': 0.025, 'stat': 'ok', 'a': np.float64(0.627), 'CE': np.float64(1.08), 'supmu': np.float64(0.53), 'M': 3.0, 'r1': 2.523, 'arg': 0.0, 'lamQ': 3.273, 'lamh': 2.991, 'mincone': 0.347}
+{'name': 'long 3 2.4 0', 'd': 0.025, 'stat': 'ok', 'a': np.float64(0.614), 'CE': np.float64(0.829), 'supmu': np.float64(0.488), 'M': 2.4, 'r1': 1.179, 'arg': 0.0, 'lamQ': 1.591, 'lamh': 1.134, 'mincone': 0.203}
+{'name': 'long 3 3 0', 'd': 0.025, 'stat': 'ok', 'a': np.float64(0.729), 'CE': np.float64(0.942), 'supmu': np.float64(0.52), 'M': 3.0, 'r1': 1.656, 'arg': 0.0, 'lamQ': 2.678, 'lamh': 2.096, 'mincone': 0.297}
+{'name': 'long 0.5 2 0', 'd': 0.017, 'stat': 'ok', 'a': np.float64(0.195), 'CE': np.float64(1.414), 'supmu': np.float64(0.517), 'M': 2.0, 'r1': 5.073, 'arg': 0.0, 'lamQ': 3.274, 'lamh': 2.652, 'mincone': 0.164}
+{'name': 'long 0.5 3 0', 'd': 0.017, 'stat': 'ok', 'a': np.float64(0.203), 'CE': np.float64(14.896), 'supmu': np.float64(0.731), 'M': 3.0, 'r1': 91.885, 'arg': 3.142, 'lamQ': 1.763, 'lamh': -421.536, 'mincone': 0.17}
+{'name': 'long 1 4 0', 'd': 0.017, 'stat': 'ok', 'a': np.float64(0.379), 'CE': np.float64(62.719), 'supmu': np.float64(0.854), 'M': 4.0, 'r1': 191.439, 'arg': 0.0, 'lamQ': 179.23, 'lamh': 2.269, 'mincone': 0.248}
+{'name': 'long 0.5 2.4 0', 'd': 0.017, 'stat': 'ok', 'a': np.float64(0.193), 'CE': np.float64(1.643), 'supmu': np.float64(0.534), 'M': 2.4, 'r1': 5.879, 'arg': 0.0, 'lamQ': 2.564, 'lamh': 2.186, 'mincone': 0.162}
+{'name': 'long 1 3 0', 'd': 0.017, 'stat': 'ok', 'a': np.float64(0.371), 'CE': np.float64(1.346), 'supmu': np.float64(0.533), 'M': 3.0, 'r1': 4.78, 'arg': 0.0, 'lamQ': 3.049, 'lamh': 2.558, 'mincone': 0.258}
+{'name': 'long 1 2.4 0', 'd': 0.017, 'stat': 'ok', 'a': np.float64(0.373), 'CE': np.float64(1.2), 'supmu': np.float64(0.527), 'M': 2.4, 'r1': 3.59, 'arg': 0.0, 'lamQ': 3.298, 'lamh': 2.731, 'mincone': 0.262}
+{'name': 'long 2 4 0', 'd': 0.017, 'stat': 'ok', 'a': np.float64(0.618), 'CE': np.float64(1.338), 'supmu': np.float64(0.535), 'M': 4.0, 'r1': 4.211, 'arg': 0.0, 'lamQ': 3.124, 'lamh': 3.207, 'mincone': 0.322}
+{'name': 'long 2 2.4 0', 'd': 0.017, 'stat': 'ok', 'a': np.float64(0.629), 'CE': np.float64(0.975), 'supmu': np.float64(0.516), 'M': 2.4, 'r1': 1.86, 'arg': 0.0, 'lamQ': 2.812, 'lamh': 2.222, 'mincone': 0.332}
+{'name': 'long 2 2 0.4', 'd': 0.017, 'stat': 'ok', 'a': np.float64(0.617), 'CE': np.float64(1.004), 'supmu': np.float64(0.526), 'M': 2.758, 'r1': 1.961, 'arg': 0.0, 'lamQ': 2.962, 'lamh': 2.152, 'mincone': 0.342}
+{'name': 'long 2 3 0', 'd': 0.017, 'stat': 'ok', 'a': np.float64(0.627), 'CE': np.float64(1.08), 'supmu': np.float64(0.53), 'M': 3.0, 'r1': 2.533, 'arg': 0.0, 'lamQ': 3.271, 'lamh': 2.991, 'mincone': 0.347}
+{'name': 'long 3 2.4 0', 'd': 0.017, 'stat': 'ok', 'a': np.float64(0.614), 'CE': np.float64(0.829), 'supmu': np.float64(0.488), 'M': 2.4, 'r1': 1.179, 'arg': 0.0, 'lamQ': 1.591, 'lamh': 1.134, 'mincone': 0.203}
+{'name': 'long 3 3 0', 'd': 0.017, 'stat': 'ok', 'a': np.float64(0.729), 'CE': np.float64(0.942), 'supmu': np.float64(0.52), 'M': 3.0, 'r1': 1.656, 'arg': 0.0, 'lamQ': 2.679, 'lamh': 2.096, 'mincone': 0.297}

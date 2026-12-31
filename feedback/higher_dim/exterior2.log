@@ -1,0 +1,16 @@
+cT -0.217635 N 40 X/xc 1.15 step 1e-12 zeta_X 0.5174 | y_end 0.000100 y_max 1.2841 zeta_end 0.50001280 trapped
+cT -0.217635 N 40 X/xc 1.30 step 8e-13 zeta_X 0.5318 | y_end 0.000100 y_max 1.1454 zeta_end 0.50001280 trapped
+cT -0.217635 N 55 X/xc 1.15 step 5e-13 zeta_X 0.5174 | y_end 0.000100 y_max 1.2841 zeta_end 0.50001280 trapped
+cT -0.217635 N 55 X/xc 1.30 step 4e-12 zeta_X 0.5318 | y_end 0.000100 y_max 1.1454 zeta_end 0.50001280 trapped
+cT -12.7885 N 60 X/xc 1.15 step 2e-11 zeta_X 0.5175 | y_end 0.000100 y_max 13.6055 zeta_end 0.50000029 trapped
+cT -12.7885 N 60 X/xc 1.30 step 6e-12 zeta_X 0.5327 | y_end 0.000100 y_max 13.6059 zeta_end 0.50000029 trapped
+cT -12.7885 N 80 X/xc 1.15 step 3e-11 zeta_X 0.5175 | y_end 0.000100 y_max 13.6055 zeta_end 0.50000029 trapped
+cT -12.7885 N 80 X/xc 1.30 step 4e-11 zeta_X 0.5327 | y_end 0.000100 y_max 13.6059 zeta_end 0.50000029 trapped
+cT -336.042 N 80 X/xc 1.15 step 5e-11 zeta_X 0.5175 | y_end 1.078111 y_max 1.3331 zeta_end 1.00000000 naked
+cT -336.042 N 80 X/xc 1.30 step 6e-12 zeta_X 0.5327 | y_end 1.078111 y_max 1.3324 zeta_end 1.00000000 naked
+cT -336.042 N 100 X/xc 1.15 step 8e-11 zeta_X 0.5175 | y_end 1.078111 y_max 1.3331 zeta_end 1.00000000 naked
+cT -336.042 N 100 X/xc 1.30 step 1e-11 zeta_X 0.5327 | y_end 1.078111 y_max 1.3324 zeta_end 1.00000000 naked
+cT -8628.4 N 100 X/xc 1.15 step 8e-11 zeta_X 0.5174 | y_end 1.361956 y_max 1.3620 zeta_end 1.00000000 naked
+cT -8628.4 N 100 X/xc 1.30 step 3e-07 zeta_X 0.5327 | y_end 1.361956 y_max 1.3620 zeta_end 1.00000000 naked
+cT -8628.4 N 120 X/xc 1.15 step 5e-07 zeta_X 0.5174 | y_end 1.361956 y_max 1.3620 zeta_end 1.00000000 naked
+cT -8628.4 N 120 X/xc 1.30 step 4e-07 zeta_X 0.5327 | y_end 1.361956 y_max 1.3620 zeta_end 1.00000000 naked

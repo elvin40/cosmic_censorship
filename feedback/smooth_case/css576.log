@@ -1,0 +1,60 @@
+N 32 Newton residual 4.1e-12 step 7.7e-12
+start 0.3333: k^2=0.333333 mu(cone)=0.2500 max mu 0.2500
+   eigenvalues [ 1.    +0.j      0.    +0.j     -1.221 +0.j     -1.6   -0.2203j
+ -1.6   +0.2203j -2.3441-1.1506j -2.3441+1.1506j]
+   h_x      min/max|.| +0.0393 max/max|.| +1.0000
+   h_xx     min/max|.| +0.0026 max/max|.| +1.0000
+   d_u h    min/max|.| +0.0357 max/max|.| +1.0000
+   d_u h_x  min/max|.| +0.0023 max/max|.| +1.0000
+   d_u mu   min/max|.| +0.0000 max/max|.| +1.0000
+   E        min/max|.| -0.0031 max/max|.| +1.0000
+N 32 Newton residual 5.0e-12 step 9.4e-12
+start 0.5761: k^2=0.576123 mu(cone)=0.3655 max mu 0.3655
+   eigenvalues [ 1.0639+0.j      1.    +0.j      0.    +0.j     -0.5808+0.j
+ -0.7494+0.j     -1.155 -0.7033j -1.155 +0.7033j]
+   h_x      min/max|.| -1.0000 max/max|.| +0.6299
+   h_xx     min/max|.| -1.0000 max/max|.| +0.0421
+   d_u h    min/max|.| -1.0000 max/max|.| +0.7029
+   d_u h_x  min/max|.| -1.0000 max/max|.| +0.0461
+   d_u mu   min/max|.| +0.0000 max/max|.| +1.0000
+   E        min/max|.| +0.0000 max/max|.| +1.0000
+N 48 Newton residual 2.3e-12 step 4.4e-12
+start 0.3333: k^2=0.333333 mu(cone)=0.2500 max mu 0.2500
+   eigenvalues [ 1.    +0.j     -0.    +0.j     -1.3272+0.j     -1.3398+0.j
+ -2.4431+0.j     -2.7931-0.4671j -2.7931+0.4671j]
+   h_x      min/max|.| +0.0393 max/max|.| +1.0000
+   h_xx     min/max|.| +0.0026 max/max|.| +1.0000
+   d_u h    min/max|.| +0.0357 max/max|.| +1.0000
+   d_u h_x  min/max|.| +0.0023 max/max|.| +1.0000
+   d_u mu   min/max|.| +0.0000 max/max|.| +1.0000
+   E        min/max|.| -0.0011 max/max|.| +1.0000
+N 48 Newton residual 3.0e-12 step 3.6e-12
+start 0.5761: k^2=0.576132 mu(cone)=0.3655 max mu 0.3655
+   eigenvalues [ 1.064 +0.j      1.    +0.j     -0.    +0.j     -0.5199+0.j
+ -1.266 +0.j     -1.4113-0.3497j -1.4113+0.3497j]
+   h_x      min/max|.| -1.0000 max/max|.| +0.6320
+   h_xx     min/max|.| -1.0000 max/max|.| +0.0424
+   d_u h    min/max|.| -1.0000 max/max|.| +0.7132
+   d_u h_x  min/max|.| -1.0000 max/max|.| +0.0471
+   d_u mu   min/max|.| +0.0000 max/max|.| +1.0000
+   E        min/max|.| +0.0000 max/max|.| +1.0000
+N 64 Newton residual 4.6e-12 step 8.8e-12
+start 0.3333: k^2=0.333333 mu(cone)=0.2500 max mu 0.2500
+   eigenvalues [ 1.    +0.j      0.    +0.j     -1.3333+0.0005j -1.3333-0.0005j
+ -2.6622-0.0384j -2.6622+0.0384j -3.5842-0.3979j]
+   h_x      min/max|.| +0.0393 max/max|.| +1.0000
+   h_xx     min/max|.| +0.0026 max/max|.| +1.0000
+   d_u h    min/max|.| +0.0357 max/max|.| +1.0000
+   d_u h_x  min/max|.| +0.0023 max/max|.| +1.0000
+   d_u mu   min/max|.| +0.0000 max/max|.| +1.0000
+   E        min/max|.| -1.0000 max/max|.| +0.0205
+N 64 Newton residual 2.1e-12 step 3.2e-12
+start 0.5761: k^2=0.576132 mu(cone)=0.3655 max mu 0.3655
+   eigenvalues [ 1.064 +0.j      1.    +0.j     -0.    +0.j     -0.5198+0.j
+ -1.4135-0.1549j -1.4135+0.1549j -1.7883+0.j    ]
+   h_x      min/max|.| -1.0000 max/max|.| +0.6316
+   h_xx     min/max|.| -1.0000 max/max|.| +0.0424
+   d_u h    min/max|.| -1.0000 max/max|.| +0.7138
+   d_u h_x  min/max|.| -1.0000 max/max|.| +0.0473
+   d_u mu   min/max|.| +0.0000 max/max|.| +1.0000
+   E        min/max|.| +0.0000 max/max|.| +1.0000

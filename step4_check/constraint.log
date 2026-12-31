@@ -1,0 +1,7 @@
+u-theta residual expression: -L*Derivative(J(u, r), u)/4 + r**2*exp(-2*be(u, r))*Derivative(U(u, r), r)*Derivative(be(u, r), u) - r**2*exp(-2*be(u, r))*Derivative(U(u, r), r, u)/2 - r*V(u, r)*exp(-2*be(u, r))*Derivative(U(u, r), r)*Derivative(be(u, r), r) + r*V(u, r)*exp(-2*be(u, r))*Derivative(U(u, r), (r, 2))/2 + U(u, r)*exp(-2*be(u, r))*Derivative(V(u, r), r) + 2*V(u, r)*exp(-2*be(u, r))*Derivative(U(u, r), r) - 2*p(u, r)*Derivative(ph(u, r), u) + Derivative(J(u, r), u)/2 - Derivative(b(u, r), u) + v(u, r)*Derivative(be(u, r), r)/r + Derivative(v(u, r), r)/(2*r) - v(u, r)/(2*r**2)
+h=0.04 data=p max|residual|/max|largest term| on .2<x/xc<.9: 3.14e-01
+h=0.04 data=J max|residual|/max|largest term| on .2<x/xc<.9: 3.19e-02
+h=0.02 data=p max|residual|/max|largest term| on .2<x/xc<.9: 7.81e-02
+h=0.02 data=J max|residual|/max|largest term| on .2<x/xc<.9: 1.98e-04
+h=0.01 data=p max|residual|/max|largest term| on .2<x/xc<.9: 1.70e-02
+h=0.01 data=J max|residual|/max|largest term| on .2<x/xc<.9: 6.79e-06

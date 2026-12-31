@@ -1,0 +1,24 @@
+pulse .7/.2 0.9 0.02 400 dust averaged over packet: ratio 11.2532
+pulse .7/.2 0.9 0.02 800 dust averaged over packet: ratio 11.5541
+pulse .7/.2 0.9 0.1 400 dust averaged over packet: ratio 11.8662
+pulse .7/.2 0.9 0.1 800 dust averaged over packet: ratio 11.9645
+pulse .7/.2 0.99 0.02 400 dust averaged over packet: ratio 133.2704
+pulse .7/.2 0.99 0.02 800 dust averaged over packet: ratio 137.9757
+pulse .7/.2 0.99 0.1 400 dust averaged over packet: ratio 140.8918
+pulse .7/.2 0.99 0.1 800 dust averaged over packet: ratio 143.3446
+pulse .35/.12 0.9 0.02 400 dust averaged over packet: ratio 12.2719
+pulse .35/.12 0.9 0.02 800 dust averaged over packet: ratio 12.6212
+pulse .35/.12 0.9 0.1 400 dust averaged over packet: ratio 13.7442
+pulse .35/.12 0.9 0.1 800 dust averaged over packet: ratio 13.8428
+pulse .35/.12 0.99 0.02 400 dust averaged over packet: ratio 155.9151
+pulse .35/.12 0.99 0.02 800 dust averaged over packet: ratio 160.3871
+pulse .35/.12 0.99 0.1 400 dust averaged over packet: ratio 178.9865
+pulse .35/.12 0.99 0.1 800 dust averaged over packet: ratio 180.3277
+osc 0.9 0.02 400 dust averaged over packet: ratio 18.5774
+osc 0.9 0.02 800 dust averaged over packet: ratio 19.1344
+osc 0.9 0.1 400 dust averaged over packet: ratio 18.6543
+osc 0.9 0.1 800 dust averaged over packet: ratio 18.7829
+osc 0.99 0.02 400 dust averaged over packet: ratio 286.0643
+osc 0.99 0.02 800 dust averaged over packet: ratio 296.1376
+osc 0.99 0.1 400 dust averaged over packet: ratio 284.4950
+osc 0.99 0.1 800 dust averaged over packet: ratio 287.7363

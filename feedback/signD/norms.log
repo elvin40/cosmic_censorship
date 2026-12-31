@@ -1,0 +1,21 @@
+<repo>/feedback/signD/norms.py:39: OptimizeWarning: Unknown solver options: xatol, fatol
+  y0=best[1][idx]+rng.normal(size=len(idx))*(.4 if it%2 else 0); r=minimize(lambda y:q.val(full(y)),y0,method='Nelder-Mead' if it%2==0 else 'Powell',options=dict(maxfev=900,xatol=1e-3,fatol=1e-4))
+<repo>/feedback/signD/norms.py:39: OptimizeWarning: Unknown solver options: xatol, fatol
+  y0=best[1][idx]+rng.normal(size=len(idx))*(.4 if it%2 else 0); r=minimize(lambda y:q.val(full(y)),y0,method='Nelder-Mead' if it%2==0 else 'Powell',options=dict(maxfev=900,xatol=1e-3,fatol=1e-4))
+<repo>/feedback/signD/norms.py:39: OptimizeWarning: Unknown solver options: xatol, fatol
+  y0=best[1][idx]+rng.normal(size=len(idx))*(.4 if it%2 else 0); r=minimize(lambda y:q.val(full(y)),y0,method='Nelder-Mead' if it%2==0 else 'Powell',options=dict(maxfev=900,xatol=1e-3,fatol=1e-4))
+<repo>/feedback/signD/norms.py:39: OptimizeWarning: Unknown solver options: xatol, fatol
+  y0=best[1][idx]+rng.normal(size=len(idx))*(.4 if it%2 else 0); r=minimize(lambda y:q.val(full(y)),y0,method='Nelder-Mead' if it%2==0 else 'Powell',options=dict(maxfev=900,xatol=1e-3,fatol=1e-4))
+css 0.57613 base 1.043 best 0.944 | (d,Dl,nt,plain,best): [(0.04, 0.2, 16, np.float64(1.043), np.float64(0.944)), (0.04, 0.2, 32, np.float64(1.043), np.float64(0.944)), (0.025, 0.13, 32, np.float64(1.042), np.float64(0.951)), (0.0125, 0.065, 24, np.float64(1.053), np.float64(0.985))] | p [  0.59   0.     0.    -3.31   0.     0.     0.64   0.     0.    -0.6
+   0.     0.   -12.     0.     0.  ]
+css 0.69688 base 1.186 best 1.076 | (d,Dl,nt,plain,best): [(0.04, 0.2, 16, np.float64(1.186), np.float64(1.076)), (0.04, 0.2, 32, np.float64(1.186), np.float64(1.076)), (0.025, 0.13, 32, np.float64(1.187), np.float64(1.081)), (0.0125, 0.065, 24, np.float64(1.196), np.float64(1.098))] | p [  1.13   0.     0.    -3.62   0.     0.     0.18   0.     0.    -0.24
+   0.     0.   -11.72   0.     0.  ]
+path 1 base 3.098 best 2.392 | (d,Dl,nt,plain,best): [(0.04, 0.2, 16, np.float64(3.098), np.float64(2.392)), (0.04, 0.2, 32, np.float64(3.097), np.float64(2.392)), (0.025, 0.13, 32, np.float64(3.237), np.float64(2.489)), (0.0125, 0.065, 24, np.float64(3.369), np.float64(2.573))] | p [-4.73  1.98 -2.06  3.94 -2.69  0.98 -0.4   0.21  0.08  0.18  0.54 -0.51
+ -7.67  2.78  4.92]
+path 0.8 base 2.247 best 1.795 | (d,Dl,nt,plain,best): [(0.04, 0.2, 16, np.float64(2.247), np.float64(1.795)), (0.04, 0.2, 32, np.float64(2.247), np.float64(1.795)), (0.025, 0.13, 32, np.float64(2.295), np.float64(1.822)), (0.0125, 0.065, 24, np.float64(2.342), np.float64(1.844))] | p [-2.36e+00 -1.00e-02  3.00e-01  2.05e+00  5.30e-01 -3.00e-01 -1.00e-01
+ -7.00e-02 -1.00e-02 -6.00e-02  3.10e-01  4.10e-01 -1.20e+01 -7.45e+00
+  4.00e+00]
+css 0.76559 base 1.286 best 1.149 | (d,Dl,nt,plain,best): [(0.04, 0.2, 16, np.float64(1.286), np.float64(1.149)), (0.04, 0.2, 32, np.float64(1.286), np.float64(1.149)), (0.025, 0.13, 32, np.float64(1.288), np.float64(1.154)), (0.0125, 0.065, 24, np.float64(1.297), np.float64(1.159))] | p [ 1.01  0.    0.   -3.53  0.    0.   -0.06  0.    0.   -0.39  0.    0.
+ -1.17  0.    0.  ]
+css 0.3333333333 base 0.818 best 0.631 | (d,Dl,nt,plain,best): [(0.04, 0.2, 16, np.float64(0.818), np.float64(0.631)), (0.04, 0.2, 32, np.float64(0.818), np.float64(0.631)), (0.025, 0.13, 32, np.float64(0.816), np.float64(0.636)), (0.0125, 0.065, 24, np.float64(0.831), np.float64(0.647))] | p [ -1.29   0.     0.    -1.27   0.     0.     1.48   0.     0.    -2.37
+   0.     0.   -12.     0.     0.  ]

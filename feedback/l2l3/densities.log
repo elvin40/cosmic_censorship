@@ -1,0 +1,10 @@
+fit: alpha, beta = [-1.0  2.0]
+rational values: -1.0 2.0  E.B = c*div CS, c = -0.125
+Kasner(-1,2,2)/3, T=dt               |E|2=0.10374157 |B|2=0.0 E.B=0.0 | RR-8(E2-B2)=0.0 *RR/E.B=- | div X err=1.23e-25 | c*divCS err=0.0
+Kasner(-2,3,6)/7, tilted T           |E|2=0.073866386 |B|2=0.00037017237 E.B=2.5489471e-57 | RR-8(E2-B2)=4.01e-51 *RR/E.B=- | div X err=1.17e-25 | c*divCS err=-2.55e-57
+Schwarzschild exterior, static T     |E|2=0.00034098101 |B|2=0.0 E.B=0.0 | RR-8(E2-B2)=-1.57e-53 *RR/E.B=- | div X err=4.37e-29 | c*divCS err=0.0
+Schwarzschild exterior, tilted T     |E|2=0.00037038278 |B|2=2.9401768e-5 E.B=1.697071e-57 | RR-8(E2-B2)=-2.61e-53 *RR/E.B=- | div X err=7.2e-29 | c*divCS err=-1.7e-57
+Schwarzschild interior, T=dr         |E|2=50.999159 |B|2=0.0 E.B=0.0 | RR-8(E2-B2)=-1.37e-48 *RR/E.B=- | div X err=3.47e-22 | c*divCS err=0.0
+Taub-NUT, tilted T                   |E|2=0.00042155857 |B|2=3.1228396e-5 E.B=6.92422e-5 | RR-8(E2-B2)=-4.7e-53 *RR/E.B=16.0 | div X err=5.35e-29 | c*divCS err=-2.85e-30
+plane wave, tilted T                 |E|2=0.41300717 |B|2=0.41300717 E.B=0.0 | RR-8(E2-B2)=5.35e-51 *RR/E.B=- | div X err=3.6e-27 | c*divCS err=0.0
+Kasner T-component: X^0 sqrt(g) = -0.0876616261231646  t = 1.3

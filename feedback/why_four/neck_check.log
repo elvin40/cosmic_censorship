@@ -1,0 +1,26 @@
+kind      par    mu(-Lap+K)   I(a)      4l/a-A/a^2   A/(4 a l)
+sphere     0.00     1.00000    10.90704    10.90704    0.3183
+cigar      5.00     0.06091     2.07859     2.07859    0.4566
+cigar     50.00     0.00094     0.24637     0.24637    0.4945
+dumbbell   2.00     0.25000    10.90704    10.90704    0.3183
+dumbbell   1.00     0.25421     4.48542     4.48542    0.4393
+dumbbell   0.50    -0.10112     1.11435     1.11434    0.7214
+dumbbell   0.20    -2.81565    -1.02307    -1.02309    1.6394
+dumbbell   0.05   -51.74900    -2.15341    -2.15346    6.3836
+
+lowest eigenvalue < 0 whenever A > 4 a l: consistent.
+
+horizon affine length ~ (tc-t)^(1-1/(2a)), kappa=1/(2R), R=a(tc-t), 5D string
+0.0045 power -110.11111111111111  curvature*(tc-t)^2 ~ 1/a^2 = 49383
+0.0058 power -85.20689655172414  curvature*(tc-t)^2 ~ 1/a^2 = 29727
+
+round hole / string at equal mass M=mu_D r^(D-4) L, length L, radius r=1
+5 10 area ratio hole/string 1.37  hole radius/L 0.2060
+5 100 area ratio hole/string 4.34  hole radius/L 0.0651
+5 1000 area ratio hole/string 13.73  hole radius/L 0.0206
+6 10 area ratio hole/string 1.33  hole radius/L 0.1778
+6 100 area ratio hole/string 2.87  hole radius/L 0.0383
+6 1000 area ratio hole/string 6.19  hole radius/L 0.0083
+7 10 area ratio hole/string 1.29  hole radius/L 0.1614
+7 100 area ratio hole/string 2.30  hole radius/L 0.0287
+7 1000 area ratio hole/string 4.08  hole radius/L 0.0051

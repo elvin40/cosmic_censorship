@@ -1,0 +1,8 @@
+F: |Ric| 1.24e-60
+F ('dw=sign*i_xi*dxi, signs', {1}, 'max|linRic| for dW=(+2,-2)*dxi:', {2: '16.3', -2: '8.15e-39'})
+F: |Ric| 7.39e-61
+F ('dw=sign*i_xi*dxi, signs', {1}, 'max|linRic| for dW=(+2,-2)*dxi:', {2: '5.3', -2: '5.83e-41'})
+L_Kg-2g 0
+d(i_K*dK) -+ 2*dK: [0, 7.321526295316218735019313508608674990756]  |*dK| 1.8303816
+Kerr ('dw=sign*i_xi*dxi, signs', {-1}, 'max|linRic| for dW=(+2,-2)*dxi:', {2: '8.75e-42', -2: '0.418'})
+timeout 900 ../.venv/bin/python ehlers.py  122.06s user 0.51s system 99% cpu 2:02.59 total

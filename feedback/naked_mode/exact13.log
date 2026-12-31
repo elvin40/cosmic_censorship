@@ -1,0 +1,16 @@
+lam0 0.5000004966459501 slope 9pi^2/32 = 2.775826237806382 c' exact 19.992973221712646
+-2.2000 numeric +0.649401646 closed form +0.703098289 ratio-1 -7.6e-02
+-1.9000 numeric +0.696398699 closed form +0.703510046 ratio-1 -1.0e-02
+-1.1000 numeric -0.938124897 closed form -0.938085569 ratio-1 4.2e-05
+-0.6000 numeric +3.788513058 closed form +3.788503485 ratio-1 2.5e-06
+-0.2000 numeric -5.059061390 closed form -5.059051713 ratio-1 1.9e-06
+0.0500 numeric +1.009193326 closed form +1.009191915 ratio-1 1.4e-06
+0.2000 numeric +7.219963162 closed form +7.219955031 ratio-1 1.1e-06
+0.5000 numeric -14.507279807 closed form -14.507270134 ratio-1 6.7e-07
+0.6667 numeric -12.000005512 closed form -12.000000000 ratio-1 4.6e-07
+0.9000 numeric -25.548849836 closed form -25.548844080 ratio-1 2.3e-07
+1.1000 numeric +19.753561317 closed form +19.753559803 ratio-1 7.7e-08
+1.3333 numeric +4.712388809 closed form +4.712388980 ratio-1 -3.6e-08
+1.5000 numeric +2.745841163 closed form +2.745841375 ratio-1 -7.7e-08
+2.0000 numeric +0.999999999 closed form +1.000000000 ratio-1 -1.5e-09
+3.0000 numeric +0.325444534 closed form +0.325444166 ratio-1 1.1e-06

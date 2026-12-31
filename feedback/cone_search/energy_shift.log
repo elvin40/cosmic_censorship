@@ -1,0 +1,10 @@
+0.35_3.0 T 4.80 n 16 E(shift)/norm -0.39 inertia of -E~ (+,-): 2,12; largest [ 0.843  0.012 -0.006] best margin -0.2257 at t 57.1
+0.35_3.0 T 4.80 n 24 E(shift)/norm -0.39 inertia of -E~ (+,-): 2,20; largest [ 0.843  0.012 -0.003] best margin -0.2259 at t 57.1
+0.35_3.0 T 4.86 n 16 E(shift)/norm -0.60 inertia of -E~ (+,-): 1,13; largest [ 0.701 -0.006 -0.027] best margin -0.2000 at t 66.9
+0.35_3.0 T 4.86 n 24 E(shift)/norm -0.60 inertia of -E~ (+,-): 1,21; largest [ 0.701 -0.003 -0.015] best margin -0.2004 at t 66.9
+0.35_3.0 T 4.95 n 16 E(shift)/norm -1.28 inertia of -E~ (+,-): 1,13; largest [ 0.607 -0.006 -0.03 ] best margin -0.1341 at t 78.2
+0.35_3.0 T 4.95 n 24 E(shift)/norm -1.28 inertia of -E~ (+,-): 1,21; largest [ 0.608 -0.003 -0.014] best margin -0.1350 at t 78.2
+0.35_3.0 T 5.05 n 16 E(shift)/norm -3.83 inertia of -E~ (+,-): 1,13; largest [ 0.692 -0.006 -0.025] best margin -0.0889 at t 91.6
+0.35_3.0 T 5.05 n 24 E(shift)/norm -3.83 inertia of -E~ (+,-): 1,21; largest [ 0.692 -0.002 -0.013] best margin -0.0899 at t 91.6
+0.6_3.5 T 4.36 n 16 E(shift)/norm -0.67 inertia of -E~ (+,-): 1,13; largest [ 0.678 -0.006 -0.032] best margin -0.1927 at t 66.9
+0.6_3.5 T 4.36 n 24 E(shift)/norm -0.67 inertia of -E~ (+,-): 1,21; largest [ 0.679 -0.003 -0.015] best margin -0.1932 at t 66.9

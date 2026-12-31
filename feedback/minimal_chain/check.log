@@ -1,0 +1,4 @@
+m*E_BR Schwarzschild exterior 10.053096491488255 10.053096491487338
+pair-sum lemma: samples 84718 min slack 0.00026143811977043095
+constraint error 8.726351666581893e-12 start [-0.30411449  0.48300536  0.82110912] end [ 0.77625571 -0.3196347   0.543379  ] max N 0.971737008148081
+min over time and directions of (tr k-k(v,v))/tr k: 0.17889087656529512

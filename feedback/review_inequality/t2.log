@@ -1,0 +1,48 @@
+slow eps2=0.04 amp=0 om=2 xi_max=275: sup|w|/eps 1.08, sup|w_xi|/eps^3 1.35
+  E(t) range on A<0.8Aend: 1.0150..1.2216, (E-1)/eps2 0.38..5.54; a/eps2 0.299..1.571, <a>/eps2 0.039
+  Etilde(0) = 0.9743
+  bump         A=2.899  rate/(2<a>) from dE on the last part: 1.0063; from dA: 1.0371; ln(dE/dE0)-2A: max 0.354
+  oscill       A=2.899  rate/(2<a>) from dE on the last part: 1.0125; from dA: 0.9963; ln(dE/dE0)-2A: max 0.286
+  near center  A=2.899  rate/(2<a>) from dE on the last part: 1.0063; from dA: 1.0371; ln(dE/dE0)-2A: max 0.400
+slow eps2=0.02 amp=0 om=2 xi_max=550: sup|w|/eps 1.04, sup|w_xi|/eps^3 1.30
+  E(t) range on A<0.8Aend: 1.0033..1.1111, (E-1)/eps2 0.16..5.55; a/eps2 0.294..1.645, <a>/eps2 0.020
+  Etilde(0) = 0.9829
+  bump         A=2.964  rate/(2<a>) from dE on the last part: 1.0035; from dA: 1.0216; ln(dE/dE0)-2A: max 0.240
+  oscill       A=2.964  rate/(2<a>) from dE on the last part: 1.0066; from dA: 0.9870; ln(dE/dE0)-2A: max 0.106
+  near center  A=2.964  rate/(2<a>) from dE on the last part: 1.0035; from dA: 1.0216; ln(dE/dE0)-2A: max 0.460
+gap eps2=0.04 amp=0 om=2 xi_max=275: sup|w|/eps 1.12, sup|w_xi|/eps^3 4.48
+  E(t) range on A<0.8Aend: 0.9836..1.4822, (E-1)/eps2 -0.41..12.06; a/eps2 0.017..3.299, <a>/eps2 0.039
+  Etilde(0) = 0.9632
+  bump         A=2.938  rate/(2<a>) from dE on the last part: 0.9502; from dA: 1.0650; ln(dE/dE0)-2A: max 0.477
+  oscill       A=2.938  rate/(2<a>) from dE on the last part: 0.9337; from dA: 1.0012; ln(dE/dE0)-2A: max 0.377
+  near center  A=2.938  rate/(2<a>) from dE on the last part: 0.9507; from dA: 1.0636; ln(dE/dE0)-2A: max 0.241
+gap eps2=0.02 amp=0 om=2 xi_max=550: sup|w|/eps 1.11, sup|w_xi|/eps^3 4.45
+  E(t) range on A<0.8Aend: 0.9711..1.2508, (E-1)/eps2 -1.45..12.54; a/eps2 0.018..3.680, <a>/eps2 0.021
+  Etilde(0) = 0.9713
+  bump         A=3.093  rate/(2<a>) from dE on the last part: 0.9818; from dA: 1.0429; ln(dE/dE0)-2A: max 0.367
+  oscill       A=3.093  rate/(2<a>) from dE on the last part: 0.9729; from dA: 0.9889; ln(dE/dE0)-2A: max 0.338
+  near center  A=3.093  rate/(2<a>) from dE on the last part: 0.9820; from dA: 1.0428; ln(dE/dE0)-2A: max 0.363
+  File "<repo>/feedback/review_inequality/t2_general.py", line 14, in <module>
+    al=tune(xi,h,T,.8,1.3,dt); h=al*h
+  File "<repo>/feedback/review_inequality/lag.py", line 38, in tune
+    E=ev(al); s=(E.real-target)/(E.imag/EPS); al-=s
+                 ^^^^^^
+AttributeError: 'NoneType' object has no attribute 'real'
+fast eps2=0.04 amp=0.8 om=2 xi_max=262: sup|w|/eps 1.90, sup|w_xi|/eps^3 42.26
+  E(t) range on A<0.8Aend: 1.2415..1.5795, (E-1)/eps2 6.04..14.49; a/eps2 0.246..1.965, <a>/eps2 0.041
+  Etilde(0) = 0.9834
+  bump         A=2.545  rate/(2<a>) from dE on the last part: 0.9274; from dA: 1.0285; ln(dE/dE0)-2A: max 0.484
+  oscill       A=2.545  rate/(2<a>) from dE on the last part: 0.9104; from dA: 0.9570; ln(dE/dE0)-2A: max 0.222
+  near center  A=2.545  rate/(2<a>) from dE on the last part: 0.9275; from dA: 1.0283; ln(dE/dE0)-2A: max 0.253
+fast eps2=0.02 amp=0.8 om=2 xi_max=525: sup|w|/eps 1.82, sup|w_xi|/eps^3 81.05
+  E(t) range on A<0.8Aend: 1.2259..1.3995, (E-1)/eps2 11.30..19.98; a/eps2 0.308..1.768, <a>/eps2 0.021
+  Etilde(0) = 0.9882
+  bump         A=2.637  rate/(2<a>) from dE on the last part: 0.9538; from dA: 1.0165; ln(dE/dE0)-2A: max 0.426
+  oscill       A=2.637  rate/(2<a>) from dE on the last part: 0.9449; from dA: 0.9596; ln(dE/dE0)-2A: max 0.257
+  near center  A=2.637  rate/(2<a>) from dE on the last part: 0.9538; from dA: 1.0165; ln(dE/dE0)-2A: max 0.160
+fast eps2=0.04 amp=0.8 om=0.5 xi_max=262: sup|w|/eps 1.60, sup|w_xi|/eps^3 9.25
+  E(t) range on A<0.8Aend: 1.0339..1.4540, (E-1)/eps2 0.85..11.35; a/eps2 0.097..2.683, <a>/eps2 0.044
+  Etilde(0) = 0.9913
+  bump         A=2.741  rate/(2<a>) from dE on the last part: 1.0134; from dA: 1.0226; ln(dE/dE0)-2A: max 0.469
+  oscill       A=2.741  rate/(2<a>) from dE on the last part: 1.0094; from dA: 0.9789; ln(dE/dE0)-2A: max 0.319
+  near center  A=2.741  rate/(2<a>) from dE on the last part: 1.0136; from dA: 1.0224; ln(dE/dE0)-2A: max 0.399

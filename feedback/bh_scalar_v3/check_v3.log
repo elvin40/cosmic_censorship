@@ -1,0 +1,31 @@
+ok  w_v=-2r^2 r_u phi_v^2/W
+ok  w_u=-2r^2 r_v phi_u^2/W
+ok  w_v=r^2 phi_v^2/(2k)
+ok  w_u=-r^2 phi_u^2/(2g)
+ok  Raychaudhuri v
+ok  Raychaudhuri u
+ok  rectangle identity d_u d_v(r^2/2)=-(W/4)(1-L r^2)
+ok  (r phi)_uv=(r_uv/r) r phi
+ok  current
+ok  d_v(r r_u)=k a r r_u
+ok  d_u(r r_v)=-g a r r_v
+ok  A k=r k zeta^2
+ok  A w
+ok  A(r om)=-beta zeta
+ok  beta=k F
+ok  A beta=k(2w/r^2-2Lr/3)
+ok  T zeta
+ok  B g=r g xi^2
+ok  B w
+ok  B(r oh)=-betahat xi
+ok  betahat=-g F
+ok  B betahat=-g(2w/r^2-2Lr/3)
+ok  D xi
+ok  B zeta
+ok  A xi
+ok  [A,B]=(a/F-1/r)(A-B)
+ok  inner metric
+ok  outer metric
+ok  F_M=0 => F_M'=a
+ok  constraints
+ok  Nash-Moser exponents; p after 20 steps 1572879.0

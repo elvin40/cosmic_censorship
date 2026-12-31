@@ -1,0 +1,2 @@
+$P field.py s3a 400 12 12 .02 40 $L > s3a.log 2>&1  0.12s user 0.03s system 98% cpu 0.146 total
+$P field.py s4r 400 12 12 .02 40 $L > s4a.log 2>&1  0.12s user 0.02s system 98% cpu 0.151 total

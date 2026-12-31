@@ -1,0 +1,19 @@
+solution 2 nx 72 nt 192 steps 2304 H 3.8481543 <a> 0.661013
+  rate 0.19312 mult 2.103+0e+00j  |c| (h on mode of sup norm 1) by phase: [9.900e-02 5.900e-02 2.900e-02 4.000e-03 3.000e-02 7.700e-02 3.239e+00
+ 4.157e+00 8.440e-01 1.270e+00 2.030e-01 1.560e-01 1.730e-01 1.790e-01
+ 1.710e-01 1.400e-01] min 0.0037 max 4.1565 | c(t) one sign: False | source l.S one sign: False | identity lam*mean c/mean(l.S) 0.00155
+  rate 2.87736 mult 64378.520+0e+00j  |c| (h on mode of sup norm 1) by phase: [4.672 4.977 5.285 5.563 5.795 5.863 5.511 7.146 9.092 7.869 5.518 4.432
+ 4.065 3.927 4.085 4.373] min 3.9273 max 9.0921 | c(t) one sign: True | source l.S one sign: True | identity lam*mean c/mean(l.S) 1.00002
+  rate 1.76148 mult 878.687+0e+00j  |c| (h on mode of sup norm 1) by phase: [3.746 4.353 5.072 5.805 6.327 6.142 3.552 1.516 3.225 0.043 1.18  1.454
+ 1.87  2.237 2.668 3.162] min 0.0432 max 6.3269 | c(t) one sign: False | source l.S one sign: False | identity lam*mean c/mean(l.S) 1.00004
+  rate 1.11284 mult 72.414+0e+00j  |c| (h on mode of sup norm 1) by phase: [1.663 1.931 2.307 2.847 4.129 5.811 6.119 3.734 0.816 0.678 0.694 0.723
+ 0.881 1.093 1.271 1.455] min 0.6784 max 6.1186 | c(t) one sign: True | source l.S one sign: False | identity lam*mean c/mean(l.S) 1.00012
+solution 2 nx 104 nt 192 steps 2304 H 3.8481543 <a> 0.661013
+  rate 0.36512 mult 4.076+0e+00j  |c| (h on mode of sup norm 1) by phase: [0.568 0.241 0.293 0.912 1.203 0.441 1.683 1.679 1.92  1.457 0.904 0.783
+ 0.809 0.803 0.77  0.724] min 0.2414 max 1.9196 | c(t) one sign: False | source l.S one sign: False | identity lam*mean c/mean(l.S) 0.98462
+  rate 2.87742 mult 64392.119+0e+00j  |c| (h on mode of sup norm 1) by phase: [4.688 4.989 5.285 5.563 5.796 5.886 5.618 7.611 8.823 7.936 5.6   4.423
+ 4.053 3.919 4.082 4.38 ] min 3.9191 max 8.8234 | c(t) one sign: True | source l.S one sign: True | identity lam*mean c/mean(l.S) 1.00000
+  rate 1.76137 mult 878.339+0e+00j  |c| (h on mode of sup norm 1) by phase: [3.74  4.372 5.06  5.786 6.378 6.156 3.522 1.525 3.185 0.043 1.188 1.457
+ 1.853 2.239 2.678 3.177] min 0.0430 max 6.3778 | c(t) one sign: False | source l.S one sign: False | identity lam*mean c/mean(l.S) 1.00000
+  rate 1.11295 mult 72.443+0e+00j  |c| (h on mode of sup norm 1) by phase: [1.664 1.932 2.308 2.848 4.132 5.802 6.105 3.783 0.794 0.695 0.746 0.738
+ 0.881 1.093 1.271 1.455] min 0.6948 max 6.1046 | c(t) one sign: True | source l.S one sign: False | identity lam*mean c/mean(l.S) 0.99999

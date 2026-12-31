@@ -1,0 +1,11 @@
+control 0.3 V/R 1.0 K 0.006 Err [-0.0082,0.272] Main min 0.8153 Hess min 1.0136 | Err [-0.0078,0.159] Main min 0.9535 Hess min 1.0136
+control 0.9 V/R 1.0 K 0.102 Err [-13.3044,5.49] Main min 0.8889 Hess min 1.2470 | Err [-13.3763,5.5] Main min 1.0374 Hess min 1.2472
+control 0.99 V/R 0.7 K 0.899 Err [-1281.8947,201] Main min 0.9435 Hess min 6.9603 | Err [-1277.5689,199] Main min 1.1012 Hess min 6.9915
+pair 0.9 V/R 1.0 K 0.077 Err [-9.9480,7.95] Main min 0.9037 Hess min 1.1812 | Err [-10.1144,7.88] Main min 1.0514 Hess min 1.1815
+pair 0.9 V/R 0.6 K 0.375 Err [-0.5975,39.8] Main min 0.9488 Hess min 2.1854 | Err [-0.5978,39.6] Main min 1.1061 Hess min 2.1864
+rand1 0.9 V/R 0.85 K 0.503 Err [-1.6128,14.2] Main min 1.0688 Hess min 2.8512 | Err [-1.6347,14.1] Main min 1.1731 Hess min 2.8523
+rand1 0.99 V/R 1.0 K 0.680 Err [-1593.2720,127] Main min 1.1419 Hess min 3.9868 | Err [-1577.1509,126] Main min 1.1974 Hess min 3.9999
+rand3 0.9 V/R 1.0 K 0.052 Err [-4.6127,20.1] Main min 1.1194 Hess min 1.1313 | Err [-4.6205,20] Main min 1.1198 Hess min 1.1314
+inner 0.9 V/R 1.0 K 0.098 Err [-1.4327,4.31] Main min 0.8998 Hess min 1.2377 | Err [-1.5338,4.28] Main min 1.0490 Hess min 1.2380
+inner 0.99 V/R 0.7 K 0.370 Err [-321.1028,33.4] Main min 0.9494 Hess min 2.2886 | Err [-317.7127,32.9] Main min 1.1072 Hess min 2.2912
+ker 0.9 V/R 1.0 K 0.690 Err [-0.9177,41.6] Main min 1.1150 Hess min 4.7373 | Err [-0.9219,41.5] Main min 1.2868 Hess min 4.7379

@@ -1,0 +1,48 @@
+path 0.3      d=0.050 c=0.59 factor check 1e-14 | negative weight: total 0.076, no return 0.107, returning part 0.072
+path 0.3      d=0.050 c=0.59 factor check 1e-14 | negative weight: total 0.100, no return 0.129, returning part 0.096
+   (c) theta0^2(1+a)-3a on the cone: min -0.435 max -0.239
+path 0.6      d=0.050 c=0.79 factor check 1e-14 | negative weight: total 0.052, no return 0.074, returning part 0.050
+path 0.6      d=0.050 c=0.79 factor check 1e-14 | negative weight: total 0.070, no return 0.092, returning part 0.068
+   (c) theta0^2(1+a)-3a on the cone: min -1.267 max -0.554
+path 0.8      d=0.050 c=0.96 factor check 1e-14 | negative weight: total 0.040, no return 0.059, returning part 0.038
+path 0.8      d=0.050 c=0.96 factor check 1e-14 | negative weight: total 0.057, no return 0.075, returning part 0.056
+   (c) theta0^2(1+a)-3a on the cone: min -1.451 max -0.637
+path 1        d=0.050 c=1.12 factor check 1e-14 | negative weight: total 0.027, no return 0.027, returning part 0.029
+path 1        d=0.050 c=1.12 factor check 1e-14 | negative weight: total 0.060, no return 0.073, returning part 0.060
+   (c) theta0^2(1+a)-3a on the cone: min -1.336 max -0.645
+rough 8       d=0.050 c=0.79 factor check 4e-15 | negative weight: total 0.097, no return 0.101, returning part 0.097
+rough 8       d=0.050 c=0.79 factor check 4e-15 | negative weight: total 0.118, no return 0.120, returning part 0.120
+   (c) theta0^2(1+a)-3a on the cone: min -1.127 max -0.049
+css 0.3333333333 d=0.050 c=0.70 factor check 7e-14 | negative weight: total 0.045, no return 0.124, returning part 0.048
+css 0.3333333333 d=0.050 c=0.70 factor check 7e-14 | negative weight: total 0.088, no return 0.141, returning part 0.098
+   (c) theta0^2(1+a)-3a on the cone: min 2.997 max 2.997
+css 0.57613   d=0.050 c=0.83 factor check 3e-14 | negative weight: total 0.032, no return 0.109, returning part 0.033
+css 0.57613   d=0.050 c=0.83 factor check 3e-14 | negative weight: total 0.055, no return 0.124, returning part 0.058
+   (c) theta0^2(1+a)-3a on the cone: min 1.009 max 1.009
+css 0.69688   d=0.050 c=0.89 factor check 3e-14 | negative weight: total 0.028, no return 0.098, returning part 0.028
+css 0.69688   d=0.050 c=0.89 factor check 3e-14 | negative weight: total 0.041, no return 0.111, returning part 0.042
+   (c) theta0^2(1+a)-3a on the cone: min 0.345 max 0.345
+(b) css 0.69688 0.05 c=1.254 arg z=0.00 [0.972+0.j 0.452+0.j 0.175+0.j] max |kappa| 0.972
+(b) css 0.69688 0.05 c=1.254 arg z=0.39 [0.698-0.715j 0.365-0.02j  0.174-0.09j ] max |kappa| 0.999
+(b) css 0.69688 0.05 c=1.254 arg z=0.79 [0.178-0.886j 0.274-0.028j 0.14 -0.146j] max |kappa| 0.904
+(b) css 0.69688 0.035 c=1.254 arg z=0.00 [0.972+0.j 0.452+0.j 0.175+0.j] max |kappa| 0.972
+(b) css 0.69688 0.035 c=1.254 arg z=0.39 [0.698-0.715j 0.365-0.02j  0.174-0.09j ] max |kappa| 0.999
+(b) css 0.69688 0.035 c=1.254 arg z=0.79 [0.178-0.886j 0.274-0.028j 0.14 -0.146j] max |kappa| 0.904
+(b) rough 16 0.05 c=1.000 arg z=0.00 [ 0.378+0.21j   0.378-0.21j  -0.101+0.166j] max |kappa| 0.432
+(b) rough 16 0.05 c=1.000 arg z=0.39 [ 0.363-0.294j  0.365+0.144j -0.101+0.179j] max |kappa| 0.467
+(b) rough 16 0.05 c=1.000 arg z=0.79 [ 0.308-0.373j  0.344+0.099j -0.1  +0.194j] max |kappa| 0.483
+(b) rough 16 0.035 c=1.000 arg z=0.00 [ 0.381+0.206j  0.381-0.206j -0.103+0.168j] max |kappa| 0.433
+(b) rough 16 0.035 c=1.000 arg z=0.39 [ 0.367-0.292j  0.366+0.14j  -0.103+0.181j] max |kappa| 0.469
+(b) rough 16 0.035 c=1.000 arg z=0.79 [ 0.312-0.373j  0.344+0.096j -0.101+0.197j] max |kappa| 0.486
+(b) rough 8 0.05 c=0.950 arg z=0.00 [ 0.69 +0.277j  0.69 -0.277j -0.252+0.398j] max |kappa| 0.744
+(b) rough 8 0.05 c=0.950 arg z=0.39 [ 0.719-0.41j   0.633+0.196j -0.247+0.437j] max |kappa| 0.828
+(b) rough 8 0.05 c=0.950 arg z=0.79 [ 0.684-0.558j  0.587+0.15j  -0.237+0.479j] max |kappa| 0.883
+(b) rough 8 0.035 c=0.950 arg z=0.00 [ 0.693+0.274j  0.693-0.274j -0.254+0.397j] max |kappa| 0.745
+(b) rough 8 0.035 c=0.950 arg z=0.39 [ 0.723-0.409j  0.634+0.193j -0.249+0.436j] max |kappa| 0.831
+(b) rough 8 0.035 c=0.950 arg z=0.79 [ 0.689-0.559j  0.586+0.148j -0.239+0.479j] max |kappa| 0.887
+(b) path 1 0.05 c=1.088 arg z=0.00 [ 4.734+0.j    -0.687+0.688j -0.687-0.688j] max |kappa| 4.734
+(b) path 1 0.05 c=1.088 arg z=0.39 [ 4.421-1.361j -0.711+0.802j -0.656-0.592j] max |kappa| 4.626
+(b) path 1 0.05 c=1.088 arg z=0.79 [ 3.628-2.377j -0.724+0.935j  0.807-0.129j] max |kappa| 4.337
+(b) path 1 0.035 c=1.088 arg z=0.00 [ 4.786+0.j    -0.682+0.725j -0.682-0.725j] max |kappa| 4.786
+(b) path 1 0.035 c=1.088 arg z=0.39 [ 4.467-1.381j -0.702+0.834j -0.655-0.633j] max |kappa| 4.675
+(b) path 1 0.035 c=1.088 arg z=0.79 [ 3.66 -2.407j -0.713+0.961j -0.627-0.556j] max |kappa| 4.381

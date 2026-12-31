@@ -1,0 +1,2 @@
+s up to 0.750000: inequality holds in mpmath on all 1500 cells, smallest margin/S 0.0658 (arb: 0.0434), <a> <= 0.66340 (arb: 0.66356)
+s up to 1.000000: inequality holds in mpmath on all 1500 cells, smallest margin/S 0.0953 (arb: 0.0867), <a> <= 0.77841 (arb: 0.77851)

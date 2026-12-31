@@ -1,0 +1,44 @@
+N 48
+  k2=0.333 eigenvalue 1.0000: sign changes of dh 0, dh_x 0, dh_xx 0; left density L(x) 0, l(1)/|l| 2.4e-15
+  k2=0.576 eigenvalue 1.0640: sign changes of dh 1, dh_x 1, dh_xx 1; left density L(x) 0, l(1)/|l| 1.6e-15
+  k2=0.576 eigenvalue 1.0000: sign changes of dh 1, dh_x 1, dh_xx 1; left density L(x) 0, l(1)/|l| 2.3e-15
+N 64
+  k2=0.333 eigenvalue 1.0000: sign changes of dh 0, dh_x 0, dh_xx 0; left density L(x) 0, l(1)/|l| 2.3e-16
+  k2=0.576 eigenvalue 1.0640: sign changes of dh 1, dh_x 1, dh_xx 1; left density L(x) 0, l(1)/|l| 4.5e-16
+  k2=0.576 eigenvalue 1.0000: sign changes of dh 1, dh_x 1, dh_xx 1; left density L(x) 0, l(1)/|l| -2.3e-15
+200_0.35_3.0 T 4.00 background: sign changes of h_x 1, d_u h 1, d_u h_x 2
+  threshold eigenvalue 99.8090: sign changes of dh 1, dh_x 3, dh_xx 5; left density L(x) 2, l(1)/|l| 1.5e-16
+  threshold eigenvalue 5.5819: sign changes of dh 1, dh_x 3, dh_xx 3; left density L(x) 2, l(1)/|l| -2.6e-16
+200_0.35_3.0 T 4.29 background: sign changes of h_x 2, d_u h 1, d_u h_x 3
+  threshold eigenvalue 99.9072: sign changes of dh 1, dh_x 2, dh_xx 2; left density L(x) 1, l(1)/|l| -3.9e-16
+  threshold eigenvalue 5.5893: sign changes of dh 1, dh_x 2, dh_xx 4; left density L(x) 2, l(1)/|l| -5.3e-16
+200_0.35_3.0 T 4.57 background: sign changes of h_x 2, d_u h 2, d_u h_x 1
+  threshold eigenvalue 100.0446: sign changes of dh 1, dh_x 2, dh_xx 3; left density L(x) 1, l(1)/|l| -4.4e-16
+  threshold eigenvalue 5.6118: sign changes of dh 2, dh_x 1, dh_xx 4; left density L(x) 3, l(1)/|l| 5.3e-17
+200_0.35_3.0 T 4.86 background: sign changes of h_x 1, d_u h 1, d_u h_x 2
+  threshold eigenvalue 99.9850: sign changes of dh 2, dh_x 2, dh_xx 14; left density L(x) 1, l(1)/|l| 4.4e-16
+  threshold eigenvalue 5.6438: sign changes of dh 1, dh_x 2, dh_xx 5; left density L(x) 4, l(1)/|l| -1.0e-15
+200_0.35_3.0 T 5.15 background: sign changes of h_x 1, d_u h 1, d_u h_x 2
+  threshold eigenvalue 99.7036: sign changes of dh 1, dh_x 2, dh_xx 7; left density L(x) 2, l(1)/|l| 4.3e-16
+  threshold eigenvalue 5.6243: sign changes of dh 1, dh_x 2, dh_xx 4; left density L(x) 2, l(1)/|l| 7.2e-16
+200_0.35_3.0 T 5.43 background: sign changes of h_x 1, d_u h 1, d_u h_x 2
+  threshold eigenvalue 99.3359: sign changes of dh 1, dh_x 3, dh_xx 5; left density L(x) 2, l(1)/|l| 1.3e-16
+  threshold eigenvalue 5.5792: sign changes of dh 1, dh_x 2, dh_xx 4; left density L(x) 2, l(1)/|l| 5.9e-17
+200_0.6_3.5 T 4.00 background: sign changes of h_x 2, d_u h 1, d_u h_x 2
+  threshold eigenvalue 100.0243: sign changes of dh 1, dh_x 2, dh_xx 4; left density L(x) 1, l(1)/|l| -1.9e-16
+  threshold eigenvalue 5.6061: sign changes of dh 1, dh_x 2, dh_xx 3; left density L(x) 4, l(1)/|l| 0.0e+00
+200_0.6_3.5 T 4.29 background: sign changes of h_x 1, d_u h 1, d_u h_x 2
+  threshold eigenvalue 100.0210: sign changes of dh 2, dh_x 2, dh_xx 8; left density L(x) 1, l(1)/|l| -3.1e-16
+  threshold eigenvalue 5.6395: sign changes of dh 1, dh_x 2, dh_xx 5; left density L(x) 3, l(1)/|l| -6.0e-16
+200_0.6_3.5 T 4.57 background: sign changes of h_x 1, d_u h 1, d_u h_x 2
+  threshold eigenvalue 99.7811: sign changes of dh 1, dh_x 2, dh_xx 9; left density L(x) 2, l(1)/|l| 4.7e-16
+  threshold eigenvalue 5.6320: sign changes of dh 1, dh_x 2, dh_xx 5; left density L(x) 2, l(1)/|l| -2.2e-16
+200_0.6_3.5 T 4.86 background: sign changes of h_x 1, d_u h 1, d_u h_x 2
+  threshold eigenvalue 99.4193: sign changes of dh 1, dh_x 3, dh_xx 5; left density L(x) 2, l(1)/|l| 1.0e-16
+  threshold eigenvalue 5.5894: sign changes of dh 1, dh_x 2, dh_xx 4; left density L(x) 2, l(1)/|l| 7.8e-17
+200_0.6_3.5 T 5.15 background: sign changes of h_x 1, d_u h 1, d_u h_x 3
+  threshold eigenvalue 99.2014: sign changes of dh 1, dh_x 2, dh_xx 6; left density L(x) 2, l(1)/|l| 2.1e-16
+  threshold eigenvalue 5.5541: sign changes of dh 1, dh_x 2, dh_xx 5; left density L(x) 2, l(1)/|l| -7.8e-16
+200_0.6_3.5 T 5.43 background: sign changes of h_x 2, d_u h 1, d_u h_x 2
+  threshold eigenvalue 99.3777: sign changes of dh 1, dh_x 2, dh_xx 2; left density L(x) 1, l(1)/|l| -1.8e-16
+  threshold eigenvalue 5.5623: sign changes of dh 1, dh_x 2, dh_xx 3; left density L(x) 2, l(1)/|l| -2.5e-16

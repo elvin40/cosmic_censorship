@@ -1,0 +1,8 @@
+d 1e-08 rho 0.01 X 0.3 N 550 disperses False sup mu first cone 0.321, triangle 1.000 | normalized curvature: first cone 1.000e+00, triangle 7.331e-01 | direct: midpoint minus max of ends, first cone -7.17e-07
+d 1e-08 rho 0.01 X 0.3 N 1099 disperses False sup mu first cone 0.321, triangle 1.000 | normalized curvature: first cone 1.000e+00, triangle 9.115e-01 | direct: midpoint minus max of ends, first cone -7.19e-07
+d 1e-08 rho 0.03 X 0.3 N 550 disperses False sup mu first cone 0.322, triangle 1.000 | normalized curvature: first cone 1.000e+00, triangle 6.738e-01 | direct: midpoint minus max of ends, first cone -2.17e-06
+d 1e-08 rho 0.03 X 0.3 N 1099 disperses False sup mu first cone 0.322, triangle 1.000 | normalized curvature: first cone 1.000e+00, triangle 9.076e-01 | direct: midpoint minus max of ends, first cone -2.17e-06
+d 1e-08 rho 0.03 X 0.35 N 550 disperses False sup mu first cone 0.214, triangle 1.000 | normalized curvature: first cone 1.000e+00, triangle 3.702e-02 | direct: midpoint minus max of ends, first cone -2.96e-06
+d 1e-08 rho 0.03 X 0.35 N 1099 disperses False sup mu first cone 0.214, triangle 1.000 | normalized curvature: first cone 1.000e+00, triangle -2.051e-01 | direct: midpoint minus max of ends, first cone -2.96e-06
+d 0.0001 rho 0.03 X 0.2 N 366 disperses False sup mu first cone 0.321, triangle 1.000 | normalized curvature: first cone 1.000e+00, triangle 6.666e-01 | direct: midpoint minus max of ends, first cone -1.23e-06
+d 0.0001 rho 0.03 X 0.2 N 731 disperses False sup mu first cone 0.322, triangle 1.000 | normalized curvature: first cone 1.000e+00, triangle 9.049e-01 | direct: midpoint minus max of ends, first cone -1.23e-06

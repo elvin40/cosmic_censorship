@@ -1,0 +1,12 @@
+uniform 321 0.99 s* 2.5484308 last ray K 2.8259 kap/2 85.106 e^K-1 15.876 T 0.00192 | comb. margin last 1.5430, min 0.4776 at v=0.9875 K=0.138 | (G) margin last 10.3
+uniform 321 0.999 s* 2.5484308 last ray K 8.8930 kap/2 1181.7 e^K-1 7280.1 T 0.002403 | comb. margin last -0.0942, min -0.0942 at v=1.0000 K=8.89 | (G) margin last 14.83
+uniform 641 0.99 s* 2.6086447 last ray K 2.2006 kap/2 50.2 e^K-1 8.0303 T 0.001767 | comb. margin last 2.3862, min 0.4790 at v=0.9875 K=0.146 | (G) margin last 9.904
+uniform 641 0.999 s* 2.6086447 last ray K 7.1214 kap/2 1443.7 e^K-1 1237.1 T 0.00196 | comb. margin last 0.0234, min 0.0234 at v=1.0000 K=7.12 | (G) margin last 28.32
+uniform 1281 0.99 s* 2.6463553 last ray K 1.9655 kap/2 33.601 e^K-1 6.1384 T 0.001797 | comb. margin last 2.2761, min 0.4798 at v=0.9875 K=0.151 | (G) margin last 8.181
+uniform 1281 0.999 s* 2.6463553 last ray K 5.3916 kap/2 1315.2 e^K-1 218.55 T 0.001915 | comb. margin last 0.9307, min 0.4804 at v=0.9875 K=0.155 | (G) margin last 45.04
+clustered 321 0.99 s* 2.6204628 last ray K 2.1147 kap/2 44.583 e^K-1 7.2873 T 0.001768 | comb. margin last 2.4200, min 0.4794 at v=0.9882 K=0.149 | (G) margin last 9.488
+clustered 321 0.999 s* 2.6204628 last ray K 6.6498 kap/2 1450.5 e^K-1 771.62 T 0.001931 | comb. margin last 0.1323, min 0.1323 at v=1.0000 K=6.65 | (G) margin last 32.64
+clustered 641 0.99 s* 2.6530015 last ray K 1.9371 kap/2 31.088 e^K-1 5.9384 T 0.001809 | comb. margin last 2.1862, min 0.4799 at v=0.9876 K=0.152 | (G) margin last 7.761
+clustered 641 0.999 s* 2.6530015 last ray K 5.0106 kap/2 1225 e^K-1 148.99 T 0.001921 | comb. margin last 1.4413, min 0.4805 at v=0.9876 K=0.156 | (G) margin last 48.57
+clustered 1281 0.99 s* 2.6704594 last ray K 1.8919 kap/2 25.32 e^K-1 5.632 T 0.001853 | comb. margin last 1.8476, min 0.4801 at v=0.9879 K=0.155 | (G) margin last 6.539
+clustered 1281 0.999 s* 2.6704594 last ray K 3.9130 kap/2 816.08 e^K-1 49.05 T 0.001956 | comb. margin last 3.9963, min 0.4807 at v=0.9879 K=0.159 | (G) margin last 53.02

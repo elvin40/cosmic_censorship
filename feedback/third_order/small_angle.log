@@ -1,0 +1,16 @@
+1 1 1 1e-2 |M|*th 46.7123  |M-ray|*th 0.00552815  |M-ray-psi|*th 0.00967089  |M-ray-psi(F2)|*th 0.0127737
+1 1 1 1e-3 |M|*th 467.205  |M-ray|*th 0.000571977  |M-ray-psi|*th 0.000971834  |M-ray-psi(F2)|*th 0.00128252
+1 1 1 1e-4 |M|*th 4672.06  |M-ray|*th 5.73896e-5  |M-ray-psi|*th 9.72304e-5  |M-ray-psi(F2)|*th 0.000128303
+1 1 1 1e-5 |M|*th 46720.6  |M-ray|*th 5.74087e-6  |M-ray-psi|*th 9.72351e-6  |M-ray-psi(F2)|*th 1.28308e-5
+1 -1 1 1e-2 |M|*th 46.7227  |M-ray|*th 0.0113189  |M-ray-psi|*th 0.00189394  |M-ray-psi(F2)|*th 0.00121194
+1 -1 1 1e-3 |M|*th 467.206  |M-ray|*th 0.00113329  |M-ray-psi|*th 0.000194994  |M-ray-psi(F2)|*th 0.000115692
+1 -1 1 1e-4 |M|*th 4672.06  |M-ray|*th 0.000113348  |M-ray-psi|*th 1.95578e-5  |M-ray-psi(F2)|*th 1.15145e-5
+1 -1 1 1e-5 |M|*th 46720.6  |M-ray|*th 1.1335e-5  |M-ray-psi|*th 1.95636e-6  |M-ray-psi(F2)|*th 1.1509e-6
+1 1 -1 1e-2 |M|*th 46.7309  |M-ray|*th 0.0197802  |M-ray-psi|*th 0.0110181  |M-ray-psi(F2)|*th 0.0079152
+1 1 -1 1e-3 |M|*th 467.207  |M-ray|*th 0.00198059  |M-ray-psi|*th 0.00110616  |M-ray-psi(F2)|*th 0.000795472
+1 1 -1 1e-4 |M|*th 4672.06  |M-ray|*th 0.000198082  |M-ray-psi|*th 0.000110658  |M-ray-psi(F2)|*th 7.95858e-5
+1 1 -1 1e-5 |M|*th 46720.6  |M-ray|*th 1.98085e-5  |M-ray-psi|*th 1.10662e-5  |M-ray-psi(F2)|*th 7.95897e-6
+1 -1 -1 1e-2 |M|*th 46.7279  |M-ray|*th 0.0164432  |M-ray-psi|*th 0.00754783  |M-ray-psi(F2)|*th 0.00444587
+1 -1 -1 1e-3 |M|*th 467.207  |M-ray|*th 0.0016453  |M-ray-psi|*th 0.000754655  |M-ray-psi(F2)|*th 0.000443972
+1 -1 -1 1e-4 |M|*th 4672.06  |M-ray|*th 0.000164538  |M-ray-psi|*th 7.54625e-5  |M-ray-psi(F2)|*th 4.43903e-5
+1 -1 -1 1e-5 |M|*th 46720.6  |M-ray|*th 1.64539e-5  |M-ray-psi|*th 7.54622e-6  |M-ray-psi(F2)|*th 4.43896e-6

@@ -1,0 +1,6 @@
+g 2 12 par [ 0.8    0.82  18.174] Ric 6.2e-03 psi 0.26202 {'cone_err': np.float64(0.21602), 'lhs': np.float64(13.98365), 'rhs': np.float64(10.02638), 'area': np.float64(3.08717), 'min_thL_s0': '-8.4e+01', 'kappa_poles': array([0.62114, 0.62114]), 'R_pole': np.float64(0.27003), 'R_eq': np.float64(0.75975), 'max_min_thL': '-3.1e+01', 'thL_range': array([-30.76823,  87.09824])}
+g 2 16 par [ 0.8    0.82  18.174] Ric 3.5e-04 psi 0.26202 {'cone_err': np.float64(0.21609), 'lhs': np.float64(13.98869), 'rhs': np.float64(10.02903), 'area': np.float64(3.08682), 'min_thL_s0': '-8.4e+01', 'kappa_poles': array([0.62114, 0.62114]), 'R_pole': np.float64(0.27003), 'R_eq': np.float64(0.7597), 'max_min_thL': '-3.1e+01', 'thL_range': array([-30.76966,  87.13013])}
+g 3 12 no containing ellipsoid
+g 3 16 no containing ellipsoid
+g 4 12 no containing ellipsoid
+g 4 16 no containing ellipsoid

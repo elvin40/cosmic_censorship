@@ -1,0 +1,13 @@
+d 1000000000.0 lam 1.7260794293958108 sup|chihat| 2.441044938784769
+   n 24 end r_end 1000 min theta(1+r/2) 0.8039 residual 6.3e-06
+   n 32 end r_end 1000 min theta(1+r/2) 0.7912 residual 6.7e-06
+d 1 lam 3.2662188310667233 sup|chihat| 2.3095654842864786
+   n 24 fail r_end 71.2 min theta(1+r/2) -3327236579.1148 residual 1.1e-05
+   n 32 fail r_end 69.86 min theta(1+r/2) -2499461959.7952 residual 1.3e-05
+d 0.3 lam 2.04139215279622 sup|chihat| 2.2207418989280185
+   n 24 focus r_end 7.603 min theta(1+r/2) -30094.0343 residual 2.5e-04
+   n 32 fail r_end 37.27 min theta(1+r/2) -2843639877.4612 residual 4.0e-05
+d 0.1 lam 1.6837935779821744 sup|chihat| 2.1647670129264642
+   n 24 fail r_end 2.312 min theta(1+r/2) -36856960561.6866 residual 7.2e-03
+   n 32 focus r_end 5.598 min theta(1+r/2) -79872.2130 residual 2.0e-03
+d 0.03 lam 1.555809362930481 sup|chihat| 2.1361618461391565

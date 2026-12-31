@@ -1,0 +1,6 @@
+model4b_ex1_3.npz omega law 1e-14 | response law 5e-07 | min eig P0 0.369 max eig b -0.046 (off-grid times)
+   zeta: 0.527105 cos t -0.016695 cos 3t +0.107334 sin 3t
+model4b_ex2_2.npz omega law 4e-14 | response law 3e-05 | min eig P0 0.505 max eig b -0.081 (off-grid times)
+   zeta: 0.391158 cos t -0.000893 cos 3t +0.078625 sin 3t
+model4_ex1_4.npz omega law 2e-14 | response law 2e-05 | min eig P0 0.538 max eig b -0.0031 (off-grid times)
+   zeta: 1.160441 cos t -0.002630 cos 3t +0.299780 sin 3t

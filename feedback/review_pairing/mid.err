@@ -1,0 +1,6 @@
+<repo>/feedback/review_pairing/core.py:63: RuntimeWarning: divide by zero encountered in scalar divide
+  assert np.isfinite(h).all() and np.isfinite(v).all()
+<repo>/feedback/review_pairing/core.py:63: RuntimeWarning: divide by zero encountered in scalar divide
+  assert np.isfinite(h).all() and np.isfinite(v).all()
+<repo>/feedback/review_pairing/core.py:63: RuntimeWarning: divide by zero encountered in scalar divide
+  assert np.isfinite(h).all() and np.isfinite(v).all()

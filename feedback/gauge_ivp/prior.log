@@ -1,0 +1,96 @@
+== INSPIRE refersto 2606.28253
+total 20
+   2608.11823 Vishveshwara's waveform revisited: insights from a Keldysh quasinormal mode expansion
+   2609.06344 Generalized Whiting transform and Flux Estimates for Wave Equations in Subextremal Kerr
+   2612.34877 Nonlinear stability of Kerr-Newman: the asymptotic region
+   2612.14297 Closed-Upper-Half-Plane Mode Stability for the Linearized Einstein--Maxwell Equations on Subextremal Kerr--Newman Black Holes
+   2609.40315 Teukolsky equations in perturbations of Kerr
+   2607.09326 Nonlinear stability of Einstein-de Sitter universes
+   2607.08958 A Physical space derivation of Morawetz-Energy estimates in Kerr spacetimes with large angular momentum
+   2612.41343 Late-time asymptotics for cold extremal Reissner--Nordström--de Sitter
+   2612.36763 A physical space derivation of Morawetz-energy estimates in Kerr spacetimes for the full subextremal case
+   2609.13394 Nonlinear Phase Mixing in Einstein-Vlasov System near Schwarzschild Spacetime
+   2609.23872 On rigidity of stationary black holes under a nontrapping assumption
+   2609.20809 The linear instability of Kasner spacetimes
+   2606.27658 Constraint damping on subextremal Kerr spacetimes
+   2609.40068 Kerr stability in the full subextremal range
+   2612.00023 The Maxwell equations on Myers--Perry spacetimes: The Schwarzschild--Tangherlini case
+   2609.33661 Perturbations of Kerr-Newman black holes: separation and mode stability
+   - Dynamics of the Einstein equations near decelerated FLRW spacetimes
+   2610.13612 The Gregory-Laflamme Instability of five-dimensional Black Strings in Einstein-Gauss-Bonnet Gravity
+   2610.39181 Gravitational lensing of gravitational waves by a Kerr black hole
+   2612.23128 Lectures on Advanced General Relativity
+== INSPIRE refersto 2606.28008
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import json,sys;print(json.load(sys.stdin)["metadata"]["control_number"])
+                          ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'metadata'
+total 0
+== INSPIRE refersto 2609.40068
+total 8
+   2612.34877 Nonlinear stability of Kerr-Newman: the asymptotic region
+   2608.11823 Vishveshwara's waveform revisited: insights from a Keldysh quasinormal mode expansion
+   2609.40315 Teukolsky equations in perturbations of Kerr
+   2612.36763 A physical space derivation of Morawetz-energy estimates in Kerr spacetimes for the full subextremal case
+   2612.41343 Late-time asymptotics for cold extremal Reissner--Nordström--de Sitter
+   2612.00023 The Maxwell equations on Myers--Perry spacetimes: The Schwarzschild--Tangherlini case
+   2611.03708 Nonlinear stability of Schwarzschild black holes for the Einstein-massless Dirac system in spherical symmetry
+   2610.13612 The Gregory-Laflamme Instability of five-dimensional Black Strings in Einstein-Gauss-Bonnet Gravity
+== INSPIRE refersto 2104.08222, 2026, scalar/collapse/matter
+total 8
+   2603.06451 Schwarzschild black hole singularity formation
+   2601.14303 Scalar quasinormal modes in black hole gravitational lensing
+   2601.01517 Cauchy Data for Formation of Multiple Black Holes with Prescribed ADM Parameters
+   2501.13180 The Strong Cosmic Censorship Conjecture
+   2204.10620 A Birman–Schwinger Principle in General Relativity: Linearly Stable Shells of Collisionless Matter Surrounding a Black Hole
+   2604.04877 The formation of a weak null singularity in the interior of generic rotating black holes
+   2505.11399 On Kerr black hole formation with complete apparent horizon and a new approach toward Penrose inequality
+   2507.07636 Critical Phenomena in Gravitational Collapse
+== INSPIRE refersto 2104.11857, 2026, scalar/collapse/matter
+total 5
+   2504.19976 Formation of trapped surfaces for the Einstein--Maxwell--charged scalar field system
+   2409.14582 Formation of Trapped Surfaces in Geodesic Foliation
+   2601.01517 Cauchy Data for Formation of Multiple Black Holes with Prescribed ADM Parameters
+   2501.13180 The Strong Cosmic Censorship Conjecture
+   2505.11399 On Kerr black hole formation with complete apparent horizon and a new approach toward Penrose inequality
+== INSPIRE full text
+total 0
+== Zenodo stability spherically symmetric collapse without symmetry Kerr scalar field
+   2026-02-18 Numerical runs and deep learning code for the gravitational collapse of a massless scalar field
+   2026-05-28 The Black Hole Shadow IV_Quantum Gravitational Waves
+   2020-12-02 Static Axially Symmetric Vacuum Solutions of Einstein's Equations
+   2023-01-17 PeterDenton/Spherically-Symmetric-SelfInteracting-Scalar-Solver: v1.0
+   2026-12-28 A Counterexample to Oppenheimer and Snyder's Singularity Argument
+   2026-12-15 Temporal Nonclosure, Radial Moment Recovery, and Positive Ensemble Compression in Lemaitre-Tolman-Bondi Dust
+   2026-12-21 Two-field greybody rigidity for spherical black-hole exteriors
+   2026-12-11 A Sharp Sobolev Threshold for Strong Cosmic Censorship in the Two-Ended Spherically Symmetric Einstein--Maxwell--Scalar Field System
+== GitHub stability spherically symmetric collapse without symmetry Kerr scalar field
+  total 0
+== Zenodo weak cosmic censorship Einstein scalar field open set
+   2026-12-11 A Sharp Sobolev Threshold for Strong Cosmic Censorship in the Two-Ended Spherically Symmetric Einstein--Maxwell--Scalar Field System
+   2020-10-13 The Weak Cosmic Censorship Conjecture May Be Violated
+   2025-01-06 A Unified Framework for Gravitons, Dark Energy, and Spin Networks
+   2022-11-01 A STUDY ON MANIFOLD KAEHLERIAIN SPACE
+   2024-01-11 THE DYNAMICS OF OVERSPINNING PROCESS OF BLACK HOLE AND THE ROLE OF ELECTROMAGNETIC FIELD.
+   2025-07-26 A 5D Scalar Field Integrated with General Relativity: A Dark Matter-Free Explanation for Gravitational Lensing and Cosmological Observations
+   2026-12-14 Hubble-Gheuens Weaver's Law
+   2026-08-10 An Experimental Consistency Test of the Kerr Extremality Bound Relevant to Weak Cosmic Censorship
+== GitHub weak cosmic censorship Einstein scalar field open set
+  total 0
+== Zenodo hyperboloidal initial value problem generalized harmonic gauge Einstein
+   2024-09-04 Spherical Evolution of the Generalized Harmonic Gauge Formulation of General Relativity on Compactified Hyperboloidal Slices
+   2016-01-01 Desarrollo de un algoritmo que implemente el método de diferencias finitas para resolver las ecuaciones de Einstein utilizando el formalismo
+   2026-11-21 Log-Harmonic Field Theory (LHFT) - Conditional Recovery Mathematics and Source-Level Proof Obligations
+   2026-10-19 Volume asymptotics and Einstein moduli on spheres
+   2026-06-30 Possibilities for turning hyperboloidal surfaces
+   2025-05-20 ON NUMERICALLY SOLVING FIRST-ORDER FUZZY DIFFERENTIAL EQUATIONS BY THE THIRD ORDER RUNGE-KUTTA METHOD BASED ON LINEAR COMBINATION OF VARIOUS
+   2020-12-23 NUMERICAL SOLUTION OF INTUITIONISTIC FUZZY DIFFERENTIAL EQUATION USING RUNGE-KUTTA METHOD
+   2025-01-31 Asymptotically hyperboloidal perturbed Kerr initial data
+== GitHub hyperboloidal initial value problem generalized harmonic gauge Einstein
+  total 0
+== arXiv all:"Einstein-scalar field" AND all:Kerr AND all:"without symmetry"
+== arXiv abs:"cosmic censorship" AND abs:"scalar field" AND abs:"outside of spherical symmetry"
+== arXiv abs:collapse AND abs:"nonspherical" AND abs:"nonlinear stability"
+== arXiv abs:hyperboloidal AND abs:Einstein AND abs:"well-posedness"
+   1407.7407v1 Numerical and analytical methods for asymptotically flat spacetimes

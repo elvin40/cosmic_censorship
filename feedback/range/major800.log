@@ -1,0 +1,5 @@
+linear N=800 1.8705
+pulse N=800 0.4815
+pair N=800 0.4765
+packet N=800 0.2775
+step N=800 0.8408

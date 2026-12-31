@@ -1,0 +1,10 @@
+inverse: True
+Gamma^a_ab=d_b log D: True
+Ricci components not identically zero in (r,x,y,eps,c): []
+L_K g=2g: True
+D g(dS,dS)=|grad S|^2: True
+D g(dS,dP1)=grad S.grad P1: True ; P2-4 eps P1+8(eps^2-c^2)S = 0
+point (1, 0, 0, 2, 1/2) Kretschmann=192Re[(1+ie)^2/(r+iS)^6]: True
+point (1/2, 1/3, 2/5, 2, 1/2) Kretschmann=192Re[(1+ie)^2/(r+iS)^6]: True
+point (-1/3, 1, 1/7, 2, 1) Kretschmann=192Re[(1+ie)^2/(r+iS)^6]: True
+point (2/3, 1/2, -3/4, 5, 3) Kretschmann=192Re[(1+ie)^2/(r+iS)^6]: True

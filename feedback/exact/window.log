@@ -1,0 +1,9 @@
+eps=0:  m=3: max min theta=0.4529 (True); m=6: max min theta=0.8994 (True); m=9: max min theta=0.9647 (True); trapped: min max theta=1.4300 (True); trapped: min max theta=1.0233 (True);
+eps=0.3:  m=3: max min theta=0.4484 (True); m=6: max min theta=0.8917 (True); m=9: max min theta=0.9545 (True); trapped: min max theta=1.4051 (True); trapped: min max theta=1.0103 (True);
+eps=0.6:  m=3: max min theta=0.4473 (True); m=6: max min theta=0.8690 (True); m=9: max min theta=0.9258 (True); trapped: min max theta=1.3338 (True); trapped: min max theta=0.9746 (True);
+eps=1:  m=3: max min theta=0.4447 (True); m=6: max min theta=0.8234 (True); m=9: max min theta=0.8664 (True); trapped: min max theta=1.2068 (True); trapped: min max theta=0.9015 (True);
+eps=1.5:  m=3: max min theta=0.4499 (True); m=6: max min theta=0.7567 (True); m=9: max min theta=0.7755 (True); trapped: min max theta=1.0374 (True); trapped: min max theta=0.7917 (True);
+eps=2:  m=3: max min theta=0.4312 (True); m=6: max min theta=0.6726 (True); m=9: max min theta=0.6762 (True); trapped: min max theta=0.9078 (True); trapped: min max theta=0.6913 (True);
+eps=3:  m=3: max min theta=0.2820 (True); m=6: max min theta=0.5044 (True); m=9: max min theta=0.5070 (True); trapped: min max theta=0.6832 (True); trapped: min max theta=0.5753 (True);
+eps=4:  m=3: max min theta=0.1141 (True); m=6: max min theta=0.3840 (True); m=9: max min theta=0.3894 (True); trapped: min max theta=0.5457 (True); trapped: min max theta=0.4780 (True);
+eps=5:  m=3: max min theta=0.0055 (True); m=6: max min theta=0.2905 (True); m=9: max min theta=0.3065 (True); trapped: min max theta=0.4372 (True); trapped: min max theta=0.3901 (True);

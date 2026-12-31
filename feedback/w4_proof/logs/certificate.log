@@ -1,0 +1,3 @@
+qP [15/8, 15/32, 107/64000] qe [15/8, 15/8, 1/320] e at rho^0 [1/60, 1/3600] coef U^2g^2 1/270
+q4 remainder b**2*(7000*U**2 - 21056*U*b + 15959*b**2)/11200
+all exact checks passed; kappa 1/60 c 1/120

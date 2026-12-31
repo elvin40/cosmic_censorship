@@ -1,0 +1,12 @@
+  level 0 left 1 opposite type 0
+  level 1 left 2 opposite type 0
+  level 2 left 2 opposite type 0
+  level 3 left 5 opposite type 0
+0.0654 0.0657 type -1 failures 20 boxes 416
+  level 0 left 23 opposite type 0
+  level 1 left 73 opposite type 0
+  level 2 left 253 opposite type 0
+  level 3 left 945 opposite type 0
+0.0714 0.0726 type 1 failures 3780 boxes 3133
+  level 0 left 145 opposite type 51
+0.068 0.0695 type 1 failures 145 boxes 209

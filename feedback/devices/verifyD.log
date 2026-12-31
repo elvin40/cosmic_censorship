@@ -1,0 +1,12 @@
+D 7/2 orders 2 and 4 vanish identically: (True, True, 72)
+D 4 orders 2 and 4 vanish identically: (True, True, 72)
+D 5 orders 2 and 4 vanish identically: (True, True, 72)
+D 11 orders 2 and 4 vanish identically: (True, True, 72)
+D 20 orders 2 and 4 vanish identically: (True, True, 72)
+D 20 y 1 phi_v coefficients [-1170, 5754, -11039, 10422, -4868, 903] W2=1.07933 W4=-0.191348 ratio -0.16426 exact sign -1
+D 20 y 7/10 phi_v coefficients [-1991, 11213, -24391, 25964, -13628, 2834] W2=2.85913 W4=14.153 ratio 1.73133 exact sign 1
+D 50 y 1 phi_v coefficients [4217, -16977, 27175, -21627, 8562, -1350] W2=1.49421 W4=-1.13989 ratio -0.51055 exact sign -1
+three more digits; K4=W4+W2^2/2 < 0 means that K(s)/s^2 decreases, so kappa>=2K fails too
+D 20 y 1 1000*coefficients (-1170473, 5753728, -11038790, 10422185, -4868255, 903127) W4/W2^2=-0.76305 K4/W2^2=-0.26305 signs -1 -1
+D 18 y 7/10 1000*coefficients (-1273112, 7683199, -17582393, 19485501, -10577541, 2265278) W4/W2^2=-1.35294 K4/W2^2=-0.85294 signs -1 -1
+D 20 y 7/10 1000*coefficients (-1991321, 11212554, -24390830, 25964054, -13627542, 2834403) W4/W2^2=-8.78866 K4/W2^2=-8.28866 signs -1 -1

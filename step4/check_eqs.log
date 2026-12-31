@@ -1,0 +1,12 @@
+2 rr 0
+2 rth -r**3*exp(-2*be(u, r))*Derivative(U(u, r), r)*Derivati
+2 trace 2 2*(-9*r**2*cos(theta)**2*Derivative(U(u, r), r) + 
+2 trace -2 0
+2 tf 1 0
+2 tf -1 (2*r**2*Derivative(U(u, r), r) + 2*r**2*Derivative(J
+3 rr 0
+3 rth -r**3*exp(-2*be(u, r))*Derivative(U(u, r), r)*Derivati
+3 trace 2 (60*r**2*sin(theta)**2*Derivative(U(u, r), r) - 24
+3 trace -2 0
+3 tf 1 0
+3 tf -1 (2*r**2*Derivative(U(u, r), r) + 2*r**2*Derivative(J

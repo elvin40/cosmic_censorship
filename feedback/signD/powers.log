@@ -1,0 +1,64 @@
+path 0.4 0.1
+path 0.3 0.1
+path 0.5 0.1
+path 0.6 0.1
+path 0.7 0.1
+path 0.9 0.1
+path 0.8 0.1
+path 0.95 0.1
+rough 8 0.1
+rough 1 0.1
+<repo>/feedback/signD/powers.py:13: RuntimeWarning: overflow encountered in scalar multiply
+  s=np.linalg.svd(g@Y,compute_uv=False); s0=np.linalg.svd(g@Y0,compute_uv=False)[0]; G=np.log(s[0]*s[1])/2/n/H; T=np.log(s0)/n/H; c=1.01*max(G,T); z=np.exp(c*H); o=dict(beta=be,n=n,ess=ess,G=G,T=T,c=c)
+<repo>/feedback/signD/powers.py:7: RuntimeWarning: invalid value encountered in scalar subtract
+  r=np.log(abs(z1))/H; B=basis(b.G.xi,Dl,X-1.); lD=lambda z:(np.log(z-z1+0j).sum()-np.log(z-z0+0j).sum()); R=dict(name=nm,X=X,d=d,Dl=Dl,H=H,a=a,r1=r[0],arg1=float(np.angle(z1[0])),r2=r[1],r0=float(np.log(abs(z0).max())/H),res=[])
+<repo>/feedback/signD/powers.py:14: RuntimeWarning: invalid value encountered in scalar multiply
+  f=lambda w:np.exp(lD(w)); o['D+']=float(f(z).real); o['D-']=float(f(-z).real); pr=sum(lD(z*np.exp(2j*np.pi*k/n)) for k in range(n)); o['Dn']=float(np.cos(pr.imag)*np.exp(min(pr.real,300))); R['res'].append(o)
+rough 4 0.1
+path 1 0.1
+rough 11 0.1
+rough 20 0.1
+rough 16 0.1
+rough 22 0.1
+rough 32 0.1
+rough 35 0.1
+long 3 1.8 0 0.1
+long 3 1.4 0 0.1
+long 3 1.8 .15 0.1
+long 4 1.4 0 0.1
+css 0.2 0.1
+css 0.3 0.1
+long 4 1.8 0 0.1
+css 0.3333333333 0.1
+css 0.57613 0.1
+css 0.69688 0.1
+css 0.76559 0.1
+path 0.3 0.055
+path 0.5 0.055
+path 0.4 0.055
+path 0.6 0.055
+path 0.7 0.055
+path 0.8 0.055
+path 0.9 0.055
+path 0.95 0.055
+path 1 0.055
+rough 4 0.055
+rough 1 0.055
+rough 8 0.055
+rough 11 0.055
+rough 16 0.055
+rough 20 0.055
+rough 22 0.055
+rough 32 0.055
+rough 35 0.055
+long 3 1.4 0 0.055
+long 3 1.8 0 0.055
+long 3 1.8 .15 0.055
+css 0.2 0.055
+long 4 1.4 0 0.055
+css 0.3 0.055
+css 0.3333333333 0.055
+long 4 1.8 0 0.055
+css 0.57613 0.055
+css 0.69688 0.055
+css 0.76559 0.055

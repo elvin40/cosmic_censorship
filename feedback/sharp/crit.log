@@ -1,0 +1,15 @@
+sol/thr_two.npz naked: future cone reached phases 11 
+ max ratio by phase [0.18  0.215 0.261 0.27  0.268 0.272 0.28  0.284 0.277 0.251 0.2  ] 
+ d at max [0.49 0.49 0.49 0.49 0.49 0.49 0.49 0.49 0.49 0.49 0.49] 
+ r1/r_C [0.14 0.27 0.22 0.21 0.22 0.23 0.24 0.23 0.22 0.19 0.15] 
+ max mu [0.31  0.382 0.454 0.504 0.529 0.531 0.517 0.488 0.444 0.381 0.297] 
+ e needed [inf inf inf inf inf inf inf inf inf inf inf]
+sol/second_K48.npz naked: future cone reached phases 11 
+ max ratio by phase [0.292 0.302 0.311 0.316 0.297 0.182 0.256 0.253 0.261 0.276 0.289] 
+ d at max [0.49 0.49 0.49 0.49 0.49 0.49 0.49 0.49 0.49 0.49 0.49] 
+ r1/r_C [0.16 0.18 0.18 0.16 0.11 0.05 0.07 0.08 0.11 0.13 0.16] 
+ max mu [0.535 0.526 0.514 0.49  0.429 0.46  0.487 0.542 0.549 0.544 0.537] 
+ e needed [inf inf inf inf inf inf inf inf inf inf inf]
+k^2=0.05 a1=-3.918 ratio 0.315 d 0.49 r1 0.99 max mu 0.432 e needed 1.61
+k^2=0.10 a1=-2.987 ratio 0.245 d 0.49 r1 0.90 max mu 0.275 e needed 2.01
+k^2=0.20 a1=-2.608 ratio 0.326 d 0.49 r1 0.90 max mu 0.416 e needed inf

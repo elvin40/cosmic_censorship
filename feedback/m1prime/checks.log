@@ -1,0 +1,12 @@
+focal cases 2252 min 4B/(1-l/v) 1.905 min F/bound 4.294
+c 0.45 zero after log-length 5.39 B <= c
+c 0.32 zero after log-length 10.03 B <= c
+c 0.27 zero after log-length 20.27 B <= c
+beta scaled size on C_u1 ~ v^ -5/2
+rho scaled size on C_u1 ~ v^ -2
+betabar scaled size on C_u1 ~ v^ -3/2
+alphabar scaled size on C_u1 ~ v^ -1
+chihat scaled size on C_u1 ~ v^ -1
+chibarhat scaled size on C_u1 ~ v^ -1
+eta scaled size on C_u1 ~ v^ -3/2
+persistent: sum gamma m 2.414  sum gamma^2 (v-extent/4d) 1.152921504606847e+18  short-lived v-extent/K 2.414

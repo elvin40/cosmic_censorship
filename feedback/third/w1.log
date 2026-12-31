@@ -1,0 +1,18 @@
+['sol/T3_K24.npz', '24', '.2', '4', 'file:sol/lines3.npz', 'w1'] center amps [1.00000000e+00 4.61067356e-03 9.18146404e-04 2.12078389e-04
+ 9.68425038e-05 2.30759671e-04]
+   it  0 res 4.829e-03 lin 4.3e-04 step 4.16e-01 lam 0.0625 P 11.32517841 smin 4.7e-04 steps 308
+   it  1 res 4.593e-03 lin 5.9e-04 step 2.08e-01 lam 0.125 P 11.32221525 smin 8.5e-04 steps 305
+   it  2 res 4.258e-03 lin 7.1e-04 step 1.76e-01 lam 0.25 P 11.31499710 smin 1.1e-03 steps 300
+   it  3 res 4.042e-03 lin 8.0e-04 step 1.17e-01 lam 0.25 P 11.30203825 smin 1.5e-03 steps 292
+   it  4 res 3.484e-03 lin 7.1e-04 step 9.42e-02 lam 0.5 P 11.29667254 smin 1.8e-03 steps 277
+   it  5 res 3.244e-03 lin 6.1e-04 step 7.25e-02 lam 0.5 P 11.29559758 smin 1.6e-03 steps 249
+   it  6 res 2.437e-03 lin 5.9e-04 step 7.38e-02 lam 0.25 P 11.30533861 smin 1.4e-03 steps 239
+   it  7 res 2.225e-03 lin 5.7e-04 step 6.88e-02 lam 0.25 P 11.30726157 smin 1.3e-03 steps 231
+   it  8 res 1.982e-03 lin 5.6e-04 step 7.41e-02 lam 0.25 P 11.30917950 smin 1.2e-03 steps 221
+   it  9 res 1.807e-03 lin 5.5e-04 step 7.18e-02 lam 0.25 P 11.31106228 smin 1.2e-03 steps 213
+   it 10 res 1.669e-03 lin 5.4e-04 step 6.54e-02 lam 0.25 P 11.31295897 smin 1.1e-03 steps 206
+   it 11 res 1.525e-03 lin 5.3e-04 step 5.66e-02 lam 0.25 P 11.31504079 smin 1.1e-03 steps 200
+   it 12 res 1.367e-03 lin 5.3e-04 step 4.57e-02 lam 0.5 P 11.31716542 smin 1.0e-03 steps 193
+   it 13 res 1.257e-03 lin 5.2e-04 step 2.51e-02 lam 1 P 11.32097447 smin 9.7e-04 steps 186
+RESULT K 24 xm 0.2 nt 96 False res 1.26e-03 {'P': 11.3249186, 'a': 0.767670361, 'amin': 0.3332974176, 'amax': 0.9921162818, 'mu': 0.551921246, 'swing': 12.04483601, 'tail0': 0.001821006942, 'tail1': 2.64923125e-05} 
+center amps [1.         0.00731348 0.01232209 0.00945771 0.00341957 0.0017449 ]

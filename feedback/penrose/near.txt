@@ -1,0 +1,16 @@
+0 0 2.5 sep beta 4.01e-03 margin 2.474e-02 R 6.176 | sep beta 1.03e-03 margin 1.364e-02 R 13.251 | sep beta 2.61e-04 margin 7.154e-03 R 27.437
+0 0 3.0 sep beta 3.23e-03 margin 1.289e-02 R 3.994 | sep beta 8.29e-04 margin 7.362e-03 R 8.879 | sep beta 2.10e-04 margin 3.920e-03 R 18.668
+0 0 3.4 sep beta 2.81e-03 margin 5.793e-03 R 2.061 | sep beta 7.21e-04 margin 3.635e-03 R 5.038 | sep beta 1.83e-04 margin 2.009e-03 R 10.996
+0 0 3.7 common | sep beta 6.60e-04 margin 1.360e-03 R 2.061 | sep beta 1.67e-04 margin 8.453e-04 R 5.060
+0.5 0 2.5 sep beta 3.59e-03 margin 2.083e-02 R 5.803 | sep beta 9.19e-04 margin 1.136e-02 R 12.352 | sep beta 2.32e-04 margin 5.922e-03 R 25.471
+0.5 0 3.0 sep beta 2.91e-03 margin 1.086e-02 R 3.737 | sep beta 7.44e-04 margin 6.121e-03 R 8.231 | sep beta 1.88e-04 margin 3.239e-03 R 17.224
+0.5 0 3.4 sep beta 2.53e-03 margin 4.923e-03 R 1.944 | sep beta 6.48e-04 margin 3.031e-03 R 4.676 | sep beta 1.64e-04 margin 1.662e-03 R 10.136
+0.5 0 3.7 common | sep beta 5.93e-04 margin 1.151e-03 R 1.940 | sep beta 1.50e-04 margin 7.029e-04 R 4.687
+0.5 0.7 2.5 sep beta 4.44e-03 margin 2.332e-02 R 5.254 | sep beta 1.13e-03 margin 1.280e-02 R 11.280 | sep beta 2.69e-04 margin 6.551e-03 R 24.397
+0.5 0.7 3.0 sep beta 3.53e-03 margin 1.197e-02 R 3.390 | sep beta 9.01e-04 margin 6.809e-03 R 7.555 | sep beta 2.13e-04 margin 3.539e-03 R 16.584
+0.5 0.7 3.4 sep beta 3.05e-03 margin 5.314e-03 R 1.744 | sep beta 7.77e-04 margin 3.333e-03 R 4.289 | sep beta 1.84e-04 margin 1.801e-03 R 9.778
+0.5 0.7 3.7 common | common | sep beta 1.68e-04 margin 7.576e-04 R 4.522
+0.5 -0.7 2.5 sep beta 4.44e-03 margin 2.344e-02 R 5.282 | sep beta 1.13e-03 margin 1.283e-02 R 11.307 | sep beta 2.69e-04 margin 6.559e-03 R 24.425
+0.5 -0.7 3.0 sep beta 3.53e-03 margin 1.201e-02 R 3.400 | sep beta 9.01e-04 margin 6.818e-03 R 7.565 | sep beta 2.13e-04 margin 3.542e-03 R 16.594
+0.5 -0.7 3.4 sep beta 3.05e-03 margin 5.322e-03 R 1.746 | sep beta 7.77e-04 margin 3.336e-03 R 4.292 | sep beta 1.84e-04 margin 1.801e-03 R 9.781
+0.5 -0.7 3.7 common | common | sep beta 1.68e-04 margin 7.576e-04 R 4.523

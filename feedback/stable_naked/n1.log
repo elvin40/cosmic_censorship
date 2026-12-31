@@ -1,0 +1,9 @@
+lam 0.1490 X 65.20 central scale^-1 (slope^(1/l)) 4.6380e+11 real rates >1.5: [183617.866] ratio [3.95897946e-07]
+lam 0.1700 X 74.01 central scale^-1 (slope^(1/l)) 1.6697e+17 real rates >1.5: [5055.643] ratio [3.02785022e-14]
+Traceback (most recent call last):
+  File "<repo>/feedback/stable_naked/n1.py", line 6, in <module>
+    G2=Grid(max(8,int(np.ceil(v[-1]/1.6))),12); v=newton(G2,regrid(G,v,G2),al,q); G=G2
+                                                  ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/feedback/stable_naked/hom.py", line 46, in newton
+    raise RuntimeError('newton %.1e'%abs(d).max())
+RuntimeError: newton 2.7e-06

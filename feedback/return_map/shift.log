@@ -1,0 +1,8 @@
+s1 a 1-kappa 0.61385 eigenvalue rate 0.61385 | misfit of q against c e^b(theta^2-zeta^2): 3.0e-05 | theta^2-zeta^2 in [-0.657, 0.209] | sign changes per basic time 2 | Q in [-0.796, -0.455]
+s1 b 1-kappa 0.61410 eigenvalue rate 0.61686 | misfit of q against c e^b(theta^2-zeta^2): 2.9e-03 | theta^2-zeta^2 in [-0.657, 0.209] | sign changes per basic time 2 | Q in [-0.795, -0.455]
+s2 a 1-kappa 0.33899 eigenvalue rate 0.33900 | misfit of q against c e^b(theta^2-zeta^2): 1.7e-05 | theta^2-zeta^2 in [-0.781, 0.727] | sign changes per basic time 2 | Q in [-1.451, -0.173]
+s2 b 1-kappa 0.33899 eigenvalue rate 0.33900 | misfit of q against c e^b(theta^2-zeta^2): 1.4e-05 | theta^2-zeta^2 in [-0.781, 0.727] | sign changes per basic time 2 | Q in [-1.451, -0.173]
+s3 a 1-kappa 0.23232 eigenvalue rate 0.23247 | misfit of q against c e^b(theta^2-zeta^2): 3.6e-04 | theta^2-zeta^2 in [-0.783, 0.780] | sign changes per basic time 2 | Q in [-1.529, -0.032]
+s3 b 1-kappa 0.23232 eigenvalue rate 0.23240 | misfit of q against c e^b(theta^2-zeta^2): 1.9e-04 | theta^2-zeta^2 in [-0.783, 0.780] | sign changes per basic time 2 | Q in [-1.529, -0.032]
+s51 a 1-kappa 0.19506 eigenvalue rate 0.19437 | misfit of q against c e^b(theta^2-zeta^2): 2.5e-02 | theta^2-zeta^2 in [-0.002, 0.790] | sign changes per basic time 2 | Q in [1.451, 2.522]
+s51 b 1-kappa 0.19527 eigenvalue rate 0.19350 | misfit of q against c e^b(theta^2-zeta^2): 6.3e-02 | theta^2-zeta^2 in [-0.002, 0.790] | sign changes per basic time 2 | Q in [1.449, 2.521]

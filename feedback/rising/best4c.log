@@ -1,0 +1,8 @@
+rising phase 0.00 data nt 80 cfl 1.2: xmax 1.50 trapped label 1.4826 t=3.17 err 2e-04 ; xmax 1.10 trapped label 1.0480 t=3.84 err 1e-05
+rising phase 0.00 data nt 120 cfl 0.8: xmax 1.50 trapped label 1.1651 t=4.71 err 2e-04 ; xmax 1.10 trapped label 1.0417 t=4.97 err 3e-05
+rising phase 0.00 data nt 160 cfl 0.5: xmax 1.50 trapped label 1.1100 t=6.01 err 1e-05 ; xmax 1.10 trapped label 1.0680 t=6.07 err 2e-06
+rising phase 0.00 data nt 240 cfl 0.5: xmax 1.50 trapped label 1.2420 t=6.83 err 1e-03 ; xmax 1.10 trapped label 1.0065 t=7.22 err 2e-07
+sol3 phase 0.00 data nt 128 cfl 1.2: xmax 1.50 trapped label 1.1876 t=4.90 err 2e-04 ; xmax 1.10 trapped label 1.0933 t=5.18 err 3e-05
+sol3 phase 0.00 data nt 192 cfl 0.5: xmax 1.50 trapped label 1.2370 t=5.12 err 1e-04 ; xmax 1.10 trapped label 1.0695 t=5.83 err 4e-06
+sol3 phase 0.50 data nt 128 cfl 1.2: xmax 1.50 trapped label 1.1525 t=5.63 err 4e-04 ; xmax 1.10 trapped label 1.0340 t=5.78 err 1e-05
+sol3 phase 0.50 data nt 192 cfl 0.5: xmax 1.50 trapped label 1.1682 t=6.20 err 7e-04 ; xmax 1.10 trapped label 1.0617 t=6.58 err 9e-05

@@ -1,0 +1,48 @@
+  it 0 residual 2.11e-02 step 1.31e-02 P 5.664281787 kap 0.831919656
+  it 1 residual 3.95e-03 step 1.84e-03 P 5.644738774 kap 0.831589677
+  it 2 residual 9.56e-05 step 6.87e-05 P 5.650185676 kap 0.831579656
+  it 3 residual 1.19e-07 step 4.89e-08 P 5.650345302 kap 0.831579583
+  it 4 residual 7.51e-14 step 9.82e-12 P 5.650345501 kap 0.831579583
+index/sol/s51.json flux id 1e-05 nt 81 nx 131 P 5.650346 k 0.831580 <a> 0.804884 e 4.1252 shift rate 0.19512 20s
+  shift 0.20: 1.30914 +0.00000i  time tail 8e-03 x tail 2e-04
+  shift 0.20: 0.86951 +0.00000i  time tail 9e-03 x tail 2e-04
+  shift 0.20: 0.55920 +0.00000i  time tail 1e-02 x tail 2e-04
+  shift 0.20: 0.34716 +0.00000i  time tail 1e-02 x tail 2e-04
+  shift 0.20: 0.19455 +0.00000i  time tail 8e-03 x tail 2e-04
+  shift 0.20: 0.00000 +0.00000i  time tail 1e-02 x tail 2e-04
+  shift 0.20: -0.00000 +0.00000i  time tail 4e-06 x tail 9e-08
+  shift 0.20: -0.34750 +0.00000i  time tail 8e-03 x tail 1e-04
+  shift 0.20: -0.43947 -0.03941i  time tail 8e-03 x tail 3e-04
+  shift 0.20: -0.43947 +0.03941i  time tail 8e-03 x tail 3e-04
+  shift 0.20: -0.78211 +0.00000i  time tail 7e-03 x tail 8e-05
+  shift 2.20: 2.31504 +0.00000i  time tail 6e-03 x tail 3e-04
+  shift 2.20: 1.30914 +0.00000i  time tail 8e-03 x tail 2e-04
+  shift 2.20: 0.86951 +0.00000i  time tail 9e-03 x tail 2e-04
+  shift 2.20: 0.55920 +0.00000i  time tail 1e-02 x tail 2e-04
+  shift 2.20: 0.34716 +0.00000i  time tail 1e-02 x tail 2e-04
+  shift 2.20: 0.19455 +0.00000i  time tail 8e-03 x tail 2e-04
+done 43s
+  it 0 residual 2.88e-02 step 1.35e-02 P 6.077974304 kap 0.863586180
+  it 1 residual 2.71e-03 step 2.77e-03 P 6.109644236 kap 0.867457220
+  it 2 residual 1.26e-04 step 8.06e-05 P 6.118887340 kap 0.868170474
+  it 3 residual 1.56e-07 step 1.11e-07 P 6.119189646 kap 0.868184951
+  it 4 residual 3.57e-13 step 1.29e-11 P 6.119190037 kap 0.868184959
+index/sol/s61.json flux id 1e-05 nt 97 nx 121 P 6.119190 k 0.868185 <a> 0.841971 e 5.3280 shift rate 0.15803 24s
+  shift 0.20: 0.97490 +0.00000i  time tail 7e-03 x tail 4e-04
+  shift 0.20: 0.69660 +0.00000i  time tail 8e-03 x tail 4e-04
+  shift 0.20: 0.47387 +0.00000i  time tail 8e-03 x tail 4e-04
+  shift 0.20: 0.30747 +0.00000i  time tail 8e-03 x tail 3e-04
+  shift 0.20: 0.18255 +0.00000i  time tail 8e-03 x tail 3e-04
+  shift 0.20: 0.00000 +0.00000i  time tail 8e-03 x tail 3e-04
+  shift 0.20: 0.00000 +0.00000i  time tail 2e-05 x tail 1e-06
+  shift 0.20: -0.29254 +0.30522i  time tail 1e-02 x tail 2e-03
+  shift 0.20: -0.29254 -0.30522i  time tail 1e-02 x tail 2e-03
+  shift 0.20: -0.62157 -0.51332i  time tail 6e-03 x tail 2e-04
+  shift 0.20: -0.62157 +0.51332i  time tail 6e-03 x tail 2e-04
+  shift 2.20: 2.27197 +0.00000i  time tail 4e-03 x tail 7e-04
+  shift 2.20: 1.37329 +0.00000i  time tail 6e-03 x tail 4e-04
+  shift 2.20: 0.97490 +0.00000i  time tail 7e-03 x tail 4e-04
+  shift 2.20: 0.69660 +0.00000i  time tail 8e-03 x tail 4e-04
+  shift 2.20: 0.47387 +0.00000i  time tail 8e-03 x tail 4e-04
+  shift 2.20: 0.30747 +0.00000i  time tail 8e-03 x tail 3e-04
+done 48s

@@ -1,0 +1,8 @@
+  Upsilon_0 orders (du,dr,dth,dph): [2, 3, oo, oo]
+  frame components of C of order < 2: [((0, 0, 0), 1)]
+OK 1: Upsilon_0(bar g,g_M)=O(r^-2)du+O(r^-3)dr ; C has order 1 only in du^3
+OK 2: red-shift commutator, d_u lambda, gamma-hat, equation of y_1=r^2 lambda^{-1} d_v psi
+OK 2b: Bondi form (t_*=2u) and ingoing form (vhat=2v)
+OK 3: bulk terms with weight exp(-N t_*)
+OK 4: weights for products; slab size exponent = max(gamma_- -5/2, eps-1/2)+eps'
+OK 5: L_V(r domega^a) contains 1*grad^a S*dt_*, so an r^-1 trace-free term produces an r^-1 (1a) term

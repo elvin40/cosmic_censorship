@@ -1,0 +1,15 @@
+1.6 32 fail 7.0228e+05 theta r/4 pole 8575495.11122 eq 229115169.01017 min theta*(1+r/2) along run -1815638434.3081 res 4.8e+13
+1.6 44 end 1e+06 theta r/4 pole 1.00020 eq 0.98536 min theta*(1+r/2) along run 1.2454 res 3.1e-08
+1.6 60 end 1e+06 theta r/4 pole 1.00000 eq 0.98521 min theta*(1+r/2) along run 1.2444 res 1.6e-10
+1.72608 32 fail 1.4246e+05 theta r/4 pole -25106190.60744 eq -260354181.31281 min theta*(1+r/2) along run -5465793002.5517 res 5.4e+14
+1.72608 44 end 1e+06 theta r/4 pole 1.00839 eq 0.97704 min theta*(1+r/2) along run 0.7850 res 7.9e-07
+1.72608 60 end 1e+06 theta r/4 pole 0.99882 eq 0.98006 min theta*(1+r/2) along run 0.7818 res 2.2e-07
+1.8 32 fail 76.229 theta r/4 pole -186359835.89882 eq 113091776.96930 min theta*(1+r/2) along run -2831132038.5125 res 2.8e+18
+1.8 44 fail 75.487 theta r/4 pole 97600967.89976 eq 4864770.12402 min theta*(1+r/2) along run -2175374877.8593 res 2.4e+18
+1.8 60 fail 75.205 theta r/4 pole -839337.80174 eq -354583107.23715 min theta*(1+r/2) along run -2132111767.6005 res 2.1e+18
+1.9 32 fail 32.274 theta r/4 pole -153096677.72771 eq -153787885.05156 min theta*(1+r/2) along run -2431457616.0273 res 3.7e+18
+1.9 44 fail 32.314 theta r/4 pole 74812146.50533 eq -92847015.35662 min theta*(1+r/2) along run -1839169524.2421 res 3.6e+18
+1.9 60 fail 32.388 theta r/4 pole -145321.81678 eq -85941383.60242 min theta*(1+r/2) along run -506872885.9314 res 3.5e+17
+-2.5 32 fail 69414 theta r/4 pole 9092789.35452 eq -24710345.60343 min theta*(1+r/2) along run -284080815.6727 res 2.6e+13
+-2.5 44 fail 1.4982e+05 theta r/4 pole -45331.20954 eq 3420249.30971 min theta*(1+r/2) along run -8479394.7593 res 2.0e+10
+-2.5 60 fail 4.9122e+05 theta r/4 pole 559823.98344 eq -3573124.81756 min theta*(1+r/2) along run -305801478.9766 res nan

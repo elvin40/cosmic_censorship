@@ -1,0 +1,21 @@
+1. critical B over 1500 profiles: min 0.2679 max 0.9954 (claimed in [1/4,1])
+   V=c/x^2 on [1e-L,1]: L=2: c=0.4044; L=4: c=0.3090; L=8: c=0.2698; L=16: c=0.2559; L=32: c=0.2516; 
+2. cap angle, minR/m, minR/(m th^4)
+   1.50  5.254e-02  0.0104
+   0.80  4.582e-03  0.0112
+   0.40  2.923e-04  0.0114
+   0.20  1.836e-05  0.0115
+   0.10  1.149e-06  0.0115
+   0.05  7.184e-08  0.0115
+3. control (Hessians of harmonic polynomials, must be 0): 0.0e+00
+   parity e [(2, np.float64(0.5907), np.float64(0.0)), (3, np.float64(5.4651), np.float64(0.0)), (4, np.float64(13.484), np.float64(0.0)), (5, np.float64(23.6445), np.float64(0.0))]
+   parity o [(2, np.float64(2.689), np.float64(0.0)), (3, np.float64(7.7885), np.float64(0.0)), (4, np.float64(15.2809), np.float64(0.0)), (5, np.float64(24.9799), np.float64(0.0))]
+4. J, max over 2^J tree leaves /J, std of one path /sqrt J
+   8 0.797 0.748
+   12 0.980 1.000
+   16 0.979 0.961
+   20 0.994 1.006
+   limit sqrt(2 log 2)=1.177
+5. Gram matrix off-diagonal (must be 0): 1.6e-15  trace P4: 0
+   divergence eigenvalues [-3.56351374e-17  1.51621989e+00  1.17754468e+01]  constant = 0.590723
+   racah value 0.590723

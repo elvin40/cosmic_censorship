@@ -1,0 +1,19 @@
+  it 0 residual 8.65e-02 step 4.73e-02 P 9.226981907 kap -0.521331491
+  it 1 residual 2.53e-02 step 1.63e-02 P 9.383665300 kap -0.518649928
+  it 2 residual 4.88e-03 step 7.15e-03 P 9.359939156 kap -0.519372430
+  it 3 residual 5.41e-04 step 5.06e-04 P 9.391011911 kap -0.519153619
+  it 4 residual 4.23e-06 step 2.24e-06 P 9.390471104 kap -0.519172702
+  it 5 residual 1.24e-10 step 1.16e-10 P 9.390474270 kap -0.519172713
+d2a 97 61 P 9.390474270 <a> 0.733866600 kap -0.519172713 mass-flux identity 1.2e-03 tails 9.6e-03 2.0e-02 max mu inside 0.54988 a in [0.28810,0.99279] 11s
+  it 0 residual 4.31e-02 step 9.67e-03 P 9.226981907 kap -0.521331491
+  it 1 residual 2.27e-03 step 1.25e-03 P 9.229775256 kap -0.520679754
+  it 2 residual 3.00e-05 step 1.13e-05 P 9.231948311 kap -0.520705197
+  it 3 residual 3.44e-09 step 1.89e-09 P 9.231972879 kap -0.520705261
+  it 4 residual 2.97e-14 step 2.90e-12 P 9.231972881 kap -0.520705261
+d2b 121 71 P 9.231972881 <a> 0.730430629 kap -0.520705261 mass-flux identity 2.0e-04 tails 3.2e-03 1.6e-02 max mu inside 0.54963 a in [0.28470,0.98927] 14s
+  it 0 residual 2.90e-02 step 8.54e-03 P 9.226981907 kap -0.521331491
+  it 1 residual 2.11e-03 step 7.41e-04 P 9.222891144 kap -0.521045192
+  it 2 residual 1.85e-05 step 1.15e-05 P 9.225267839 kap -0.521069886
+  it 3 residual 2.98e-09 step 1.09e-09 P 9.225280711 kap -0.521069862
+  it 4 residual 3.27e-14 step 3.64e-12 P 9.225280713 kap -0.521069862
+d2c 145 81 P 9.225280713 <a> 0.730324850 kap -0.521069862 mass-flux identity 1.1e-04 tails 1.9e-03 1.4e-02 max mu inside 0.54938 a in [0.28412,0.98904] 22s

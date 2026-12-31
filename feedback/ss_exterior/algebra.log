@@ -1,0 +1,12 @@
+P_s-B        0
+sD_s-kap D+C 0
+C_s eq       0
+B_s eq       0
+H_L general  0
+H_L at H=1   0  at H=-1 0
+ell_L on ell=0 0
+equilibria   0
+saddle 1 trace,det residual 0 0
+saddle -1 trace,det residual 0 0
+S- entries [0, 0, 0, 0]
+S+ entries [0, 0, 0, 0]

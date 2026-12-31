@@ -1,0 +1,16 @@
+residuals x 1 logQ 5.900e-03 tail: 0.74636976420954
+residuals x 2 logQ 1.187e-02 tail: 0.7721646027647231
+residuals x 4 logQ 2.406e-02 tail: 0.8337621949621433
+residuals x 6 logQ 3.656e-02 tail: refused
+residuals x 8 logQ 4.941e-02 tail: refused
+residuals x 10 logQ 6.263e-02 tail: refused
+residuals x 12 logQ 7.623e-02 tail: refused
+residuals x 16 recursion does not close
+rounding factor per step 1+1e-10 logQ 5.900e-03 tail: 0.74636976420954
+rounding factor per step 1+1e-08 logQ 5.900e-03 tail: 0.7463699961088611
+rounding factor per step 1+1e-06 logQ 5.906e-03 tail: 0.746393383481355
+rounding factor per step 1+1e-05 logQ 5.959e-03 tail: 0.746607118286939
+rounding factor per step 1+0.0001 logQ 6.514e-03 tail: 0.748861470260475
+rounding factor per step 1+0.001 logQ 1.597e-02 tail: 0.7897606454797537
+no damping in the last cell logQ 5.917e-03 tail: 0.7464410169057563
+no damping at all logQ 8.312e-03 tail: 0.7567673670135556

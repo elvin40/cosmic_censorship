@@ -1,0 +1,16 @@
+guesses 6000 distinct raw hits 15
+omega 0.4 hits 2 NOT confirmed []
+omega 0.586 hits 6 NOT confirmed []
+omega 0.713 hits 9 NOT confirmed []
+omega 0.761 hits 13 NOT confirmed []
+omega 0.795 hits 37 NOT confirmed []
+omega 0.818 hits 15 NOT confirmed []
+omega 0.829 hits 135 NOT confirmed []
+omega 0.906 hits 18 NOT confirmed []
+omega 0.986 hits 15 NOT confirmed []
+omega 1.063 hits 8 NOT confirmed []
+omega 1.142 hits 2 NOT confirmed []
+omega 1.239 hits 3 NOT confirmed []
+omega 1.387 hits 3 NOT confirmed []
+omega 1.665 hits 2 NOT confirmed []
+{"omega": 1.9154446905929712, "P": 3.28027498681493, "a": 0.3970720441881872, "mu": 0.4330818732802798, "hits": 38, "F": 1.4477308241112041e-12, "modes": ["(2.5833+0j)", "(0.6029+0j)", "(0.2634+20.5259j)", "(0.2634-20.5259j)", "(0.2587+3.5022j)", "(0.2587-3.5022j)", "(0.2569+24.3566j)", "(0.2569-24.3566j)", "0j", "(-0+1.9154j)"], "spec_tail": 7.577326556283668e-13}

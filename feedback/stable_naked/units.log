@@ -1,0 +1,6 @@
+1                      P 3.4455 <a> 0.3861 kap 0.0000 kapP 0.0000 | maxima of a on C: 2 [0.503 0.503] | zeros of theta on C 2 | zeros of dphi_c/dU 2, maxima of |dphi_c/dU| 4
+2                      P 7.6964 <a> 0.6610 kap 0.0000 kapP 0.0000 | maxima of a on C: 2 [0.913 0.913] | zeros of theta on C 2 | zeros of dphi_c/dU 2, maxima of |dphi_c/dU| 4
+3                      P 11.3208 <a> 0.7676 kap 0.0000 kapP 0.0000 | maxima of a on C: 2 [0.992 0.992] | zeros of theta on C 2 | zeros of dphi_c/dU 2, maxima of |dphi_c/dU| 38
+P=3.940                P 3.9404 <a> 0.5497 kap 0.5136 kapP 2.0236 | maxima of a on C: 1 [0.912] | zeros of theta on C 0 | zeros of dphi_c/dU 2, maxima of |dphi_c/dU| 4
+P=9.227                P 9.2270 <a> 0.7304 kap -0.5213 kapP -4.8103 | maxima of a on C: 4 [0.615 0.985 0.989 0.99 ] | zeros of theta on C 2 | zeros of dphi_c/dU 2, maxima of |dphi_c/dU| 21
+P=4.580                P 4.5813 <a> 0.6815 kap 0.6951 kapP 3.1847 | maxima of a on C: 1 [1.028] | zeros of theta on C 0 | zeros of dphi_c/dU 2, maxima of |dphi_c/dU| 4

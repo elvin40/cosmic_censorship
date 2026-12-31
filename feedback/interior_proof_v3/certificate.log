@@ -1,0 +1,6 @@
+sha256 5776e6038f994e06b4b82fc638d797154f630aeee37b251058512d3cb4cd450b
+largest mantissa has 68 bits (more than 53: conversion to double is not exact)
+(a) j > 2/25 on all cells; smallest lower end [0.101857 +/- 1.63e-7]
+(b) w > 3/100 on all cells; smallest lower end [0.0324243 +/- 3.06e-8]
+(c) 1-2m/r > 14/25 on C; smallest lower end [0.566895 +/- 4.51e-7]
+ALL INEQUALITIES CERTIFIED

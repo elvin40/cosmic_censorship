@@ -1,0 +1,4 @@
+A linearized Raychaudhuri reduces to 0: [0, 0]
+A affine form - area form - d(corner) = 0
+B: 16pi*J = -1 * R[phi1 Dphi2 - phi2 Dphi1 + c1 Dc2 - c2 Dc1]; conformal factor drops out
+B raw (-c1(T, Y)*Derivative(c2(T, Y), T) - c1(T, Y)*Derivative(c2(T, Y), Y) + c2(T, Y)*Derivative(c1(T, Y), T) + c2(T, Y)*Derivative(c1(T, Y), Y) - phi1(T, Y)*Derivative(phi2(T, Y), T) - phi1(T, Y)*Derivative(phi2(T, Y), Y) + phi2(T, Y)*Derivative(phi1(T, Y), T) + phi2(T, Y)*Derivative(phi1(T, Y), Y))*R(T, Y)

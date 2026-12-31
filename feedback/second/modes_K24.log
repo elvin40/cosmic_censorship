@@ -1,0 +1,5 @@
+sol/second_K48.npz K 24 smin at z=0.2 (no mode) 0.004242206925525374
+  mode (0.33898622+0j) last step 5e-13 smin 1.5e-05 multiplier (3.6857+0j) 1-<a> = 0.33898652
+  mode (2.87741813+0j) last step 1e-12 smin 1.2e-05 multiplier (64392.2361+0j) 1-<a> = 0.33898652
+  mode (1.76137129+0j) last step 8e-12 smin 1.3e-05 multiplier (878.335+0j) 1-<a> = 0.33898652
+  mode (1.11294885+0j) last step 8e-11 smin 1.5e-05 multiplier (72.4429+0j) 1-<a> = 0.33898652

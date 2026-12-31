@@ -1,0 +1,17 @@
+q 2.0000 D 6.0000 xc 0.72968 chi0 0.07123 y* 1.33333  lam: [ 1.5    +0.j  1.     +0.j -0.14688+0.j -0.64431+0.j -1.34309+0.j]  Thm3 lam 1.50000
+q 2.1000 D 6.1000 xc 0.71528 chi0 -0.02146 y* 1.31366  lam: [ 1.43643+0.j  1.     +0.j -0.12737+0.j -0.6094 +0.j -1.31313+0.j]  Thm3 lam 1.51220
+q 2.2000 D 6.2000 xc 0.69853 chi0 -0.12549 y* 1.28090  lam: [ 1.37541+0.j  1.     +0.j -0.10678+0.j -0.57894+0.j -1.28857+0.j]  Thm3 lam 1.52381
+q 2.3000 D 6.3000 xc 0.67934 chi0 -0.24648 y* 1.23111  lam: [ 1.31619+0.j  1.     +0.j -0.08533+0.j -0.55341+0.j -1.27032+0.j]  Thm3 lam 1.53488
+q 2.4000 D 6.4000 xc 0.65757 chi0 -0.39475 y* 1.15857  lam: [ 1.25794+0.j  1.     +0.j -0.06345+0.j -0.53335+0.j -1.26029+0.j]  Thm3 lam 1.54545
+q 2.5000 D 6.5000 xc 0.63297 chi0 -0.59259 y* 1.05458  lam: [ 1.19962+0.j  1.     +0.j -0.04177+0.j -0.51954+0.j -1.26267+0.j]  Thm3 lam 1.55556
+q 2.6000 D 6.6000 xc 0.60518 chi0 -0.90536 y* 0.90507  lam: [ 1.1398 +0.j  1.     +0.j -0.02117+0.j -0.51333+0.j -1.29007+0.j]  Thm3 lam 1.56522
+Traceback (most recent call last):
+  File "<repo>/feedback/dimension_dial/smooth_down.py", line 8, in <module>
+    track(2.,q1,dq,N,p,o)
+    ~~~~~^^^^^^^^^^^^^^^^
+  File "<repo>/feedback/dimension_dial/smooth.py", line 38, in track
+    k2=q/(q+2); p=newton(p,k2,o); xc=cone(p,k2,o)
+                  ~~~~~~^^^^^^^^
+  File "<repo>/feedback/dimension_dial/smooth.py", line 25, in newton
+    raise RuntimeError('newton')
+RuntimeError: newton

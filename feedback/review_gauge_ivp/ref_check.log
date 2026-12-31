@@ -1,0 +1,6 @@
+du  -> (du,dr,r dth) orders [-0.0, 2.0, 1.0]
+dr' -> orders [0.0, -0.0, 0.0]
+r'dth' -> orders [-0.0, 1.0, -0.0]
+first application violated, gamma_- range 1.526640972307262 1.7449545628713143 fraction 0.1339
+(4.4) ok
+[1/(4*T**2), 0, -1/16, T/16, -3*T**2/64]

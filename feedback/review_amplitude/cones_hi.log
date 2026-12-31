@@ -1,0 +1,7 @@
+x(1-x) M 96 deg 36 phases 72: delta 0.030, c in [0.44,0.72], mean s 1.92; constant c: worst phase best margin -0.652, best constant c -0.662; fraction of phases with max_c M<0: 0.44
+x(1-x) M 128 deg 60 phases 72: delta 0.023, c in [0.44,0.72], mean s 1.92; constant c: worst phase best margin -0.652, best constant c -0.662; fraction of phases with max_c M<0: 0.44
+x(1-x) M 160 deg 90 phases 72: delta 0.023, c in [0.44,0.72], mean s 1.92; constant c: worst phase best margin -0.652, best constant c -0.662; fraction of phases with max_c M<0: 0.44
+x^1.5(1-x)^2 M 96 deg 36 phases 72: delta 0.076, c in [0.40,0.73], mean s 2.04; constant c: worst phase best margin -0.633, best constant c -0.680; fraction of phases with max_c M<0: 0.42
+x^1.5(1-x)^2 M 128 deg 60 phases 72: delta 0.071, c in [0.40,0.73], mean s 2.04; constant c: worst phase best margin -0.633, best constant c -0.680; fraction of phases with max_c M<0: 0.44
+x^1.5(1-x)^2 M 160 deg 90 phases 72: delta 0.071, c in [0.40,0.73], mean s 2.04; constant c: worst phase best margin -0.633, best constant c -0.680; fraction of phases with max_c M<0: 0.44
+../.venv/bin/python cones_hi.py  68.84s user 0.80s system 135% cpu 51.290 total

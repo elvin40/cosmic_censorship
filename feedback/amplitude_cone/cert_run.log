@@ -1,0 +1,7 @@
+bar [5000000,5500000]e-7 (True, {'boxes': 64, 'smallest': 0.0007812, 'xi_max': 3.74}) 1s
+grow [9000000,10000000]e-7 (True, {'boxes': 64, 'smallest': 0.0015625, 'xi_max': 1.02}) 0s
+grow [7000000,9000000]e-7 (True, {'boxes': 256, 'smallest': 0.0007812, 'xi_max': 1.8}) 2s
+grow [6000000,7000000]e-7 (True, {'boxes': 512, 'smallest': 0.0001953, 'xi_max': 2.68}) 5s
+grow [5700000,6000000]e-7 (True, {'boxes': 512, 'smallest': 5.85e-05, 'xi_max': 3.24}) 7s
+grow [5550000,5700000]e-7 (True, {'boxes': 1024, 'smallest': 1.46e-05, 'xi_max': 3.72}) 18s
+grow [5500000,5550000]e-7 (True, {'boxes': 1024, 'smallest': 4.8e-06, 'xi_max': 3.92}) 19s

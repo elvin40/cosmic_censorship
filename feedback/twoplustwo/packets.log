@@ -1,0 +1,7 @@
+alpha=0.050 |K|^2/t^2=0.1956 fraction of directions with negative energy 0.0429
+alpha=0.200 |K|^2/t^2=0.2861 fraction of directions with negative energy 0.0588
+alpha=0.500 |K|^2/t^2=0.2106 fraction of directions with negative energy 0.0453
+alpha=0.900 |K|^2/t^2=0.0840 fraction of directions with negative energy 0.0197
+alpha=1.300 |K|^2/t^2=0.0135 fraction of directions with negative energy 0.0034
+alpha=1.571 |K|^2/t^2=0.0000 fraction of directions with negative energy 0.0000
+return: c= -0.11326831613077612  int D D~ (|s~|^2-|s|^2)= -7.478815743783285e-13

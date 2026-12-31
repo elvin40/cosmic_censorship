@@ -1,0 +1,4 @@
+pts/0_0.03.npz relative error of the equation 4.9e-09 first integral 1.4e-14
+pts/0_0.15.npz relative error of the equation 4.5e-09 first integral 1.4e-14
+pts/0_0.3.npz relative error of the equation 5.0e-10 first integral 1.4e-15
+smallest quotient of the inequality in step 4 over 200 random functions: 2.3031 (must exceed 1)

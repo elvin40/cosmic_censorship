@@ -1,0 +1,30 @@
+D2_34_113 nx 121 H 9.2274 kappa 0.7304 residual 4.4e-02 rates(arg/pi): 2.5580(0.00) 1.4735(0.00) 1.1832(0.00) 0.5538(0.00) 0.2695(0.00) 0.0003(0.00) -0.0058(0.00) -0.1946(0.65)
+  f=theta^2-zeta^2 in [-0.7315,0.7967]; at the minimum theta -0.2440 zeta 0.8894, residual of theta eq. there -8.8e-08 (max 1.2e-06); min|theta| 0.000
+  amplitude: phase:q(0),min q,sign changes   0.00:0.99,0.99,0 0.12:0.95,0.95,0 0.25:0.64,0.64,0 0.37:0.53,0.53,0 0.50:0.52,0.52,0 0.62:0.70,0.70,0 0.75:1.00,1.00,0 0.87:0.99,0.99,0 1.00:0.99,0.99,0
+  kernel: insertion phases 33; immediate response in [0.051,3.832]; phases with a negative later response 0 (largest share of times 0.00); final sign positive for 33 most negative value 0.000
+  rss MB 201
+s51_81 nx 161 H 5.6452 kappa 0.8049 residual 2.6e-02 rates(arg/pi): 2.3159(0.00) 1.3095(0.00) 0.8700(0.00) 0.5593(0.00) 0.3470(0.00) 0.1944(0.00) 0.0000(0.00) 0.0000(0.00)
+  f=theta^2-zeta^2 in [-0.0019,0.7903]; at the minimum theta 1.0105 zeta -1.0115, residual of theta eq. there -1.5e-08 (max 1.0e-06); min|theta| 0.715
+  amplitude: phase:q(0),min q,sign changes   0.00:0.49,0.49,0 0.12:0.98,0.98,0 0.25:0.98,0.98,0 0.38:1.04,1.04,0 0.50:1.10,1.10,0 0.62:1.12,1.12,0 0.75:0.98,0.98,0 0.88:0.55,0.55,0
+  kernel: insertion phases 32; immediate response in [-0.086,3.793]; phases with a negative later response 1 (largest share of times 0.01); final sign positive for 32 most negative value -0.086
+  rss MB 249
+s51_b nx 163 H 5.6466 kappa 0.8047 residual 6.4e-02 rates(arg/pi): 2.3154(0.00) 1.3089(0.00) 0.8691(0.00) 0.5582(0.00) 0.3458(0.00) 0.1935(0.00) 0.0003(0.00) 0.0000(0.00)
+  f=theta^2-zeta^2 in [-0.0020,0.7902]; at the minimum theta 1.0106 zeta -1.0116, residual of theta eq. there 6.4e-07 (max 7.0e-06); min|theta| 0.715
+  amplitude: phase:q(0),min q,sign changes   0.00:0.49,0.49,0 0.12:0.98,0.98,0 0.25:0.98,0.98,0 0.38:1.04,1.04,0 0.50:1.10,1.10,0 0.62:1.12,1.12,0 0.75:0.98,0.98,0 0.88:0.55,0.55,0
+  kernel: insertion phases 32; immediate response in [-0.085,3.793]; phases with a negative later response 1 (largest share of times 0.01); final sign positive for 32 most negative value -0.085
+  rss MB 247
+s61_81 nx 161 H 6.0825 kappa 0.8371 residual 4.2e-02 rates(arg/pi): 2.2746(0.00) 1.3644(0.00) 0.9606(0.00) 0.6774(0.00) 0.4529(0.00) 0.2939(0.00) 0.1643(0.00) 0.0001(0.00)
+  f=theta^2-zeta^2 in [-0.0267,0.7881]; at the minimum theta 1.0011 zeta -1.0144, residual of theta eq. there -7.1e-07 (max 4.2e-06); min|theta| 0.752
+  amplitude: phase:q(0),min q,sign changes   0.00:0.49,0.49,0 0.12:0.98,0.98,0 0.25:0.98,0.98,0 0.38:1.04,1.04,0 0.50:1.10,1.10,0 0.62:1.14,1.14,0 0.75:1.08,1.08,0 0.88:0.71,0.71,0
+  kernel: insertion phases 32; immediate response in [-0.094,3.782]; phases with a negative later response 1 (largest share of times 0.01); final sign positive for 32 most negative value -0.094
+  rss MB 247
+s61_113 nx 131 H 6.0859 kappa 0.8398 residual 5.2e-03 rates(arg/pi): 2.2764(0.00) 1.3700(0.00) 0.9690(0.00) 0.6885(0.00) 0.4652(0.00) 0.3031(0.00) 0.1756(0.00) 0.0000(0.00)
+  f=theta^2-zeta^2 in [-0.0274,0.7881]; at the minimum theta 1.0006 zeta -1.0142, residual of theta eq. there -1.9e-08 (max 4.8e-06); min|theta| 0.756
+  amplitude: phase:q(0),min q,sign changes   0.00:0.49,0.49,0 0.12:0.98,0.98,0 0.25:0.98,0.98,0 0.38:1.04,1.04,0 0.50:1.10,1.10,0 0.62:1.14,1.14,0 0.75:1.08,1.08,0 0.88:0.72,0.71,0
+  kernel: insertion phases 32; immediate response in [-0.099,3.781]; phases with a negative later response 1 (largest share of times 0.01); final sign positive for 32 most negative value -0.099
+  rss MB 205
+s5e nx 211 H 9.3658 kappa 0.8594 residual 3.7e-01 rates(arg/pi): 3.1495(0.00) 2.4747(0.00) 2.1211(0.00) 1.7247(0.00) 1.4323(0.00) 1.1049(0.00) 0.8549(0.00) 0.5584(0.00)
+  f=theta^2-zeta^2 in [-0.7866,0.7865]; at the minimum theta -0.1794 zeta 0.9049, residual of theta eq. there -2.2e-05 (max 8.0e-04); min|theta| 0.000
+  amplitude: phase:q(0),min q,sign changes   0.00:1.00,1.00,0 0.12:0.98,0.98,0 0.25:0.92,0.92,0 0.37:0.65,0.65,0 0.50:0.42,0.42,0 0.62:1.01,1.01,0 0.75:1.00,1.00,0 0.87:1.00,1.00,0 0.99:1.00,1.00,0
+  kernel: insertion phases 34; immediate response in [-0.185,3.991]; phases with a negative later response 1 (largest share of times 0.01); final sign positive for 34 most negative value -0.379
+  rss MB 358

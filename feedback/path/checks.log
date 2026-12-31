@@ -1,0 +1,34 @@
+480 threshold 1.0 M 2.1867 | outgoing identity error -2.8e-06 of 1.779 | on C: <a> 0.38615 <zeta^2> 0.38614 <beta^2>-<phi^2> 0.38612 | R_C max 1.5607, bound R* inf
+480 threshold 0.45 M 0.9840 | outgoing identity error -4.6e-06 of 0.465 | on C: <a> 0.22541 <zeta^2> 0.22540 <beta^2>-<phi^2> 0.22539 | R_C max 0.5838, bound R* 1.55e+37
+480 seed4 1.0 M 0.9885 | outgoing identity error 1.1e-05 of 0.403 | on C: <a> 0.15203 <zeta^2> 0.15195 <beta^2>-<phi^2> 0.15194 | R_C max 0.6531, bound R* inf
+480 s 0.74 min dmu/ds at fixed (U,V) 0.0000 at l 0.00 U 0.00; on C min 0.0411 max 0.1800; d supmu/ds 0.432
+480 s 0.76 min dmu/ds at fixed (U,V) 0.0000 at l 0.00 U 0.00; on C min 0.0054 max 0.1655; d supmu/ds 0.401
+480 s 0.78 min dmu/ds at fixed (U,V) -0.0273 at l 30.00 U 0.78; on C min -0.0273 max 0.1537; d supmu/ds 0.372
+480 s 0.80 min dmu/ds at fixed (U,V) -0.0569 at l 30.00 U 0.78; on C min -0.0569 max 0.1443; d supmu/ds 0.339
+480 s 0.82 min dmu/ds at fixed (U,V) -0.0833 at l 30.00 U 0.78; on C min -0.0833 max 0.1371; d supmu/ds 0.311
+480 s 0.84 min dmu/ds at fixed (U,V) -0.1065 at l 30.00 U 0.78; on C min -0.1065 max 0.1320; d supmu/ds 0.285
+480 s 0.86 min dmu/ds at fixed (U,V) -0.1265 at l 30.00 U 0.79; on C min -0.1265 max 0.1286; d supmu/ds 0.259
+480 s 0.88 min dmu/ds at fixed (U,V) -0.1434 at l 30.00 U 0.80; on C min -0.1434 max 0.1269; d supmu/ds 0.235
+480 s 0.90 min dmu/ds at fixed (U,V) -0.1574 at l 30.00 U 0.80; on C min -0.1574 max 0.1266; d supmu/ds 0.208
+480 s 0.92 min dmu/ds at fixed (U,V) -0.1686 at l 27.79 U 0.80; on C min -0.1686 max 0.1273; d supmu/ds 0.186
+480 s 0.94 min dmu/ds at fixed (U,V) -0.1772 at l 24.28 U 0.80; on C min -0.1772 max 0.1290; d supmu/ds 0.166
+480 s 0.96 min dmu/ds at fixed (U,V) -0.1834 at l 20.82 U 0.81; on C min -0.1834 max 0.1314; d supmu/ds 0.148
+480 s 0.98 min dmu/ds at fixed (U,V) -0.1874 at l 17.40 U 0.81; on C min -0.1874 max 0.1343; d supmu/ds 0.131
+480 s 1.00 min dmu/ds at fixed (U,V) -0.1895 at l 15.66 U 0.82; on C min -0.1895 max 0.1375; d supmu/ds 0.115
+960 threshold 1.0 M 2.1868 | outgoing identity error -6.9e-07 of 1.777 | on C: <a> 0.38615 <zeta^2> 0.38615 <beta^2>-<phi^2> 0.38614 | R_C max 1.5608, bound R* inf
+960 threshold 0.45 M 0.9840 | outgoing identity error -1.1e-06 of 0.465 | on C: <a> 0.22541 <zeta^2> 0.22541 <beta^2>-<phi^2> 0.22541 | R_C max 0.5838, bound R* 1.83e+37
+960 seed4 1.0 M 0.9885 | outgoing identity error 3.0e-06 of 0.397 | on C: <a> 0.15203 <zeta^2> 0.15201 <beta^2>-<phi^2> 0.15201 | R_C max 0.6531, bound R* inf
+960 s 0.74 min dmu/ds at fixed (U,V) 0.0000 at l 0.00 U 0.00; on C min 0.0411 max 0.1800; d supmu/ds 0.432
+960 s 0.76 min dmu/ds at fixed (U,V) 0.0000 at l 0.00 U 0.00; on C min 0.0054 max 0.1655; d supmu/ds 0.401
+960 s 0.78 min dmu/ds at fixed (U,V) -0.0273 at l 30.00 U 0.77; on C min -0.0273 max 0.1537; d supmu/ds 0.370
+960 s 0.80 min dmu/ds at fixed (U,V) -0.0570 at l 30.00 U 0.78; on C min -0.0570 max 0.1443; d supmu/ds 0.341
+960 s 0.82 min dmu/ds at fixed (U,V) -0.0834 at l 30.00 U 0.78; on C min -0.0834 max 0.1371; d supmu/ds 0.311
+960 s 0.84 min dmu/ds at fixed (U,V) -0.1065 at l 30.00 U 0.78; on C min -0.1065 max 0.1320; d supmu/ds 0.284
+960 s 0.86 min dmu/ds at fixed (U,V) -0.1265 at l 30.00 U 0.79; on C min -0.1265 max 0.1287; d supmu/ds 0.257
+960 s 0.88 min dmu/ds at fixed (U,V) -0.1435 at l 30.00 U 0.79; on C min -0.1435 max 0.1269; d supmu/ds 0.233
+960 s 0.90 min dmu/ds at fixed (U,V) -0.1574 at l 30.00 U 0.80; on C min -0.1574 max 0.1266; d supmu/ds 0.211
+960 s 0.92 min dmu/ds at fixed (U,V) -0.1686 at l 27.79 U 0.80; on C min -0.1686 max 0.1274; d supmu/ds 0.189
+960 s 0.94 min dmu/ds at fixed (U,V) -0.1772 at l 22.61 U 0.81; on C min -0.1772 max 0.1290; d supmu/ds 0.168
+960 s 0.96 min dmu/ds at fixed (U,V) -0.1834 at l 20.81 U 0.81; on C min -0.1834 max 0.1314; d supmu/ds 0.149
+960 s 0.98 min dmu/ds at fixed (U,V) -0.1874 at l 17.40 U 0.81; on C min -0.1874 max 0.1343; d supmu/ds 0.131
+960 s 1.00 min dmu/ds at fixed (U,V) -0.1895 at l 15.66 U 0.82; on C min -0.1895 max 0.1376; d supmu/ds 0.115

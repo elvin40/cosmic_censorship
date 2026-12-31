@@ -1,0 +1,30 @@
+F(e,c), symmetric center r=1, sigma=-1/4; claim 8(E2-B2)=lam^2 Kretschmann; E2-B2=(8/27)(1-e^2) , E2+B2=(8/27)(1+e^2) if c=0
+ e 0 c 0 dK at center 0 E2 8/27 B2 0 check True trB 0 Omega^2=|w|^2/|K|^2 0  T=0.5443  largest rate 0.6667, second 0.0000
+ e 1 c 0 dK at center 2/3 E2 8/27 B2 8/27 check True trB 0 Omega^2=|w|^2/|K|^2 4/9  T=0.7698  largest rate 0.6667, second -0.0000
+ e 2 c 0 dK at center 4/3 E2 8/27 B2 32/27 check True trB 0 Omega^2=|w|^2/|K|^2 16/9  T=1.2172  largest rate 0.6667, second 0.0000
+ e 5 c 0 dK at center 10/3 E2 8/27 B2 200/27 check True trB 0 Omega^2=|w|^2/|K|^2 100/9  T=2.7756  largest rate 0.6667, second 0.0000
+ e 1 c 1/2 dK at center 2/3 E2 25/81 B2 25/81 check True trB 0 Omega^2=|w|^2/|K|^2 4/9  T=0.7857  largest rate 0.6667, second 0.0835
+ e 2 c 1/5 dK at center 4/3 E2 122/405 B2 482/405 check True trB 0 Omega^2=|w|^2/|K|^2 16/9  T=1.2212  largest rate 0.6667, second 0.0080
+ e 2 c 1/2 dK at center 4/3 E2 53/162 B2 197/162 check True trB 0 Omega^2=|w|^2/|K|^2 16/9  T=1.2423  largest rate 0.6667, second 0.0543
+ e 2 c 7/10 dK at center 4/3 E2 289/810 B2 1009/810 check True trB 0 Omega^2=|w|^2/|K|^2 16/9  T=1.2659  largest rate 0.6667, second 0.1218
+ e 5 c 1/2 dK at center 10/3 E2 37/81 B2 613/81 check True trB 0 Omega^2=|w|^2/|K|^2 100/9  T=2.8328  largest rate 0.6667, second 0.0462
+ e 5 c 4/5 dK at center 10/3 E2 1432/2025 B2 15832/2025 check True trB 0 Omega^2=|w|^2/|K|^2 100/9  T=2.9198  largest rate 0.6667, second 0.1399
+W=max|(p_i-p_j)c_ic_j| (twist coefficient of K off the center)
+Kasner: T, rate=max(p_i+p_j-p_k-1), T^2 formula 2|p1p2p3|
+ u=1                  rate +0.6667 T 0.5443 W 0.4444 rate/T 1.2247  |p1p2p3|*2-T^2 0.0e+00  oint|zeta|^2/4pi 0.44285 (n=120: 0.44285) area 68.0134, 68.0134
+ u=1.5                rate +0.6316 T 0.5123 W 0.5249 rate/T 1.2329  |p1p2p3|*2-T^2 0.0e+00  oint|zeta|^2/4pi 0.46450 (n=120: 0.46450) area 81.3348, 81.3348
+ u=2                  rate +0.5714 T 0.4582 W 0.5248 rate/T 1.2472  |p1p2p3|*2-T^2 0.0e+00  oint|zeta|^2/4pi 0.49302 (n=120: 0.49302) area 107.6827, 107.6827
+ u=3                  rate +0.4615 T 0.3621 W 0.4588 rate/T 1.2748  |p1p2p3|*2-T^2 0.0e+00  oint|zeta|^2/4pi 0.53367 (n=120: 0.53380) area 182.1156, 182.1817
+ u=5                  rate +0.3226 T 0.2458 W 0.3323 rate/T 1.3123  |p1p2p3|*2-T^2 0.0e+00  oint|zeta|^2/4pi 0.52854 (n=120: 0.54146) area 367.4800, 379.3784
+ u=10                 rate +0.1802 T 0.1330 W 0.1858 rate/T 1.3545  |p1p2p3|*2-T^2 0.0e+00  oint|zeta|^2/4pi 0.32621 (n=120: 0.32729) area 608.6414, 632.7843
+ u=30                 rate +0.0644 T 0.0463 W 0.0654 rate/T 1.3920  |p1p2p3|*2-T^2 4.3e-19  oint|zeta|^2/4pi 0.13292 (n=120: 0.13742) area 479.5883, 623.3362
+ scalar (7,1,1)/9     rate -0.2222 T 0.0605 W 0.1317 rate/T -3.6742  |p1p2p3|*2-T^2 1.6e-02  oint|zeta|^2/4pi 0.07023 (n=120: 0.07023) area 58.4038, 58.4038
+ scalar (.3,.35,.35)  rate -0.6000 T 0.0143 W 0.0227 rate/T -41.9913  |p1p2p3|*2-T^2 7.3e-02  oint|zeta|^2/4pi 0.00077 (n=120: 0.00077) area 28.3572, 28.3572
+ scalar (1,1,1)/3     rate -0.6667 T 0.0000 W 0.0000 rate/T -  |p1p2p3|*2-T^2 7.4e-02  oint|zeta|^2/4pi 0.00000 (n=120: 0.00000) area 28.2743, 28.2743
+ D=50: sum p, sum p^2 1.0 0.9999999999999999 T 0.9897 twist coefficient (p_a-p_b)c_ac_b = 0.2798833819241982 largest rate -0.5714285714285714
+g_j:
+  j 1 T 0.5443 rate 0.6667 rate/T 1.2247
+  j 2 T 0.6418 rate 0.7596 rate/T 1.1835
+  j 3 T 0.6689 rate 0.7846 rate/T 1.1729
+  j 10 T 0.7036 rate 0.8160 rate/T 1.1598
+  j 1000 T 0.7173 rate 0.8283 rate/T 1.1548

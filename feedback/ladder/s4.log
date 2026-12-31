@@ -1,0 +1,38 @@
+  it 0 res 1.129e-04 step 5.906e-05 P 15.011490887 lin 6e-09 3
+  it 1 res 5.434e-08 step 3.878e-04 P 15.011448981 lin 3e-05 3
+  it 2 res 6.019e-06 step 4.053e-04 P 15.011494666 lin 7e-08 3
+  it 3 res 5.338e-06 step 6.096e-05 P 15.011392956 lin 4e-08 3
+  it 4 res 4.788e-08 step 4.708e-05 P 15.011418438 lin 8e-06 3
+  it 5 res 6.027e-08 step 4.023e-04 P 15.011396373 lin 5e-05 3
+  it 6 res 6.338e-06 step 1.594e-04 P 15.011333585 lin 6e-08 3
+  it 7 res 4.979e-07 step 4.636e-05 P 15.011396108 lin 8e-07 3
+  it 8 res 5.559e-08 step 1.960e-04 P 15.011405707 lin 1e-05 3
+  it 9 res 1.323e-06 step 1.581e-04 P 15.011463102 lin 6e-07 3
+  it 10 res 4.070e-07 step 7.083e-04 P 15.011337067 lin 5e-06 3
+      damp 0.5
+  it 11 res 3.372e-06 step 4.642e-04 P 15.011174696 lin 1e-06 3
+  it 12 res 8.002e-06 step 1.211e+00 P 15.011094162 lin 3e-04 3
+      damp 0.0109
+  it 13 res 3.750e-03 step 1.232e-02 P 15.003247248 lin 7e-08 3
+  it 14 res 1.161e-03 step 2.690e-02 P 15.009524703 lin 3e-07 3
+  it 15 res 7.636e-03 step 2.405e-02 P 14.998771011 lin 1e-08 3
+      damp 0.5
+  it 16 res 6.019e-03 step 7.565e+01 P 15.000127051 lin 3e-04 3
+      damp 0.00271
+  it 17 res 7.412e-01 step 3.750e+05 P 15.047356665 lin 3e-03 3
+      damp 2.93e-07
+  it 18 res 7.696e-01 step 8.923e+01 P 15.115233183 lin 1e-05 3
+      damp 0.00125
+  it 19 res 9.234e-01 step 4.929e+00 P 15.096270962 lin 6e-08 3
+      damp 0.021
+  it 20 res 9.861e-01 step 3.841e+01 P 15.145924393 lin 4e-07 3
+      damp 0.00252
+  it 21 res 1.133e+00 step 3.267e+03 P 15.188619911 lin 4e-05 3
+      damp 3.45e-05
+  it 22 res 1.918e+00 step 4.861e+00 P 15.239801661 lin 2e-07 3
+      damp 0.0219
+  it 23 res 2.534e+00 step 6.003e+01 P 15.215822894 lin 2e-07 3
+      damp 0.000649
+  it 24 res 2.678e+00 step 1.577e+01 P 15.221232871 lin 4e-09 3
+  stall
+s4 False P 15.2212328708 <a> 0.8275609381 P(1-a) 2.6247351177 flux 2.9e-02 tails 1.5e-01 2.5e-02 amax 1.00609859 mumax 0.762181  1971s

@@ -1,0 +1,69 @@
+['K13', '8', '8', '12', '.1'] kappa 0.3333
+ degree 12: phase, negative directions of F_1, lowest eigenvalue, F_1(h) (best constant) both relative to |tau|^2+y^2, eps_c with F_eps>=0 iff eps<=eps_c:  0.00 0 0.0093 0.1516 2.1690
+ degree 20: phase, negative directions of F_1, lowest eigenvalue, F_1(h) (best constant) both relative to |tau|^2+y^2, eps_c with F_eps>=0 iff eps<=eps_c:  0.00 0 0.0044 0.1516 2.1690
+ degree 30: phase, negative directions of F_1, lowest eigenvalue, F_1(h) (best constant) both relative to |tau|^2+y^2, eps_c with F_eps>=0 iff eps<=eps_c:  0.00 0 0.0043 0.1516 2.1690
+ averaged operator, eps 0.00: rates [-1.0000e-04+0.j     -1.3152e+00-0.1968j -1.3152e+00+0.1968j
+ -2.4942e+00-0.9639j] negative directions of the averaged F (degree 30) 0, lowest 0.0047
+ averaged operator, eps 0.05: rates [ 0.0701+0.j     -1.1867-0.4544j -1.1867+0.4544j -2.2658-1.2378j] negative directions of the averaged F (degree 30) 0, lowest 0.0047
+ averaged operator, eps 0.10: rates [ 0.1288+0.j     -1.1358-0.5346j -1.1358+0.5346j -2.1748-1.3261j] negative directions of the averaged F (degree 30) 0, lowest 0.0047
+ averaged operator, eps 0.25: rates [ 0.2672+0.j     -1.0735-0.6203j -1.0735+0.6203j -2.0403-1.4244j] negative directions of the averaged F (degree 30) 0, lowest 0.0046
+ averaged operator, eps 0.50: rates [ 0.4344+0.j     -1.0487-0.6214j -1.0487+0.6214j -1.9296-1.4577j] negative directions of the averaged F (degree 30) 0, lowest 0.0046
+ averaged operator, eps 0.75: rates [ 0.5621+0.j     -1.0552-0.5464j -1.0552+0.5464j -1.8573-1.4455j] negative directions of the averaged F (degree 30) 0, lowest 0.0044
+ averaged operator, eps 1.00: rates [ 0.6667+0.j     -1.077 -0.3952j -1.077 +0.3952j -1.7977-1.4168j] negative directions of the averaged F (degree 30) 0, lowest 0.0043
+rss MB 78
+['K0.5761341', '8', '8', '12', '.1'] kappa 0.5761
+ degree 12: phase, negative directions of F_1, lowest eigenvalue, F_1(h) (best constant) both relative to |tau|^2+y^2, eps_c with F_eps>=0 iff eps<=eps_c:  0.00 1 -0.0125 0.0543 0.8652
+ degree 20: phase, negative directions of F_1, lowest eigenvalue, F_1(h) (best constant) both relative to |tau|^2+y^2, eps_c with F_eps>=0 iff eps<=eps_c:  0.00 1 -0.0125 0.0543 0.8652
+ degree 30: phase, negative directions of F_1, lowest eigenvalue, F_1(h) (best constant) both relative to |tau|^2+y^2, eps_c with F_eps>=0 iff eps<=eps_c:  0.00 1 -0.0125 0.0543 0.8652
+ averaged operator, eps 0.00: rates [ 0.3257+0.j      0.0049+0.j     -0.5699+0.j     -1.5372+0.5805j] negative directions of the averaged F (degree 30) 0, lowest 0.0031
+ averaged operator, eps 0.05: rates [ 0.3569+0.j      0.1252+0.j     -0.6162+0.j     -1.2629+0.8178j] negative directions of the averaged F (degree 30) 0, lowest 0.0030
+ averaged operator, eps 0.10: rates [ 0.4002+0.j      0.1927+0.j     -0.6249+0.j     -1.1688+0.9059j] negative directions of the averaged F (degree 30) 0, lowest 0.0030
+ averaged operator, eps 0.25: rates [ 0.5584+0.j      0.2734+0.j     -0.6018+0.j     -1.0596+1.0069j] negative directions of the averaged F (degree 30) 0, lowest 0.0030
+ averaged operator, eps 0.50: rates [ 0.7768+0.j      0.3295+0.j     -0.5292+0.j     -1.011 -1.0256j] negative directions of the averaged F (degree 30) 0, lowest 0.0029
+ averaged operator, eps 0.75: rates [ 0.9385+0.j      0.3761+0.j     -0.4462+0.j     -1.008 -0.9822j] negative directions of the averaged F (degree 30) 0, lowest 0.0027
+ averaged operator, eps 1.00: rates [ 1.064 +0.j      0.4239+0.j     -0.3589+0.j     -1.0233-0.9075j] negative directions of the averaged F (degree 30) 1, lowest -0.0125
+rss MB 78
+['s1el', '200', '7', '12', '.05'] kappa 0.3862
+ degree 12: phase, negative directions of F_1, lowest eigenvalue, F_1(h) (best constant) both relative to |tau|^2+y^2, eps_c with F_eps>=0 iff eps<=eps_c:  0.00 2 -1.0252 -0.8222 0.2477 | 0.12 2 -1.0107 -0.8839 0.2781 | 0.25 1 -0.9110 -0.8522 0.3576 | 0.38 1 -0.7000 -0.5883 0.4810 | 0.50 1 -0.4412 -0.2449 0.6245 | 0.62 1 -0.4248 -0.2653 0.6120 | 0.75 1 -0.7722 -0.5356 0.4078 | 0.87 2 -0.9803 -0.7265 0.2842
+   min over s of the largest eigenvalue of dF/dt-sF-2(y'-y)^2 over 32 phases: range [0.727,5.394], phases feasible 0; optimal s range [-0.29,3.80]
+ degree 20: phase, negative directions of F_1, lowest eigenvalue, F_1(h) (best constant) both relative to |tau|^2+y^2, eps_c with F_eps>=0 iff eps<=eps_c:  0.00 2 -1.0252 -0.8222 0.2473 | 0.12 2 -1.0109 -0.8839 0.2777 | 0.25 1 -0.9124 -0.8522 0.3568 | 0.38 1 -0.7050 -0.5883 0.4787 | 0.50 1 -0.4515 -0.2449 0.6196 | 0.62 1 -0.4348 -0.2653 0.6066 | 0.75 1 -0.7762 -0.5356 0.4070 | 0.87 2 -0.9805 -0.7265 0.2840
+   min over s of the largest eigenvalue of dF/dt-sF-2(y'-y)^2 over 32 phases: range [0.768,5.656], phases feasible 0; optimal s range [-0.39,3.96]
+ degree 30: phase, negative directions of F_1, lowest eigenvalue, F_1(h) (best constant) both relative to |tau|^2+y^2, eps_c with F_eps>=0 iff eps<=eps_c:  0.00 2 -1.0252 -0.8222 0.2473 | 0.12 2 -1.0109 -0.8839 0.2777 | 0.25 1 -0.9124 -0.8522 0.3568 | 0.38 1 -0.7051 -0.5883 0.4787 | 0.50 1 -0.4519 -0.2449 0.6194 | 0.62 1 -0.4355 -0.2653 0.6063 | 0.75 1 -0.7764 -0.5356 0.4070 | 0.87 2 -0.9805 -0.7265 0.2840
+   min over s of the largest eigenvalue of dF/dt-sF-2(y'-y)^2 over 32 phases: range [0.782,5.681], phases feasible 0; optimal s range [-0.43,4.00]
+ averaged operator, eps 0.00: rates [-0.0565 +1.9934j -0.0565 -1.9934j -0.8875 +0.j     -1.7936+14.7393j] negative directions of the averaged F (degree 30) 0, lowest 0.0058
+ averaged operator, eps 0.05: rates [ 0.1187 +1.873j  0.1187 -1.873j -0.8858 +0.j    -1.7938+14.737j] negative directions of the averaged F (degree 30) 0, lowest 0.0058
+ averaged operator, eps 0.10: rates [ 0.2645 +1.7495j  0.2645 -1.7495j -0.8833 +0.j     -1.7939+14.7346j] negative directions of the averaged F (degree 30) 0, lowest 0.0058
+ averaged operator, eps 0.25: rates [ 0.5947+1.3611j  0.5947-1.3611j -0.8707+0.j     -1.6409+0.3412j] negative directions of the averaged F (degree 30) 0, lowest 0.0058
+ averaged operator, eps 0.50: rates [ 0.9308-0.4999j  0.9308+0.4999j -0.823 +0.j     -1.437 -0.3722j] negative directions of the averaged F (degree 30) 0, lowest 0.0058
+ averaged operator, eps 0.75: rates [ 2.008 +0.j      0.1111+0.j     -0.6309+0.j     -1.1763-0.2819j] negative directions of the averaged F (degree 30) 1, lowest -0.2049
+ averaged operator, eps 1.00: rates [ 2.1701+0.j      0.0466+0.3025j  0.0466-0.3025j -0.8625+0.j    ] negative directions of the averaged F (degree 30) 1, lowest -0.4634
+rss MB 245
+['s1el', '200', '9', '10', '.05'] kappa 0.3862
+ degree 12: phase, negative directions of F_1, lowest eigenvalue, F_1(h) (best constant) both relative to |tau|^2+y^2, eps_c with F_eps>=0 iff eps<=eps_c:  0.00 2 -1.0252 -0.8222 0.2477 | 0.12 2 -1.0107 -0.8839 0.2781 | 0.25 1 -0.9110 -0.8522 0.3576 | 0.38 1 -0.7000 -0.5883 0.4810 | 0.50 1 -0.4411 -0.2449 0.6245 | 0.62 1 -0.4248 -0.2653 0.6120 | 0.75 1 -0.7722 -0.5356 0.4078 | 0.87 2 -0.9803 -0.7265 0.2842
+   min over s of the largest eigenvalue of dF/dt-sF-2(y'-y)^2 over 32 phases: range [0.727,5.394], phases feasible 0; optimal s range [-0.29,3.80]
+ degree 20: phase, negative directions of F_1, lowest eigenvalue, F_1(h) (best constant) both relative to |tau|^2+y^2, eps_c with F_eps>=0 iff eps<=eps_c:  0.00 2 -1.0252 -0.8222 0.2473 | 0.12 2 -1.0109 -0.8839 0.2777 | 0.25 1 -0.9124 -0.8522 0.3568 | 0.38 1 -0.7050 -0.5883 0.4787 | 0.50 1 -0.4515 -0.2449 0.6196 | 0.62 1 -0.4349 -0.2653 0.6066 | 0.75 1 -0.7762 -0.5356 0.4070 | 0.87 2 -0.9805 -0.7265 0.2840
+   min over s of the largest eigenvalue of dF/dt-sF-2(y'-y)^2 over 32 phases: range [0.768,5.656], phases feasible 0; optimal s range [-0.39,3.96]
+ degree 30: phase, negative directions of F_1, lowest eigenvalue, F_1(h) (best constant) both relative to |tau|^2+y^2, eps_c with F_eps>=0 iff eps<=eps_c:  0.00 2 -1.0252 -0.8222 0.2473 | 0.12 2 -1.0109 -0.8839 0.2777 | 0.25 1 -0.9124 -0.8522 0.3568 | 0.38 1 -0.7051 -0.5883 0.4787 | 0.50 1 -0.4519 -0.2449 0.6194 | 0.62 1 -0.4355 -0.2653 0.6063 | 0.75 1 -0.7764 -0.5356 0.4070 | 0.87 2 -0.9805 -0.7265 0.2840
+   min over s of the largest eigenvalue of dF/dt-sF-2(y'-y)^2 over 32 phases: range [0.782,5.681], phases feasible 0; optimal s range [-0.43,4.00]
+ averaged operator, eps 0.00: rates [-0.0565 +1.9934j -0.0565 -1.9934j -0.8875 +0.j     -1.5971-11.5919j] negative directions of the averaged F (degree 30) 0, lowest 0.0064
+ averaged operator, eps 0.05: rates [ 0.1187 +1.873j   0.1187 -1.873j  -0.8859 +0.j     -1.5969+11.5903j] negative directions of the averaged F (degree 30) 0, lowest 0.0064
+ averaged operator, eps 0.10: rates [ 0.2645 -1.7495j  0.2645 +1.7495j -0.8835 +0.j     -1.5968+11.5887j] negative directions of the averaged F (degree 30) 0, lowest 0.0064
+ averaged operator, eps 0.25: rates [ 0.5947 +1.3611j  0.5947 -1.3611j -0.8715 +0.j     -1.5963+11.584j ] negative directions of the averaged F (degree 30) 0, lowest 0.0064
+ averaged operator, eps 0.50: rates [ 0.9308+0.4999j  0.9308-0.4999j -0.8247+0.j     -1.5178-0.3516j] negative directions of the averaged F (degree 30) 0, lowest 0.0064
+ averaged operator, eps 0.75: rates [ 2.008 +0.j      0.1111+0.j     -0.6323+0.j     -1.2227+0.2574j] negative directions of the averaged F (degree 30) 1, lowest -0.2049
+ averaged operator, eps 1.00: rates [ 2.1701+0.j      0.0466-0.3025j  0.0466+0.3025j -0.8562+0.j    ] negative directions of the averaged F (degree 30) 1, lowest -0.4634
+rss MB 240
+['s2a', '200', '10', '12', '.03'] kappa 0.6610
+ degree 12: phase, negative directions of F_1, lowest eigenvalue, F_1(h) (best constant) both relative to |tau|^2+y^2, eps_c with F_eps>=0 iff eps<=eps_c:  0.00 3 -0.9678 -0.7185 0.1823 | 0.12 2 -0.9898 -0.7960 0.2402 | 0.25 1 -0.9316 -0.7721 0.3267 | 0.38 1 -0.6924 -0.2986 0.4558 | 0.50 3 -0.7763 -0.5491 0.3480 | 0.62 6 -0.8453 -0.6123 0.2288 | 0.75 7 -0.8394 -0.6138 0.0917 | 0.88 5 -0.9051 -0.6587 0.1285
+   min over s of the largest eigenvalue of dF/dt-sF-2(y'-y)^2 over 32 phases: range [0.067,5.703], phases feasible 0; optimal s range [-1.10,0.42]
+Traceback (most recent call last):
+  File "<repo>/feedback/amplitude_branch/form.py", line 11, in <module>
+    f=P.T@Fs[i]@P; e=eigh(f,g)[0]; h=proj(Fs[i],s.hs[i]); f0,f1=P.T@nb(0,i)@P,P.T@s.b(i)@P; ec=1/np.max(eigh(-f1,f0)[0])         # F_eps>=0 iff eps<=ec
+                                                                                                        ~~~~^^^^^^^^
+  File "<repo>/feedback/.venv/lib/python3.13/site-packages/scipy/_lib/_util.py", line 1138, in wrapper
+    return f(*arrays, *other_args, **kwargs)
+  File "<repo>/feedback/.venv/lib/python3.13/site-packages/scipy/linalg/_decomp.py", line 621, in eigh
+    raise LinAlgError(f'The leading minor of order {info-n} of B is not '
+    ...<2 lines>...
+                      'or eigenvectors were computed.')
+numpy.linalg.LinAlgError: The leading minor of order 17 of B is not positive definite. The factorization of B could not be completed and no eigenvalues or eigenvectors were computed.

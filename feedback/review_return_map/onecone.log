@@ -1,0 +1,5 @@
+q formula check 5.23e-12
+zeta formula check 2.12e-11
+q[D]/q_h over 20000 random profiles: min 0.002, share negative 0.0000
+minimized q[D]/q_h -0.372, amplitude 3.13, a_C 0.39
+2000 resolved profiles: largest dB 1.1e-15, smallest da -3.2e-07

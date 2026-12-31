@@ -1,0 +1,16 @@
+fam3,0,80,slope400 3.7323 margin 0.2588,800: 3.7328 s 2.805236,1600: 3.7330 s 2.805091,3200: 3.7330 s 2.805052,plane: pts 870 two 0 jumps 0 corners 2 max|jump| 3.5e-13 maxslope 3.7328 at 0.0000,4164s
+in7,0,80,slope400 4.4122 margin 0.2210,800: 4.4075 s 4.508743,1600: 4.4074 s 4.506833,plane: pts 847 two 0 jumps 0 corners 30 max|jump| 6.3e-13 maxslope 4.4203 at 0.0005,5255s
+g8n,0,80,slope400 1.5298 margin 0.5471,800: 1.5299 s 1.828950,1600: 1.5299 s 1.828601,plane: pts 299 two 0 jumps 0 corners 3 max|jump| 4.8e-13 maxslope 1.5309 at 0.0000,5596s
+g8,0,80,slope400 6.9011 margin 0.1434,800: 6.8966 s 6.464828,1600: 6.8964 s 6.464306,plane: pts 1275 two 0 jumps 0 corners 2 max|jump| 2.3e-13 maxslope 6.9065 at 0.0002,7158s
+g8,1,80,slope400 7.5944 margin 0.1305,800: 7.5834 s 6.968878,1600: 7.5852 s 6.968317,plane: pts 1313 two 0 jumps 0 corners 80 max|jump| 6.8e-13 maxslope 7.6236 at 0.0006,7884s
+g8n,1,80,slope400 1.5317 margin 0.5467,800: 1.5318 s 1.829964,1600: 1.5318 s 1.829615,plane: pts 301 two 0 jumps 0 corners 2 max|jump| 4.2e-13 maxslope 1.5349 at 0.0006,6560s
+fam3,1,80,slope400 3.7323 margin 0.2588,800: 3.7328 s 2.805219,1600: 3.7330 s 2.805074,3200: 3.7330 s 2.805035,plane: pts 870 two 0 jumps 0 corners 3 max|jump| 3.8e-13 maxslope 3.7328 at 0.0000,5179s
+in7,1,80,slope400 4.1780 margin 0.2328,800: 4.1753 s 4.307196,1600: 4.1751 s 4.306200,plane: pts 836 two 0 jumps 0 corners 18 max|jump| 4.4e-13 maxslope 4.1825 at 0.0002,7353s
+fam3,2,80,slope400 3.7323 margin 0.2588,800: 3.7328 s 2.805216,1600: 3.7330 s 2.805071,3200: 3.7330 s 2.805032,plane: pts 870 two 0 jumps 0 corners 3 max|jump| 4.1e-13 maxslope 3.7328 at 0.0000,4802s
+g8n,2,80,slope400 1.4322 margin 0.5725,800: 1.4322 s 1.751391,1600: 1.4322 s 1.752394,plane: pts 301 two 0 jumps 0 corners 2 max|jump| 3.7e-13 maxslope 1.4331 at 0.0000,7906s
+g8,2,80,slope400 7.4791 margin 0.1325,800: 7.4742 s 6.606840,1600: 7.4740 s 6.606208,plane: pts 1303 two 0 jumps 0 corners 11 max|jump| 5.4e-13 maxslope 7.4903 at 0.0003,9034s
+in7,2,80,slope400 4.4206 margin 0.2206,800: 4.4150 s 4.594748,1600: 4.4133 s 4.592133,plane: pts 866 two 0 jumps 0 corners 45 max|jump| 6.2e-13 maxslope 4.4283 at 0.0006,5600s
+g8,3,80,slope400 7.4586 margin 0.1329,800: 7.4531 s 6.618388,1600: 7.4529 s 6.617759,plane: pts 1305 two 0 jumps 0 corners 15 max|jump| 6.1e-13 maxslope 7.4743 at 0.0005,4839s
+fam3,3,80,slope400 3.7323 margin 0.2588,800: 3.7328 s 2.805213,1600: 3.7330 s 2.805068,3200: 3.7330 s 2.805029,plane: pts 869 two 0 jumps 0 corners 5 max|jump| 4.4e-13 maxslope 3.7328 at 0.0000,1343s
+in7,3,80,slope400 4.4121 margin 0.2210,800: 4.4085 s 4.524001,1600: 4.4102 s 4.521380,plane: pts 857 two 0 jumps 0 corners 32 max|jump| 6.2e-13 maxslope 4.4243 at 0.0005,1903s
+g8n,3,80,slope400 1.3359 margin 0.5993,800: 1.3360 s 1.724799,1600: 1.3358 s 1.725721,plane: pts 300 two 0 jumps 0 corners 7 max|jump| 5.5e-13 maxslope 1.3367 at 0.0000,2211s

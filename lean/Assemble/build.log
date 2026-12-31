@@ -1,0 +1,49 @@
+⚠ [18479/18534] Replayed Interior.Statement
+warning: Interior/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18483/18534] Replayed Interior.Selection
+warning: Interior/Selection.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18497/18534] Replayed Spectral.Gauge
+warning: Spectral/Gauge.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18501/18534] Replayed Interior.Riesz
+warning: Interior/Riesz.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18524/18534] Replayed Prevalence.Probe
+warning: Prevalence/Probe.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Prevalence/Probe.lean:60:0: automatically included section variable(s) unused in theorem `Prevalence.isShy_of_null_lines`:
+  [SecondCountableTopology X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [SecondCountableTopology X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Prevalence/Probe.lean:73:0: automatically included section variable(s) unused in theorem `Prevalence.interior_eq_empty_of_null_lines`:
+  [SecondCountableTopology X]
+  [MeasurableSpace X]
+  [BorelSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [SecondCountableTopology X] [MeasurableSpace X] [BorelSpace X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Prevalence/Probe.lean:104:0: automatically included section variable(s) unused in theorem `Prevalence.chart_random`:
+  [TopologicalSpace M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [18526/18534] Replayed Prevalence.Gaussian
+warning: Prevalence/Gaussian.lean:79:0: automatically included section variable(s) unused in theorem `Prevalence.CMPair.joint`:
+  [CompleteSpace X]
+  [SecondCountableTopology X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace X] [SecondCountableTopology X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ℹ [18528/18534] Replayed Assemble.Main
+info: Assemble/Main.lean:438:0: 'Assemble.stable_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assemble/Main.lean:439:0: 'Assemble.slice_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assemble/Main.lean:440:0: 'Assemble.act_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assemble/Main.lean:441:0: 'Assemble.thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assemble/Main.lean:442:0: 'Assemble.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assemble/Main.lean:443:0: 'Assemble.null_noise' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assemble/Main.lean:444:0: 'Assemble.null_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18530/18534] Replayed Assemble.Example
+info: Assemble/Example.lean:161:0: 'Assemble.Example.thin_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (18534 jobs).

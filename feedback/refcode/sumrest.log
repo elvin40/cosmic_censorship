@@ -1,0 +1,72 @@
+== gap
+errors []
+u 251 lines 48 both sides verified 44 median r 6.1e-06 b 1e-05 band 1.7e-05, max band 0.072 no verdict on one side: ['power0.30', 'log1', 'log-1', 'rnd22']
+    verified class on the wrong side of the parameter threshold: [] | lines with unresolved runs outside the band 14 [('far', ['3.5e-03']), ('inner', ['5.1e-03']), ('pair', ['3.1e-03']), ('control', ['1.7e-05'])]
+u 501 lines 48 both sides verified 45 median r 3.7e-07 b 3.4e-07 band 7.4e-07, max band 0.0053 no verdict on one side: ['power0.30', 'log1', 'log-1']
+    verified class on the wrong side of the parameter threshold: [] | lines with unresolved runs outside the band 2 [('power0.80', ['1.3e-02']), ('rnd22', ['1.2e-03'])]
+u 1001 lines 48 both sides verified 45 median r 1.8e-08 b 2.4e-08 band 3.8e-08, max band 0.0014 no verdict on one side: ['power0.30', 'log1', 'log-1']
+    verified class on the wrong side of the parameter threshold: [] | lines with unresolved runs outside the band 1 [('pair', ['5.4e-02'])]
+u 2001 lines 10 both sides verified 10 median r 2.2e-09 b 1.6e-08 band 1.9e-08, max band 2.7e-05 no verdict on one side: []
+    verified class on the wrong side of the parameter threshold: [] | lines with unresolved runs outside the band 1 [('pair', ['4.4e-02'])]
+   u 251 -> 501 factor of the band: median 25.5 min 2.5, lines with factor<1: 0 of 44
+   u 501 -> 1001 factor of the band: median 18.7 min 2.2, lines with factor<1: 0 of 45
+   u 1001 -> 2001 factor of the band: median 6.4 min 2.1, lines with factor<1: 0 of 10
+c 251 lines 48 both sides verified 35 median r 0.00011 b 9.3e-06 band 0.00011, max band 0.0096 no verdict on one side: ['pair', 'far', 'inner', 'ker', 'power0.80', 'power0.30', 'log1', 'rnd0', 'log-1', 'rnd16', 'rnd20', 'rnd22', 'rnd26']
+    verified class on the wrong side of the parameter threshold: [] | lines with unresolved runs outside the band 23 [('rand3', ['7.4e-06']), ('rand4', ['5.0e-06']), ('rand5', ['1.4e-04']), ('power1.05', ['1.7e-02'])]
+c 501 lines 48 both sides verified 46 median r 8.4e-06 b 5.1e-07 band 9.6e-06, max band 0.12 no verdict on one side: ['power0.30', 'log1']
+    verified class on the wrong side of the parameter threshold: [] | lines with unresolved runs outside the band 3 [('pair', ['4.3e-03']), ('power0.80', ['1.6e-02']), ('log-1', ['8.5e-02'])]
+c 1001 lines 48 both sides verified 47 median r 2.7e-07 b 2.7e-08 band 3e-07, max band 0.0042 no verdict on one side: ['power0.30']
+    verified class on the wrong side of the parameter threshold: [] | lines with unresolved runs outside the band 2 [('log1', ['7.4e-06', '1.8e-04', '1.5e-03', '4.3e-03', '1.2e-02']), ('log-1', ['8.4e-06', '1.6e-03', '4.5e-03', '1.3e-02'])]
+   c 251 -> 501 factor of the band: median 36.2 min 0.53, lines with factor<1: 1 of 35
+   c 501 -> 1001 factor of the band: median 26.3 min 0.52, lines with factor<1: 4 of 46
+control [(['c', 251], '1.1e-04 7.0e-06'), (['c', 501], '3.2e-06 2.5e-07'), (['c', 1001], '1.2e-07 1.4e-08'), (['u', 251], '2.1e-06 1.9e-06'), (['u', 501], '8.7e-08 1.4e-07'), (['u', 1001], '4.9e-09 2.9e-09'), (['u', 2001], '2.7e-10 1.1e-09')]
+rand3 [(['c', 251], '4.9e-05 2.5e-06'), (['c', 501], '1.7e-05 1.5e-07'), (['c', 1001], '1.2e-06 6.5e-09'), (['u', 251], '4.5e-06 1.1e-06'), (['u', 501], '2.9e-07 2.7e-08'), (['u', 1001], '1.7e-08 6.5e-10'), (['u', 2001], '8.7e-10 1.4e-11')]
+ker [(['c', 251], 'nan 3.4e-04'), (['c', 501], '6.0e-03 6.0e-07'), (['c', 1001], '1.8e-06 3.9e-07'), (['u', 251], '2.4e-05 3.7e-04'), (['u', 501], '8.7e-06 1.3e-04'), (['u', 1001], '3.9e-06 5.2e-05'), (['u', 2001], '1.9e-06 2.5e-05')]
+rnd9 [(['c', 251], '6.0e-06 1.4e-06'), (['c', 501], '1.5e-07 1.8e-07'), (['c', 1001], '1.2e-09 8.1e-08'), (['u', 251], '5.2e-06 8.1e-05'), (['u', 501], '2.7e-06 3.2e-05'), (['u', 1001], '1.3e-06 1.4e-05'), (['u', 2001], '6.0e-07 7.0e-06')]
+pair [(['c', 251], '2.1e-02 nan'), (['c', 501], '4.2e-05 2.5e-06'), (['c', 1001], '5.6e-08 6.0e-09'), (['u', 251], '7.0e-06 1.0e-06'), (['u', 501], '2.4e-08 3.7e-08'), (['u', 1001], '1.7e-09 2.1e-09'), (['u', 2001], '3.4e-10 1.9e-10')]
+inner [(['c', 251], '1.3e-03 nan'), (['c', 501], '3.7e-05 2.9e-06'), (['c', 1001], '1.1e-06 8.7e-08'), (['u', 251], '1.2e-04 3.4e-03'), (['u', 501], '3.9e-06 1.5e-05'), (['u', 1001], '1.5e-07 2.9e-07'), (['u', 2001], '8.7e-09 1.4e-07')]
+power0.80 [(['c', 251], 'nan 4.5e-02'), (['c', 501], '2.1e-03 9.3e-05'), (['c', 1001], '3.9e-03 2.4e-04'), (['u', 251], '4.9e-02 2.4e-02'), (['u', 501], '5.2e-03 5.6e-05'), (['u', 1001], '1.4e-03 5.6e-06')]
+rnd14 [(['c', 251], '1.8e-05 2.4e-06'), (['c', 501], '1.5e-05 1.1e-06'), (['c', 1001], '1.0e-06 7.0e-08'), (['u', 251], '5.2e-06 3.4e-07'), (['u', 501], '2.9e-07 1.3e-07'), (['u', 1001], '1.8e-08 6.5e-08'), (['u', 2001], '3.4e-09 3.2e-08')]
+rand1 [(['c', 251], '4.9e-06 7.0e-07'), (['c', 501], '1.5e-07 2.2e-08'), (['c', 1001], '1.2e-08 2.2e-09'), (['u', 251], '7.0e-07 3.7e-06'), (['u', 501], '5.6e-09 8.1e-07'), (['u', 1001], '1.3e-08 2.7e-07')]
+== outcomes
+errors []
+adv lines 400 changes Counter({1: 400}) runs REG,TRAP,UNR [28400 19674   326] lines with unresolved 152
+   unresolved offsets |s/s*-1|: median 1.2e-01 max 2; unresolved below threshold 0
+   lines with an unresolved run above a verified trapped one 134 ['adv1', 'adv6', 'adv10', 'adv12', 'adv18', 'adv25', 'adv28', 'adv29']
+L lines 14 changes Counter({1: 14}) runs REG,TRAP,UNR [993 679  22] lines with unresolved 7
+   unresolved offsets |s/s*-1|: median 1.5e+00 max 2; unresolved below threshold 1
+   lines with an unresolved run above a verified trapped one 6 ['L2', 'L4', 'L6', 'L10', 'L7', 'L14']
+    ['L1', 501] 0000000000000000000000000000000000000000000000000000000000000000000000011111111111111111111111111111111111111111111111111 []
+    ['L5', 501] 0000000000000000000000000000000000000000000000000000000000000000000000011111111111111111111111111111111111111111111111111 []
+    ['L2', 1001] 0000000000000000000000000000000000000000000000000000000000000000000000011111111111111111111111111111111111111111112111111 ['1.1e+00']
+    ['L3', 1001] 0000000000000000000000000000000000000000000000000000000000000000000000011111111111111111111111111111111111111111111111111 []
+    ['L4', 1001] 0000000000000000000000000000000000000000000000000000000000000000000000011111111111111111111111111111111111111111111222111 ['1.3e+00', '1.4e+00', '1.5e+00']
+    ['L9', 501] 0000000000000000000000000000000000000000000000000000000000000000000000211111111111111111111111111111111111111111111111222 ['-1.0e-04', '1.7e+00', '1.8e+00', '2.0e+00']
+    ['L6', 1001] 0000000000000000000000000000000000000000000000000000000000000000000000011111111111111111111111111111111111111111111112221 ['1.5e+00', '1.7e+00', '1.8e+00']
+    ['L10', 501] 0000000000000000000000000000000000000000000000000000000000000000000000011111111111111111111111111111111111111211111111122 ['6.1e-01', '1.8e+00', '2.0e+00']
+    ['L7', 1001] 0000000000000000000000000000000000000000000000000000000000000000000000011211212111111111111121111111111111111111111111111 ['1.7e-04', '4.0e-04', '7.0e-04', '2.6e-02']
+    ['L8', 1001] 0000000000000000000000000000000000000000000000000000000000000000000000011111111111111111111111111111111111111111111111111 []
+    ['L13', 1001] 0000000000000000000000000000000000000000000000000000000000000000000000011111111111111111111111111111111111111111111111111 []
+    ['L12', 1001] 0000000000000000000000000000000000000000000000000000000000000000000000011111111111111111111111111111111111111111111111111 []
+    ['L11', 1001] 0000000000000000000000000000000000000000000000000000000000000000000000011111111111111111111111111111111111111111111111111 []
+    ['L14', 1001] 0000000000000000000000000000000000000000000000000000000000000000000000011111111111111111111111111111111111111111111222211 ['1.3e+00', '1.4e+00', '1.5e+00', '1.7e+00']
+two lines 3 changes Counter({1: 3}) runs REG,TRAP,UNR [213 149   1] lines with unresolved 1
+   unresolved offsets |s/s*-1|: median 2.0e+00 max 2; unresolved below threshold 0
+   lines with an unresolved run above a verified trapped one 1 ['two1.2']
+    ['two1.03', 801] 0000000000000000000000000000000000000000000000000000000000000000000000011111111111111111111111111111111111111111111111111 []
+    ['two1.08', 801] 0000000000000000000000000000000000000000000000000000000000000000000000011111111111111111111111111111111111111111111111111 []
+    ['two1.2', 801] 0000000000000000000000000000000000000000000000000000000000000000000000011111111111111111111111111111111111111111111111112 ['2.0e+00']
+== convexity
+errors []
+far 0.9 resolved 40 unresolved 0 smallest gap (3.717536552806887e-05, 24, 0.08, 0.0001328922726332884, 1601, 3.7581092918468484e-05) negative 0 negative at any resolution []
+far 0.99 resolved 40 unresolved 0 smallest gap (3.75848519947672e-05, 24, 0.08, 0.0001608077915735427, 801, 4.625000998521358e-05) negative 0 negative at any resolution []
+far 0.999 resolved 40 unresolved 0 smallest gap (3.75852476323576e-05, 24, 0.08, 0.0001637455494785581, 801, 4.6250634330568106e-05) negative 0 negative at any resolution []
+far 0.9999 resolved 40 unresolved 0 smallest gap (3.7585287383265724e-05, 24, 0.08, 0.00016404078887062907, 801, 4.625069707959658e-05) negative 0 negative at any resolution []
+near 0.9 resolved 40 unresolved 0 smallest gap (3.5362013414227523e-08, 25, 0.08, 0.00033098047657656394, 1601, 3.5361914387425057e-08) negative 0 negative at any resolution []
+near 0.99 resolved 40 unresolved 0 smallest gap (3.537947551865557e-08, 25, 0.08, 0.00040053713944637466, 801, 3.537969638267683e-08) negative 0 negative at any resolution []
+near 0.999 resolved 40 unresolved 0 smallest gap (3.5381341304743466e-08, 25, 0.08, 0.0004078570013367448, 801, 3.538155346738977e-08) negative 0 negative at any resolution []
+near 0.9999 resolved 40 unresolved 0 smallest gap (3.538150525254006e-08, 25, 0.08, 0.0004085926393648562, 801, 3.538171204311002e-08) negative 0 negative at any resolution []
+echo 0.9 resolved 14 unresolved 2 smallest gap (0.0028907020126001954, 15, 0.04, 0.018328651838572248, 801, 0.0029434492722927815) negative 0 negative at any resolution []
+echo 0.99 resolved 13 unresolved 3 smallest gap (0.0029374158094813627, 15, 0.04, 0.02232340896388057, 801, 0.0029927048958569282) negative 0 negative at any resolution []
+echo 0.999 resolved 13 unresolved 3 smallest gap (0.002942395541291879, 15, 0.04, 0.022746881039820553, 801, 0.002997973492024492) negative 0 negative at any resolution []
+echo 0.9999 resolved 13 unresolved 3 smallest gap (0.0029428966726025023, 15, 0.04, 0.022789471641635216, 801, 0.0029985038866230463) negative 0 negative at any resolution []

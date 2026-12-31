@@ -1,0 +1,15 @@
+LP: g 0.7969 ; fine grid (57072 points): min l 0.0200, min rate -0.0300, violated 356
+LP: g 0.7930 ; fine grid (57072 points): min l 0.0200, min rate 0.4709, violated 78
+LP: g 0.7930 ; fine grid (57072 points): min l 0.0200, min rate 0.7838, violated 10
+LP: g 0.7930 ; fine grid (57072 points): min l 0.0200, min rate 0.7135, violated 45
+LP: g 0.7930 ; fine grid (57072 points): min l 0.0199, min rate 0.7377, violated 65
+LP: g 0.7930 ; fine grid (57072 points): min l 0.0200, min rate 0.7870, violated 2
+LP: g 0.7930 ; fine grid (57072 points): min l 0.0200, min rate 0.7893, violated 0
+<repo>/feedback/next_interior/escape.py:11: RuntimeWarning: invalid value encountered in arccos
+  def ev(c,t,x): return ((np.exp(.5j*np.outer(t,np.arange(M)))@(c*W))*np.cos(np.outer(np.arange(N),np.arccos(x))).T).sum(1).real
+steps 726, geodesics with NaN 0, slowest mean decay rate of l 1.314
+25 geodesics: max increase of log l + g s per step -4.2e-04
+k 1 smallest degree p 0.395, largest rate lambda 0.758 (sharp value for k: 0.693)
+k 2 smallest degree p 1.184, largest rate lambda 0.273 (sharp value for k: 0.079)
+k 3 smallest degree p 1.973, largest rate lambda -0.211 (sharp value for k: -0.535)
+k 4 smallest degree p 2.763, largest rate lambda -0.696 (sharp value for k: -1.148)

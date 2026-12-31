@@ -1,0 +1,85 @@
+  it 0 residual 4.58e-04 step 2.40e-05 P 3.445450892 kap 0.000000000
+  it 1 residual 7.85e-09 step 2.37e-09 P 3.445451447 kap -0.000000000
+  it 2 residual 2.72e-14 step 2.42e-15 P 3.445451452 kap -0.000000000
+index/sol/f1.json flux id 7e-06 nt 57 nx 91 P 3.445451 k -0.000000 <a> 0.386145 e 0.6290 shift rate 0.61386 14s
+  shift 0.20: 0.61385 +0.00000i  time tail 2e-03 x tail 4e-04
+  shift 0.20: 0.00000 +0.00000i  time tail 1e-03 x tail 3e-04
+  shift 0.20: 0.00000 +0.00000i  time tail 1e-06 x tail 3e-07
+  shift 0.20: -0.89469 +0.00000i  time tail 1e-03 x tail 3e-04
+  shift 0.20: -1.56212 +0.35240i  time tail 1e-02 x tail 6e-03
+  shift 0.20: -1.56212 -0.35240i  time tail 2e-02 x tail 6e-03
+  shift 0.20: -1.73852 +0.00000i  time tail 2e-03 x tail 3e-04
+  shift 2.20: 2.67408 +0.00000i  time tail 2e-03 x tail 4e-04
+  shift 2.20: 0.61385 +0.00000i  time tail 2e-03 x tail 4e-04
+  shift 2.20: 0.00000 +0.00000i  time tail 1e-03 x tail 3e-04
+  shift 2.20: 0.00000 +0.00000i  time tail 9e-07 x tail 3e-07
+  shift 2.20: -0.89469 +0.00000i  time tail 1e-03 x tail 3e-04
+done 18s
+  it 0 residual 1.09e-02 step 6.04e-04 P 7.696378252 kap 0.000000000
+  it 1 residual 8.04e-06 step 1.50e-06 P 7.696312959 kap 0.000000001
+  it 2 residual 5.70e-11 step 1.73e-11 P 7.696316699 kap 0.000000001
+index/sol/f2.json flux id 4e-06 nt 97 nx 111 P 7.696317 k 0.000000 <a> 0.661014 e 1.9500 shift rate 0.33899 14s
+  shift 0.30: 1.11295 +0.00000i  time tail 1e-02 x tail 2e-04
+  shift 0.30: 0.33899 +0.00000i  time tail 1e-02 x tail 2e-04
+  shift 0.30: 0.00000 +0.00000i  time tail 1e-02 x tail 2e-04
+  shift 0.30: -0.00000 +0.00000i  time tail 1e-05 x tail 2e-07
+  shift 0.30: -0.45482 -0.08030i  time tail 4e-02 x tail 2e-03
+  shift 0.30: -0.45482 +0.08030i  time tail 3e-02 x tail 2e-03
+  shift 0.30: -0.71518 +0.00000i  time tail 1e-02 x tail 2e-04
+  shift 0.30: -0.79185 +0.00000i  time tail 2e-02 x tail 2e-04
+  shift 1.50: 2.87741 +0.00000i  time tail 1e-02 x tail 2e-04
+  shift 1.50: 1.76137 +0.00000i  time tail 1e-02 x tail 2e-04
+  shift 1.50: 1.11295 +0.00000i  time tail 1e-02 x tail 2e-04
+  shift 1.50: 0.33899 +0.00000i  time tail 1e-02 x tail 2e-04
+  shift 1.50: 0.00000 +0.00000i  time tail 1e-02 x tail 2e-04
+  shift 1.50: 0.00000 +0.00000i  time tail 3e-04 x tail 6e-06
+  shift 2.80: 2.87741 +0.00000i  time tail 1e-02 x tail 2e-04
+  shift 2.80: 1.76137 +0.00000i  time tail 1e-02 x tail 2e-04
+  shift 2.80: 1.11295 +0.00000i  time tail 1e-02 x tail 2e-04
+done 49s
+  it 0 residual 9.01e-02 step 3.62e-03 P 11.320750422 kap 0.000000000
+  it 1 residual 3.20e-04 step 4.33e-04 P 11.323440356 kap -0.000002221
+  it 2 residual 3.20e-06 step 3.52e-06 P 11.324954908 kap 0.000000031
+  it 3 residual 3.78e-10 step 2.02e-10 P 11.324958610 kap 0.000000036
+index/sol/f3.json flux id 9e-05 nt 113 nx 101 P 11.324959 k 0.000000 <a> 0.767682 e 3.3044 shift rate 0.23232 16s
+  shift 0.30: 0.71251 +0.00000i  time tail 2e-02 x tail 9e-04
+  shift 0.30: 0.23231 +0.00000i  time tail 2e-02 x tail 1e-03
+  shift 0.30: 0.02006 -0.07271i  time tail 5e-02 x tail 1e-02
+  shift 0.30: 0.02006 +0.07271i  time tail 5e-02 x tail 1e-02
+  shift 0.30: 0.00000 +0.00000i  time tail 2e-02 x tail 1e-03
+  shift 0.30: 0.00000 +0.00000i  time tail 6e-04 x tail 3e-05
+  shift 0.30: -0.23047 +0.08933i  time tail 1e-01 x tail 5e-02
+  shift 0.30: -0.23047 -0.08933i  time tail 8e-02 x tail 5e-02
+  shift 0.30: -0.29152 +0.00000i  time tail 1e-01 x tail 3e-02
+  shift 1.50: 2.19055 +0.00000i  time tail 2e-02 x tail 1e-03
+  shift 1.50: 1.67916 +0.00000i  time tail 2e-02 x tail 1e-03
+  shift 1.50: 1.12761 +0.00000i  time tail 2e-02 x tail 9e-04
+  shift 1.50: 0.71251 +0.00000i  time tail 2e-02 x tail 9e-04
+  shift 2.80: 3.09245 +0.00000i  time tail 3e-02 x tail 1e-03
+  shift 2.80: 2.19055 +0.00000i  time tail 2e-02 x tail 1e-03
+  shift 2.80: 1.67916 +0.00000i  time tail 2e-02 x tail 1e-03
+  shift 2.80: 1.12761 +0.00000i  time tail 2e-02 x tail 9e-04
+done 54s
+  it 0 residual 4.18e-02 step 8.30e-03 P 9.226981907 kap -0.521331491
+  it 1 residual 2.01e-03 step 5.58e-04 P 9.226495546 kap -0.521324850
+  it 2 residual 1.55e-05 step 8.46e-06 P 9.227437998 kap -0.521321224
+  it 3 residual 2.49e-09 step 7.18e-10 P 9.227448873 kap -0.521321219
+stable_naked/sol/D2_34.json flux id 1e-05 nt 113 nx 121 P 9.227449 k -0.521321 <a> 0.730407 e 2.7093 shift rate 0.26959 22s
+  shift 0.10: 0.55380 +0.00000i  time tail 1e-02 x tail 3e-04
+  shift 0.10: 0.26950 +0.00000i  time tail 2e-02 x tail 2e-04
+  shift 0.10: -0.00000 +0.00000i  time tail 7e-05 x tail 8e-07
+  shift 0.10: -0.00000 +0.00000i  time tail 2e-02 x tail 2e-04
+  shift 0.10: -0.19572 -0.22228i  time tail 4e-02 x tail 5e-03
+  shift 0.10: -0.19572 +0.22228i  time tail 3e-02 x tail 5e-03
+  shift 1.20: 2.55802 +0.00000i  time tail 1e-02 x tail 1e-04
+  shift 1.20: 1.47356 +0.00000i  time tail 1e-02 x tail 3e-04
+  shift 1.20: 1.18315 +0.00000i  time tail 1e-02 x tail 3e-04
+  shift 1.20: 0.55380 +0.00000i  time tail 1e-02 x tail 3e-04
+  shift 1.20: 0.26950 +0.00000i  time tail 2e-02 x tail 2e-04
+  shift 1.20: 0.00000 +0.00000i  time tail 3e-04 x tail 3e-06
+  shift 1.20: -0.00000 +0.00000i  time tail 2e-02 x tail 2e-04
+  shift 2.40: 2.55802 +0.00000i  time tail 1e-02 x tail 1e-04
+  shift 2.40: 1.47356 +0.00000i  time tail 1e-02 x tail 3e-04
+  shift 2.40: 1.18315 +0.00000i  time tail 1e-02 x tail 3e-04
+  shift 2.40: 0.55380 +0.00000i  time tail 1e-02 x tail 3e-04
+done 83s

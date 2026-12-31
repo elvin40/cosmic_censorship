@@ -1,0 +1,6 @@
+(5.43) residual: 0
+sigma=-1: a1 = k*lambda0*(2*A0 + a0*k) ; A1 = lambda0*(A0 + a0*k)
+Psi_out(-1): a0=0, A0=1-1/q -> a1 = 2*k**3*lambda0/((k - 1)*(k + 1)) (translation solution (0, r) has a1 = 0, A1/A0 = -lambda0)
+ingoing exponent -(sigma+k^2)/q_k at sigma=-1: 1
+background residual: 0
+d(2m/r) at the cone / e^{(sigma+1)s} = 2*k*(A0 + a0*k)*(sigma + 1)/((k**2 + 1)*(k**2 - sigma))

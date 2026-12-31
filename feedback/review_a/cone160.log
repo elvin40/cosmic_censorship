@@ -1,0 +1,14 @@
+ratios [0.17875674 0.17850476 0.17871459] Delta [3.4434588  3.44627998 3.44393041]
+u* 2.7920848128982603
+start factor 0.7 r_cone/(u*-u) range 1.272053188772429 1.5567027541078913
+  window t0=3.82: <mu/(1-mu)>=0.3870 <zeta^2>=0.3875 <mu>=0.2765 mu range 0.213..0.335 max|zeta|=0.863
+  window t0=5.54: <mu/(1-mu)>=0.3880 <zeta^2>=0.3898 <mu>=0.2770 mu range 0.214..0.336 max|zeta|=0.883
+  window t0=7.26: <mu/(1-mu)>=0.3915 <zeta^2>=0.3924 <mu>=0.2788 mu range 0.215..0.338 max|zeta|=0.868
+start factor 1.0 r_cone/(u*-u) range 1.2943096311461892 2.0407453606792036
+  window t0=3.46: <mu/(1-mu)>=0.3812 <zeta^2>=0.3814 <mu>=0.2735 mu range 0.210..0.332 max|zeta|=0.858
+  window t0=5.19: <mu/(1-mu)>=0.3711 <zeta^2>=0.3683 <mu>=0.2682 mu range 0.205..0.327 max|zeta|=0.865
+  window t0=6.91: <mu/(1-mu)>=0.3447 <zeta^2>=0.3346 <mu>=0.2541 mu range 0.192..0.313 max|zeta|=0.828
+start factor 1.5 r_cone/(u*-u) range 1.298276946147551 2.9999999999999982
+  window t0=3.06: <mu/(1-mu)>=0.3749 <zeta^2>=0.3804 <mu>=0.2703 mu range 0.210..0.329 max|zeta|=0.852
+  window t0=4.78: <mu/(1-mu)>=0.3521 <zeta^2>=0.3668 <mu>=0.2581 mu range 0.197..0.317 max|zeta|=0.850
+  window t0=6.50: <mu/(1-mu)>=0.2947 <zeta^2>=0.2979 <mu>=0.2254 mu range 0.166..0.287 max|zeta|=0.792

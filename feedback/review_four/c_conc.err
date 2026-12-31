@@ -1,0 +1,32 @@
+<repo>/feedback/review_four/c_conc.py:18: RuntimeWarning: invalid value encountered in divide
+  p=j0+np.argmax(K[J]);r=abs(6*c)/(2*b)**1.5;w=np.unravel_index(lab.argmin(),lab.shape);E=np.where(g&(KK[:,0]>1e-9),s*a2/(2*np.expm1(KK[:,0])),9)
+<repo>/feedback/review_four/c_conc.py:18: RuntimeWarning: invalid value encountered in divide
+  p=j0+np.argmax(K[J]);r=abs(6*c)/(2*b)**1.5;w=np.unravel_index(lab.argmin(),lab.shape);E=np.where(g&(KK[:,0]>1e-9),s*a2/(2*np.expm1(KK[:,0])),9)
+<repo>/feedback/review_four/c_conc.py:18: RuntimeWarning: invalid value encountered in divide
+  p=j0+np.argmax(K[J]);r=abs(6*c)/(2*b)**1.5;w=np.unravel_index(lab.argmin(),lab.shape);E=np.where(g&(KK[:,0]>1e-9),s*a2/(2*np.expm1(KK[:,0])),9)
+<repo>/feedback/review_four/c_conc.py:18: RuntimeWarning: invalid value encountered in divide
+  p=j0+np.argmax(K[J]);r=abs(6*c)/(2*b)**1.5;w=np.unravel_index(lab.argmin(),lab.shape);E=np.where(g&(KK[:,0]>1e-9),s*a2/(2*np.expm1(KK[:,0])),9)
+<repo>/feedback/review_four/c_conc.py:17: RuntimeWarning: invalid value encountered in divide
+  J=np.arange(j0,N);co=1-a[J]**2/(2*b[J]);g&=(KK[:,0]>1e-12)&(b2>1e-8*b2.max(1,keepdims=True));lab=np.where(g,1-a2**2/np.where(g,b2,1),9.)
+<repo>/feedback/review_four/c_conc.py:18: RuntimeWarning: invalid value encountered in power
+  p=j0+np.argmax(K[J]);r=abs(6*c)/(2*b)**1.5;w=np.unravel_index(lab.argmin(),lab.shape);E=np.where(g&(KK[:,0]>1e-9),s*a2/(2*np.expm1(KK[:,0])),9)
+<repo>/feedback/review_four/c_conc.py:17: RuntimeWarning: invalid value encountered in divide
+  J=np.arange(j0,N);co=1-a[J]**2/(2*b[J]);g&=(KK[:,0]>1e-12)&(b2>1e-8*b2.max(1,keepdims=True));lab=np.where(g,1-a2**2/np.where(g,b2,1),9.)
+<repo>/feedback/review_four/c_conc.py:18: RuntimeWarning: invalid value encountered in power
+  p=j0+np.argmax(K[J]);r=abs(6*c)/(2*b)**1.5;w=np.unravel_index(lab.argmin(),lab.shape);E=np.where(g&(KK[:,0]>1e-9),s*a2/(2*np.expm1(KK[:,0])),9)
+<repo>/feedback/review_four/c_conc.py:18: RuntimeWarning: divide by zero encountered in divide
+  p=j0+np.argmax(K[J]);r=abs(6*c)/(2*b)**1.5;w=np.unravel_index(lab.argmin(),lab.shape);E=np.where(g&(KK[:,0]>1e-9),s*a2/(2*np.expm1(KK[:,0])),9)
+<repo>/feedback/review_four/c_conc.py:18: RuntimeWarning: invalid value encountered in power
+  p=j0+np.argmax(K[J]);r=abs(6*c)/(2*b)**1.5;w=np.unravel_index(lab.argmin(),lab.shape);E=np.where(g&(KK[:,0]>1e-9),s*a2/(2*np.expm1(KK[:,0])),9)
+<repo>/feedback/review_four/c_conc.py:17: RuntimeWarning: invalid value encountered in divide
+  J=np.arange(j0,N);co=1-a[J]**2/(2*b[J]);g&=(KK[:,0]>1e-12)&(b2>1e-8*b2.max(1,keepdims=True));lab=np.where(g,1-a2**2/np.where(g,b2,1),9.)
+<repo>/feedback/review_four/c_conc.py:18: RuntimeWarning: invalid value encountered in power
+  p=j0+np.argmax(K[J]);r=abs(6*c)/(2*b)**1.5;w=np.unravel_index(lab.argmin(),lab.shape);E=np.where(g&(KK[:,0]>1e-9),s*a2/(2*np.expm1(KK[:,0])),9)
+<repo>/feedback/review_four/c_conc.py:18: RuntimeWarning: divide by zero encountered in divide
+  p=j0+np.argmax(K[J]);r=abs(6*c)/(2*b)**1.5;w=np.unravel_index(lab.argmin(),lab.shape);E=np.where(g&(KK[:,0]>1e-9),s*a2/(2*np.expm1(KK[:,0])),9)
+<repo>/feedback/review_four/c_conc.py:18: RuntimeWarning: divide by zero encountered in divide
+  p=j0+np.argmax(K[J]);r=abs(6*c)/(2*b)**1.5;w=np.unravel_index(lab.argmin(),lab.shape);E=np.where(g&(KK[:,0]>1e-9),s*a2/(2*np.expm1(KK[:,0])),9)
+<repo>/feedback/review_four/c_conc.py:17: RuntimeWarning: invalid value encountered in divide
+  J=np.arange(j0,N);co=1-a[J]**2/(2*b[J]);g&=(KK[:,0]>1e-12)&(b2>1e-8*b2.max(1,keepdims=True));lab=np.where(g,1-a2**2/np.where(g,b2,1),9.)
+<repo>/feedback/review_four/c_conc.py:18: RuntimeWarning: overflow encountered in expm1
+  p=j0+np.argmax(K[J]);r=abs(6*c)/(2*b)**1.5;w=np.unravel_index(lab.argmin(),lab.shape);E=np.where(g&(KK[:,0]>1e-9),s*a2/(2*np.expm1(KK[:,0])),9)

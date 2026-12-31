@@ -1,0 +1,7 @@
+mu/Lambda=0.613855275 kappa=0.386144725 ; mean of dlog r/dtau / Lambda=-1.000000
+growth rates per unit Lambda*tau (norm of Y, scalar->metric block, scalar): last half period [1.77229 1.77229 1.     ]  expected 1+2kappa=1.77229, 1
+4 s_k measured -0.37620 formula -0.37620
+5 s_k measured -0.99006 formula -0.99006
+6 s_k measured -1.60391 formula -1.60391
+Lyapunov exponents [0.2277 0.6139 0.6139 1.     1.     1.     1.     1.     1.3861 1.3861
+ 1.7723]

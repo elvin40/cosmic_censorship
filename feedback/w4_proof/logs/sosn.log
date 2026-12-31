@@ -1,0 +1,10 @@
+limit 3 SOS c 0.41605 min ratio 0.41605 Gram size 6 rank(>1e-5 rel) 5
+limit 4 SOS c 0.41463 min ratio 0.41463 Gram size 10 rank(>1e-5 rel) 9
+limit 5 SOS c 0.41292 min ratio 0.41292 Gram size 15 rank(>1e-5 rel) 14
+limit 6 SOS c 0.41237 min ratio 0.41237 Gram size 21 rank(>1e-5 rel) 20
+limit 8 SOS c 0.41221 min ratio 0.41221 Gram size 36 rank(>1e-5 rel) 34
+V=1 3 SOS c 0.47472 min ratio 0.47472 Gram size 6 rank(>1e-5 rel) 5
+V=1 4 SOS c 0.45615 min ratio 0.45615 Gram size 10 rank(>1e-5 rel) 9
+V=1 5 SOS c 0.44398 min ratio 0.44398 Gram size 15 rank(>1e-5 rel) 14
+V=1 6 SOS c 0.43626 min ratio 0.43626 Gram size 21 rank(>1e-5 rel) 20
+V=1 8 SOS c 0.42781 min ratio 0.42781 Gram size 36 rank(>1e-5 rel) 35

@@ -1,0 +1,33 @@
+1 ok slice norm (sup over theta): p=(2r^2+a^2)/Delta -> -r*(r + 2)/(r - 1)**2
+2 dA/dr at r=M: 8*pi (8 pi M)
+2b theta_K/(x^2/(4M^3)) at r=1+0.1: [0.898 0.889 0.885]
+2b theta_K/(x^2/(4M^3)) at r=1+0.03: [0.969 0.965 0.963]
+2b theta_K/(x^2/(4M^3)) at r=1+0.01: [0.99  0.988 0.988]
+3 g=cos: int Lg dA/int|Lg| dA = 1.15e-06
+3 g=cos^2: int Lg dA/int|Lg| dA = 4.51e-08
+3 g=cos^3: int Lg dA/int|Lg| dA = -1.51e-06
+4 eps=0.01 (A-8pi m^2)/(16 pi sqrt E)=1.00003, r_+ - m over 2 sqrt E=0.99997
+4 eps=0.001 (A-8pi m^2)/(16 pi sqrt E)=1.00000, r_+ - m over 2 sqrt E=1.00000
+4 eps=0.0001 (A-8pi m^2)/(16 pi sqrt E)=1.00000, r_+ - m over 2 sqrt E=1.00000
+4b ok dM=Omega dJ on J=M^2
+5 eps=0.01 mu/eps^2=0.000 trapped spheres:True  r_+^2>M_f^2:True
+5 eps=0.01 mu/eps^2=0.100 trapped spheres:True  r_+^2>M_f^2:True
+5 eps=0.01 mu/eps^2=0.500 trapped spheres:True  r_+^2>M_f^2:True
+5 eps=0.01 mu/eps^2=0.900 trapped spheres:True  r_+^2>M_f^2:True
+5 eps=0.01 mu/eps^2=0.999 trapped spheres:True  r_+^2>M_f^2:True
+5 eps=0.01 mu/eps^2=1.100 trapped spheres:False  r_+^2>M_f^2:False
+5 eps=0.001 mu/eps^2=0.000 trapped spheres:True  r_+^2>M_f^2:True
+5 eps=0.001 mu/eps^2=0.100 trapped spheres:True  r_+^2>M_f^2:True
+5 eps=0.001 mu/eps^2=0.500 trapped spheres:True  r_+^2>M_f^2:True
+5 eps=0.001 mu/eps^2=0.900 trapped spheres:True  r_+^2>M_f^2:True
+5 eps=0.001 mu/eps^2=0.999 trapped spheres:True  r_+^2>M_f^2:True
+5 eps=0.001 mu/eps^2=1.100 trapped spheres:False  r_+^2>M_f^2:False
+6 k=1 best s=0, horizon excess ~ R^-2
+6 k=2 best s=0, horizon excess ~ R^-4
+6 k=3 best s=1, horizon excess ~ R^-5
+6 k=4 best s=1, horizon excess ~ R^-5
+6 k=5 best s=1, horizon excess ~ R^-5
+6 k=6 best s=1, horizon excess ~ R^-5
+6 k=7 best s=1, horizon excess ~ R^-5
+7 l=2 m=0 exponent of omega in absorption: 10.0
+7 l=2 m=2 exponent of omega in absorption: 4.98

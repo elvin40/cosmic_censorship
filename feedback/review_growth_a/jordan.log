@@ -1,0 +1,4 @@
+m 0 PDE residual -1.67e-11 (field -5.4668e-27)
+m 1 PDE residual 1.27e-11 (field 0.24)
+m 0 Taylor coeffs of dF/dd' ['0.0', '0.0', '-3.3333e-32', '-1.9048e-32', '-1.164e-32']
+m 1 Taylor coeffs of dF/dd' ['0.66667', '3.3333e-32', '0.0', '-3.5273e-34', '-1.924e-34']

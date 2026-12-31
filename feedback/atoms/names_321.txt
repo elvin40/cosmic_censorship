@@ -1,0 +1,2018 @@
+r-2 lam-1 om-1 c-1 M0
+log r-2 lam-1 om-1 c-1 M0
+r-2 lam-1 om-1 g-1 M0
+log r-2 lam-1 om-1 g-1 M0
+r-2 lam-1 om-1 c-1 M0.5
+r-2 lam-1 om-1 g-1 M0.5
+r-2 lam-1 om-1 c-1 M1
+log r-2 lam-1 om-1 c-1 M1
+r-2 lam-1 om-1 g-1 M1
+log r-2 lam-1 om-1 g-1 M1
+r-2 lam-1 om-1 c-1 M2
+r-2 lam-1 om-1 g-1 M2
+r-2 lam-1 om-1 c0 M0
+log r-2 lam-1 om-1 c0 M0
+r-2 lam-1 om-1 c0 M0.5
+r-2 lam-1 om-1 c0 M1
+log r-2 lam-1 om-1 c0 M1
+r-2 lam-1 om-1 c0 M2
+r-2 lam-1 om-1 c1 M0
+log r-2 lam-1 om-1 c1 M0
+r-2 lam-1 om-1 g1 M0
+log r-2 lam-1 om-1 g1 M0
+r-2 lam-1 om-1 c1 M0.5
+r-2 lam-1 om-1 g1 M0.5
+r-2 lam-1 om-1 c1 M1
+log r-2 lam-1 om-1 c1 M1
+r-2 lam-1 om-1 g1 M1
+log r-2 lam-1 om-1 g1 M1
+r-2 lam-1 om-1 c1 M2
+r-2 lam-1 om-1 g1 M2
+r-2 lam-1 om0 c-1 M0
+log r-2 lam-1 om0 c-1 M0
+r-2 lam-1 om0 g-1 M0
+log r-2 lam-1 om0 g-1 M0
+r-2 lam-1 om0 c-1 M0.5
+r-2 lam-1 om0 g-1 M0.5
+r-2 lam-1 om0 c-1 M1
+log r-2 lam-1 om0 c-1 M1
+r-2 lam-1 om0 g-1 M1
+log r-2 lam-1 om0 g-1 M1
+r-2 lam-1 om0 c-1 M2
+r-2 lam-1 om0 g-1 M2
+r-2 lam-1 om0 c0 M0
+log r-2 lam-1 om0 c0 M0
+r-2 lam-1 om0 c0 M0.5
+r-2 lam-1 om0 c0 M1
+log r-2 lam-1 om0 c0 M1
+r-2 lam-1 om0 c0 M2
+r-2 lam-1 om0 c1 M0
+log r-2 lam-1 om0 c1 M0
+r-2 lam-1 om0 g1 M0
+log r-2 lam-1 om0 g1 M0
+r-2 lam-1 om0 c1 M0.5
+r-2 lam-1 om0 g1 M0.5
+r-2 lam-1 om0 c1 M1
+log r-2 lam-1 om0 c1 M1
+r-2 lam-1 om0 g1 M1
+log r-2 lam-1 om0 g1 M1
+r-2 lam-1 om0 c1 M2
+r-2 lam-1 om0 g1 M2
+r-2 lam-1 om1 c-1 M0
+log r-2 lam-1 om1 c-1 M0
+r-2 lam-1 om1 g-1 M0
+log r-2 lam-1 om1 g-1 M0
+r-2 lam-1 om1 c-1 M0.5
+r-2 lam-1 om1 g-1 M0.5
+r-2 lam-1 om1 c-1 M1
+log r-2 lam-1 om1 c-1 M1
+r-2 lam-1 om1 g-1 M1
+log r-2 lam-1 om1 g-1 M1
+r-2 lam-1 om1 c-1 M2
+r-2 lam-1 om1 g-1 M2
+r-2 lam-1 om1 c0 M0
+log r-2 lam-1 om1 c0 M0
+r-2 lam-1 om1 c0 M0.5
+r-2 lam-1 om1 c0 M1
+log r-2 lam-1 om1 c0 M1
+r-2 lam-1 om1 c0 M2
+r-2 lam-1 om1 c1 M0
+log r-2 lam-1 om1 c1 M0
+r-2 lam-1 om1 g1 M0
+log r-2 lam-1 om1 g1 M0
+r-2 lam-1 om1 c1 M0.5
+r-2 lam-1 om1 g1 M0.5
+r-2 lam-1 om1 c1 M1
+log r-2 lam-1 om1 c1 M1
+r-2 lam-1 om1 g1 M1
+log r-2 lam-1 om1 g1 M1
+r-2 lam-1 om1 c1 M2
+r-2 lam-1 om1 g1 M2
+r-2 lam0 om-1 c-1 M0
+log r-2 lam0 om-1 c-1 M0
+r-2 lam0 om-1 g-1 M0
+log r-2 lam0 om-1 g-1 M0
+r-2 lam0 om-1 c-1 M0.5
+r-2 lam0 om-1 g-1 M0.5
+r-2 lam0 om-1 c-1 M1
+log r-2 lam0 om-1 c-1 M1
+r-2 lam0 om-1 g-1 M1
+log r-2 lam0 om-1 g-1 M1
+r-2 lam0 om-1 c-1 M2
+r-2 lam0 om-1 g-1 M2
+r-2 lam0 om-1 c0 M0
+log r-2 lam0 om-1 c0 M0
+r-2 lam0 om-1 c0 M0.5
+r-2 lam0 om-1 c0 M1
+log r-2 lam0 om-1 c0 M1
+r-2 lam0 om-1 c0 M2
+r-2 lam0 om-1 c1 M0
+log r-2 lam0 om-1 c1 M0
+r-2 lam0 om-1 g1 M0
+log r-2 lam0 om-1 g1 M0
+r-2 lam0 om-1 c1 M0.5
+r-2 lam0 om-1 g1 M0.5
+r-2 lam0 om-1 c1 M1
+log r-2 lam0 om-1 c1 M1
+r-2 lam0 om-1 g1 M1
+log r-2 lam0 om-1 g1 M1
+r-2 lam0 om-1 c1 M2
+r-2 lam0 om-1 g1 M2
+r-2 lam0 om0 c-1 M0
+log r-2 lam0 om0 c-1 M0
+r-2 lam0 om0 g-1 M0
+log r-2 lam0 om0 g-1 M0
+r-2 lam0 om0 c-1 M0.5
+r-2 lam0 om0 g-1 M0.5
+r-2 lam0 om0 c-1 M1
+log r-2 lam0 om0 c-1 M1
+r-2 lam0 om0 g-1 M1
+log r-2 lam0 om0 g-1 M1
+r-2 lam0 om0 c-1 M2
+r-2 lam0 om0 g-1 M2
+r-2 lam0 om0 c0 M0
+log r-2 lam0 om0 c0 M0
+r-2 lam0 om0 c0 M0.5
+r-2 lam0 om0 c0 M1
+log r-2 lam0 om0 c0 M1
+r-2 lam0 om0 c0 M2
+r-2 lam0 om0 c1 M0
+log r-2 lam0 om0 c1 M0
+r-2 lam0 om0 g1 M0
+log r-2 lam0 om0 g1 M0
+r-2 lam0 om0 c1 M0.5
+r-2 lam0 om0 g1 M0.5
+r-2 lam0 om0 c1 M1
+log r-2 lam0 om0 c1 M1
+r-2 lam0 om0 g1 M1
+log r-2 lam0 om0 g1 M1
+r-2 lam0 om0 c1 M2
+r-2 lam0 om0 g1 M2
+r-2 lam0 om1 c-1 M0
+log r-2 lam0 om1 c-1 M0
+r-2 lam0 om1 g-1 M0
+log r-2 lam0 om1 g-1 M0
+r-2 lam0 om1 c-1 M0.5
+r-2 lam0 om1 g-1 M0.5
+r-2 lam0 om1 c-1 M1
+log r-2 lam0 om1 c-1 M1
+r-2 lam0 om1 g-1 M1
+log r-2 lam0 om1 g-1 M1
+r-2 lam0 om1 c-1 M2
+r-2 lam0 om1 g-1 M2
+r-2 lam0 om1 c0 M0
+log r-2 lam0 om1 c0 M0
+r-2 lam0 om1 c0 M0.5
+r-2 lam0 om1 c0 M1
+log r-2 lam0 om1 c0 M1
+r-2 lam0 om1 c0 M2
+r-2 lam0 om1 c1 M0
+log r-2 lam0 om1 c1 M0
+r-2 lam0 om1 g1 M0
+log r-2 lam0 om1 g1 M0
+r-2 lam0 om1 c1 M0.5
+r-2 lam0 om1 g1 M0.5
+r-2 lam0 om1 c1 M1
+log r-2 lam0 om1 c1 M1
+r-2 lam0 om1 g1 M1
+log r-2 lam0 om1 g1 M1
+r-2 lam0 om1 c1 M2
+r-2 lam0 om1 g1 M2
+r-2 lam1 om-1 c-1 M0
+log r-2 lam1 om-1 c-1 M0
+r-2 lam1 om-1 g-1 M0
+log r-2 lam1 om-1 g-1 M0
+r-2 lam1 om-1 c-1 M0.5
+r-2 lam1 om-1 g-1 M0.5
+r-2 lam1 om-1 c-1 M1
+log r-2 lam1 om-1 c-1 M1
+r-2 lam1 om-1 g-1 M1
+log r-2 lam1 om-1 g-1 M1
+r-2 lam1 om-1 c-1 M2
+r-2 lam1 om-1 g-1 M2
+r-2 lam1 om-1 c0 M0
+log r-2 lam1 om-1 c0 M0
+r-2 lam1 om-1 c0 M0.5
+r-2 lam1 om-1 c0 M1
+log r-2 lam1 om-1 c0 M1
+r-2 lam1 om-1 c0 M2
+r-2 lam1 om-1 c1 M0
+log r-2 lam1 om-1 c1 M0
+r-2 lam1 om-1 g1 M0
+log r-2 lam1 om-1 g1 M0
+r-2 lam1 om-1 c1 M0.5
+r-2 lam1 om-1 g1 M0.5
+r-2 lam1 om-1 c1 M1
+log r-2 lam1 om-1 c1 M1
+r-2 lam1 om-1 g1 M1
+log r-2 lam1 om-1 g1 M1
+r-2 lam1 om-1 c1 M2
+r-2 lam1 om-1 g1 M2
+r-2 lam1 om0 c-1 M0
+log r-2 lam1 om0 c-1 M0
+r-2 lam1 om0 g-1 M0
+log r-2 lam1 om0 g-1 M0
+r-2 lam1 om0 c-1 M0.5
+r-2 lam1 om0 g-1 M0.5
+r-2 lam1 om0 c-1 M1
+log r-2 lam1 om0 c-1 M1
+r-2 lam1 om0 g-1 M1
+log r-2 lam1 om0 g-1 M1
+r-2 lam1 om0 c-1 M2
+r-2 lam1 om0 g-1 M2
+r-2 lam1 om0 c0 M0
+log r-2 lam1 om0 c0 M0
+r-2 lam1 om0 c0 M0.5
+r-2 lam1 om0 c0 M1
+log r-2 lam1 om0 c0 M1
+r-2 lam1 om0 c0 M2
+r-2 lam1 om0 c1 M0
+log r-2 lam1 om0 c1 M0
+r-2 lam1 om0 g1 M0
+log r-2 lam1 om0 g1 M0
+r-2 lam1 om0 c1 M0.5
+r-2 lam1 om0 g1 M0.5
+r-2 lam1 om0 c1 M1
+log r-2 lam1 om0 c1 M1
+r-2 lam1 om0 g1 M1
+log r-2 lam1 om0 g1 M1
+r-2 lam1 om0 c1 M2
+r-2 lam1 om0 g1 M2
+r-2 lam1 om1 c-1 M0
+log r-2 lam1 om1 c-1 M0
+r-2 lam1 om1 g-1 M0
+log r-2 lam1 om1 g-1 M0
+r-2 lam1 om1 c-1 M0.5
+r-2 lam1 om1 g-1 M0.5
+r-2 lam1 om1 c-1 M1
+log r-2 lam1 om1 c-1 M1
+r-2 lam1 om1 g-1 M1
+log r-2 lam1 om1 g-1 M1
+r-2 lam1 om1 c-1 M2
+r-2 lam1 om1 g-1 M2
+r-2 lam1 om1 c0 M0
+log r-2 lam1 om1 c0 M0
+r-2 lam1 om1 c0 M0.5
+r-2 lam1 om1 c0 M1
+log r-2 lam1 om1 c0 M1
+r-2 lam1 om1 c0 M2
+r-2 lam1 om1 c1 M0
+log r-2 lam1 om1 c1 M0
+r-2 lam1 om1 g1 M0
+log r-2 lam1 om1 g1 M0
+r-2 lam1 om1 c1 M0.5
+r-2 lam1 om1 g1 M0.5
+r-2 lam1 om1 c1 M1
+log r-2 lam1 om1 c1 M1
+r-2 lam1 om1 g1 M1
+log r-2 lam1 om1 g1 M1
+r-2 lam1 om1 c1 M2
+r-2 lam1 om1 g1 M2
+r-1 lam-1 om-1 c-1 M0
+log r-1 lam-1 om-1 c-1 M0
+r-1 lam-1 om-1 g-1 M0
+log r-1 lam-1 om-1 g-1 M0
+r-1 lam-1 om-1 c-1 M0.5
+r-1 lam-1 om-1 g-1 M0.5
+r-1 lam-1 om-1 c-1 M1
+log r-1 lam-1 om-1 c-1 M1
+r-1 lam-1 om-1 g-1 M1
+log r-1 lam-1 om-1 g-1 M1
+r-1 lam-1 om-1 c-1 M2
+r-1 lam-1 om-1 g-1 M2
+r-1 lam-1 om-1 c0 M0
+log r-1 lam-1 om-1 c0 M0
+r-1 lam-1 om-1 c0 M0.5
+r-1 lam-1 om-1 c0 M1
+log r-1 lam-1 om-1 c0 M1
+r-1 lam-1 om-1 c0 M2
+r-1 lam-1 om-1 c1 M0
+log r-1 lam-1 om-1 c1 M0
+r-1 lam-1 om-1 g1 M0
+log r-1 lam-1 om-1 g1 M0
+r-1 lam-1 om-1 c1 M0.5
+r-1 lam-1 om-1 g1 M0.5
+r-1 lam-1 om-1 c1 M1
+log r-1 lam-1 om-1 c1 M1
+r-1 lam-1 om-1 g1 M1
+log r-1 lam-1 om-1 g1 M1
+r-1 lam-1 om-1 c1 M2
+r-1 lam-1 om-1 g1 M2
+r-1 lam-1 om0 c-1 M0
+log r-1 lam-1 om0 c-1 M0
+r-1 lam-1 om0 g-1 M0
+log r-1 lam-1 om0 g-1 M0
+r-1 lam-1 om0 c-1 M0.5
+r-1 lam-1 om0 g-1 M0.5
+r-1 lam-1 om0 c-1 M1
+log r-1 lam-1 om0 c-1 M1
+r-1 lam-1 om0 g-1 M1
+log r-1 lam-1 om0 g-1 M1
+r-1 lam-1 om0 c-1 M2
+r-1 lam-1 om0 g-1 M2
+r-1 lam-1 om0 c0 M0
+log r-1 lam-1 om0 c0 M0
+r-1 lam-1 om0 c0 M0.5
+r-1 lam-1 om0 c0 M1
+log r-1 lam-1 om0 c0 M1
+r-1 lam-1 om0 c0 M2
+r-1 lam-1 om0 c1 M0
+log r-1 lam-1 om0 c1 M0
+r-1 lam-1 om0 g1 M0
+log r-1 lam-1 om0 g1 M0
+r-1 lam-1 om0 c1 M0.5
+r-1 lam-1 om0 g1 M0.5
+r-1 lam-1 om0 c1 M1
+log r-1 lam-1 om0 c1 M1
+r-1 lam-1 om0 g1 M1
+log r-1 lam-1 om0 g1 M1
+r-1 lam-1 om0 c1 M2
+r-1 lam-1 om0 g1 M2
+r-1 lam-1 om1 c-1 M0
+log r-1 lam-1 om1 c-1 M0
+r-1 lam-1 om1 g-1 M0
+log r-1 lam-1 om1 g-1 M0
+r-1 lam-1 om1 c-1 M0.5
+r-1 lam-1 om1 g-1 M0.5
+r-1 lam-1 om1 c-1 M1
+log r-1 lam-1 om1 c-1 M1
+r-1 lam-1 om1 g-1 M1
+log r-1 lam-1 om1 g-1 M1
+r-1 lam-1 om1 c-1 M2
+r-1 lam-1 om1 g-1 M2
+r-1 lam-1 om1 c0 M0
+log r-1 lam-1 om1 c0 M0
+r-1 lam-1 om1 c0 M0.5
+r-1 lam-1 om1 c0 M1
+log r-1 lam-1 om1 c0 M1
+r-1 lam-1 om1 c0 M2
+r-1 lam-1 om1 c1 M0
+log r-1 lam-1 om1 c1 M0
+r-1 lam-1 om1 g1 M0
+log r-1 lam-1 om1 g1 M0
+r-1 lam-1 om1 c1 M0.5
+r-1 lam-1 om1 g1 M0.5
+r-1 lam-1 om1 c1 M1
+log r-1 lam-1 om1 c1 M1
+r-1 lam-1 om1 g1 M1
+log r-1 lam-1 om1 g1 M1
+r-1 lam-1 om1 c1 M2
+r-1 lam-1 om1 g1 M2
+r-1 lam0 om-1 c-1 M0
+log r-1 lam0 om-1 c-1 M0
+r-1 lam0 om-1 g-1 M0
+log r-1 lam0 om-1 g-1 M0
+r-1 lam0 om-1 c-1 M0.5
+r-1 lam0 om-1 g-1 M0.5
+r-1 lam0 om-1 c-1 M1
+log r-1 lam0 om-1 c-1 M1
+r-1 lam0 om-1 g-1 M1
+log r-1 lam0 om-1 g-1 M1
+r-1 lam0 om-1 c-1 M2
+r-1 lam0 om-1 g-1 M2
+r-1 lam0 om-1 c0 M0
+log r-1 lam0 om-1 c0 M0
+r-1 lam0 om-1 c0 M0.5
+r-1 lam0 om-1 c0 M1
+log r-1 lam0 om-1 c0 M1
+r-1 lam0 om-1 c0 M2
+r-1 lam0 om-1 c1 M0
+log r-1 lam0 om-1 c1 M0
+r-1 lam0 om-1 g1 M0
+log r-1 lam0 om-1 g1 M0
+r-1 lam0 om-1 c1 M0.5
+r-1 lam0 om-1 g1 M0.5
+r-1 lam0 om-1 c1 M1
+log r-1 lam0 om-1 c1 M1
+r-1 lam0 om-1 g1 M1
+log r-1 lam0 om-1 g1 M1
+r-1 lam0 om-1 c1 M2
+r-1 lam0 om-1 g1 M2
+r-1 lam0 om0 c-1 M0
+log r-1 lam0 om0 c-1 M0
+r-1 lam0 om0 g-1 M0
+log r-1 lam0 om0 g-1 M0
+r-1 lam0 om0 c-1 M0.5
+r-1 lam0 om0 g-1 M0.5
+r-1 lam0 om0 c-1 M1
+log r-1 lam0 om0 c-1 M1
+r-1 lam0 om0 g-1 M1
+log r-1 lam0 om0 g-1 M1
+r-1 lam0 om0 c-1 M2
+r-1 lam0 om0 g-1 M2
+r-1 lam0 om0 c0 M0
+log r-1 lam0 om0 c0 M0
+r-1 lam0 om0 c0 M0.5
+r-1 lam0 om0 c0 M1
+log r-1 lam0 om0 c0 M1
+r-1 lam0 om0 c0 M2
+r-1 lam0 om0 c1 M0
+log r-1 lam0 om0 c1 M0
+r-1 lam0 om0 g1 M0
+log r-1 lam0 om0 g1 M0
+r-1 lam0 om0 c1 M0.5
+r-1 lam0 om0 g1 M0.5
+r-1 lam0 om0 c1 M1
+log r-1 lam0 om0 c1 M1
+r-1 lam0 om0 g1 M1
+log r-1 lam0 om0 g1 M1
+r-1 lam0 om0 c1 M2
+r-1 lam0 om0 g1 M2
+r-1 lam0 om1 c-1 M0
+log r-1 lam0 om1 c-1 M0
+r-1 lam0 om1 g-1 M0
+log r-1 lam0 om1 g-1 M0
+r-1 lam0 om1 c-1 M0.5
+r-1 lam0 om1 g-1 M0.5
+r-1 lam0 om1 c-1 M1
+log r-1 lam0 om1 c-1 M1
+r-1 lam0 om1 g-1 M1
+log r-1 lam0 om1 g-1 M1
+r-1 lam0 om1 c-1 M2
+r-1 lam0 om1 g-1 M2
+r-1 lam0 om1 c0 M0
+log r-1 lam0 om1 c0 M0
+r-1 lam0 om1 c0 M0.5
+r-1 lam0 om1 c0 M1
+log r-1 lam0 om1 c0 M1
+r-1 lam0 om1 c0 M2
+r-1 lam0 om1 c1 M0
+log r-1 lam0 om1 c1 M0
+r-1 lam0 om1 g1 M0
+log r-1 lam0 om1 g1 M0
+r-1 lam0 om1 c1 M0.5
+r-1 lam0 om1 g1 M0.5
+r-1 lam0 om1 c1 M1
+log r-1 lam0 om1 c1 M1
+r-1 lam0 om1 g1 M1
+log r-1 lam0 om1 g1 M1
+r-1 lam0 om1 c1 M2
+r-1 lam0 om1 g1 M2
+r-1 lam1 om-1 c-1 M0
+log r-1 lam1 om-1 c-1 M0
+r-1 lam1 om-1 g-1 M0
+log r-1 lam1 om-1 g-1 M0
+r-1 lam1 om-1 c-1 M0.5
+r-1 lam1 om-1 g-1 M0.5
+r-1 lam1 om-1 c-1 M1
+log r-1 lam1 om-1 c-1 M1
+r-1 lam1 om-1 g-1 M1
+log r-1 lam1 om-1 g-1 M1
+r-1 lam1 om-1 c-1 M2
+r-1 lam1 om-1 g-1 M2
+r-1 lam1 om-1 c0 M0
+log r-1 lam1 om-1 c0 M0
+r-1 lam1 om-1 c0 M0.5
+r-1 lam1 om-1 c0 M1
+log r-1 lam1 om-1 c0 M1
+r-1 lam1 om-1 c0 M2
+r-1 lam1 om-1 c1 M0
+log r-1 lam1 om-1 c1 M0
+r-1 lam1 om-1 g1 M0
+log r-1 lam1 om-1 g1 M0
+r-1 lam1 om-1 c1 M0.5
+r-1 lam1 om-1 g1 M0.5
+r-1 lam1 om-1 c1 M1
+log r-1 lam1 om-1 c1 M1
+r-1 lam1 om-1 g1 M1
+log r-1 lam1 om-1 g1 M1
+r-1 lam1 om-1 c1 M2
+r-1 lam1 om-1 g1 M2
+r-1 lam1 om0 c-1 M0
+log r-1 lam1 om0 c-1 M0
+r-1 lam1 om0 g-1 M0
+log r-1 lam1 om0 g-1 M0
+r-1 lam1 om0 c-1 M0.5
+r-1 lam1 om0 g-1 M0.5
+r-1 lam1 om0 c-1 M1
+log r-1 lam1 om0 c-1 M1
+r-1 lam1 om0 g-1 M1
+log r-1 lam1 om0 g-1 M1
+r-1 lam1 om0 c-1 M2
+r-1 lam1 om0 g-1 M2
+r-1 lam1 om0 c0 M0
+log r-1 lam1 om0 c0 M0
+r-1 lam1 om0 c0 M0.5
+r-1 lam1 om0 c0 M1
+log r-1 lam1 om0 c0 M1
+r-1 lam1 om0 c0 M2
+r-1 lam1 om0 c1 M0
+log r-1 lam1 om0 c1 M0
+r-1 lam1 om0 g1 M0
+log r-1 lam1 om0 g1 M0
+r-1 lam1 om0 c1 M0.5
+r-1 lam1 om0 g1 M0.5
+r-1 lam1 om0 c1 M1
+log r-1 lam1 om0 c1 M1
+r-1 lam1 om0 g1 M1
+log r-1 lam1 om0 g1 M1
+r-1 lam1 om0 c1 M2
+r-1 lam1 om0 g1 M2
+r-1 lam1 om1 c-1 M0
+log r-1 lam1 om1 c-1 M0
+r-1 lam1 om1 g-1 M0
+log r-1 lam1 om1 g-1 M0
+r-1 lam1 om1 c-1 M0.5
+r-1 lam1 om1 g-1 M0.5
+r-1 lam1 om1 c-1 M1
+log r-1 lam1 om1 c-1 M1
+r-1 lam1 om1 g-1 M1
+log r-1 lam1 om1 g-1 M1
+r-1 lam1 om1 c-1 M2
+r-1 lam1 om1 g-1 M2
+r-1 lam1 om1 c0 M0
+log r-1 lam1 om1 c0 M0
+r-1 lam1 om1 c0 M0.5
+r-1 lam1 om1 c0 M1
+log r-1 lam1 om1 c0 M1
+r-1 lam1 om1 c0 M2
+r-1 lam1 om1 c1 M0
+log r-1 lam1 om1 c1 M0
+r-1 lam1 om1 g1 M0
+log r-1 lam1 om1 g1 M0
+r-1 lam1 om1 c1 M0.5
+r-1 lam1 om1 g1 M0.5
+r-1 lam1 om1 c1 M1
+log r-1 lam1 om1 c1 M1
+r-1 lam1 om1 g1 M1
+log r-1 lam1 om1 g1 M1
+r-1 lam1 om1 c1 M2
+r-1 lam1 om1 g1 M2
+r0 lam-1 om-1 c-1 M0
+log r0 lam-1 om-1 c-1 M0
+r0 lam-1 om-1 g-1 M0
+log r0 lam-1 om-1 g-1 M0
+r0 lam-1 om-1 c-1 M0.5
+r0 lam-1 om-1 g-1 M0.5
+r0 lam-1 om-1 c-1 M1
+log r0 lam-1 om-1 c-1 M1
+r0 lam-1 om-1 g-1 M1
+log r0 lam-1 om-1 g-1 M1
+r0 lam-1 om-1 c-1 M2
+r0 lam-1 om-1 g-1 M2
+r0 lam-1 om-1 c0 M0
+log r0 lam-1 om-1 c0 M0
+r0 lam-1 om-1 c0 M0.5
+r0 lam-1 om-1 c0 M1
+log r0 lam-1 om-1 c0 M1
+r0 lam-1 om-1 c0 M2
+r0 lam-1 om-1 c1 M0
+log r0 lam-1 om-1 c1 M0
+r0 lam-1 om-1 g1 M0
+log r0 lam-1 om-1 g1 M0
+r0 lam-1 om-1 c1 M0.5
+r0 lam-1 om-1 g1 M0.5
+r0 lam-1 om-1 c1 M1
+log r0 lam-1 om-1 c1 M1
+r0 lam-1 om-1 g1 M1
+log r0 lam-1 om-1 g1 M1
+r0 lam-1 om-1 c1 M2
+r0 lam-1 om-1 g1 M2
+r0 lam-1 om0 c-1 M0
+log r0 lam-1 om0 c-1 M0
+r0 lam-1 om0 g-1 M0
+log r0 lam-1 om0 g-1 M0
+r0 lam-1 om0 c-1 M0.5
+r0 lam-1 om0 g-1 M0.5
+r0 lam-1 om0 c-1 M1
+log r0 lam-1 om0 c-1 M1
+r0 lam-1 om0 g-1 M1
+log r0 lam-1 om0 g-1 M1
+r0 lam-1 om0 c-1 M2
+r0 lam-1 om0 g-1 M2
+r0 lam-1 om0 c0 M0
+log r0 lam-1 om0 c0 M0
+r0 lam-1 om0 c0 M0.5
+r0 lam-1 om0 c0 M1
+log r0 lam-1 om0 c0 M1
+r0 lam-1 om0 c0 M2
+r0 lam-1 om0 c1 M0
+log r0 lam-1 om0 c1 M0
+r0 lam-1 om0 g1 M0
+log r0 lam-1 om0 g1 M0
+r0 lam-1 om0 c1 M0.5
+r0 lam-1 om0 g1 M0.5
+r0 lam-1 om0 c1 M1
+log r0 lam-1 om0 c1 M1
+r0 lam-1 om0 g1 M1
+log r0 lam-1 om0 g1 M1
+r0 lam-1 om0 c1 M2
+r0 lam-1 om0 g1 M2
+r0 lam-1 om1 c-1 M0
+log r0 lam-1 om1 c-1 M0
+r0 lam-1 om1 g-1 M0
+log r0 lam-1 om1 g-1 M0
+r0 lam-1 om1 c-1 M0.5
+r0 lam-1 om1 g-1 M0.5
+r0 lam-1 om1 c-1 M1
+log r0 lam-1 om1 c-1 M1
+r0 lam-1 om1 g-1 M1
+log r0 lam-1 om1 g-1 M1
+r0 lam-1 om1 c-1 M2
+r0 lam-1 om1 g-1 M2
+r0 lam-1 om1 c0 M0
+log r0 lam-1 om1 c0 M0
+r0 lam-1 om1 c0 M0.5
+r0 lam-1 om1 c0 M1
+log r0 lam-1 om1 c0 M1
+r0 lam-1 om1 c0 M2
+r0 lam-1 om1 c1 M0
+log r0 lam-1 om1 c1 M0
+r0 lam-1 om1 g1 M0
+log r0 lam-1 om1 g1 M0
+r0 lam-1 om1 c1 M0.5
+r0 lam-1 om1 g1 M0.5
+r0 lam-1 om1 c1 M1
+log r0 lam-1 om1 c1 M1
+r0 lam-1 om1 g1 M1
+log r0 lam-1 om1 g1 M1
+r0 lam-1 om1 c1 M2
+r0 lam-1 om1 g1 M2
+r0 lam0 om-1 c-1 M0
+log r0 lam0 om-1 c-1 M0
+r0 lam0 om-1 g-1 M0
+log r0 lam0 om-1 g-1 M0
+r0 lam0 om-1 c-1 M0.5
+r0 lam0 om-1 g-1 M0.5
+r0 lam0 om-1 c-1 M1
+log r0 lam0 om-1 c-1 M1
+r0 lam0 om-1 g-1 M1
+log r0 lam0 om-1 g-1 M1
+r0 lam0 om-1 c-1 M2
+r0 lam0 om-1 g-1 M2
+r0 lam0 om-1 c0 M0
+log r0 lam0 om-1 c0 M0
+r0 lam0 om-1 c0 M0.5
+r0 lam0 om-1 c0 M1
+log r0 lam0 om-1 c0 M1
+r0 lam0 om-1 c0 M2
+r0 lam0 om-1 c1 M0
+log r0 lam0 om-1 c1 M0
+r0 lam0 om-1 g1 M0
+log r0 lam0 om-1 g1 M0
+r0 lam0 om-1 c1 M0.5
+r0 lam0 om-1 g1 M0.5
+r0 lam0 om-1 c1 M1
+log r0 lam0 om-1 c1 M1
+r0 lam0 om-1 g1 M1
+log r0 lam0 om-1 g1 M1
+r0 lam0 om-1 c1 M2
+r0 lam0 om-1 g1 M2
+r0 lam0 om0 c-1 M0
+log r0 lam0 om0 c-1 M0
+r0 lam0 om0 g-1 M0
+log r0 lam0 om0 g-1 M0
+r0 lam0 om0 c-1 M0.5
+r0 lam0 om0 g-1 M0.5
+r0 lam0 om0 c-1 M1
+log r0 lam0 om0 c-1 M1
+r0 lam0 om0 g-1 M1
+log r0 lam0 om0 g-1 M1
+r0 lam0 om0 c-1 M2
+r0 lam0 om0 g-1 M2
+r0 lam0 om0 c0 M0.5
+r0 lam0 om0 c0 M1
+log r0 lam0 om0 c0 M1
+r0 lam0 om0 c0 M2
+r0 lam0 om0 c1 M0
+log r0 lam0 om0 c1 M0
+r0 lam0 om0 g1 M0
+log r0 lam0 om0 g1 M0
+r0 lam0 om0 c1 M0.5
+r0 lam0 om0 g1 M0.5
+r0 lam0 om0 c1 M1
+log r0 lam0 om0 c1 M1
+r0 lam0 om0 g1 M1
+log r0 lam0 om0 g1 M1
+r0 lam0 om0 c1 M2
+r0 lam0 om0 g1 M2
+r0 lam0 om1 c-1 M0
+log r0 lam0 om1 c-1 M0
+r0 lam0 om1 g-1 M0
+log r0 lam0 om1 g-1 M0
+r0 lam0 om1 c-1 M0.5
+r0 lam0 om1 g-1 M0.5
+r0 lam0 om1 c-1 M1
+log r0 lam0 om1 c-1 M1
+r0 lam0 om1 g-1 M1
+log r0 lam0 om1 g-1 M1
+r0 lam0 om1 c-1 M2
+r0 lam0 om1 g-1 M2
+r0 lam0 om1 c0 M0
+log r0 lam0 om1 c0 M0
+r0 lam0 om1 c0 M0.5
+r0 lam0 om1 c0 M1
+log r0 lam0 om1 c0 M1
+r0 lam0 om1 c0 M2
+r0 lam0 om1 c1 M0
+log r0 lam0 om1 c1 M0
+r0 lam0 om1 g1 M0
+log r0 lam0 om1 g1 M0
+r0 lam0 om1 c1 M0.5
+r0 lam0 om1 g1 M0.5
+r0 lam0 om1 c1 M1
+log r0 lam0 om1 c1 M1
+r0 lam0 om1 g1 M1
+log r0 lam0 om1 g1 M1
+r0 lam0 om1 c1 M2
+r0 lam0 om1 g1 M2
+r0 lam1 om-1 c-1 M0
+log r0 lam1 om-1 c-1 M0
+r0 lam1 om-1 g-1 M0
+log r0 lam1 om-1 g-1 M0
+r0 lam1 om-1 c-1 M0.5
+r0 lam1 om-1 g-1 M0.5
+r0 lam1 om-1 c-1 M1
+log r0 lam1 om-1 c-1 M1
+r0 lam1 om-1 g-1 M1
+log r0 lam1 om-1 g-1 M1
+r0 lam1 om-1 c-1 M2
+r0 lam1 om-1 g-1 M2
+r0 lam1 om-1 c0 M0
+log r0 lam1 om-1 c0 M0
+r0 lam1 om-1 c0 M0.5
+r0 lam1 om-1 c0 M1
+log r0 lam1 om-1 c0 M1
+r0 lam1 om-1 c0 M2
+r0 lam1 om-1 c1 M0
+log r0 lam1 om-1 c1 M0
+r0 lam1 om-1 g1 M0
+log r0 lam1 om-1 g1 M0
+r0 lam1 om-1 c1 M0.5
+r0 lam1 om-1 g1 M0.5
+r0 lam1 om-1 c1 M1
+log r0 lam1 om-1 c1 M1
+r0 lam1 om-1 g1 M1
+log r0 lam1 om-1 g1 M1
+r0 lam1 om-1 c1 M2
+r0 lam1 om-1 g1 M2
+r0 lam1 om0 c-1 M0
+log r0 lam1 om0 c-1 M0
+r0 lam1 om0 g-1 M0
+log r0 lam1 om0 g-1 M0
+r0 lam1 om0 c-1 M0.5
+r0 lam1 om0 g-1 M0.5
+r0 lam1 om0 c-1 M1
+log r0 lam1 om0 c-1 M1
+r0 lam1 om0 g-1 M1
+log r0 lam1 om0 g-1 M1
+r0 lam1 om0 c-1 M2
+r0 lam1 om0 g-1 M2
+r0 lam1 om0 c0 M0
+log r0 lam1 om0 c0 M0
+r0 lam1 om0 c0 M0.5
+r0 lam1 om0 c0 M1
+log r0 lam1 om0 c0 M1
+r0 lam1 om0 c0 M2
+r0 lam1 om0 c1 M0
+log r0 lam1 om0 c1 M0
+r0 lam1 om0 g1 M0
+log r0 lam1 om0 g1 M0
+r0 lam1 om0 c1 M0.5
+r0 lam1 om0 g1 M0.5
+r0 lam1 om0 c1 M1
+log r0 lam1 om0 c1 M1
+r0 lam1 om0 g1 M1
+log r0 lam1 om0 g1 M1
+r0 lam1 om0 c1 M2
+r0 lam1 om0 g1 M2
+r0 lam1 om1 c-1 M0
+log r0 lam1 om1 c-1 M0
+r0 lam1 om1 g-1 M0
+log r0 lam1 om1 g-1 M0
+r0 lam1 om1 c-1 M0.5
+r0 lam1 om1 g-1 M0.5
+r0 lam1 om1 c-1 M1
+log r0 lam1 om1 c-1 M1
+r0 lam1 om1 g-1 M1
+log r0 lam1 om1 g-1 M1
+r0 lam1 om1 c-1 M2
+r0 lam1 om1 g-1 M2
+r0 lam1 om1 c0 M0
+log r0 lam1 om1 c0 M0
+r0 lam1 om1 c0 M0.5
+r0 lam1 om1 c0 M1
+log r0 lam1 om1 c0 M1
+r0 lam1 om1 c0 M2
+r0 lam1 om1 c1 M0
+log r0 lam1 om1 c1 M0
+r0 lam1 om1 g1 M0
+log r0 lam1 om1 g1 M0
+r0 lam1 om1 c1 M0.5
+r0 lam1 om1 g1 M0.5
+r0 lam1 om1 c1 M1
+log r0 lam1 om1 c1 M1
+r0 lam1 om1 g1 M1
+log r0 lam1 om1 g1 M1
+r0 lam1 om1 c1 M2
+r0 lam1 om1 g1 M2
+r1 lam-1 om-1 c-1 M0
+log r1 lam-1 om-1 c-1 M0
+r1 lam-1 om-1 g-1 M0
+log r1 lam-1 om-1 g-1 M0
+r1 lam-1 om-1 c-1 M0.5
+r1 lam-1 om-1 g-1 M0.5
+r1 lam-1 om-1 c-1 M1
+log r1 lam-1 om-1 c-1 M1
+r1 lam-1 om-1 g-1 M1
+log r1 lam-1 om-1 g-1 M1
+r1 lam-1 om-1 c-1 M2
+r1 lam-1 om-1 g-1 M2
+r1 lam-1 om-1 c0 M0
+log r1 lam-1 om-1 c0 M0
+r1 lam-1 om-1 c0 M0.5
+r1 lam-1 om-1 c0 M1
+log r1 lam-1 om-1 c0 M1
+r1 lam-1 om-1 c0 M2
+r1 lam-1 om-1 c1 M0
+log r1 lam-1 om-1 c1 M0
+r1 lam-1 om-1 g1 M0
+log r1 lam-1 om-1 g1 M0
+r1 lam-1 om-1 c1 M0.5
+r1 lam-1 om-1 g1 M0.5
+r1 lam-1 om-1 c1 M1
+log r1 lam-1 om-1 c1 M1
+r1 lam-1 om-1 g1 M1
+log r1 lam-1 om-1 g1 M1
+r1 lam-1 om-1 c1 M2
+r1 lam-1 om-1 g1 M2
+r1 lam-1 om0 c-1 M0
+log r1 lam-1 om0 c-1 M0
+r1 lam-1 om0 g-1 M0
+log r1 lam-1 om0 g-1 M0
+r1 lam-1 om0 c-1 M0.5
+r1 lam-1 om0 g-1 M0.5
+r1 lam-1 om0 c-1 M1
+log r1 lam-1 om0 c-1 M1
+r1 lam-1 om0 g-1 M1
+log r1 lam-1 om0 g-1 M1
+r1 lam-1 om0 c-1 M2
+r1 lam-1 om0 g-1 M2
+r1 lam-1 om0 c0 M0
+log r1 lam-1 om0 c0 M0
+r1 lam-1 om0 c0 M0.5
+r1 lam-1 om0 c0 M1
+log r1 lam-1 om0 c0 M1
+r1 lam-1 om0 c0 M2
+r1 lam-1 om0 c1 M0
+log r1 lam-1 om0 c1 M0
+r1 lam-1 om0 g1 M0
+log r1 lam-1 om0 g1 M0
+r1 lam-1 om0 c1 M0.5
+r1 lam-1 om0 g1 M0.5
+r1 lam-1 om0 c1 M1
+log r1 lam-1 om0 c1 M1
+r1 lam-1 om0 g1 M1
+log r1 lam-1 om0 g1 M1
+r1 lam-1 om0 c1 M2
+r1 lam-1 om0 g1 M2
+r1 lam-1 om1 c-1 M0
+log r1 lam-1 om1 c-1 M0
+r1 lam-1 om1 g-1 M0
+log r1 lam-1 om1 g-1 M0
+r1 lam-1 om1 c-1 M0.5
+r1 lam-1 om1 g-1 M0.5
+r1 lam-1 om1 c-1 M1
+log r1 lam-1 om1 c-1 M1
+r1 lam-1 om1 g-1 M1
+log r1 lam-1 om1 g-1 M1
+r1 lam-1 om1 c-1 M2
+r1 lam-1 om1 g-1 M2
+r1 lam-1 om1 c0 M0
+log r1 lam-1 om1 c0 M0
+r1 lam-1 om1 c0 M0.5
+r1 lam-1 om1 c0 M1
+log r1 lam-1 om1 c0 M1
+r1 lam-1 om1 c0 M2
+r1 lam-1 om1 c1 M0
+log r1 lam-1 om1 c1 M0
+r1 lam-1 om1 g1 M0
+log r1 lam-1 om1 g1 M0
+r1 lam-1 om1 c1 M0.5
+r1 lam-1 om1 g1 M0.5
+r1 lam-1 om1 c1 M1
+log r1 lam-1 om1 c1 M1
+r1 lam-1 om1 g1 M1
+log r1 lam-1 om1 g1 M1
+r1 lam-1 om1 c1 M2
+r1 lam-1 om1 g1 M2
+r1 lam0 om-1 c-1 M0
+log r1 lam0 om-1 c-1 M0
+r1 lam0 om-1 g-1 M0
+log r1 lam0 om-1 g-1 M0
+r1 lam0 om-1 c-1 M0.5
+r1 lam0 om-1 g-1 M0.5
+r1 lam0 om-1 c-1 M1
+log r1 lam0 om-1 c-1 M1
+r1 lam0 om-1 g-1 M1
+log r1 lam0 om-1 g-1 M1
+r1 lam0 om-1 c-1 M2
+r1 lam0 om-1 g-1 M2
+r1 lam0 om-1 c0 M0
+log r1 lam0 om-1 c0 M0
+r1 lam0 om-1 c0 M0.5
+r1 lam0 om-1 c0 M1
+log r1 lam0 om-1 c0 M1
+r1 lam0 om-1 c0 M2
+r1 lam0 om-1 c1 M0
+log r1 lam0 om-1 c1 M0
+r1 lam0 om-1 g1 M0
+log r1 lam0 om-1 g1 M0
+r1 lam0 om-1 c1 M0.5
+r1 lam0 om-1 g1 M0.5
+r1 lam0 om-1 c1 M1
+log r1 lam0 om-1 c1 M1
+r1 lam0 om-1 g1 M1
+log r1 lam0 om-1 g1 M1
+r1 lam0 om-1 c1 M2
+r1 lam0 om-1 g1 M2
+r1 lam0 om0 c-1 M0
+log r1 lam0 om0 c-1 M0
+r1 lam0 om0 g-1 M0
+log r1 lam0 om0 g-1 M0
+r1 lam0 om0 c-1 M0.5
+r1 lam0 om0 g-1 M0.5
+r1 lam0 om0 c-1 M1
+log r1 lam0 om0 c-1 M1
+r1 lam0 om0 g-1 M1
+log r1 lam0 om0 g-1 M1
+r1 lam0 om0 c-1 M2
+r1 lam0 om0 g-1 M2
+r1 lam0 om0 c0 M0
+log r1 lam0 om0 c0 M0
+r1 lam0 om0 c0 M0.5
+r1 lam0 om0 c0 M1
+log r1 lam0 om0 c0 M1
+r1 lam0 om0 c0 M2
+r1 lam0 om0 c1 M0
+log r1 lam0 om0 c1 M0
+r1 lam0 om0 g1 M0
+log r1 lam0 om0 g1 M0
+r1 lam0 om0 c1 M0.5
+r1 lam0 om0 g1 M0.5
+r1 lam0 om0 c1 M1
+log r1 lam0 om0 c1 M1
+r1 lam0 om0 g1 M1
+log r1 lam0 om0 g1 M1
+r1 lam0 om0 c1 M2
+r1 lam0 om0 g1 M2
+r1 lam0 om1 c-1 M0
+log r1 lam0 om1 c-1 M0
+r1 lam0 om1 g-1 M0
+log r1 lam0 om1 g-1 M0
+r1 lam0 om1 c-1 M0.5
+r1 lam0 om1 g-1 M0.5
+r1 lam0 om1 c-1 M1
+log r1 lam0 om1 c-1 M1
+r1 lam0 om1 g-1 M1
+log r1 lam0 om1 g-1 M1
+r1 lam0 om1 c-1 M2
+r1 lam0 om1 g-1 M2
+r1 lam0 om1 c0 M0
+log r1 lam0 om1 c0 M0
+r1 lam0 om1 c0 M0.5
+r1 lam0 om1 c0 M1
+log r1 lam0 om1 c0 M1
+r1 lam0 om1 c0 M2
+r1 lam0 om1 c1 M0
+log r1 lam0 om1 c1 M0
+r1 lam0 om1 g1 M0
+log r1 lam0 om1 g1 M0
+r1 lam0 om1 c1 M0.5
+r1 lam0 om1 g1 M0.5
+r1 lam0 om1 c1 M1
+log r1 lam0 om1 c1 M1
+r1 lam0 om1 g1 M1
+log r1 lam0 om1 g1 M1
+r1 lam0 om1 c1 M2
+r1 lam0 om1 g1 M2
+r1 lam1 om-1 c-1 M0
+log r1 lam1 om-1 c-1 M0
+r1 lam1 om-1 g-1 M0
+log r1 lam1 om-1 g-1 M0
+r1 lam1 om-1 c-1 M0.5
+r1 lam1 om-1 g-1 M0.5
+r1 lam1 om-1 c-1 M1
+log r1 lam1 om-1 c-1 M1
+r1 lam1 om-1 g-1 M1
+log r1 lam1 om-1 g-1 M1
+r1 lam1 om-1 c-1 M2
+r1 lam1 om-1 g-1 M2
+r1 lam1 om-1 c0 M0
+log r1 lam1 om-1 c0 M0
+r1 lam1 om-1 c0 M0.5
+r1 lam1 om-1 c0 M1
+log r1 lam1 om-1 c0 M1
+r1 lam1 om-1 c0 M2
+r1 lam1 om-1 c1 M0
+log r1 lam1 om-1 c1 M0
+r1 lam1 om-1 g1 M0
+log r1 lam1 om-1 g1 M0
+r1 lam1 om-1 c1 M0.5
+r1 lam1 om-1 g1 M0.5
+r1 lam1 om-1 c1 M1
+log r1 lam1 om-1 c1 M1
+r1 lam1 om-1 g1 M1
+log r1 lam1 om-1 g1 M1
+r1 lam1 om-1 c1 M2
+r1 lam1 om-1 g1 M2
+r1 lam1 om0 c-1 M0
+log r1 lam1 om0 c-1 M0
+r1 lam1 om0 g-1 M0
+log r1 lam1 om0 g-1 M0
+r1 lam1 om0 c-1 M0.5
+r1 lam1 om0 g-1 M0.5
+r1 lam1 om0 c-1 M1
+log r1 lam1 om0 c-1 M1
+r1 lam1 om0 g-1 M1
+log r1 lam1 om0 g-1 M1
+r1 lam1 om0 c-1 M2
+r1 lam1 om0 g-1 M2
+r1 lam1 om0 c0 M0
+log r1 lam1 om0 c0 M0
+r1 lam1 om0 c0 M0.5
+r1 lam1 om0 c0 M1
+log r1 lam1 om0 c0 M1
+r1 lam1 om0 c0 M2
+r1 lam1 om0 c1 M0
+log r1 lam1 om0 c1 M0
+r1 lam1 om0 g1 M0
+log r1 lam1 om0 g1 M0
+r1 lam1 om0 c1 M0.5
+r1 lam1 om0 g1 M0.5
+r1 lam1 om0 c1 M1
+log r1 lam1 om0 c1 M1
+r1 lam1 om0 g1 M1
+log r1 lam1 om0 g1 M1
+r1 lam1 om0 c1 M2
+r1 lam1 om0 g1 M2
+r1 lam1 om1 c-1 M0
+log r1 lam1 om1 c-1 M0
+r1 lam1 om1 g-1 M0
+log r1 lam1 om1 g-1 M0
+r1 lam1 om1 c-1 M0.5
+r1 lam1 om1 g-1 M0.5
+r1 lam1 om1 c-1 M1
+log r1 lam1 om1 c-1 M1
+r1 lam1 om1 g-1 M1
+log r1 lam1 om1 g-1 M1
+r1 lam1 om1 c-1 M2
+r1 lam1 om1 g-1 M2
+r1 lam1 om1 c0 M0
+log r1 lam1 om1 c0 M0
+r1 lam1 om1 c0 M0.5
+r1 lam1 om1 c0 M1
+log r1 lam1 om1 c0 M1
+r1 lam1 om1 c0 M2
+r1 lam1 om1 c1 M0
+log r1 lam1 om1 c1 M0
+r1 lam1 om1 g1 M0
+log r1 lam1 om1 g1 M0
+r1 lam1 om1 c1 M0.5
+r1 lam1 om1 g1 M0.5
+r1 lam1 om1 c1 M1
+log r1 lam1 om1 c1 M1
+r1 lam1 om1 g1 M1
+log r1 lam1 om1 g1 M1
+r1 lam1 om1 c1 M2
+r1 lam1 om1 g1 M2
+r2 lam-1 om-1 c-1 M0
+log r2 lam-1 om-1 c-1 M0
+r2 lam-1 om-1 g-1 M0
+log r2 lam-1 om-1 g-1 M0
+r2 lam-1 om-1 c-1 M0.5
+r2 lam-1 om-1 g-1 M0.5
+r2 lam-1 om-1 c-1 M1
+log r2 lam-1 om-1 c-1 M1
+r2 lam-1 om-1 g-1 M1
+log r2 lam-1 om-1 g-1 M1
+r2 lam-1 om-1 c-1 M2
+r2 lam-1 om-1 g-1 M2
+r2 lam-1 om-1 c0 M0
+log r2 lam-1 om-1 c0 M0
+r2 lam-1 om-1 c0 M0.5
+r2 lam-1 om-1 c0 M1
+log r2 lam-1 om-1 c0 M1
+r2 lam-1 om-1 c0 M2
+r2 lam-1 om-1 c1 M0
+log r2 lam-1 om-1 c1 M0
+r2 lam-1 om-1 g1 M0
+log r2 lam-1 om-1 g1 M0
+r2 lam-1 om-1 c1 M0.5
+r2 lam-1 om-1 g1 M0.5
+r2 lam-1 om-1 c1 M1
+log r2 lam-1 om-1 c1 M1
+r2 lam-1 om-1 g1 M1
+log r2 lam-1 om-1 g1 M1
+r2 lam-1 om-1 c1 M2
+r2 lam-1 om-1 g1 M2
+r2 lam-1 om0 c-1 M0
+log r2 lam-1 om0 c-1 M0
+r2 lam-1 om0 g-1 M0
+log r2 lam-1 om0 g-1 M0
+r2 lam-1 om0 c-1 M0.5
+r2 lam-1 om0 g-1 M0.5
+r2 lam-1 om0 c-1 M1
+log r2 lam-1 om0 c-1 M1
+r2 lam-1 om0 g-1 M1
+log r2 lam-1 om0 g-1 M1
+r2 lam-1 om0 c-1 M2
+r2 lam-1 om0 g-1 M2
+r2 lam-1 om0 c0 M0
+log r2 lam-1 om0 c0 M0
+r2 lam-1 om0 c0 M0.5
+r2 lam-1 om0 c0 M1
+log r2 lam-1 om0 c0 M1
+r2 lam-1 om0 c0 M2
+r2 lam-1 om0 c1 M0
+log r2 lam-1 om0 c1 M0
+r2 lam-1 om0 g1 M0
+log r2 lam-1 om0 g1 M0
+r2 lam-1 om0 c1 M0.5
+r2 lam-1 om0 g1 M0.5
+r2 lam-1 om0 c1 M1
+log r2 lam-1 om0 c1 M1
+r2 lam-1 om0 g1 M1
+log r2 lam-1 om0 g1 M1
+r2 lam-1 om0 c1 M2
+r2 lam-1 om0 g1 M2
+r2 lam-1 om1 c-1 M0
+log r2 lam-1 om1 c-1 M0
+r2 lam-1 om1 g-1 M0
+log r2 lam-1 om1 g-1 M0
+r2 lam-1 om1 c-1 M0.5
+r2 lam-1 om1 g-1 M0.5
+r2 lam-1 om1 c-1 M1
+log r2 lam-1 om1 c-1 M1
+r2 lam-1 om1 g-1 M1
+log r2 lam-1 om1 g-1 M1
+r2 lam-1 om1 c-1 M2
+r2 lam-1 om1 g-1 M2
+r2 lam-1 om1 c0 M0
+log r2 lam-1 om1 c0 M0
+r2 lam-1 om1 c0 M0.5
+r2 lam-1 om1 c0 M1
+log r2 lam-1 om1 c0 M1
+r2 lam-1 om1 c0 M2
+r2 lam-1 om1 c1 M0
+log r2 lam-1 om1 c1 M0
+r2 lam-1 om1 g1 M0
+log r2 lam-1 om1 g1 M0
+r2 lam-1 om1 c1 M0.5
+r2 lam-1 om1 g1 M0.5
+r2 lam-1 om1 c1 M1
+log r2 lam-1 om1 c1 M1
+r2 lam-1 om1 g1 M1
+log r2 lam-1 om1 g1 M1
+r2 lam-1 om1 c1 M2
+r2 lam-1 om1 g1 M2
+r2 lam0 om-1 c-1 M0
+log r2 lam0 om-1 c-1 M0
+r2 lam0 om-1 g-1 M0
+log r2 lam0 om-1 g-1 M0
+r2 lam0 om-1 c-1 M0.5
+r2 lam0 om-1 g-1 M0.5
+r2 lam0 om-1 c-1 M1
+log r2 lam0 om-1 c-1 M1
+r2 lam0 om-1 g-1 M1
+log r2 lam0 om-1 g-1 M1
+r2 lam0 om-1 c-1 M2
+r2 lam0 om-1 g-1 M2
+r2 lam0 om-1 c0 M0
+log r2 lam0 om-1 c0 M0
+r2 lam0 om-1 c0 M0.5
+r2 lam0 om-1 c0 M1
+log r2 lam0 om-1 c0 M1
+r2 lam0 om-1 c0 M2
+r2 lam0 om-1 c1 M0
+log r2 lam0 om-1 c1 M0
+r2 lam0 om-1 g1 M0
+log r2 lam0 om-1 g1 M0
+r2 lam0 om-1 c1 M0.5
+r2 lam0 om-1 g1 M0.5
+r2 lam0 om-1 c1 M1
+log r2 lam0 om-1 c1 M1
+r2 lam0 om-1 g1 M1
+log r2 lam0 om-1 g1 M1
+r2 lam0 om-1 c1 M2
+r2 lam0 om-1 g1 M2
+r2 lam0 om0 c-1 M0
+log r2 lam0 om0 c-1 M0
+r2 lam0 om0 g-1 M0
+log r2 lam0 om0 g-1 M0
+r2 lam0 om0 c-1 M0.5
+r2 lam0 om0 g-1 M0.5
+r2 lam0 om0 c-1 M1
+log r2 lam0 om0 c-1 M1
+r2 lam0 om0 g-1 M1
+log r2 lam0 om0 g-1 M1
+r2 lam0 om0 c-1 M2
+r2 lam0 om0 g-1 M2
+r2 lam0 om0 c0 M0
+log r2 lam0 om0 c0 M0
+r2 lam0 om0 c0 M0.5
+r2 lam0 om0 c0 M1
+log r2 lam0 om0 c0 M1
+r2 lam0 om0 c0 M2
+r2 lam0 om0 c1 M0
+log r2 lam0 om0 c1 M0
+r2 lam0 om0 g1 M0
+log r2 lam0 om0 g1 M0
+r2 lam0 om0 c1 M0.5
+r2 lam0 om0 g1 M0.5
+r2 lam0 om0 c1 M1
+log r2 lam0 om0 c1 M1
+r2 lam0 om0 g1 M1
+log r2 lam0 om0 g1 M1
+r2 lam0 om0 c1 M2
+r2 lam0 om0 g1 M2
+r2 lam0 om1 c-1 M0
+log r2 lam0 om1 c-1 M0
+r2 lam0 om1 g-1 M0
+log r2 lam0 om1 g-1 M0
+r2 lam0 om1 c-1 M0.5
+r2 lam0 om1 g-1 M0.5
+r2 lam0 om1 c-1 M1
+log r2 lam0 om1 c-1 M1
+r2 lam0 om1 g-1 M1
+log r2 lam0 om1 g-1 M1
+r2 lam0 om1 c-1 M2
+r2 lam0 om1 g-1 M2
+r2 lam0 om1 c0 M0
+log r2 lam0 om1 c0 M0
+r2 lam0 om1 c0 M0.5
+r2 lam0 om1 c0 M1
+log r2 lam0 om1 c0 M1
+r2 lam0 om1 c0 M2
+r2 lam0 om1 c1 M0
+log r2 lam0 om1 c1 M0
+r2 lam0 om1 g1 M0
+log r2 lam0 om1 g1 M0
+r2 lam0 om1 c1 M0.5
+r2 lam0 om1 g1 M0.5
+r2 lam0 om1 c1 M1
+log r2 lam0 om1 c1 M1
+r2 lam0 om1 g1 M1
+log r2 lam0 om1 g1 M1
+r2 lam0 om1 c1 M2
+r2 lam0 om1 g1 M2
+r2 lam1 om-1 c-1 M0
+log r2 lam1 om-1 c-1 M0
+r2 lam1 om-1 g-1 M0
+log r2 lam1 om-1 g-1 M0
+r2 lam1 om-1 c-1 M0.5
+r2 lam1 om-1 g-1 M0.5
+r2 lam1 om-1 c-1 M1
+log r2 lam1 om-1 c-1 M1
+r2 lam1 om-1 g-1 M1
+log r2 lam1 om-1 g-1 M1
+r2 lam1 om-1 c-1 M2
+r2 lam1 om-1 g-1 M2
+r2 lam1 om-1 c0 M0
+log r2 lam1 om-1 c0 M0
+r2 lam1 om-1 c0 M0.5
+r2 lam1 om-1 c0 M1
+log r2 lam1 om-1 c0 M1
+r2 lam1 om-1 c0 M2
+r2 lam1 om-1 c1 M0
+log r2 lam1 om-1 c1 M0
+r2 lam1 om-1 g1 M0
+log r2 lam1 om-1 g1 M0
+r2 lam1 om-1 c1 M0.5
+r2 lam1 om-1 g1 M0.5
+r2 lam1 om-1 c1 M1
+log r2 lam1 om-1 c1 M1
+r2 lam1 om-1 g1 M1
+log r2 lam1 om-1 g1 M1
+r2 lam1 om-1 c1 M2
+r2 lam1 om-1 g1 M2
+r2 lam1 om0 c-1 M0
+log r2 lam1 om0 c-1 M0
+r2 lam1 om0 g-1 M0
+log r2 lam1 om0 g-1 M0
+r2 lam1 om0 c-1 M0.5
+r2 lam1 om0 g-1 M0.5
+r2 lam1 om0 c-1 M1
+log r2 lam1 om0 c-1 M1
+r2 lam1 om0 g-1 M1
+log r2 lam1 om0 g-1 M1
+r2 lam1 om0 c-1 M2
+r2 lam1 om0 g-1 M2
+r2 lam1 om0 c0 M0
+log r2 lam1 om0 c0 M0
+r2 lam1 om0 c0 M0.5
+r2 lam1 om0 c0 M1
+log r2 lam1 om0 c0 M1
+r2 lam1 om0 c0 M2
+r2 lam1 om0 c1 M0
+log r2 lam1 om0 c1 M0
+r2 lam1 om0 g1 M0
+log r2 lam1 om0 g1 M0
+r2 lam1 om0 c1 M0.5
+r2 lam1 om0 g1 M0.5
+r2 lam1 om0 c1 M1
+log r2 lam1 om0 c1 M1
+r2 lam1 om0 g1 M1
+log r2 lam1 om0 g1 M1
+r2 lam1 om0 c1 M2
+r2 lam1 om0 g1 M2
+r2 lam1 om1 c-1 M0
+log r2 lam1 om1 c-1 M0
+r2 lam1 om1 g-1 M0
+log r2 lam1 om1 g-1 M0
+r2 lam1 om1 c-1 M0.5
+r2 lam1 om1 g-1 M0.5
+r2 lam1 om1 c-1 M1
+log r2 lam1 om1 c-1 M1
+r2 lam1 om1 g-1 M1
+log r2 lam1 om1 g-1 M1
+r2 lam1 om1 c-1 M2
+r2 lam1 om1 g-1 M2
+r2 lam1 om1 c0 M0
+log r2 lam1 om1 c0 M0
+r2 lam1 om1 c0 M0.5
+r2 lam1 om1 c0 M1
+log r2 lam1 om1 c0 M1
+r2 lam1 om1 c0 M2
+r2 lam1 om1 c1 M0
+log r2 lam1 om1 c1 M0
+r2 lam1 om1 g1 M0
+log r2 lam1 om1 g1 M0
+r2 lam1 om1 c1 M0.5
+r2 lam1 om1 g1 M0.5
+r2 lam1 om1 c1 M1
+log r2 lam1 om1 c1 M1
+r2 lam1 om1 g1 M1
+log r2 lam1 om1 g1 M1
+r2 lam1 om1 c1 M2
+r2 lam1 om1 g1 M2
+Iin r0 lam-1 om-1 c-1
+sqrt Iin r0 lam-1 om-1 c-1
+exp- Iin r0 lam-1 om-1 c-1
+Iout r0 lam-1 om-1 c-1
+sqrt Iout r0 lam-1 om-1 c-1
+exp- Iout r0 lam-1 om-1 c-1
+Iin r0 lam-1 om-1 c0
+sqrt Iin r0 lam-1 om-1 c0
+exp- Iin r0 lam-1 om-1 c0
+Iout r0 lam-1 om-1 c0
+sqrt Iout r0 lam-1 om-1 c0
+exp- Iout r0 lam-1 om-1 c0
+Iin r0 lam-1 om-1 c1
+sqrt Iin r0 lam-1 om-1 c1
+exp- Iin r0 lam-1 om-1 c1
+Iout r0 lam-1 om-1 c1
+sqrt Iout r0 lam-1 om-1 c1
+exp- Iout r0 lam-1 om-1 c1
+Iin r0 lam-1 om0 c-1
+sqrt Iin r0 lam-1 om0 c-1
+exp- Iin r0 lam-1 om0 c-1
+Iout r0 lam-1 om0 c-1
+sqrt Iout r0 lam-1 om0 c-1
+exp- Iout r0 lam-1 om0 c-1
+Iin r0 lam-1 om0 c0
+sqrt Iin r0 lam-1 om0 c0
+exp- Iin r0 lam-1 om0 c0
+Iout r0 lam-1 om0 c0
+sqrt Iout r0 lam-1 om0 c0
+exp- Iout r0 lam-1 om0 c0
+Iin r0 lam-1 om0 c1
+sqrt Iin r0 lam-1 om0 c1
+exp- Iin r0 lam-1 om0 c1
+Iout r0 lam-1 om0 c1
+sqrt Iout r0 lam-1 om0 c1
+exp- Iout r0 lam-1 om0 c1
+Iin r0 lam-1 om1 c-1
+sqrt Iin r0 lam-1 om1 c-1
+exp- Iin r0 lam-1 om1 c-1
+Iout r0 lam-1 om1 c-1
+sqrt Iout r0 lam-1 om1 c-1
+exp- Iout r0 lam-1 om1 c-1
+Iin r0 lam-1 om1 c0
+sqrt Iin r0 lam-1 om1 c0
+exp- Iin r0 lam-1 om1 c0
+Iout r0 lam-1 om1 c0
+sqrt Iout r0 lam-1 om1 c0
+exp- Iout r0 lam-1 om1 c0
+Iin r0 lam-1 om1 c1
+sqrt Iin r0 lam-1 om1 c1
+exp- Iin r0 lam-1 om1 c1
+Iout r0 lam-1 om1 c1
+sqrt Iout r0 lam-1 om1 c1
+exp- Iout r0 lam-1 om1 c1
+Iin r0 lam0 om-1 c-1
+sqrt Iin r0 lam0 om-1 c-1
+exp- Iin r0 lam0 om-1 c-1
+Iout r0 lam0 om-1 c-1
+sqrt Iout r0 lam0 om-1 c-1
+exp- Iout r0 lam0 om-1 c-1
+Iin r0 lam0 om-1 c0
+sqrt Iin r0 lam0 om-1 c0
+exp- Iin r0 lam0 om-1 c0
+Iout r0 lam0 om-1 c0
+sqrt Iout r0 lam0 om-1 c0
+exp- Iout r0 lam0 om-1 c0
+Iin r0 lam0 om-1 c1
+sqrt Iin r0 lam0 om-1 c1
+exp- Iin r0 lam0 om-1 c1
+Iout r0 lam0 om-1 c1
+sqrt Iout r0 lam0 om-1 c1
+exp- Iout r0 lam0 om-1 c1
+Iin r0 lam0 om0 c-1
+sqrt Iin r0 lam0 om0 c-1
+exp- Iin r0 lam0 om0 c-1
+Iout r0 lam0 om0 c-1
+sqrt Iout r0 lam0 om0 c-1
+exp- Iout r0 lam0 om0 c-1
+Iin r0 lam0 om0 c0
+sqrt Iin r0 lam0 om0 c0
+exp- Iin r0 lam0 om0 c0
+Iout r0 lam0 om0 c0
+sqrt Iout r0 lam0 om0 c0
+exp- Iout r0 lam0 om0 c0
+Iin r0 lam0 om0 c1
+sqrt Iin r0 lam0 om0 c1
+exp- Iin r0 lam0 om0 c1
+Iout r0 lam0 om0 c1
+sqrt Iout r0 lam0 om0 c1
+exp- Iout r0 lam0 om0 c1
+Iin r0 lam0 om1 c-1
+sqrt Iin r0 lam0 om1 c-1
+exp- Iin r0 lam0 om1 c-1
+Iout r0 lam0 om1 c-1
+sqrt Iout r0 lam0 om1 c-1
+exp- Iout r0 lam0 om1 c-1
+Iin r0 lam0 om1 c0
+sqrt Iin r0 lam0 om1 c0
+exp- Iin r0 lam0 om1 c0
+Iout r0 lam0 om1 c0
+sqrt Iout r0 lam0 om1 c0
+exp- Iout r0 lam0 om1 c0
+Iin r0 lam0 om1 c1
+sqrt Iin r0 lam0 om1 c1
+exp- Iin r0 lam0 om1 c1
+Iout r0 lam0 om1 c1
+sqrt Iout r0 lam0 om1 c1
+exp- Iout r0 lam0 om1 c1
+Iin r0 lam1 om-1 c-1
+sqrt Iin r0 lam1 om-1 c-1
+exp- Iin r0 lam1 om-1 c-1
+Iout r0 lam1 om-1 c-1
+sqrt Iout r0 lam1 om-1 c-1
+exp- Iout r0 lam1 om-1 c-1
+Iin r0 lam1 om-1 c0
+sqrt Iin r0 lam1 om-1 c0
+exp- Iin r0 lam1 om-1 c0
+Iout r0 lam1 om-1 c0
+sqrt Iout r0 lam1 om-1 c0
+exp- Iout r0 lam1 om-1 c0
+Iin r0 lam1 om-1 c1
+sqrt Iin r0 lam1 om-1 c1
+exp- Iin r0 lam1 om-1 c1
+Iout r0 lam1 om-1 c1
+sqrt Iout r0 lam1 om-1 c1
+exp- Iout r0 lam1 om-1 c1
+Iin r0 lam1 om0 c-1
+sqrt Iin r0 lam1 om0 c-1
+exp- Iin r0 lam1 om0 c-1
+Iout r0 lam1 om0 c-1
+sqrt Iout r0 lam1 om0 c-1
+exp- Iout r0 lam1 om0 c-1
+Iin r0 lam1 om0 c0
+sqrt Iin r0 lam1 om0 c0
+exp- Iin r0 lam1 om0 c0
+Iout r0 lam1 om0 c0
+sqrt Iout r0 lam1 om0 c0
+exp- Iout r0 lam1 om0 c0
+Iin r0 lam1 om0 c1
+sqrt Iin r0 lam1 om0 c1
+exp- Iin r0 lam1 om0 c1
+Iout r0 lam1 om0 c1
+sqrt Iout r0 lam1 om0 c1
+exp- Iout r0 lam1 om0 c1
+Iin r0 lam1 om1 c-1
+sqrt Iin r0 lam1 om1 c-1
+exp- Iin r0 lam1 om1 c-1
+Iout r0 lam1 om1 c-1
+sqrt Iout r0 lam1 om1 c-1
+exp- Iout r0 lam1 om1 c-1
+Iin r0 lam1 om1 c0
+sqrt Iin r0 lam1 om1 c0
+exp- Iin r0 lam1 om1 c0
+Iout r0 lam1 om1 c0
+sqrt Iout r0 lam1 om1 c0
+exp- Iout r0 lam1 om1 c0
+Iin r0 lam1 om1 c1
+sqrt Iin r0 lam1 om1 c1
+exp- Iin r0 lam1 om1 c1
+Iout r0 lam1 om1 c1
+sqrt Iout r0 lam1 om1 c1
+exp- Iout r0 lam1 om1 c1
+Iin r1 lam-1 om-1 c-1
+sqrt Iin r1 lam-1 om-1 c-1
+exp- Iin r1 lam-1 om-1 c-1
+Iout r1 lam-1 om-1 c-1
+sqrt Iout r1 lam-1 om-1 c-1
+exp- Iout r1 lam-1 om-1 c-1
+Iin r1 lam-1 om-1 c0
+sqrt Iin r1 lam-1 om-1 c0
+exp- Iin r1 lam-1 om-1 c0
+Iout r1 lam-1 om-1 c0
+sqrt Iout r1 lam-1 om-1 c0
+exp- Iout r1 lam-1 om-1 c0
+Iin r1 lam-1 om-1 c1
+sqrt Iin r1 lam-1 om-1 c1
+exp- Iin r1 lam-1 om-1 c1
+Iout r1 lam-1 om-1 c1
+sqrt Iout r1 lam-1 om-1 c1
+exp- Iout r1 lam-1 om-1 c1
+Iin r1 lam-1 om0 c-1
+sqrt Iin r1 lam-1 om0 c-1
+exp- Iin r1 lam-1 om0 c-1
+Iout r1 lam-1 om0 c-1
+sqrt Iout r1 lam-1 om0 c-1
+exp- Iout r1 lam-1 om0 c-1
+Iin r1 lam-1 om0 c0
+sqrt Iin r1 lam-1 om0 c0
+exp- Iin r1 lam-1 om0 c0
+Iout r1 lam-1 om0 c0
+sqrt Iout r1 lam-1 om0 c0
+exp- Iout r1 lam-1 om0 c0
+Iin r1 lam-1 om0 c1
+sqrt Iin r1 lam-1 om0 c1
+exp- Iin r1 lam-1 om0 c1
+Iout r1 lam-1 om0 c1
+sqrt Iout r1 lam-1 om0 c1
+exp- Iout r1 lam-1 om0 c1
+Iin r1 lam-1 om1 c-1
+sqrt Iin r1 lam-1 om1 c-1
+exp- Iin r1 lam-1 om1 c-1
+Iout r1 lam-1 om1 c-1
+sqrt Iout r1 lam-1 om1 c-1
+exp- Iout r1 lam-1 om1 c-1
+Iin r1 lam-1 om1 c0
+sqrt Iin r1 lam-1 om1 c0
+exp- Iin r1 lam-1 om1 c0
+Iout r1 lam-1 om1 c0
+sqrt Iout r1 lam-1 om1 c0
+exp- Iout r1 lam-1 om1 c0
+Iin r1 lam-1 om1 c1
+sqrt Iin r1 lam-1 om1 c1
+exp- Iin r1 lam-1 om1 c1
+Iout r1 lam-1 om1 c1
+sqrt Iout r1 lam-1 om1 c1
+exp- Iout r1 lam-1 om1 c1
+Iin r1 lam0 om-1 c-1
+sqrt Iin r1 lam0 om-1 c-1
+exp- Iin r1 lam0 om-1 c-1
+Iout r1 lam0 om-1 c-1
+sqrt Iout r1 lam0 om-1 c-1
+exp- Iout r1 lam0 om-1 c-1
+Iin r1 lam0 om-1 c0
+sqrt Iin r1 lam0 om-1 c0
+exp- Iin r1 lam0 om-1 c0
+Iout r1 lam0 om-1 c0
+sqrt Iout r1 lam0 om-1 c0
+exp- Iout r1 lam0 om-1 c0
+Iin r1 lam0 om-1 c1
+sqrt Iin r1 lam0 om-1 c1
+exp- Iin r1 lam0 om-1 c1
+Iout r1 lam0 om-1 c1
+sqrt Iout r1 lam0 om-1 c1
+exp- Iout r1 lam0 om-1 c1
+Iin r1 lam0 om0 c-1
+sqrt Iin r1 lam0 om0 c-1
+exp- Iin r1 lam0 om0 c-1
+Iout r1 lam0 om0 c-1
+sqrt Iout r1 lam0 om0 c-1
+exp- Iout r1 lam0 om0 c-1
+Iin r1 lam0 om0 c0
+sqrt Iin r1 lam0 om0 c0
+exp- Iin r1 lam0 om0 c0
+Iout r1 lam0 om0 c0
+sqrt Iout r1 lam0 om0 c0
+exp- Iout r1 lam0 om0 c0
+Iin r1 lam0 om0 c1
+sqrt Iin r1 lam0 om0 c1
+exp- Iin r1 lam0 om0 c1
+Iout r1 lam0 om0 c1
+sqrt Iout r1 lam0 om0 c1
+exp- Iout r1 lam0 om0 c1
+Iin r1 lam0 om1 c-1
+sqrt Iin r1 lam0 om1 c-1
+exp- Iin r1 lam0 om1 c-1
+Iout r1 lam0 om1 c-1
+sqrt Iout r1 lam0 om1 c-1
+exp- Iout r1 lam0 om1 c-1
+Iin r1 lam0 om1 c0
+sqrt Iin r1 lam0 om1 c0
+exp- Iin r1 lam0 om1 c0
+Iout r1 lam0 om1 c0
+sqrt Iout r1 lam0 om1 c0
+exp- Iout r1 lam0 om1 c0
+Iin r1 lam0 om1 c1
+sqrt Iin r1 lam0 om1 c1
+exp- Iin r1 lam0 om1 c1
+Iout r1 lam0 om1 c1
+sqrt Iout r1 lam0 om1 c1
+exp- Iout r1 lam0 om1 c1
+Iin r1 lam1 om-1 c-1
+sqrt Iin r1 lam1 om-1 c-1
+exp- Iin r1 lam1 om-1 c-1
+Iout r1 lam1 om-1 c-1
+sqrt Iout r1 lam1 om-1 c-1
+exp- Iout r1 lam1 om-1 c-1
+Iin r1 lam1 om-1 c0
+sqrt Iin r1 lam1 om-1 c0
+exp- Iin r1 lam1 om-1 c0
+Iout r1 lam1 om-1 c0
+sqrt Iout r1 lam1 om-1 c0
+exp- Iout r1 lam1 om-1 c0
+Iin r1 lam1 om-1 c1
+sqrt Iin r1 lam1 om-1 c1
+exp- Iin r1 lam1 om-1 c1
+Iout r1 lam1 om-1 c1
+sqrt Iout r1 lam1 om-1 c1
+exp- Iout r1 lam1 om-1 c1
+Iin r1 lam1 om0 c-1
+sqrt Iin r1 lam1 om0 c-1
+exp- Iin r1 lam1 om0 c-1
+Iout r1 lam1 om0 c-1
+sqrt Iout r1 lam1 om0 c-1
+exp- Iout r1 lam1 om0 c-1
+Iin r1 lam1 om0 c0
+sqrt Iin r1 lam1 om0 c0
+exp- Iin r1 lam1 om0 c0
+Iout r1 lam1 om0 c0
+sqrt Iout r1 lam1 om0 c0
+exp- Iout r1 lam1 om0 c0
+Iin r1 lam1 om0 c1
+sqrt Iin r1 lam1 om0 c1
+exp- Iin r1 lam1 om0 c1
+Iout r1 lam1 om0 c1
+sqrt Iout r1 lam1 om0 c1
+exp- Iout r1 lam1 om0 c1
+Iin r1 lam1 om1 c-1
+sqrt Iin r1 lam1 om1 c-1
+exp- Iin r1 lam1 om1 c-1
+Iout r1 lam1 om1 c-1
+sqrt Iout r1 lam1 om1 c-1
+exp- Iout r1 lam1 om1 c-1
+Iin r1 lam1 om1 c0
+sqrt Iin r1 lam1 om1 c0
+exp- Iin r1 lam1 om1 c0
+Iout r1 lam1 om1 c0
+sqrt Iout r1 lam1 om1 c0
+exp- Iout r1 lam1 om1 c0
+Iin r1 lam1 om1 c1
+sqrt Iin r1 lam1 om1 c1
+exp- Iin r1 lam1 om1 c1
+Iout r1 lam1 om1 c1
+sqrt Iout r1 lam1 om1 c1
+exp- Iout r1 lam1 om1 c1
+Iin r2 lam-1 om-1 c-1
+sqrt Iin r2 lam-1 om-1 c-1
+exp- Iin r2 lam-1 om-1 c-1
+Iout r2 lam-1 om-1 c-1
+sqrt Iout r2 lam-1 om-1 c-1
+exp- Iout r2 lam-1 om-1 c-1
+Iin r2 lam-1 om-1 c0
+sqrt Iin r2 lam-1 om-1 c0
+exp- Iin r2 lam-1 om-1 c0
+Iout r2 lam-1 om-1 c0
+sqrt Iout r2 lam-1 om-1 c0
+exp- Iout r2 lam-1 om-1 c0
+Iin r2 lam-1 om-1 c1
+sqrt Iin r2 lam-1 om-1 c1
+exp- Iin r2 lam-1 om-1 c1
+Iout r2 lam-1 om-1 c1
+sqrt Iout r2 lam-1 om-1 c1
+exp- Iout r2 lam-1 om-1 c1
+Iin r2 lam-1 om0 c-1
+sqrt Iin r2 lam-1 om0 c-1
+exp- Iin r2 lam-1 om0 c-1
+Iout r2 lam-1 om0 c-1
+sqrt Iout r2 lam-1 om0 c-1
+exp- Iout r2 lam-1 om0 c-1
+Iin r2 lam-1 om0 c0
+sqrt Iin r2 lam-1 om0 c0
+exp- Iin r2 lam-1 om0 c0
+Iout r2 lam-1 om0 c0
+sqrt Iout r2 lam-1 om0 c0
+exp- Iout r2 lam-1 om0 c0
+Iin r2 lam-1 om0 c1
+sqrt Iin r2 lam-1 om0 c1
+exp- Iin r2 lam-1 om0 c1
+Iout r2 lam-1 om0 c1
+sqrt Iout r2 lam-1 om0 c1
+exp- Iout r2 lam-1 om0 c1
+Iin r2 lam-1 om1 c-1
+sqrt Iin r2 lam-1 om1 c-1
+exp- Iin r2 lam-1 om1 c-1
+Iout r2 lam-1 om1 c-1
+sqrt Iout r2 lam-1 om1 c-1
+exp- Iout r2 lam-1 om1 c-1
+Iin r2 lam-1 om1 c0
+sqrt Iin r2 lam-1 om1 c0
+exp- Iin r2 lam-1 om1 c0
+Iout r2 lam-1 om1 c0
+sqrt Iout r2 lam-1 om1 c0
+exp- Iout r2 lam-1 om1 c0
+Iin r2 lam-1 om1 c1
+sqrt Iin r2 lam-1 om1 c1
+exp- Iin r2 lam-1 om1 c1
+Iout r2 lam-1 om1 c1
+sqrt Iout r2 lam-1 om1 c1
+exp- Iout r2 lam-1 om1 c1
+Iin r2 lam0 om-1 c-1
+sqrt Iin r2 lam0 om-1 c-1
+exp- Iin r2 lam0 om-1 c-1
+Iout r2 lam0 om-1 c-1
+sqrt Iout r2 lam0 om-1 c-1
+exp- Iout r2 lam0 om-1 c-1
+Iin r2 lam0 om-1 c0
+sqrt Iin r2 lam0 om-1 c0
+exp- Iin r2 lam0 om-1 c0
+Iout r2 lam0 om-1 c0
+sqrt Iout r2 lam0 om-1 c0
+exp- Iout r2 lam0 om-1 c0
+Iin r2 lam0 om-1 c1
+sqrt Iin r2 lam0 om-1 c1
+exp- Iin r2 lam0 om-1 c1
+Iout r2 lam0 om-1 c1
+sqrt Iout r2 lam0 om-1 c1
+exp- Iout r2 lam0 om-1 c1
+Iin r2 lam0 om0 c-1
+sqrt Iin r2 lam0 om0 c-1
+exp- Iin r2 lam0 om0 c-1
+Iout r2 lam0 om0 c-1
+sqrt Iout r2 lam0 om0 c-1
+exp- Iout r2 lam0 om0 c-1
+Iin r2 lam0 om0 c0
+sqrt Iin r2 lam0 om0 c0
+exp- Iin r2 lam0 om0 c0
+Iout r2 lam0 om0 c0
+sqrt Iout r2 lam0 om0 c0
+exp- Iout r2 lam0 om0 c0
+Iin r2 lam0 om0 c1
+sqrt Iin r2 lam0 om0 c1
+exp- Iin r2 lam0 om0 c1
+Iout r2 lam0 om0 c1
+sqrt Iout r2 lam0 om0 c1
+exp- Iout r2 lam0 om0 c1
+Iin r2 lam0 om1 c-1
+sqrt Iin r2 lam0 om1 c-1
+exp- Iin r2 lam0 om1 c-1
+Iout r2 lam0 om1 c-1
+sqrt Iout r2 lam0 om1 c-1
+exp- Iout r2 lam0 om1 c-1
+Iin r2 lam0 om1 c0
+sqrt Iin r2 lam0 om1 c0
+exp- Iin r2 lam0 om1 c0
+Iout r2 lam0 om1 c0
+sqrt Iout r2 lam0 om1 c0
+exp- Iout r2 lam0 om1 c0
+Iin r2 lam0 om1 c1
+sqrt Iin r2 lam0 om1 c1
+exp- Iin r2 lam0 om1 c1
+Iout r2 lam0 om1 c1
+sqrt Iout r2 lam0 om1 c1
+exp- Iout r2 lam0 om1 c1
+Iin r2 lam1 om-1 c-1
+sqrt Iin r2 lam1 om-1 c-1
+exp- Iin r2 lam1 om-1 c-1
+Iout r2 lam1 om-1 c-1
+sqrt Iout r2 lam1 om-1 c-1
+exp- Iout r2 lam1 om-1 c-1
+Iin r2 lam1 om-1 c0
+sqrt Iin r2 lam1 om-1 c0
+exp- Iin r2 lam1 om-1 c0
+Iout r2 lam1 om-1 c0
+sqrt Iout r2 lam1 om-1 c0
+exp- Iout r2 lam1 om-1 c0
+Iin r2 lam1 om-1 c1
+sqrt Iin r2 lam1 om-1 c1
+exp- Iin r2 lam1 om-1 c1
+Iout r2 lam1 om-1 c1
+sqrt Iout r2 lam1 om-1 c1
+exp- Iout r2 lam1 om-1 c1
+Iin r2 lam1 om0 c-1
+sqrt Iin r2 lam1 om0 c-1
+exp- Iin r2 lam1 om0 c-1
+Iout r2 lam1 om0 c-1
+sqrt Iout r2 lam1 om0 c-1
+exp- Iout r2 lam1 om0 c-1
+Iin r2 lam1 om0 c0
+sqrt Iin r2 lam1 om0 c0
+exp- Iin r2 lam1 om0 c0
+Iout r2 lam1 om0 c0
+sqrt Iout r2 lam1 om0 c0
+exp- Iout r2 lam1 om0 c0
+Iin r2 lam1 om0 c1
+sqrt Iin r2 lam1 om0 c1
+exp- Iin r2 lam1 om0 c1
+Iout r2 lam1 om0 c1
+sqrt Iout r2 lam1 om0 c1
+exp- Iout r2 lam1 om0 c1
+Iin r2 lam1 om1 c-1
+sqrt Iin r2 lam1 om1 c-1
+exp- Iin r2 lam1 om1 c-1
+Iout r2 lam1 om1 c-1
+sqrt Iout r2 lam1 om1 c-1
+exp- Iout r2 lam1 om1 c-1
+Iin r2 lam1 om1 c0
+sqrt Iin r2 lam1 om1 c0
+exp- Iin r2 lam1 om1 c0
+Iout r2 lam1 om1 c0
+sqrt Iout r2 lam1 om1 c0
+exp- Iout r2 lam1 om1 c0
+Iin r2 lam1 om1 c1
+sqrt Iin r2 lam1 om1 c1
+exp- Iin r2 lam1 om1 c1
+Iout r2 lam1 om1 c1
+sqrt Iout r2 lam1 om1 c1
+exp- Iout r2 lam1 om1 c1
+v-r
+sqrt v-r
+K
+sqrt K
+mu
+sqrt mu
+Z
+sqrt Z
+phi
+sqrt phi
+h
+sqrt h
+theta
+sqrt theta
+abs theta
+sqrt abs theta
+K_y
+sqrt K_y
+r(1-lam)
+sqrt r(1-lam)
+1-lam
+sqrt 1-lam
+(1-lam)/lam
+sqrt (1-lam)/lam
+M/v
+sqrt M/v
+M0-M
+sqrt M0-M
+Kc
+sqrt Kc
+Kc-K
+sqrt Kc-K
+K+Kc
+sqrt K+Kc
+b/b0
+sqrt b/b0
+b0-lam
+sqrt b0-lam
+r(b0-lam)
+sqrt r(b0-lam)
+M0/r
+sqrt M0/r
+M0 b0/r
+sqrt M0 b0/r
+eK
+sqrt eK
+v-y-r
+sqrt v-y-r
+(v-r)^2/v
+sqrt (v-r)^2/v
+log((v-y)/r)
+sqrt log((v-y)/r)
+rnu
+sqrt rnu
+r^2 om
+sqrt r^2 om
+r-M
+sqrt r-M
+log(r-M)
+sqrt log(r-M)
+r^2-M^2
+sqrt r^2-M^2
+1/(r-M)
+sqrt 1/(r-M)
+M/(r-M)
+sqrt M/(r-M)
+M^2/r
+sqrt M^2/r
+v c-r
+sqrt v c-r
+area
+sqrt area
+mean M/r2
+sqrt mean M/r2
+U
+sqrt U
+sum L+Z
+sqrt sum L+Z
+L-Z
+sqrt L-Z
+log b0
+sqrt log b0
+sup mu past
+sqrt sup mu past
+sup c past
+sqrt sup c past
+sup nu past
+sqrt sup nu past
+M+-2(M0-M)
+sqrt M+-2(M0-M)
+b(M+-2(M0-M))
+sqrt b(M+-2(M0-M))
+L+-2Z
+sqrt L+-2Z
+K+-2Z
+sqrt K+-2Z
+K+-2log om
+sqrt K+-2log om
+K+-2mu
+sqrt K+-2mu
+K+-2L
+sqrt K+-2L
+r+-2M
+sqrt r+-2M
+M+-1(M0-M)
+sqrt M+-1(M0-M)
+b(M+-1(M0-M))
+sqrt b(M+-1(M0-M))
+L+-1Z
+sqrt L+-1Z
+K+-1Z
+sqrt K+-1Z
+K+-1log om
+sqrt K+-1log om
+K+-1mu
+sqrt K+-1mu
+K+-1L
+sqrt K+-1L
+r+-1M
+sqrt r+-1M
+M+-0.5(M0-M)
+sqrt M+-0.5(M0-M)
+b(M+-0.5(M0-M))
+sqrt b(M+-0.5(M0-M))
+L+-0.5Z
+sqrt L+-0.5Z
+K+-0.5Z
+sqrt K+-0.5Z
+K+-0.5log om
+sqrt K+-0.5log om
+K+-0.5mu
+sqrt K+-0.5mu
+K+-0.5L
+sqrt K+-0.5L
+r+-0.5M
+sqrt r+-0.5M
+M+0.5(M0-M)
+sqrt M+0.5(M0-M)
+b(M+0.5(M0-M))
+sqrt b(M+0.5(M0-M))
+L+0.5Z
+sqrt L+0.5Z
+K+0.5Z
+sqrt K+0.5Z
+K+0.5log om
+sqrt K+0.5log om
+K+0.5mu
+sqrt K+0.5mu
+K+0.5L
+sqrt K+0.5L
+r+0.5M
+sqrt r+0.5M
+M+2(M0-M)
+sqrt M+2(M0-M)
+b(M+2(M0-M))
+sqrt b(M+2(M0-M))
+L+2Z
+sqrt L+2Z
+K+2Z
+sqrt K+2Z
+K+2log om
+sqrt K+2log om
+K+2mu
+sqrt K+2mu
+K+2L
+sqrt K+2L
+r+2M
+sqrt r+2M
+M+3(M0-M)
+sqrt M+3(M0-M)
+b(M+3(M0-M))
+sqrt b(M+3(M0-M))
+L+3Z
+sqrt L+3Z
+K+3Z
+sqrt K+3Z
+K+3log om
+sqrt K+3log om
+K+3mu
+sqrt K+3mu
+K+3L
+sqrt K+3L
+r+3M
+sqrt r+3M

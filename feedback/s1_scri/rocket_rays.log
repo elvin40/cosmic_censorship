@@ -1,0 +1,6 @@
+u* = 1 (a=1), flat value of axis crossing: affine length c, u = c
+c=20: impact 0.68 R, affine length from ball 18.328 (C0 crossed near 10.0), u at axis 16.677, t=18.41, z=1.73
+c=50: impact 0.68 R, affine length from ball 41.080 (C0 crossed near 25.0), u at axis 32.178, t=41.16, z=8.98
+c=100: impact 0.52 R, affine length from ball 73.423 (C0 crossed near 50.0), u at axis 46.856, t=73.50, z=26.64
+c=200: impact 0.52 R, affine length from ball 130.344 (C0 crossed near 100.0), u at axis 60.692, t=130.42, z=69.72
+c=400: impact 0.52 R, affine length from ball 235.618 (C0 crossed near 200.0), u at axis 71.234, t=235.69, z=164.45

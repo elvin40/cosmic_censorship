@@ -1,0 +1,8 @@
+1. same line g=0.1 meets the union of group translates at y = [0.00501256 1.99498744]  (theta = [0.10016742 3.04142523] ); only the first has small theta
+2. sup_n 0.97^n/0.6^n over n<200 = 3.3e+41 : converges, but is not in S(eps) for rho=0.6
+3. y=f^2 has a continuous law (std 1.4e-04), all samples are on the invariant graph
+4. y=0.3 f meets y=f^2 at f = [0.3 0. ] -> one point if |f|<0.3; radius shrinks with c
+5. (1-kappa)/lambda_Y = 0.2296 : allowed a <= const*|p-p*|^that
+   h=1e-03 a=0.01 becomes xi-1 = 4.88e-02 at the exit slice
+   h=1e-06 a=0.01 becomes xi-1 = 2.38e-01 at the exit slice
+   h=1e-12 a=0.01 becomes xi-1 = 5.68e+00 at the exit slice

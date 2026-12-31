@@ -1,0 +1,33 @@
+1. max quadratic part of Ricci, waves with |h|,k_u~1 in cone Theta; and fitted exponent
+  uu: 1.391e+01 1.391e+01 1.391e+01  exponent 0.000  covariance predicts 0
+  uA: 1.566e+00 7.829e-01 3.915e-01  exponent 1.000  covariance predicts 1
+  AA: 4.660e-01 1.165e-01 2.912e-02  exponent 2.000  covariance predicts 2
+  xy: 2.228e-01 5.569e-02 1.392e-02  exponent 2.000  covariance predicts 2
+  uv: 2.708e-01 6.769e-02 1.692e-02  exponent 2.000  covariance predicts 2
+  vA: 2.868e-02 3.585e-03 4.481e-04  exponent 3.000  covariance predicts 3
+2. J^v = -c*pA**2/2 - pu**2   J^u = -c*pv**2 - pA**2/2
+3a. collision, smooth packets a=b=2: relative energy^(1/2) above N=2nu, before / after; product with nu
+  nu=  20 before 2.92e-02 after 2.93e-02  after*nu=0.585  min e^-U=0.808
+  nu=  40 before 6.89e-04 after 6.89e-04  after*nu=0.028  min e^-U=0.809
+  nu=  80 before 5.88e-05 after 5.87e-05  after*nu=0.005  min e^-U=0.809
+  nu= 160 before 2.25e-05 after 2.25e-05  after*nu=0.004  min e^-U=0.809
+3a'. created part psi(after)-psi(before), content above N=1.5nu relative to ||psi||
+  nu=  40 created 4.524e-04  created*nu^.5=2.861e-03 | with smooth cutoff in u: 9.225e-05  *nu=3.690e-03
+  nu=  80 created 3.154e-04  created*nu^.5=2.821e-03 | with smooth cutoff in u: 4.193e-05  *nu=3.354e-03
+  nu= 160 created 2.215e-04  created*nu^.5=2.802e-03 | with smooth cutoff in u: 1.999e-05  *nu=3.199e-03
+  nu= 320 created 1.561e-04  created*nu^.5=2.792e-03 | with smooth cutoff in u: 9.923e-06  *nu=3.175e-03
+3b. rough profile (jump of V_u), low-frequency opposing wave b=2: content above N, before and after
+   N:       [25, 50, 100, 200]
+   incoming ['2.942e+01', '2.027e+01', '1.372e+01', '9.856e+00']
+   outgoing ['2.942e+01', '2.026e+01', '1.372e+01', '9.857e+00']
+   ratio out/in ['0.99991', '0.99983', '0.99999', '1.00008']
+3c. growth of H^2=int (d_u^3 h)^2 in a head-on collision, unit duration, amplitude a'=a=b (bound C a')
+  a'=0.05: opposing mean wave +1.640e-07 (+0.000 a'^2); oscillating -1.559e-11
+  a'=0.1: opposing mean wave +6.558e-07 (+0.000 a'^2); oscillating -2.685e-10
+  a'=0.2: opposing mean wave +2.619e-06 (+0.000 a'^2); oscillating -4.375e-09
+  a'=0.4: opposing mean wave +1.042e-05 (+0.000 a'^2); oscillating -7.051e-08
+  a'=0.8: opposing mean wave +4.065e-05 (+0.000 a'^2); oscillating -1.143e-06
+4. weighted sup of first derivatives / (Theta a), harmonic chart, |x|<=W=0.3, d=1, a=0.5
+  V=10: d_u h_AB 2.225, d_u h_uA 0.004, d_A h_uA 0.229, d_u h_uu 0.004, d_A h_uu 0.009; mu=Th^2|h_uu|=2.0e-05
+  V=40: d_u h_AB 2.225, d_u h_uA 0.001, d_A h_uA 0.230, d_u h_uu 0.001, d_A h_uu 0.002; mu=Th^2|h_uu|=1.3e-06
+  V=160: d_u h_AB 2.225, d_u h_uA 0.000, d_A h_uA 0.230, d_u h_uu 0.000, d_A h_uu 0.001; mu=Th^2|h_uu|=7.9e-08

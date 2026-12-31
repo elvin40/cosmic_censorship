@@ -1,0 +1,2 @@
+<python> UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown: {'/mp-y4ni7uys', '/mp-5ci0nwe2', '/mp-3qpjx0np', '/mp-t1niqt5k', '/mp-c_xnok5g', '/mp-gqbx_6v8'}
+  warnings.warn(

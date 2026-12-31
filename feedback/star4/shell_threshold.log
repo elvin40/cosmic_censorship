@@ -1,0 +1,6 @@
+200 random profiles: identities hold; smallest min R0(mean)/mean of min R0 = 1.0001 (concave if >=1)
+eps 0.001 strict sub (max, must be <0) -0.014  strict super (min, must be >0) 0.014
+eps 0.01 strict sub (max, must be <0) -0.014  strict super (min, must be >0) 0.014
+hemisphere N 100 A_c^2/8 = 1.3676 (SHARP 1.3675)
+hemisphere N 200 A_c^2/8 = 1.3675 (SHARP 1.3675)
+hemisphere N 400 A_c^2/8 = 1.3675 (SHARP 1.3675)

@@ -1,0 +1,15 @@
+## identities along the cone
+ periodicity check: a(0)=0.5017 a(HE)=0.5012 a(2HE)=0.4999; <a>=0.3859 0.3855
+ energy E=2int(1-x)h_x^2dx: min 41.388 max 59.225 mean 47.815; sup|w| range 7.437..14.315, sup m 1.141, sup|theta| 1.272, |theta| on cone 0.001..0.463
+ identity dE/dt exact form: max residual 5.7e-04 of max |dE/dt| 53.200
+ error term dE/dt-2a(E-1): rms 50.555, rms of 2a(E-1) 37.790, max 103.306
+## growth of dA and energy variation
+ bump x~.3  rate of osc(dh) per half echo [np.float64(3.099), np.float64(2.707), np.float64(2.7)] rate of |dE|  [np.float64(2.992), np.float64(2.665), np.float64(2.713)]
+ bump x~.6  rate of osc(dh) per half echo [np.float64(1.331), np.float64(1.87), np.float64(2.847)] rate of |dE|  [np.float64(3.316), np.float64(2.299), np.float64(2.677)]
+ x^2        rate of osc(dh) per half echo [np.float64(2.042), np.float64(2.642), np.float64(2.7)] rate of |dE|  [np.float64(3.173), np.float64(2.652), np.float64(2.713)]
+<repo>/feedback/inequality/t_chop.py:31: ComplexWarning: Casting complex values to real discards the imaginary part
+  r=np.array(r); print(' xi0=%d'%x0,' '.join('(t %.2f, xi %.2f, sup/e^A %.4f, sup %.2f)'%tuple(q) for q in r[::max(1,len(r)//6)]))
+## narrow bumps near the cone: psi(xi-xi0), sup norm growth against e^A until the bump reaches xi=2
+ xi0=6 (t 0.00, xi 6.00, sup/e^A 1.0000, sup 1.00) (t 0.81, xi 5.51, sup/e^A 1.0022, sup 1.38) (t 1.62, xi 4.99, sup/e^A 1.0042, sup 1.85) (t 2.42, xi 4.53, sup/e^A 1.0104, sup 2.62) (t 3.23, xi 3.99, sup/e^A 1.0157, sup 3.45) (t 4.04, xi 3.55, sup/e^A 1.0332, sup 5.03)
+ xi0=10 (t 0.00, xi 10.00, sup/e^A 1.0000, sup 1.00) (t 1.88, xi 8.86, sup/e^A 1.0001, sup 2.10) (t 3.76, xi 7.72, sup/e^A 1.0005, sup 4.38) (t 5.64, xi 6.60, sup/e^A 1.0017, sup 9.40) (t 7.52, xi 0.00, sup/e^A nan, sup nan) (t 9.40, xi 0.00, sup/e^A nan, sup nan) (t 11.28, xi 0.00, sup/e^A nan, sup nan)
+ xi0=14 (t 0.00, xi 14.00, sup/e^A 1.0000, sup 1.00) (t 2.95, xi 12.16, sup/e^A 1.0000, sup 3.02) (t 5.90, xi 10.47, sup/e^A 1.0000, sup 10.71) (t 8.85, xi 0.00, sup/e^A nan, sup nan) (t 11.80, xi 0.00, sup/e^A nan, sup nan) (t 14.75, xi 0.00, sup/e^A nan, sup nan) (t 17.70, xi 0.00, sup/e^A nan, sup nan)

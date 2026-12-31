@@ -1,0 +1,5 @@
+linear 1.868 True max K bound 0.861
+pulse 0.48 True max K bound 0.583
+pair 0.475 True max K bound 0.609
+packet 0.276 True max K bound 0.589
+step 0.838 True max K bound 0.518

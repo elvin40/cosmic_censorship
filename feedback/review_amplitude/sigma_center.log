@@ -1,0 +1,6 @@
+K 0.3333 regular: sigma(1e-3)=0.0e+00, end xi=12.00, sigma/G_c^2 at end 0.9067
+K 0.3333 singular branch: sigma(1e-3)=3.3e-10, end xi=0.01, sigma/G_c^2 at end infinite (blow-up)
+K 0.4000 regular: sigma(1e-3)=0.0e+00, end xi=12.00, sigma/G_c^2 at end 0.9214
+K 0.4000 singular branch: sigma(1e-3)=3.3e-10, end xi=0.01, sigma/G_c^2 at end infinite (blow-up)
+K 0.5000 regular: sigma(1e-3)=0.0e+00, end xi=12.00, sigma/G_c^2 at end 0.9629
+K 0.5000 singular branch: sigma(1e-3)=3.3e-10, end xi=0.01, sigma/G_c^2 at end infinite (blow-up)

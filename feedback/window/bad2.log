@@ -1,0 +1,18 @@
+two_5_0.15 -0.01 ev 800 s* 1.3820322 dispersing 0  last non-finite stop at 1.0e-04
+two_5_0.15 -0.01 dn 800 s* 1.3819998 dispersing 0  last non-finite stop at 1.0e-04
+two_6.5_0.6 0.00031622776601683794 ev 800 s* 1.3995034 dispersing 2 largest distance 6.2e-07, peak mu 0.975 to 0.979 last non-finite stop at 1.2e-05
+two_6.5_0.6 0.00031622776601683794 dn 800 s* 1.3994827 dispersing 0  last non-finite stop at 1.0e-04
+two_6.5_0.15 -3.1622776601683795e-05 ev 800 s* 1.4005895 dispersing 0  last non-finite stop at 2.6e-05
+two_6.5_0.15 -3.1622776601683795e-05 dn 800 s* 1.4005831 dispersing 0  last non-finite stop at 3.6e-06
+two_5_0.15 -0.01 ev 1600 s* 1.3817959 dispersing 1 largest distance 1.0e-08, peak mu 0.975 to 0.975 last non-finite stop at 2.0e-05
+two_5_0.15 -0.01 dn 1600 s* 1.3817666 dispersing 0  last non-finite stop at 9.4e-05
+two_6.5_0.6 0.00031622776601683794 ev 1600 s* 1.3993903 dispersing 1 largest distance 6.0e-08, peak mu 0.976 to 0.976 last non-finite stop at 3.4e-06
+two_6.5_0.6 0.00031622776601683794 dn 1600 s* 1.3993809 dispersing 0  last non-finite stop at 6.1e-05
+two_6.5_0.15 -3.1622776601683795e-05 ev 1600 s* 1.4003192 dispersing 0  last non-finite stop at 3.0e-05
+two_6.5_0.15 -3.1622776601683795e-05 dn 1600 s* 1.4002852 dispersing 0  last non-finite stop at 9.7e-05
+two_5_0.15 -0.01 ev 3200 s* 1.3819208 dispersing 0  last non-finite stop at 6.3e-06
+two_5_0.15 -0.01 dn 3200 s* 1.3819108 dispersing 0  last non-finite stop at 9.7e-05
+two_6.5_0.6 0.00031622776601683794 ev 3200 s* 1.3996713 dispersing 0  last non-finite stop at 1.9e-06
+two_6.5_0.6 0.00031622776601683794 dn 3200 s* 1.3996689 dispersing 0  last non-finite stop at 1.0e-04
+two_6.5_0.15 -3.1622776601683795e-05 ev 3200 s* 1.4005509 dispersing 1 largest distance 6.2e-07, peak mu 0.979 to 0.979 last non-finite stop at 8.2e-06
+two_6.5_0.15 -3.1622776601683795e-05 dn 3200 s* 1.4005365 dispersing 0  last non-finite stop at 1.0e-04

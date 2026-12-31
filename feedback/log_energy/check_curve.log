@@ -1,0 +1,4 @@
+0.2 1000 1 max|h1| on curve 8.57e-05 res 0.0e+00 curve shift 0.0144 forward ODE 0.0144 end diff*nu 3.3e-08
+0.2 3000 1 max|h1| on curve 3.19e-05 res 0.0e+00 curve shift 0.0225 forward ODE 0.0225 end diff*nu 9.9e-08
+0.2 3000 20 max|h1| on curve 6.41e-04 res 0.0e+00 curve shift 0.4502 forward ODE 0.4502 end diff*nu 8.7e-08
+0.2 3000 60 max|h1| on curve 1.94e-03 res 1.1e-16 curve shift 1.3506 forward ODE 1.3506 end diff*nu 1.0e-07

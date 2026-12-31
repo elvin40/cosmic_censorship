@@ -1,0 +1,3 @@
+m=0: r_yv + S r = 0
+m=0: psi_yv + S psi = 0
+m: r_yv + S r = m**2*Lam(y, v)*phi(y, v)**2*r(y, v) ; psi_yv + S psi = m**2*(phi(y, v) - 1)*(phi(y, v) + 1)*Lam(y, v)*phi(y, v)*r(y, v)

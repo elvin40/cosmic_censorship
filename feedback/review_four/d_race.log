@@ -1,0 +1,72 @@
+pulse 801 s0 1.128445904932
+  V-y 0.5024 s_y-s0 5.548e-05 P 2.882 at (V'-y)/(V-y) 0.73; E form (s1-1)/(s_y-1) 2.9e+02
+  V-y 0.4019 s_y-s0 3.581e-05 P 7.251 at (V'-y)/(V-y) 0.68; E form (s1-1)/(s_y-1) 5.0e+02
+  V-y 0.3175 s_y-s0 1.598e-05 P 9.698 at (V'-y)/(V-y) 0.58; E form (s1-1)/(s_y-1) 6.9e+02
+  V-y 0.2481 s_y-s0 4.017e-06 P 4.973 at (V'-y)/(V-y) 0.42; E form (s1-1)/(s_y-1) 1.9e+03
+  V-y 0.1974 s_y-s0 8.334e-07 P 2.874 at (V'-y)/(V-y) 0.78; E form (s1-1)/(s_y-1) 8.3e+03
+  V-y 0.1606 s_y-s0 3.778e-07 P 4.264 at (V'-y)/(V-y) 0.75; E form (s1-1)/(s_y-1) 1.9e+04
+  V-y 0.1259 s_y-s0 2.646e-07 P 9.644 at (V'-y)/(V-y) 0.68; E form (s1-1)/(s_y-1) 2.6e+04
+  V-y 0.1011 s_y-s0 1.480e-07 P 11.921 at (V'-y)/(V-y) 0.58; E form (s1-1)/(s_y-1) 3.1e+04
+  V-y 0.0805 s_y-s0 3.133e-08 P 4.117 at (V'-y)/(V-y) 0.43; E form (s1-1)/(s_y-1) 1.1e+05
+  V-y 0.0636 s_y-s0 7.500e-09 P 2.908 at (V'-y)/(V-y) 0.86; E form (s1-1)/(s_y-1) 4.5e+05
+  V-y 0.0495 s_y-s0 3.710e-09 P 5.019 at (V'-y)/(V-y) 0.84; E form (s1-1)/(s_y-1) 9.6e+05
+  V-y 0.0393 s_y-s0 2.744e-09 P 9.583 at (V'-y)/(V-y) 0.79; E form (s1-1)/(s_y-1) 1.3e+06
+  V-y 0.0319 s_y-s0 1.343e-09 P 9.145 at (V'-y)/(V-y) 0.73; E form (s1-1)/(s_y-1) 1.9e+06
+pulse 1601 s0 1.128445946387
+  V-y 0.5024 s_y-s0 5.333e-05 P 2.770 at (V'-y)/(V-y) 0.73; E form (s1-1)/(s_y-1) 3.0e+02
+  V-y 0.3968 s_y-s0 3.467e-05 P 7.522 at (V'-y)/(V-y) 0.68; E form (s1-1)/(s_y-1) 5.1e+02
+  V-y 0.3175 s_y-s0 1.537e-05 P 9.329 at (V'-y)/(V-y) 0.58; E form (s1-1)/(s_y-1) 7.1e+02
+  V-y 0.2516 s_y-s0 4.070e-06 P 4.910 at (V'-y)/(V-y) 0.43; E form (s1-1)/(s_y-1) 1.9e+03
+  V-y 0.2003 s_y-s0 8.770e-07 P 2.775 at (V'-y)/(V-y) 0.78; E form (s1-1)/(s_y-1) 7.9e+03
+  V-y 0.1582 s_y-s0 3.721e-07 P 4.550 at (V'-y)/(V-y) 0.75; E form (s1-1)/(s_y-1) 1.9e+04
+  V-y 0.1259 s_y-s0 2.569e-07 P 9.365 at (V'-y)/(V-y) 0.68; E form (s1-1)/(s_y-1) 2.7e+04
+  V-y 0.0995 s_y-s0 9.541e-08 P 8.053 at (V'-y)/(V-y) 0.57; E form (s1-1)/(s_y-1) 4.7e+04
+  V-y 0.0792 s_y-s0 2.716e-08 P 3.643 at (V'-y)/(V-y) 0.41; E form (s1-1)/(s_y-1) 1.3e+05
+  V-y 0.0636 s_y-s0 6.899e-09 P 2.675 at (V'-y)/(V-y) 0.85; E form (s1-1)/(s_y-1) 4.9e+05
+  V-y 0.0504 s_y-s0 3.713e-09 P 4.613 at (V'-y)/(V-y) 0.84; E form (s1-1)/(s_y-1) 9.4e+05
+  V-y 0.0401 s_y-s0 2.804e-09 P 9.100 at (V'-y)/(V-y) 0.80; E form (s1-1)/(s_y-1) 1.3e+06
+  V-y 0.0319 s_y-s0 1.306e-09 P 8.899 at (V'-y)/(V-y) 0.72; E form (s1-1)/(s_y-1) 1.9e+06
+pair 801 s0 1.200940946421
+  V-y 0.5001 s_y-s0 1.675e-05 P 2.908 at (V'-y)/(V-y) 0.76; E form (s1-1)/(s_y-1) 8.0e+02
+  V-y 0.3971 s_y-s0 7.178e-06 P 5.060 at (V'-y)/(V-y) 0.73; E form (s1-1)/(s_y-1) 1.9e+03
+  V-y 0.3204 s_y-s0 4.670e-06 P 9.514 at (V'-y)/(V-y) 0.66; E form (s1-1)/(s_y-1) 2.5e+03
+  V-y 0.2491 s_y-s0 1.470e-06 P 7.271 at (V'-y)/(V-y) 0.53; E form (s1-1)/(s_y-1) 5.1e+03
+  V-y 0.1976 s_y-s0 3.825e-07 P 3.311 at (V'-y)/(V-y) 0.83; E form (s1-1)/(s_y-1) 1.6e+04
+  V-y 0.1603 s_y-s0 1.093e-07 P 2.931 at (V'-y)/(V-y) 0.84; E form (s1-1)/(s_y-1) 5.5e+04
+  V-y 0.1254 s_y-s0 7.090e-08 P 6.487 at (V'-y)/(V-y) 0.81; E form (s1-1)/(s_y-1) 9.3e+04
+  V-y 0.1005 s_y-s0 4.422e-08 P 9.862 at (V'-y)/(V-y) 0.75; E form (s1-1)/(s_y-1) 1.2e+05
+  V-y 0.0800 s_y-s0 1.811e-08 P 8.012 at (V'-y)/(V-y) 0.66; E form (s1-1)/(s_y-1) 2.1e+05
+  V-y 0.0630 s_y-s0 6.290e-09 P 4.253 at (V'-y)/(V-y) 0.52; E form (s1-1)/(s_y-1) 5.0e+05
+  V-y 0.0509 s_y-s0 2.148e-09 P 2.999 at (V'-y)/(V-y) 1.06; E form (s1-1)/(s_y-1) 1.4e+06
+  V-y 0.0405 s_y-s0 8.708e-10 P 3.079 at (V'-y)/(V-y) 1.12; E form (s1-1)/(s_y-1) 3.4e+06
+  V-y 0.0316 s_y-s0 7.111e-10 P 6.038 at (V'-y)/(V-y) 1.17; E form (s1-1)/(s_y-1) 4.5e+06
+pair 1601 s0 1.200940920636
+  V-y 0.5001 s_y-s0 1.584e-05 P 2.750 at (V'-y)/(V-y) 0.76; E form (s1-1)/(s_y-1) 8.4e+02
+  V-y 0.3971 s_y-s0 7.153e-06 P 5.043 at (V'-y)/(V-y) 0.73; E form (s1-1)/(s_y-1) 1.9e+03
+  V-y 0.3160 s_y-s0 4.397e-06 P 9.499 at (V'-y)/(V-y) 0.66; E form (s1-1)/(s_y-1) 2.6e+03
+  V-y 0.2527 s_y-s0 1.546e-06 P 7.355 at (V'-y)/(V-y) 0.54; E form (s1-1)/(s_y-1) 4.9e+03
+  V-y 0.2005 s_y-s0 4.378e-07 P 3.513 at (V'-y)/(V-y) 0.83; E form (s1-1)/(s_y-1) 1.4e+04
+  V-y 0.1579 s_y-s0 9.514e-08 P 2.767 at (V'-y)/(V-y) 0.83; E form (s1-1)/(s_y-1) 6.3e+04
+  V-y 0.1254 s_y-s0 7.008e-08 P 6.412 at (V'-y)/(V-y) 0.81; E form (s1-1)/(s_y-1) 9.4e+04
+  V-y 0.1005 s_y-s0 4.235e-08 P 9.444 at (V'-y)/(V-y) 0.75; E form (s1-1)/(s_y-1) 1.3e+05
+  V-y 0.0800 s_y-s0 1.767e-08 P 7.820 at (V'-y)/(V-y) 0.66; E form (s1-1)/(s_y-1) 2.2e+05
+  V-y 0.0630 s_y-s0 5.854e-09 P 3.959 at (V'-y)/(V-y) 0.52; E form (s1-1)/(s_y-1) 5.3e+05
+  V-y 0.0500 s_y-s0 1.853e-09 P 2.794 at (V'-y)/(V-y) 1.07; E form (s1-1)/(s_y-1) 1.6e+06
+  V-y 0.0397 s_y-s0 8.115e-10 P 3.096 at (V'-y)/(V-y) 1.12; E form (s1-1)/(s_y-1) 3.6e+06
+  V-y 0.0316 s_y-s0 7.084e-10 P 6.014 at (V'-y)/(V-y) 1.17; E form (s1-1)/(s_y-1) 4.5e+06
+two pulses N 1201 q 1.08 s_R 0.90583 b 1.00000 
+   eps -1e-02: first failing cone y=4.940, max K on rays v>2.9 at cone 2.11: 0.156
+   eps -1e-04: first failing cone y=4.907, max K on rays v>2.9 at cone 2.11: 0.203
+   eps -1e-06: first failing cone y=4.907, max K on rays v>2.9 at cone 2.11: 0.207
+   eps -1e-08: first failing cone y=4.907, max K on rays v>2.9 at cone 2.11: 0.208
+   eps 1e-08: first failing cone y=2.069, max K on rays v>2.9 at cone 2.07: 0.208
+   eps 1e-06: first failing cone y=1.983, max K on rays v>2.9 at cone 1.98: 0.233
+   eps 1e-04: first failing cone y=1.712, max K on rays v>2.9 at cone 1.71: 0.348
+two pulses N 2401 q 1.08 s_R 0.90583 b 1.00000 
+   eps -1e-02: first failing cone y=4.940, max K on rays v>2.9 at cone 2.12: 0.156
+   eps -1e-04: first failing cone y=4.902, max K on rays v>2.9 at cone 2.12: 0.204
+   eps -1e-06: first failing cone y=4.902, max K on rays v>2.9 at cone 2.12: 0.208
+   eps -1e-08: first failing cone y=4.902, max K on rays v>2.9 at cone 2.12: 0.208
+   eps 1e-08: first failing cone y=2.091, max K on rays v>2.9 at cone 2.09: 0.209
+   eps 1e-06: first failing cone y=1.972, max K on rays v>2.9 at cone 1.97: 0.332
+   eps 1e-04: first failing cone y=1.706, max K on rays v>2.9 at cone 1.71: 0.339

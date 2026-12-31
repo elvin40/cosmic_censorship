@@ -1,0 +1,7 @@
+css 0.3333333333 d=0.050 c0=0.680 r1=0.667 outside 0 | D(c0)=0.0864 | max|V|_HS^2/2=1.1 max log|D|=0.28 | mean log|D| -0.022, sum of (rate-c0)H 0.000 | coefficients k=1..6 [-0.05 -0.09 -0.14 -0.17 -0.17 -0.17] | first k: [] (HS bound) [] (exact max)
+path 0.5      d=0.050 c0=0.690 r1=0.729 outside 1 | D(c0)=-0.225 | max|V|_HS^2/2=16.5 max log|D|=0.36 | mean log|D| 0.066, sum of (rate-c0)H 0.067 | coefficients k=1..6 [-0.16 -0.36 -0.35 -0.31 -0.28 -0.25] | first k: [] (HS bound) [] (exact max)
+path 0.6      d=0.050 c0=0.764 r1=1.056 outside 1 | D(c0)=-3.08 | max|V|_HS^2/2=30.7 max log|D|=1.14 | mean log|D| 0.508, sum of (rate-c0)H 0.502 | coefficients k=1..6 [-0.45 -1.1  -1.44 -1.85 -2.46 -3.39] | first k: [] (HS bound) [5] (exact max)
+path 0.8      d=0.050 c0=0.933 r1=1.818 outside 1 | D(c0)=-36.4 | max|V|_HS^2/2=61.3 max log|D|=3.60 | mean log|D| 1.541, sum of (rate-c0)H 1.526 | coefficients k=1..6 [   -2.75   -10.21   -32.37  -111.9   -411.82 -1578.55] | first k: [5] (HS bound) [2] (exact max)
+path 1        d=0.050 c0=1.088 r1=2.643 outside 1 | D(c0)=-118 | max|V|_HS^2/2=92.6 max log|D|=4.77 | mean log|D| 2.711, sum of (rate-c0)H 2.678 | coefficients k=1..6 [-1.26600000e+01 -1.05690000e+02 -1.02789000e+03 -1.12212200e+04
+ -1.30663610e+05 -1.58488705e+06] | first k: [3] (HS bound) [1] (exact max)
+rough 8       d=0.050 c0=0.765 r1=0.800 outside 1 | D(c0)=-0.109 | max|V|_HS^2/2=29.9 max log|D|=0.36 | mean log|D| 0.064, sum of (rate-c0)H 0.120 | coefficients k=1..6 [-0.6  -0.66 -0.53 -0.45 -0.41 -0.39] | first k: [] (HS bound) [] (exact max)

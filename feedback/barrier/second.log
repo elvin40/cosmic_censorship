@@ -1,0 +1,49 @@
+path 0.9   d=0.0300 X=12 beta=0.39 <a>=0.3940 1-<a>=0.6060 | 2.2398+0.000i cos(translation) 0.9548
+path 0.9   d=0.0300 X=12 beta=0.59 <a>=0.3940 1-<a>=0.6060 | 2.2400+0.000i cos(translation) 0.9547 ; 0.1297+0.404i cos(translation) 0.9929 ; 0.1297+0.404i cos(translation) 0.9929
+path 0.9   d=0.0300 X=20 beta=0.59 <a>=0.3940 1-<a>=0.6060 | 2.2400+0.000i cos(translation) 0.9547 ; 0.1147+0.407i cos(translation) 0.9928 ; 0.1147+0.407i cos(translation) 0.9928
+path 0.9   d=0.0200 X=12 beta=0.59 <a>=0.3940 1-<a>=0.6060 | 2.2435+0.000i cos(translation) 0.9558 ; 0.1296+0.406i cos(translation) 0.9956 ; 0.1296+0.406i cos(translation) 0.9956
+path 0.9   d=0.0140 X=9 beta=0.59 <a>=0.3941 1-<a>=0.6059 | 2.2442+0.000i cos(translation) 0.9560 ; 0.1231+0.442i cos(translation) 0.9955 ; 0.1231+0.442i cos(translation) 0.9955
+path 0.94  d=0.0300 X=12 beta=0.39 <a>=0.3913 1-<a>=0.6087 | 2.4078+0.000i cos(translation) 0.9565
+path 0.94  d=0.0300 X=12 beta=0.58 <a>=0.3913 1-<a>=0.6087 | 2.4080+0.000i cos(translation) 0.9564 ; 0.1815+0.238i cos(translation) 0.9942 ; 0.1815+0.238i cos(translation) 0.9942
+path 0.94  d=0.0300 X=20 beta=0.58 <a>=0.3913 1-<a>=0.6087 | 2.4080+0.000i cos(translation) 0.9564 ; 0.1891+0.238i cos(translation) 0.9942 ; 0.1891+0.238i cos(translation) 0.9942
+path 0.94  d=0.0200 X=12 beta=0.58 <a>=0.3913 1-<a>=0.6087 | 2.4138+0.000i cos(translation) 0.9579 ; 0.1836+0.249i cos(translation) 0.9978 ; 0.1836+0.249i cos(translation) 0.9978
+path 0.94  d=0.0140 X=9 beta=0.58 <a>=0.3914 1-<a>=0.6086 | 2.4147+0.000i cos(translation) 0.9579 ; 0.1820+0.237i cos(translation) 0.9982 ; 0.1820+0.237i cos(translation) 0.9982
+path 0.95  d=0.0300 X=12 beta=0.38 <a>=0.3905 1-<a>=0.6095 | 2.4500+0.000i cos(translation) 0.9560 ; 0.2069+0.168i cos(translation) 0.9938 ; 0.2069+0.168i cos(translation) 0.9938
+path 0.95  d=0.0300 X=12 beta=0.58 <a>=0.3905 1-<a>=0.6095 | 2.4503+0.000i cos(translation) 0.9558 ; 0.2067+0.169i cos(translation) 0.9938 ; 0.2067+0.169i cos(translation) 0.9938
+path 0.95  d=0.0300 X=20 beta=0.58 <a>=0.3904 1-<a>=0.6096 | 2.4503+0.000i cos(translation) 0.9558 ; 0.2077+0.174i cos(translation) 0.9938 ; 0.2077+0.174i cos(translation) 0.9938
+path 0.95  d=0.0200 X=12 beta=0.58 <a>=0.3905 1-<a>=0.6095 | 2.4570+0.000i cos(translation) 0.9578 ; 0.2070+0.184i cos(translation) 0.9979 ; 0.2070+0.184i cos(translation) 0.9979
+path 0.95  d=0.0140 X=9 beta=0.58 <a>=0.3905 1-<a>=0.6095 | 2.4576+0.000i cos(translation) 0.9580 ; 0.2130+0.180i cos(translation) 0.9983 ; 0.2130+0.180i cos(translation) 0.9983
+path 0.96  d=0.0300 X=12 beta=0.38 <a>=0.3896 1-<a>=0.6104 | 2.4914+0.000i cos(translation) 0.9568 ; 0.2342+0.057i cos(translation) 0.9944 ; 0.2342+0.057i cos(translation) 0.9944
+path 0.96  d=0.0300 X=12 beta=0.57 <a>=0.3896 1-<a>=0.6104 | 2.4917+0.000i cos(translation) 0.9566 ; 0.2340+0.059i cos(translation) 0.9944 ; 0.2340+0.059i cos(translation) 0.9944
+path 0.96  d=0.0300 X=20 beta=0.57 <a>=0.3896 1-<a>=0.6104 | 2.4917+0.000i cos(translation) 0.9566 ; 0.2279+0.056i cos(translation) 0.9944 ; 0.2279+0.056i cos(translation) 0.9944
+path 0.96  d=0.0200 X=12 beta=0.57 <a>=0.3897 1-<a>=0.6103 | 2.4992+0.000i cos(translation) 0.9584 ; 0.2333+0.094i cos(translation) 0.9986 ; 0.2333+0.094i cos(translation) 0.9986
+path 0.96  d=0.0140 X=9 beta=0.57 <a>=0.3897 1-<a>=0.6103 | 2.5005+0.000i cos(translation) 0.9585 ; 0.2402+0.100i cos(translation) 0.9990 ; 0.2402+0.100i cos(translation) 0.9990
+path 0.97  d=0.0300 X=12 beta=0.38 <a>=0.3888 1-<a>=0.6112 | 2.5331+0.000i cos(translation) 0.9569 ; 0.4038+0.000i cos(translation) 0.9947
+path 0.97  d=0.0300 X=12 beta=0.57 <a>=0.3888 1-<a>=0.6112 | 2.5335+0.000i cos(translation) 0.9567 ; 0.4028+0.000i cos(translation) 0.9947 ; 0.1142+0.000i cos(translation) 0.9934
+path 0.97  d=0.0300 X=20 beta=0.57 <a>=0.3888 1-<a>=0.6112 | 2.5335+0.000i cos(translation) 0.9567 ; 0.4029+0.000i cos(translation) 0.9947 ; 0.0992+0.000i cos(translation) 0.9933
+path 0.97  d=0.0200 X=12 beta=0.57 <a>=0.3888 1-<a>=0.6112 | 2.5420+0.000i cos(translation) 0.9587 ; 0.3803+0.000i cos(translation) 0.9992 ; 0.1355+0.000i cos(translation) 0.9981
+path 0.97  d=0.0140 X=9 beta=0.57 <a>=0.3889 1-<a>=0.6111 | 2.5435+0.000i cos(translation) 0.9587 ; 0.3748+0.000i cos(translation) 0.9996 ; 0.1502+0.000i cos(translation) 0.9986
+path 0.98  d=0.0300 X=12 beta=0.38 <a>=0.3879 1-<a>=0.6121 | 2.5758+0.000i cos(translation) 0.9567 ; 0.4926+0.000i cos(translation) 0.9944
+path 0.98  d=0.0300 X=12 beta=0.57 <a>=0.3879 1-<a>=0.6121 | 2.5762+0.000i cos(translation) 0.9565 ; 0.4919+0.000i cos(translation) 0.9944
+path 0.98  d=0.0300 X=20 beta=0.57 <a>=0.3878 1-<a>=0.6122 | 2.5762+0.000i cos(translation) 0.9565 ; 0.4919+0.000i cos(translation) 0.9944
+path 0.98  d=0.0200 X=12 beta=0.57 <a>=0.3879 1-<a>=0.6121 | 2.5852+0.000i cos(translation) 0.9588 ; 0.4766+0.000i cos(translation) 0.9994 ; 0.0804+0.000i cos(translation) 0.9978
+path 0.98  d=0.0140 X=9 beta=0.57 <a>=0.3880 1-<a>=0.6120 | 2.5867+0.000i cos(translation) 0.9589 ; 0.4734+0.000i cos(translation) 0.9998 ; 0.0930+0.000i cos(translation) 0.9983
+path 1     d=0.0300 X=12 beta=0.38 <a>=0.3861 1-<a>=0.6139 | 2.6585+0.000i cos(translation) 0.9561 ; 0.6316+0.000i cos(translation) 0.9932
+path 1     d=0.0300 X=12 beta=0.57 <a>=0.3861 1-<a>=0.6139 | 2.6590+0.000i cos(translation) 0.9559 ; 0.6310+0.000i cos(translation) 0.9932
+path 1     d=0.0300 X=20 beta=0.57 <a>=0.3861 1-<a>=0.6139 | 2.6590+0.000i cos(translation) 0.9559 ; 0.6310+0.000i cos(translation) 0.9932
+path 1     d=0.0200 X=12 beta=0.57 <a>=0.3862 1-<a>=0.6138 | 2.6704+0.000i cos(translation) 0.9591 ; 0.6182+0.000i cos(translation) 0.9994
+path 1     d=0.0140 X=9 beta=0.57 <a>=0.3862 1-<a>=0.6138 | 2.6734+0.000i cos(translation) 0.9591 ; 0.6142+0.000i cos(translation) 1.0000
+path 1.02  d=0.0300 X=12 beta=0.37 <a>=0.3843 1-<a>=0.6157 | 2.7415+0.000i cos(translation) 0.9559 ; 0.7461+0.000i cos(translation) 0.9926
+path 1.02  d=0.0300 X=12 beta=0.56 <a>=0.3843 1-<a>=0.6157 | 2.7420+0.000i cos(translation) 0.9556 ; 0.7454+0.000i cos(translation) 0.9926
+path 1.02  d=0.0300 X=20 beta=0.56 <a>=0.3843 1-<a>=0.6157 | 2.7420+0.000i cos(translation) 0.9556 ; 0.7454+0.000i cos(translation) 0.9926
+path 1.02  d=0.0200 X=12 beta=0.56 <a>=0.3844 1-<a>=0.6156 | 2.7562+0.000i cos(translation) 0.9591 ; 0.7334+0.000i cos(translation) 0.9993
+path 1.02  d=0.0140 X=9 beta=0.56 <a>=0.3844 1-<a>=0.6156 | 2.7600+0.000i cos(translation) 0.9589 ; 0.7291+0.000i cos(translation) 0.9996
+path 1.05  d=0.0300 X=12 beta=0.37 <a>=0.3817 1-<a>=0.6183 | 2.8648+0.000i cos(translation) 0.9535 ; 0.8990+0.000i cos(translation) 0.9889
+path 1.05  d=0.0300 X=12 beta=0.56 <a>=0.3817 1-<a>=0.6183 | 2.8654+0.000i cos(translation) 0.9533 ; 0.8982+0.000i cos(translation) 0.9889 ; 0.0791+1.824i cos(translation) 0.9865
+path 1.05  d=0.0300 X=20 beta=0.56 <a>=0.3817 1-<a>=0.6183 | 2.8654+0.000i cos(translation) 0.9533 ; 0.8982+0.000i cos(translation) 0.9889 ; 0.0691+1.824i cos(translation) 0.9864
+path 1.05  d=0.0200 X=12 beta=0.56 <a>=0.3818 1-<a>=0.6182 | 2.8846+0.000i cos(translation) 0.9589 ; 0.8855+0.000i cos(translation) 0.9988 ; 0.0767+1.824i cos(translation) 0.9976
+path 1.05  d=0.0140 X=9 beta=0.56 <a>=0.3818 1-<a>=0.6182 | 2.8904+0.000i cos(translation) 0.9589 ; 0.8801+0.000i cos(translation) 0.9994
+../.venv/bin/python second.py  354.34s user 4.16s system 177% cpu 3:21.68 total
+tee second.log  0.00s user 0.00s system 0% cpu 3:21.69 total
+
+[exited with code 0]

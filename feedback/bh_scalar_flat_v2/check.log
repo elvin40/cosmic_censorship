@@ -1,0 +1,5 @@
+1 weights: ok
+2 coefficients of r^0..r^-4 of phi at t_*=T: [0, D/(4*T**2), 0, -D/16, D*T/16]
+3 stress on the slab: coefficient of r^-2-j is T^(-6+j): ok
+4 ok
+5 sizes: ok

@@ -1,0 +1,15 @@
+s/s* 1.10 N 1600 xb 1.1: stage 1 max mu(inner) 0.443056 r 0.4998 m 0.1107 | m at v_b 0.0070, m at outer ray 0.3817 | outer mu=1: u 0.00 r 0.7634 (m 0.3817) 1-mu 7.0e-05 v 21.000 steps 237
+s/s* 1.10 N 3200 xb 1.1: stage 1 max mu(inner) 0.429574 r 0.4996 m 0.1073 | m at v_b 0.0055, m at outer ray 0.3821 | outer mu=1: u 0.00 r 0.7631 (m 0.3815) 1-mu 6.6e-05 v 21.000 steps 338
+s/s* 1.10 N 3200 xb 1.3: stage 1 max mu(inner) 0.429574 r 0.4996 m 0.1073 | m at v_b 0.0102, m at outer ray 0.3821 | outer mu=1: u 0.00 r 0.7631 (m 0.3815) 1-mu 9.9e-05 v 21.000 steps 679
+s/s* 1.12 N 1600 xb 1.1: stage 1 max mu(inner) 0.965609 r 0.1714 m 0.0828 | m at v_b 0.0854, m at outer ray 0.5816 | outer mu=1: u 0.05 r 1.1253 (m 0.5627) 1-mu 9.3e-05 v 21.000 steps 2991
+s/s* 1.12 N 3200 xb 1.1: stage 1 max mu(inner) 0.962011 r 0.1751 m 0.0842 | m at v_b 0.0860, m at outer ray 0.5840 | outer mu=1: u 0.08 r 1.1293 (m 0.5646) 1-mu 9.9e-05 v 21.000 steps 2796
+s/s* 1.12 N 3200 xb 1.3: stage 1 max mu(inner) 0.962011 r 0.1751 m 0.0842 | m at v_b 0.0947, m at outer ray 0.5840 | outer mu=1: u 0.41 r 1.1297 (m 0.5648) 1-mu 9.8e-05 v 21.000 steps 5590
+s/s* 1.13 N 1600 xb 1.1: stage 1 max mu(inner) 0.984746 r 0.3287 m 0.1619 | m at v_b 0.1631, m at outer ray 0.6533 | outer mu=1: u 1.04 r 1.2807 (m 0.6404) 1-mu 8.1e-05 v 21.000 steps 1872
+s/s* 1.13 N 3200 xb 1.1: stage 1 max mu(inner) 0.994994 r 0.3272 m 0.1628 | m at v_b 0.1647, m at outer ray 0.6529 | outer mu=1: u 1.27 r 1.2816 (m 0.6408) 1-mu 7.9e-05 v 21.000 steps 1741
+s/s* 1.13 N 3200 xb 1.3: stage 1 max mu(inner) 0.994994 r 0.3272 m 0.1628 | m at v_b 0.1653, m at outer ray 0.6529 | outer mu=1: u 2.25 r 1.2816 (m 0.6408) 1-mu 9.1e-05 v 21.000 steps 3456
+s/s* 1.15 N 1600 xb 1.1: stage 1 max mu(inner) 0.962614 r 0.4386 m 0.2111 | m at v_b 0.2149, m at outer ray 0.7175 | outer mu=1: u 2.36 r 1.4128 (m 0.7064) 1-mu 9.6e-05 v 21.000 steps 1483
+s/s* 1.15 N 3200 xb 1.1: stage 1 max mu(inner) 0.996727 r 0.4316 m 0.2151 | m at v_b 0.2160, m at outer ray 0.7165 | outer mu=1: u 2.28 r 1.4140 (m 0.7070) 1-mu 7.4e-05 v 21.000 steps 1316
+s/s* 1.15 N 3200 xb 1.3: stage 1 max mu(inner) 0.996727 r 0.4316 m 0.2151 | m at v_b 0.2162, m at outer ray 0.7165 | outer mu=1: u 3.85 r 1.4140 (m 0.7070) 1-mu 8.8e-05 v 21.000 steps 2604
+s/s* 1.21 N 1600 xb 1.1: stage 1 max mu(inner) 0.882266 r 0.4463 m 0.1969 | m at v_b 0.1839, m at outer ray 0.8429 | outer mu=1: u 0.00 r 0.5944 (m 0.2972) 1-mu 1.0e-04 v 4.620 steps 396
+s/s* 1.21 N 3200 xb 1.1: stage 1 max mu(inner) 0.881292 r 0.4471 m 0.1970 | m at v_b 0.1811, m at outer ray 0.8434 | outer mu=1: u 0.00 r 0.5946 (m 0.2973) 1-mu 9.9e-05 v 4.587 steps 387
+s/s* 1.21 N 3200 xb 1.3: stage 1 max mu(inner) 0.881292 r 0.4471 m 0.1970 | m at v_b 0.2212, m at outer ray 0.8434 | outer mu=1: u 0.01 r 1.6716 (m 0.8358) 1-mu 9.8e-05 v 21.000 steps 2247

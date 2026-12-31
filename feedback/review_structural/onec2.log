@@ -1,0 +1,4 @@
+M 64 deg 20 phases 35 author   worst-case margin +0.0252 at c=0.74, c valid at all phases: [0.73, 0.74]
+M 64 deg 20 phases 35 x(1-x)   worst-case margin +0.2940 at c=0.76, c valid at all phases: [0.52, 0.78]
+M 96 deg 44 phases 18 author   worst-case margin +0.0209 at c=0.74, c valid at all phases: [0.73, 0.74]
+M 96 deg 44 phases 18 x(1-x)   worst-case margin +0.2824 at c=0.76, c valid at all phases: [0.52, 0.78]

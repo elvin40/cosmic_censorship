@@ -1,0 +1,12 @@
+HT_0 nt 128 eta0 0.004 series 12: e 5.76 rate min 0.2471 | STOP max mu 0.64698 min mu 0.267 eta 1.21e-01 max mu 0.6493
+HT_0 nt 192 eta0 0.004 series 12: e 5.76 rate min 0.2469 | STOP max mu 0.62745 min mu 0.274 eta 1.81e-01 max mu 0.6274
+HT_0 nt 192 eta0 0.010 series 14: e 5.76 rate min 0.2469 | STOP max mu 0.62688 min mu 0.274 eta 1.81e-01 max mu 0.6269
+HT_0 nt 256 eta0 0.004 series 10: e 5.76 rate min 0.2469 | STOP max mu 0.62695 min mu 0.274 eta 1.81e-01 max mu 0.6270
+HT_25 nt 128 eta0 0.004 series 12: e 5.88 rate min 0.0456 | future cone reached eta 1.00e+08 max mu 0.5071
+HT_25 nt 192 eta0 0.004 series 12: e 5.88 rate min 0.0455 | future cone reached eta 1.00e+08 max mu 0.5072
+HT_25 nt 192 eta0 0.010 series 14: e 5.88 rate min 0.0455 | future cone reached eta 1.00e+08 max mu 0.5064
+HT_25 nt 256 eta0 0.004 series 10: e 5.88 rate min 0.0456 | future cone reached eta 1.00e+08 max mu 0.5072
+HT_6 nt 128 eta0 0.004 series 12: e 6.51 rate min 0.1364 | STOP max mu 0.63868 min mu 0.304 eta 9.73e-02 max mu 0.6419
+HT_6 nt 192 eta0 0.004 series 12: e 6.51 rate min 0.1364 | STOP max mu 0.59897 min mu 0.356 eta 1.02e-01 max mu 0.5998
+HT_6 nt 192 eta0 0.010 series 14: e 6.51 rate min 0.1364 | STOP max mu 0.83145 min mu 0.121 eta 1.13e+00 max mu 0.8315
+HT_6 nt 256 eta0 0.004 series 10: e 6.51 rate min 0.1364 | STOP max mu 0.59932 min mu 0.329 eta 1.69e-01 max mu 0.5993

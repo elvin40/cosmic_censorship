@@ -1,0 +1,17 @@
+n 0 operator [0.01229 0.01839 0.07494] formula [0.0123  0.0184  0.07495] | fraction of (y,r) with negative kernel 0.123, min/max -0.210
+n 1 operator [0.02651 0.0402  0.03678] formula [0.02652 0.04021 0.0368 ] | fraction of (y,r) with negative kernel 0.131, min/max -0.711
+n 2 operator [0.03842 0.05806 0.02635] formula [0.03842 0.05806 0.02637] | fraction of (y,r) with negative kernel 0.144, min/max -1.089
+n 3 operator [0.04907 0.07218 0.02156] formula [0.04907 0.07217 0.02158] | fraction of (y,r) with negative kernel 0.156, min/max -1.301
+n 4 operator [0.05909 0.08234 0.01895] formula [0.05907 0.08231 0.01896] | fraction of (y,r) with negative kernel 0.167, min/max -1.436
+T 4.00 M 64 fraction negative 0.132 min/max -1.752 check
+T 4.00 M 96 fraction negative 0.132 min/max -1.752 check [0.2429 0.1768 0.1494] [0.246  0.1799 0.1526]
+T 4.29 M 64 fraction negative 0.103 min/max -1.295 check
+T 4.29 M 96 fraction negative 0.103 min/max -1.295 check [0.4265 0.3329 0.2995] [0.4278 0.3342 0.3007]
+T 4.57 M 64 fraction negative 0.174 min/max -1.024 check
+T 4.57 M 96 fraction negative 0.174 min/max -1.024 check [0.746  0.6148 0.5795] [0.7489 0.6175 0.5822]
+T 4.86 M 64 fraction negative 0.188 min/max -3.767 check
+T 4.86 M 96 fraction negative 0.188 min/max -3.767 check [0.8919 0.8355 0.832 ] [0.9025 0.846  0.8425]
+T 5.15 M 64 fraction negative 0.186 min/max -3.558 check
+T 5.15 M 96 fraction negative 0.186 min/max -3.558 check [0.3189 0.3243 0.3214] [0.2929 0.2981 0.295 ]
+T 5.44 M 64 fraction negative 0.166 min/max -2.344 check
+T 5.44 M 96 fraction negative 0.166 min/max -2.344 check [0.0614 0.0233 0.0033] [0.06   0.0217 0.0017]

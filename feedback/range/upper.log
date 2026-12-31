@@ -1,0 +1,15 @@
+linear intervals of s/s* where (T) holds: [] max ratio 0.684 at s/s*=2.16
+    s/s* 59.107 ratio 0.670 r1 0.009572 r2 0.02573 regular up to r=0.009779
+pulse intervals of s/s* where (T) holds: [(np.float64(3.347), np.float64(60.3))] max ratio 1.239 at s/s*=51.46
+    s/s* 3.347 ratio 1.007 r1 0.809 r2 1.244 regular up to r=0.8117
+    s/s* 59.107 ratio 1.235 r1 0.5245 r2 0.7378 regular up to r=0.5265
+pair intervals of s/s* where (T) holds: [(np.float64(4.329), np.float64(60.3))] max ratio 1.149 at s/s*=40.57
+    s/s* 4.329 ratio 1.003 r1 0.604 r2 0.966 regular up to r=0.6094
+    s/s* 59.107 ratio 1.141 r1 0.3759 r2 0.56 regular up to r=0.3785
+packet intervals of s/s* where (T) holds: [(np.float64(17.661), np.float64(60.3))] max ratio 1.119 at s/s*=35.32
+    s/s* 17.661 ratio 1.002 r1 0.5715 r2 0.8905 regular up to r=0.5756
+    s/s* 59.107 ratio 1.012 r1 0.449 r2 0.7155 regular up to r=0.4515
+step intervals of s/s* where (T) holds: [(np.float64(2.297), np.float64(60.3))] max ratio 1.765 at s/s*=25.22
+    s/s* 2.297 ratio 1.005 r1 0.9327 r2 1.261 regular up to r=0.933
+    s/s* 59.107 ratio 1.721 r1 0.7493 r2 0.9076 regular up to r=0.7498
+$PY upper.py 60  98.67s user 0.55s system 59% cpu 2:47.59 total

@@ -1,0 +1,9 @@
+min (KK-(J2-N/s+S2/s))/max|KK|           4.916e-16
+max (N/s-J2-S2/s)/(kap/th+th J2)         0.1494
+int P1 J2/(9 kap E)                      0.3917
+int P1(kap-KK)+/(7 kap E)                0.03167
+P(1+1/d)/A                               0.9984
+E2/(kap E)                               0.9638
+min (Qe-lb)/scale                        -6.52e-304
+int P/d3 J2 /(4AE)                       0.09111
+int P/d2 int eJ2/(E^2 kap)               0.1983

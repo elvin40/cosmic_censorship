@@ -1,0 +1,7 @@
+tail s=1.00 rates [2.964 2.974 2.985] expected 3.0
+tail s=0.75 rates [2.737 2.74  2.743] expected 2.75
+tail s=0.55 rates [2.544 2.546 2.547] expected 2.55
+bump rho 50 peak*rho^{2+s}=293 t_peak/rho=1.30 size at t=8rho / peak=4.2e-08 size in weight r^{1.51}: 19.6 x amplitude
+bump rho 100 peak*rho^{2+s}=264 t_peak/rho=1.25 size at t=8rho / peak=2.2e-08 size in weight r^{1.51}: 33.1 x amplitude
+bump rho 200 peak*rho^{2+s}=248 t_peak/rho=1.23 size at t=8rho / peak=1.2e-08 size in weight r^{1.51}: 56.1 x amplitude
+bump rho 400 peak*rho^{2+s}=240 t_peak/rho=1.21 size at t=8rho / peak=7.7e-09 size in weight r^{1.51}: 95.0 x amplitude

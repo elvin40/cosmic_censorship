@@ -1,0 +1,11 @@
+closed form against tensor code, max relative difference 4.898798267832077e-13
+(2, 0, 0, 0, 2) -P*qT**2*(d1 + d2)/(4*(pT + qT))
+(1, 1, 0, 1, 1) P*pT*qT*(d1 + d2)/(2*(pT + qT))
+(1, 0, 1, 0, 1) -P*qT*(d1*qT - d2*pT)/(2*(pT + qT))
+(1, 0, 0, 1, 2) P*pT*qT*(d1 + d2)/(2*(pT + qT))
+(0, 2, 0, 2, 0) -P*pT**2*(d1 + d2)/(4*(pT + qT))
+(0, 1, 1, 1, 0) P*pT*(d1*qT - d2*pT)/(2*(pT + qT))
+(0, 1, 0, 2, 1) P*pT*qT*(d1 + d2)/(2*(pT + qT))
+(0, 0, 2, 0, 0) -P*(d1*qT - d2*pT)**2/(4*(d1 + d2)*(pT + qT))
+(0, 0, 1, 1, 1) P*pT*qT*(d1 + d2)/(2*(pT + qT))
+(0, 0, 0, 2, 2) -pT*qT*(-P*d1 - P*d2 + d1*d2*pT + d1*d2*qT)/(4*(pT + qT))

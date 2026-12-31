@@ -1,0 +1,39 @@
+threshold control 480 0.02 <a> 0.3861 max|th| 0.4633 max mu 0.5328 rate per t 2.673 2.673 err 3e-03 mean a1 [3.352 1.595 2.501 3.133 2.29 ]
+threshold control 960 0.01 <a> 0.3861 max|th| 0.4634 max mu 0.5328 rate per t 2.674 2.674 err 2e-04 mean a1 [3.352 1.595 2.501 3.134 2.29 ]
+{'seed': 0.0, 'd': 0.02, 'n': 480.0, 'P': 0.5, 'A0': 0.0203, 'rate': 0.0416, 'prev': 0.0416, 'err': 0.0001, 'ratio': 1.0242}
+{'seed': 1.0, 'd': 0.02, 'n': 480.0, 'P': 1.0, 'A0': 0.0493, 'rate': 0.1069, 'prev': 0.1069, 'err': 0.0, 'ratio': 1.0834}
+{'seed': 2.0, 'd': 0.02, 'n': 480.0, 'P': 2.0, 'A0': 0.0785, 'rate': 0.1803, 'prev': 0.1803, 'err': 0.0001, 'ratio': 1.1481}
+{'seed': 3.0, 'd': 0.02, 'n': 480.0, 'P': 0.5, 'A0': 0.073, 'rate': 0.174, 'prev': 0.174, 'err': 0.0, 'ratio': 1.1918}
+{'seed': 3.0, 'd': 0.01, 'n': 480.0, 'P': 0.5, 'A0': 0.073, 'rate': 0.174, 'prev': 0.174, 'err': 0.0, 'ratio': 1.192}
+{'seed': 4.0, 'd': 0.02, 'n': 480.0, 'P': 1.0, 'A0': 0.152, 'rate': 0.5045, 'prev': 0.5045, 'err': 0.0002, 'ratio': 1.6593}
+{'seed': 5.0, 'd': 0.02, 'n': 480.0, 'P': 2.0, 'A0': 0.1813, 'rate': 0.3634, 'prev': 0.3634, 'err': 0.0001, 'ratio': 1.0023}
+{'seed': 6.0, 'd': 0.02, 'n': 480.0, 'P': 0.5, 'A0': 0.1272, 'rate': 0.3982, 'prev': 0.3982, 'err': 0.0003, 'ratio': 1.5652}
+{'seed': 7.0, 'd': 0.02, 'n': 480.0, 'P': 1.0, 'A0': 0.1953, 'rate': 1.4376, 'prev': 1.4376, 'err': 0.002, 'ratio': 3.6811}
+{'seed': 8.0, 'd': 0.02, 'n': 480.0, 'P': 2.0, 'A0': 0.3644, 'rate': 0.8024, 'prev': 0.8023, 'err': 0.0005, 'ratio': 1.101}
+{'seed': 8.0, 'd': 0.01, 'n': 480.0, 'P': 2.0, 'A0': 0.3644, 'rate': 0.8025, 'prev': 0.8024, 'err': 0.0003, 'ratio': 1.101}
+{'seed': 9.0, 'd': 0.02, 'n': 480.0, 'P': 0.5, 'A0': 0.1545, 'rate': 0.7637, 'prev': 0.7637, 'err': 0.0018, 'ratio': 2.4713}
+{'seed': 10.0, 'd': 0.02, 'n': 480.0, 'P': 1.0, 'A0': 0.3575, 'rate': 1.3927, 'prev': 1.3927, 'err': 0.0012, 'ratio': 1.9477}
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "<python>", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ~~~~^^^^^^^^^^^^^^^
+  File "<repo>/feedback/echoing/rates.py", line 14, in job
+    s,d,n=a; P,c=center_of(s,n); S=march(c,P,L=60.); a0=cone(S)['a'].mean(); r=rate2(S,a0,d); return dict(seed=s,d=d,n=n,P=P/P0,A0=a0,rate=r[0],prev=r[1],err=r[2],ratio=r[0]/2/a0)
+                                                                               ~~~~~^^^^^^^^
+  File "<repo>/feedback/echoing/rates.py", line 12, in rate2
+    l=np.log(np.array(W)); return (l[-1]-l[-3])/2/H,(l[-3]-l[-5])/2/H,err
+                                                           ~^^^^
+IndexError: index -5 is out of bounds for axis 0 with size 4
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<repo>/feedback/echoing/rates.py", line 23, in <module>
+    for r in p.imap(job,[(s,d,480) for s in range(36) for d in ((.02,.01) if s%5==3 else (.02,))]): w.writerow(r); print({k:round(float(v),4) for k,v in r.items()},flush=True)
+             ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python>", line 873, in next
+    raise value
+IndexError: index -5 is out of bounds for axis 0 with size 4

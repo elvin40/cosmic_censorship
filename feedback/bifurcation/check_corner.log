@@ -1,0 +1,11 @@
+h 0.2 r at corner 0.27981298435207336 sup|log W+ka v+kb u| 6.957371011772331
+  sup |r_v|/(e^{-ks}+(1+v)^{-2p}) 0.602782085604392  sup |r_u|/(e^{-ks}+(1+u)^{-2p}) 1.0680276876741572
+  sup of |log W+ka v+kb u| on half square / full square 6.864109548653575 6.957371011772331  sup of increment beyond the half square 0.09169193859649027
+h 0.1 r at corner 0.28101664296671997 sup|log W+ka v+kb u| 6.961233542286195
+  sup |r_v|/(e^{-ks}+(1+v)^{-2p}) 0.5987037493001448  sup |r_u|/(e^{-ks}+(1+u)^{-2p}) 1.0558146695809278
+  sup of |log W+ka v+kb u| on half square / full square 6.869231360821285 6.961233542286195  sup of increment beyond the half square 0.09122436068542328
+pulse at v= 10 size at u=L / size at u=0: 2.1962949917195482
+pulse at v= 20 size at u=L / size at u=0: 2.187889366916073
+pulse at v= 30 size at u=L / size at u=0: 2.1858803621345975
+pulse at v= 38 size at u=L / size at u=0: 2.1851606175174454
+weight inequality: no violation

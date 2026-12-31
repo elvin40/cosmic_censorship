@@ -1,0 +1,3 @@
+g(K,K) = 0.027777777777778012  (K spacelike if >0)
+signature of the algebraic form on all h: +6 -4
+(plus,minus,null) on constraint space, sign of energy density -> count: {(2, 0, 4, 1): 397, (2, 0, 4, -1): 3}

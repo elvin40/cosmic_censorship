@@ -1,0 +1,4 @@
+reduction: one field 0.22779898942920374 two equal fields*sqrt2 0.22779898491999923
+same theta^2, relative sign +,-: thresholds 400 [np.float64(1.097636895772959), np.float64(0.9637131911561302)]
+same theta^2, relative sign +,-: thresholds 800 [np.float64(1.097501879769899), np.float64(0.9636304870219963)]
+N 600 pairs 60 smallest mixture threshold factor 1.110874 seed 13 lines with more than one change 0

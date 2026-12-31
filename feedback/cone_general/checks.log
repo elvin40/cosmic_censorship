@@ -1,0 +1,24 @@
+1. exponent conditions of Theorem 2: largest s, compared with min(1,k/(1-k))
+  k=0.050 target=0.053 s(l=0,.01k,.05k,.2k)= 0.052 0.048 0.036 0.000
+  k=0.100 target=0.111 s(l=0,.01k,.05k,.2k)= 0.110 0.102 0.073 0.000
+  k=0.200 target=0.250 s(l=0,.01k,.05k,.2k)= 0.249 0.229 0.155 0.000
+  k=0.386 target=0.629 s(l=0,.01k,.05k,.2k)= 0.626 0.556 0.334 0.000
+  k=0.450 target=0.818 s(l=0,.01k,.05k,.2k)= 0.815 0.710 0.406 0.000
+  k=0.600 target=1.000 s(l=0,.01k,.05k,.2k)= 1.000 1.000 0.599 0.000
+  k=0.800 target=1.000 s(l=0,.01k,.05k,.2k)= 1.000 1.000 0.933 0.000
+2. one leg with bounded data: k/2 (relative sources) and k/(3+k) (sources of size 1)
+  k=0.1: 0.0495 vs 0.0500;  0.0320 vs 0.0323
+  k=0.386: 0.1925 vs 0.1930;  0.1130 vs 0.1140
+  k=0.7: 0.3495 vs 0.3500;  0.1880 vs 0.1892
+3. plane-symmetric cone: series against Bessel form, and growth exponent of the focusing
+  series = Gamma(s+1) z^(-s/2) J_s(2 sqrt z): ok
+  k=0.3 m=0.0 threshold +0.429 | s=0.58: rate -0.300 (formula -0.300) | s=0.33: rate +0.200 (formula +0.200)
+  k=0.3 m=0.2 threshold +0.222 | s=0.37: rate -0.337 (formula -0.386) | s=0.12: rate +0.329 (formula +0.257)
+  k=0.2 m=0.3 threshold +0.045 | s=0.20: rate -0.430 (formula -0.413) | s=0.00: rate +0.128 (formula +0.125)
+  k=0.16 m=0.4 threshold -0.032 | s=0.15: rate -0.541 (formula -0.538) | s=0.00: rate -0.105 (formula -0.095)
+  k=0.0625 m=0.25 threshold -0.053 | s=0.15: rate -0.537 (formula -0.513) | s=0.00: rate -0.126 (formula -0.133)
+4. vacuum self-similar cone, axisymmetric: div b = P(theta) - 2k, mean P = 2k
+  sin^2                  rate of b at the pole / k = -1.000; expanding circles (theta, d/k): [(np.float64(1.571), np.float64(1.0))]  formal exponent/k (small k) = [np.float64(0.5)]
+  sin^4                  rate of b at the pole / k = -1.000; expanding circles (theta, d/k): [(np.float64(1.571), np.float64(1.75))]  formal exponent/k (small k) = [np.float64(0.125)]
+  sin^8                  rate of b at the pole / k = -1.000; expanding circles (theta, d/k): [(np.float64(1.571), np.float64(2.922))]  formal exponent/k (small k) = [np.float64(-0.461)]
+  plateau, cut-off 0.1   rate of b at the pole / k = -1.000; expanding circles (theta, d/k): [(np.float64(1.571), np.float64(0.029))]  formal exponent/k (small k) = [np.float64(0.986)]

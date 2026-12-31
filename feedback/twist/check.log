@@ -1,0 +1,14 @@
+F_trth closed: True F_t,r at axis finite: 4
+Schwarzschild, rotational Ehlers mode: linearized Ricci =0: True
+delta R_ab on Einstein-scalar Kasner =0: True ; Ric_ij background 0: [0, 0, 0]
+v=t^{-4b}: 0  omega=rho^4: 0  box log lam: 0
+identities: 0 0
+quadratic mode: 0  rate= 2*p1 + 2*p2 - 2 = -2p3
+ratio rate/(1-m): 4*u
+b 0.2 x1/b 6.219820194 (R0-|xperp|)/x1^4 0.001023944756
+b 0.1 x1/b 6.287319477 (R0-|xperp|)/x1^4 0.001002273979
+b 0.05 x1/b 6.304194474 (R0-|xperp|)/x1^4 0.0009969273825
+b 0.025 x1/b 6.308413224 (R0-|xperp|)/x1^4 0.0009955951816
+(7,1,1)/9 k^2= 0.3704 equator m 0.6 half sigma^2 0.09 NEC residual m-m^2-half sigma^2 0.15 top twist rate -1.5556 subcritical max 0.7778
+(.3,.35,.35) k^2= 0.665 equator m 0.7593 half sigma^2 0.000343 NEC residual m-m^2-half sigma^2 0.182442 top twist rate -0.6 subcritical max 0.4
+(-1,2,2)/3 k^2= 0.0 equator m 0.9 half sigma^2 0.09 NEC residual m-m^2-half sigma^2 0.0 top twist rate 0.6667 subcritical max 1.6667

@@ -1,0 +1,81 @@
+m=0 against massless code, max difference K,h: 2.4e-03 8.4e-04
+
+m=0 pairs 59, midpoint not regular 0
+  -r                 worst -min/max 3.6e-11, relative to increment 6.8e-12, pairs above 1e-3: 0
+  1-lam              worst -min/max 7.8e-12, relative to increment 1.1e-10, pairs above 1e-3: 0
+  sqrt(1-lam)        worst -min/max 5.9e-05, relative to increment 2.2e-04, pairs above 1e-3: 0
+  sqrt(v-y-r)        worst -min/max 1.2e-04, relative to increment 1.7e-04, pairs above 1e-3: 0
+  K                  worst -min/max 5.1e-12, relative to increment 7.3e-11, pairs above 1e-3: 0
+  K-log om           worst -min/max 3.6e-11, relative to increment 3.9e-10, pairs above 1e-3: 0
+  K+L                worst -min/max 3.2e-12, relative to increment 3.5e-11, pairs above 1e-3: 0
+  K+log gbar         worst -min/max 4.0e-11, relative to increment 4.1e-10, pairs above 1e-3: 0
+  -log(r-M)          worst -min/max 3.0e-11, relative to increment 5.4e-12, pairs above 1e-3: 0
+  K(V,V)             worst -min/max 1.4e-11, relative to increment 1.2e-10, pairs above 1e-3: 0
+  -lam(V,V)          worst -min/max 1.4e-11, relative to increment 1.5e-10, pairs above 1e-3: 0
+  sqrt(1-lam(V,V))   worst -min/max 1.5e-04, relative to increment 1.5e-04, pairs above 1e-3: 0
+  interp lam(V,V)    worst -min/max 2.3e-02, relative to increment 0.0e+00, pairs above 1e-3: 2
+  interp r(.5,1)     worst -min/max 0.0e+00, relative to increment 0.0e+00, pairs above 1e-3: 0
+
+m=2 pairs 59, midpoint not regular 0
+  -r                 worst -min/max 1.0e+00, relative to increment 1.0e+00, pairs above 1e-3: 27
+  1-lam              worst -min/max 1.0e+00, relative to increment 1.0e+00, pairs above 1e-3: 34
+  sqrt(1-lam)        worst -min/max 1.0e+00, relative to increment 1.0e+00, pairs above 1e-3: 41
+  sqrt(v-y-r)        worst -min/max 1.0e+00, relative to increment 1.0e+00, pairs above 1e-3: 37
+  K                  worst -min/max 1.0e+00, relative to increment 1.0e+00, pairs above 1e-3: 34
+  K-log om           worst -min/max 7.5e-01, relative to increment 1.0e+00, pairs above 1e-3: 24
+  K+L                worst -min/max 5.3e-01, relative to increment 1.0e+00, pairs above 1e-3: 24
+  K+log gbar         worst -min/max 1.0e+00, relative to increment 1.0e+00, pairs above 1e-3: 33
+  -log(r-M)          worst -min/max 7.2e-01, relative to increment 1.0e+00, pairs above 1e-3: 24
+  K(V,V)             worst -min/max 1.0e+00, relative to increment 1.0e+00, pairs above 1e-3: 26
+  -lam(V,V)          worst -min/max 1.0e+00, relative to increment 1.0e+00, pairs above 1e-3: 26
+  sqrt(1-lam(V,V))   worst -min/max 1.0e+00, relative to increment 1.0e+00, pairs above 1e-3: 34
+  interp lam(V,V)    worst -min/max 5.9e-01, relative to increment 0.0e+00, pairs above 1e-3: 24
+  interp r(.5,1)     worst -min/max 7.7e-01, relative to increment 0.0e+00, pairs above 1e-3: 15
+
+m=5 pairs 60, midpoint not regular 0
+  -r                 worst -min/max 1.0e+00, relative to increment 1.0e+00, pairs above 1e-3: 51
+  1-lam              worst -min/max 1.0e+00, relative to increment 1.0e+00, pairs above 1e-3: 55
+  sqrt(1-lam)        worst -min/max 1.0e+00, relative to increment 1.0e+00, pairs above 1e-3: 52
+  sqrt(v-y-r)        worst -min/max 1.0e+00, relative to increment 1.0e+00, pairs above 1e-3: 45
+  K                  worst -min/max 1.0e+00, relative to increment 1.0e+00, pairs above 1e-3: 53
+  K-log om           worst -min/max 5.9e-01, relative to increment 1.0e+00, pairs above 1e-3: 41
+  K+L                worst -min/max 1.0e+00, relative to increment 1.0e+00, pairs above 1e-3: 43
+  K+log gbar         worst -min/max 1.0e+00, relative to increment 1.0e+00, pairs above 1e-3: 55
+  -log(r-M)          worst -min/max 5.6e-01, relative to increment 1.0e+00, pairs above 1e-3: 41
+  K(V,V)             worst -min/max 1.0e+00, relative to increment 1.0e+00, pairs above 1e-3: 43
+  -lam(V,V)          worst -min/max 1.0e+00, relative to increment 1.0e+00, pairs above 1e-3: 45
+  sqrt(1-lam(V,V))   worst -min/max 1.0e+00, relative to increment 1.0e+00, pairs above 1e-3: 41
+  interp lam(V,V)    worst -min/max 1.0e+00, relative to increment 0.0e+00, pairs above 1e-3: 42
+  interp r(.5,1)     worst -min/max 9.8e-01, relative to increment 0.0e+00, pairs above 1e-3: 29
+
+m=10 pairs 59, midpoint not regular 0
+  -r                 worst -min/max 1.0e+00, relative to increment 1.0e+00, pairs above 1e-3: 57
+  1-lam              worst -min/max 1.0e+00, relative to increment 1.0e+00, pairs above 1e-3: 58
+  sqrt(1-lam)        worst -min/max 1.0e+00, relative to increment 1.0e+00, pairs above 1e-3: 51
+  sqrt(v-y-r)        worst -min/max 1.0e+00, relative to increment 1.0e+00, pairs above 1e-3: 41
+  K                  worst -min/max 1.0e+00, relative to increment 1.0e+00, pairs above 1e-3: 57
+  K-log om           worst -min/max 2.9e-01, relative to increment 1.0e+00, pairs above 1e-3: 53
+  K+L                worst -min/max 1.0e+00, relative to increment 1.0e+00, pairs above 1e-3: 54
+  K+log gbar         worst -min/max 1.0e+00, relative to increment 1.0e+00, pairs above 1e-3: 59
+  -log(r-M)          worst -min/max 2.7e-01, relative to increment 1.0e+00, pairs above 1e-3: 51
+  K(V,V)             worst -min/max 1.0e+00, relative to increment 1.0e+00, pairs above 1e-3: 53
+  -lam(V,V)          worst -min/max 1.0e+00, relative to increment 1.0e+00, pairs above 1e-3: 53
+  sqrt(1-lam(V,V))   worst -min/max 1.0e+00, relative to increment 1.0e+00, pairs above 1e-3: 40
+  interp lam(V,V)    worst -min/max 9.9e-01, relative to increment 0.0e+00, pairs above 1e-3: 47
+  interp r(.5,1)     worst -min/max 1.0e+00, relative to increment 0.0e+00, pairs above 1e-3: 42
+
+m=20 pairs 58, midpoint not regular 0
+  -r                 worst -min/max 1.0e+00, relative to increment 1.0e+00, pairs above 1e-3: 58
+  1-lam              worst -min/max 1.0e+00, relative to increment 1.0e+00, pairs above 1e-3: 58
+  sqrt(1-lam)        worst -min/max 1.0e+00, relative to increment 1.0e+00, pairs above 1e-3: 38
+  sqrt(v-y-r)        worst -min/max 1.0e+00, relative to increment 1.0e+00, pairs above 1e-3: 20
+  K                  worst -min/max 1.0e+00, relative to increment 1.0e+00, pairs above 1e-3: 58
+  K-log om           worst -min/max 5.1e-01, relative to increment 1.0e+00, pairs above 1e-3: 50
+  K+L                worst -min/max 1.0e+00, relative to increment 1.0e+00, pairs above 1e-3: 58
+  K+log gbar         worst -min/max 1.0e+00, relative to increment 1.0e+00, pairs above 1e-3: 58
+  -log(r-M)          worst -min/max 2.9e-01, relative to increment 1.0e+00, pairs above 1e-3: 50
+  K(V,V)             worst -min/max 1.0e+00, relative to increment 1.0e+00, pairs above 1e-3: 58
+  -lam(V,V)          worst -min/max 1.0e+00, relative to increment 1.0e+00, pairs above 1e-3: 58
+  sqrt(1-lam(V,V))   worst -min/max 1.0e+00, relative to increment 1.0e+00, pairs above 1e-3: 21
+  interp lam(V,V)    worst -min/max 9.8e-01, relative to increment 0.0e+00, pairs above 1e-3: 55
+  interp r(.5,1)     worst -min/max 1.0e+00, relative to increment 0.0e+00, pairs above 1e-3: 52

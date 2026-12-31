@@ -1,0 +1,8 @@
+j 1 Ricci 0.0e+00 linearized 0.0e+00 | wrong mode 9.31e-02 | c=1.333333 rate 2c-2=0.666667
+j 2 Ricci 1.3e-172 linearized 1.3e-175 | wrong mode 2.31e-02 | c=1.379796 rate 2c-2=0.759592
+j 3 Ricci 1.7e-170 linearized 7.9e-177 | wrong mode 3.02e-03 | c=1.392281 rate 2c-2=0.784562
+a>0, j=2: Ricci 1.3e-172, c=-0.579796 (<0: x expands, no compact section)
+echo frequency 0.5 |coefficient of (1-z)^(1/2+iw)| = 0.2702
+echo frequency 1.8237 |coefficient of (1-z)^(1/2+iw)| = 0.2015
+echo frequency 5 |coefficient of (1-z)^(1/2+iw)| = 0.1255
+Kasner (p1,p2,p2), v=t^(-4p2): (t r^5 t^(4p2) v_t)_t = 0  kappa=4p2-2 = -2*p1  vacuum: 2/3  (7,1,1)/9: -14/9

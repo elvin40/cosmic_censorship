@@ -1,0 +1,5 @@
+all xi 438340 min l 0.0200 min rate 0.7271 share below 0.789: 2.3e-04
+near center 438340 min l 0.5942 min rate 3.8949 share below 0.789: 0.0e+00
+near cone 438340 min l 0.0200 min rate 0.7877 share below 0.789: 6.8e-04
+dense grid 3432528 min l 0.0200 min rate 0.6386 at tau 5.847 xi 0.9400 w 3183; share below 0.789 2.8e-04
+refined min rate 0.6359, min l 0.0201; k=3: p>=1.590, lambda<=0.024; rate needed for lambda<0: 0.6516

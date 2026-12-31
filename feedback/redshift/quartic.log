@@ -1,0 +1,13 @@
+201 K2 3.992858 K4 35.640685 ratio 2.2355
+401 K2 3.992725 K4 35.632815 ratio 2.2352
+801 K2 3.992678 K4 35.627886 ratio 2.2349
+evolution: K2 3.988709 K4 38.658315
+modes 4 seed 0 min K4/K2^2 = 1.1972 finer [1.1961 1.1958]
+modes 4 seed 1 min K4/K2^2 = 1.1972 finer [1.1961 1.1958]
+modes 4 seed 2 min K4/K2^2 = 1.1972 finer [1.1961 1.1958]
+modes 8 seed 0 min K4/K2^2 = 1.0612 finer [1.058  1.0572]
+modes 8 seed 1 min K4/K2^2 = 1.0612 finer [1.058  1.0572]
+modes 8 seed 2 min K4/K2^2 = 1.0612 finer [1.058  1.0572]
+modes 14 seed 0 min K4/K2^2 = 1.0117 finer [1.0018 0.9994]
+modes 14 seed 1 min K4/K2^2 = 1.0408 finer [1.0356 1.0343]
+modes 14 seed 2 min K4/K2^2 = 1.0117 finer [1.0018 0.9994]

@@ -1,0 +1,6 @@
+ramps 201 W: coefficient of a^3 b -1.47305e-03
+ramps 401 W: coefficient of a^3 b -1.47164e-03
+ramps 801 W: coefficient of a^3 b -1.47128e-03
+tanh 201 W: coefficient of a^3 b -1.99430e-04
+tanh 401 W: coefficient of a^3 b -1.99299e-04
+tanh 801 W: coefficient of a^3 b -1.99267e-04

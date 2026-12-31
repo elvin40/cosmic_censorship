@@ -1,0 +1,21 @@
+--- 1. F(eps,c)
+D*H at p_sigma=0 equals |p_x-p_r W|^2-4F p_r^2, sign 1 : True
+D*H at p_sigma=0 equals |p_x-p_r W|^2-4F p_r^2, sign -1 : False
+1 c/c*=0.000 Re mu [-0. -0.  1.  1.] formula 1/2+- [0.5 0.5] kappa=1/3+1/(3Re mu): 0.6667 k*=7.5 ray in 4d metric (sign,rel.err,H): (1, np.float64(2.3972376895576365e-10), np.float64(3.34127170376064e-11))
+1 c/c*=0.424 Re mu [0.03859 0.03859 0.96141 0.96141] formula 1/2+- [0.46141 0.46141] kappa=1/3+1/(3Re mu): 0.6800 k*=7.9 ray in 4d metric (sign,rel.err,H): (1, np.float64(2.380517777416366e-10), np.float64(2.187719450041925e-11))
+1 c/c*=0.900 Re mu [0.25765 0.25765 0.74235 0.74235] formula 1/2+- [0.24235 0.24235] kappa=1/3+1/(3Re mu): 0.7824 k*=12.3 ray in 4d metric (sign,rel.err,H): (1, np.float64(3.750379355349425e-11), np.float64(7.366107723782989e-12))
+1 c/c*=0.999 Re mu [0.4742 0.4742 0.5258 0.5258] formula 1/2+- [0.0258 0.0258] kappa=1/3+1/(3Re mu): 0.9673 k*=90.2 ray in 4d metric (sign,rel.err,H): (1, np.float64(2.1497607973203305e-11), np.float64(7.591871575840514e-11))
+1 c/c*=1.050 Re mu [0.5 0.5 0.5 0.5] -> roots on Re mu=1/2
+0.3 c/c*=0.500 Re mu [0.02332 0.02332 0.97668 0.97668] formula 1/2+- [0.47668 0.47668] kappa=1/3+1/(3Re mu): 0.6746 k*=7.7 ray in 4d metric (sign,rel.err,H): (1, np.float64(4.4681680839506096e-11), np.float64(2.2139429178835712e-11))
+0.3 c/c*=0.950 Re mu [-0.02887  0.29926  0.70074  1.02887] formula 1/2+- [0.20074 0.52887] kappa=1/3+1/(3Re mu): 0.8090 k*=14.2 ray in 4d metric (sign,rel.err,H): (1, np.float64(7.852909744087461e-10), np.float64(8.020087371995999e-11))
+2 c/c*=0.600 Re mu [0.09561 0.09561 0.90439 0.90439] formula 1/2+- [0.40439 0.40439] kappa=1/3+1/(3Re mu): 0.7019 k*=8.6 ray in 4d metric (sign,rel.err,H): (1, np.float64(3.385840533441856e-11), np.float64(5.7956417442994734e-12))
+5 c/c*=0.900 Re mu [0.28117 0.28117 0.71883 0.71883] formula 1/2+- [0.21883 0.21883] kappa=1/3+1/(3Re mu): 0.7970 k*=13.3 ray in 4d metric (sign,rel.err,H): (1, np.float64(4.44249672368904e-11), np.float64(1.780170455489838e-11))
+--- 2. Weyl: rods on a<|z|<a+2m, m=1; axis |z|<a regular; ring at z=0
+a=1.00 []
+a=0.50 [(1.0915, 'V_rr/V_zz=-1.000003'), (2.6617, 'V_rr/V_zz=-0.999999')]
+a=0.30 [(0.5611, 'V_rr/V_zz=-1.000002'), (3.0949, 'V_rr/V_zz=-1.000001')]
+a=0.20 [(0.3587, 'V_rr/V_zz=-1.000001'), (3.2414, 'V_rr/V_zz=-1.000001')]
+a=0.10 [(0.1748, 'V_rr/V_zz=-1.000001'), (3.3624, 'V_rr/V_zz=-1.000001')]
+a=0.05 [(0.0868, 'V_rr/V_zz=-1.000001'), (3.4154, 'V_rr/V_zz=-1.000001')]
+--- 3. y"=(1/4-S)y, tr S=0: sum of positive exponents over disconjugate samples
+disconjugate 1745 of 3000; largest nu1+nu2 = 1.00000; violations of <=1: 0

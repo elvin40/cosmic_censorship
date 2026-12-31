@@ -1,0 +1,6 @@
+g0 = 0.00016255013095268692 at t 0.63  1500->6000 cells 0.00016287633349017325
+linear universal g0: all s/s* >= 52.81  (M) holds on []
+pulse universal g0: all s/s* >= 73.77  (M) holds on [(4.651, 79.4)]
+pair universal g0: all s/s* >= 87.52  (M) holds on [(6.438, 92.1)]
+packet universal g0: all s/s* >= 109.8  (M) holds on [(17.076, 116.6)]
+step universal g0: all s/s* >= 65.64  (M) holds on [(2.898, 70.6)]

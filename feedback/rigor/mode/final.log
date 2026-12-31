@@ -1,0 +1,8 @@
+K2 19.967  background error b 4.338e-13 b0 3.505e-26  |h| 624.269  r0 2.7501e-13  beta 5174.2  Y 1.423e-09  radius R 2.846e-09
+constraint system: beta 178.45, perturbation 1.239e-05 < 1
+s 0.7331796596837792 +- 2.85e-9 
+multiplier z 100.1534655640521 +- 1.79e-6 
+rate 2.674077669608419 +- 1.04e-8 
+gamma=1/rate 0.3739607160125741 +- 1.45e-9 
+kappa z = exp(2 pi (s-mu)) [34.78545 +/- 3.98e-6]  largest gauge multiplier exp(2 pi mu) [2.87917721944 +/- 1.61e-12]
+|h_true - h| <= 2.846e-09 with Re(w4)_{1,0}=1, so h_true is not 0

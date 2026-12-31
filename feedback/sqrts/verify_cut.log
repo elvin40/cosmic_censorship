@@ -1,0 +1,6 @@
+moment matrix and flow: ok
+identity D : exact
+identity A : exact
+identity B : exact
+all Gram matrices positive definite, smallest pivot 0.008253070404346662
+v2 = 489834367*p**2/2147483648

@@ -1,0 +1,3 @@
+M 1.6 12 20 amax 10.24 it 0 c -0.1866 test min -47323.4386, 1% quantile -3.921 at [0.43, 10.14, -2.03, 2.03] |coef| 1000000
+M 1.6 12 20 amax 10.24 it 1 c -0.2177 test min -195.3598, 1% quantile -0.321 at [1.6, 5.81, -3.2, 3.2] |coef| 1000000
+failed (HiGHS Status 4: Solve error)

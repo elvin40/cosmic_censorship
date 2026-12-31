@@ -1,0 +1,12 @@
+flat: C^0 size ~ l^0.996 (expected 1)
+flat: C^1 size ~ l^-0.002 (expected 0)
+flat: C^2 size ~ l^-1.003 (expected -1)
+flat: C^3 size ~ l^-2.002 (expected -2)
+eternal bounded solution: w^(A/W); so uniqueness needs order M > A/W and this is sharp in the model
+echoing 1: metric C^k pulse small iff k < 1.629; exterior rigidity needs sigma > 1.129
+echoing 2: metric C^k pulse small iff k < 2.950; exterior rigidity needs sigma > 2.450
+echoing 3: metric C^k pulse small iff k < 4.310; exterior rigidity needs sigma > 3.810
+echoing 4: metric C^k pulse small iff k < 5.714; exterior rigidity needs sigma > 5.214
+echoing 5: metric C^k pulse small iff k < 7.092; exterior rigidity needs sigma > 6.592
+hedgehog, kappa=0: metric C^k pulse small iff k < 1.000; exterior rigidity needs sigma > 0.500
+fixed nonrotating vacuum generator (upper bound): metric C^k pulse small iff k < 1.000; exterior rigidity needs sigma > 0.500

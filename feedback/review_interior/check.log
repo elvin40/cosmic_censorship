@@ -1,0 +1,7 @@
+ball arithmetic: grid min 0.1093676282526877 grid loss [0.0207962 +/- 2.35e-8] reference [3.55e-7 +/- 6.50e-11] => j >= 0.08857104983762332
+formula (3.1) against differentiation of log R: max error 1.1e-04
+Weyl component w: min 0.508 max 1.150 median |w| 0.990
+3 scalar -0.535 system 0.238
+4 scalar -1.148 system -0.376
+5 scalar -1.762 system -0.990
+threshold k: scalar 2.129 system 3.387

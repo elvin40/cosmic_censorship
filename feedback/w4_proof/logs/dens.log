@@ -1,0 +1,2 @@
+check 127.83037499170993 127.83037499164048
+min 0.4066705064104568 {'PS': np.float64(0.27), 'EbEb': np.float64(0.271), '-EbG': np.float64(-0.212), 'EbM': np.float64(0.081), 'GM': np.float64(1.193), '-G2/2': np.float64(-0.998), 'a2P2': np.float64(0.039), '-2aPJB': np.float64(-0.237)}

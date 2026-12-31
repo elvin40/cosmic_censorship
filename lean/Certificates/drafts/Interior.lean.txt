@@ -1,0 +1,261 @@
+import Certificates.CutCone
+import Certificates.Main
+
+/-! # Fourth-order positivity at interior labels (SQRTS.md Theorem 1)
+
+First for the last ray `v = 1` and every cone `0 < Y < 1`. -/
+
+open MeasureTheory Set Filter Topology intervalIntegral
+
+namespace Certificates
+
+variable {h : ℝ → ℝ} {L : ℝ}
+
+/-- `½ ∫₀^Y P₀(u)² (1−u)⁻² du`, the lower bound. -/
+noncomputable def lowY (h : ℝ → ℝ) (Y : ℝ) : ℝ := 1 / 2 * ∫ u in Ioo (0 : ℝ) Y, P₀ h u ^ 2 / (1 - u) ^ 2
+
+theorem labels_image {Y : ℝ} (h1 : Y < 1) :
+    (fun x : ℝ => 1 - (1 + x)⁻¹) '' Ioo 0 ((1 - Y)⁻¹ - 1) = Ioo 0 Y ∨ Y ≤ 0 := by
+  rcases le_or_gt Y 0 with h | h0
+  · exact Or.inr h
+  · left
+    have p : 0 < (1 - Y)⁻¹ - 1 := by
+      have : 0 < 1 - Y := by linarith
+      rw [sub_pos, one_lt_inv₀ this]; linarith
+    have := label_image' one_pos p
+    rw [this]; congr 1
+    · norm_num
+    · rw [show 1 + ((1 - Y)⁻¹ - 1) = (1 - Y)⁻¹ by ring, inv_inv]; ring
+
+/-- The integral over the cones before `Y`, sorted by sources. -/
+theorem swap_Y (D : Data h L) {Y : ℝ} (h0 : 0 < Y) (h1 : Y < 1) :
+    IntegrableOn (fun u => (∫ y in Ioo u Y, F h h u y) + T1 h h u) (Ioo 0 Y) ∧
+    ∫ y in Ioo (0 : ℝ) Y, kP h h y = ∫ u in Ioo (0 : ℝ) Y, ((∫ y in Ioo u Y, F h h u y) + T1 h h u) := by
+  have hc := D.cont
+  have hL := D.L_nonneg
+  let g : ℝ × ℝ → ℝ := fun p => if p.2 < Y then F h h p.1 p.2 else 0
+  have mg : Measurable g := Measurable.ite (measurableSet_lt measurable_snd measurable_const) (meas_F hc hc)
+    measurable_const
+  have bg : ∀ u y, 0 < u → u < y → y < 1 → |g (u, y)| ≤ 6 * L ^ 4 := fun u y hu huy hy => by
+    by_cases c : y < Y
+    · rw [show g (u, y) = F h h u y from if_pos c]; exact D.F_le D hu.le huy hy
+    · rw [show g (u, y) = 0 from if_neg c, abs_zero]; positivity
+  obtain ⟨-, e⟩ := swap_tri mg bg
+  have sub : Ioo (0 : ℝ) Y ⊆ Ioo 0 1 := Ioo_subset_Ioo_right h1.le
+  have l1 : ∫ y in Ioo (0 : ℝ) 1, ∫ u in Ioo 0 y, g (u, y) = ∫ y in Ioo (0 : ℝ) Y, ∫ u in Ioo 0 y, F h h u y := by
+    symm
+    refine setIntegral_eq_of_subset_of_forall_diff_eq_zero measurableSet_Ioo sub ?_ |>.symm.trans ?_ |>.symm
+    · intro y hy
+      have : ¬ y < Y := fun c => hy.2 ⟨hy.1.1, c⟩
+      have z : ∀ u, g (u, y) = 0 := fun u => if_neg this
+      simp only [z, MeasureTheory.integral_zero]
+    · refine setIntegral_congr_fun measurableSet_Ioo fun y hy => ?_
+      have z : ∀ u, g (u, y) = F h h u y := fun u => if_pos hy.2
+      simp only [z]
+  have l2 : ∫ u in Ioo (0 : ℝ) 1, ∫ y in Ioo u 1, g (u, y) = ∫ u in Ioo (0 : ℝ) Y, ∫ y in Ioo u Y, F h h u y := by
+    have z1 : ∀ u ∈ Ioo (0 : ℝ) 1 \ Ioo 0 Y, ∫ y in Ioo u 1, g (u, y) = 0 := fun u hu => by
+      have hu' : Y ≤ u := not_lt.1 fun c => hu.2 ⟨hu.1.1, c⟩
+      refine setIntegral_eq_zero_of_forall_eq_zero fun y hy => if_neg ?_
+      have : u < y := hy.1
+      show ¬ y < Y
+      linarith
+    rw [setIntegral_eq_of_subset_of_forall_diff_eq_zero measurableSet_Ioo sub z1]
+    refine setIntegral_congr_fun measurableSet_Ioo fun u hu => ?_
+    have z2 : ∀ y ∈ Ioo u 1 \ Ioo u Y, g (u, y) = 0 := fun y hy => if_neg fun c => hy.2 ⟨hy.1.1, c⟩
+    dsimp only
+    rw [setIntegral_eq_of_subset_of_forall_diff_eq_zero measurableSet_Ioo (Ioo_subset_Ioo_right h1.le) z2]
+    exact setIntegral_congr_fun measurableSet_Ioo fun y hy => if_pos hy.2
+  rw [l1, l2] at e
+  have i2 : IntegrableOn (T1 h h) (Ioo 0 Y) := bdd_int (meas_T1 hc hc) fun y hy => D.T1_le D hy.1.le (hy.2.trans h1)
+  have i3 : IntegrableOn (fun u => ∫ y in Ioo u Y, F h h u y) (Ioo 0 Y) := by
+    have m : Measurable fun u => ∫ y in u..Y, F h h u y := meas_param (meas_F hc hc) measurable_id measurable_const
+    have b := bdd_int (a := 0) (b := Y) (k := 6 * L ^ 4) m fun u hu => by
+      have := sup_bd (k := 6 * L ^ 4) hu.2.le fun y hy hyY => D.F_le D hu.1.le hy (hyY.trans_lt h1)
+      exact this.trans (mul_le_of_le_one_right (by positivity) (by linarith [hu.1]))
+    exact b.congr_fun (fun u hu => to_Ioo hu.2.le) measurableSet_Ioo
+  have i1 : IntegrableOn (fun y => ∫ u in Ioo 0 y, F h h u y) (Ioo 0 Y) := by
+    have a := (kP_int D D).mono_set sub
+    refine (a.sub i2).congr_fun (fun y hy => ?_) measurableSet_Ioo
+    have := sorted D D hy.1 (hy.2.trans h1)
+    simp only [Pi.sub_apply]; rw [this]; ring
+  refine ⟨i3.add i2, ?_⟩
+  have a1 := MeasureTheory.integral_add i3 i2
+  have a2 := MeasureTheory.integral_add i1 i2
+  rw [a1, ← e, ← a2]
+  exact setIntegral_congr_fun measurableSet_Ioo fun y hy => sorted D D hy.1 (hy.2.trans h1)
+
+/-- **SQRTS.md Theorem 1, functional form**, on the last ray. -/
+theorem cut_positivity (D : Data h L) {Y : ℝ} (h0 : 0 < Y) (h1 : Y < 1) :
+    lowY h Y ≤ (∫ y in Ioo (0 : ℝ) Y, kP h h y) - k₂ h Y 1 ^ 2 / 2 := by
+  have hL := D.L_nonneg
+  have hc := D.cont
+  have hA := D.admissible
+  have p1 : 0 < 1 - Y := by linarith
+  set X := (1 - Y)⁻¹ - 1 with hX
+  have X0 : 0 < X := by rw [hX, sub_pos, one_lt_inv₀ p1]; linarith
+  have im : (fun x : ℝ => 1 - (1 + x)⁻¹) '' Ioo 0 X = Ioo 0 Y := by
+    rcases labels_image h1 with h | h
+    · exact h
+    · linarith
+  have hS : Ioo (0 : ℝ) X ⊆ Ici 0 := fun x hx => hx.1.le
+  set g := toG h with hg
+  have pT := T_profile hA
+  have cT := pT.cont
+  have ii : ∀ {f : ℝ → ℝ} (a b : ℝ), Continuous f → IntervalIntegrable f volume a b := fun a b hf =>
+    hf.intervalIntegrable _ _
+  have io : ∀ {f : ℝ → ℝ}, Continuous f → IntegrableOn f (Ioo 0 X) := fun hf =>
+    (intervalIntegrable_iff_integrableOn_Ioo_of_le X0.le).1 (ii 0 X hf)
+  -- facts on the cone `1 + x`
+  have cE : ∀ x ∈ Ioo 0 X, E (cone g (1 + x)) = T g x := fun x hx => T_eq hA hx.1
+  have cP : ∀ x ∈ Ioo 0 X, P₀ h (1 - (1 + x)⁻¹) = T g x := fun x hx => by
+    rw [← cE x hx, E_eq_P₀ D (by linarith [hx.1])]
+  -- the sum over the cones
+  obtain ⟨iS, eS⟩ := swap_Y D h0 h1
+  let Φ₀ : ℝ → ℝ := fun x => (∫ t in (0 : ℝ)..(X - x), kern (cone g (1 + x)) (cone g (1 + x)) (1 + x) t)
+    + ∫ t in Ioi (0 : ℝ), selfPart (cone g (1 + x)) (cone g (1 + x)) (1 + x) t
+  have conv : ∀ x ∈ Ioo 0 X, 1 / (1 + x) ^ 2 * ((∫ y in Ioo (1 - (1 + x)⁻¹) Y, F h h (1 - (1 + x)⁻¹) y)
+      + T1 h h (1 - (1 + x)⁻¹)) = Φ₀ x := fun x hx => by
+    have a1 : 1 < 1 + x := by linarith [hx.1]
+    have a0 : 0 < 1 + x := by linarith
+    have dx : 0 < X - x := by linarith [hx.2]
+    obtain ⟨Fk, T1k, -, -⟩ := per_cone_parts D D a1
+    have im' := label_image' a0 dx
+    have eY : 1 - (1 + x + (X - x))⁻¹ = Y := by
+      rw [show 1 + x + (X - x) = (1 - Y)⁻¹ by rw [hX]; ring, inv_inv]; ring
+    rw [eY] at im'
+    have e1 : ∫ y in Ioo (1 - (1 + x)⁻¹) Y, F h h (1 - (1 + x)⁻¹) y
+        = (1 + x) ^ 2 * ∫ t in (0 : ℝ)..(X - x), kern (cone g (1 + x)) (cone g (1 + x)) (1 + x) t := by
+      rw [← im', cv measurableSet_Ioo (fun t ht => ht.1.le) a0, to_Ioo dx.le, ← MeasureTheory.integral_const_mul]
+      exact setIntegral_congr_fun measurableSet_Ioo fun t ht => Fk t ht.1
+    rw [e1, T1k]; simp only [Φ₀]; field_simp
+  have iΦ : IntegrableOn Φ₀ (Ioo 0 X) := by
+    rw [← im] at iS
+    exact (cv_int measurableSet_Ioo hS one_pos iS).congr_fun conv measurableSet_Ioo
+  have eΦ : ∫ y in Ioo (0 : ℝ) Y, kP h h y = ∫ x in Ioo 0 X, Φ₀ x := by
+    rw [eS, ← im, cv measurableSet_Ioo hS one_pos]
+    exact setIntegral_congr_fun measurableSet_Ioo conv
+  -- `k₂(Y,1) = ∫ T`
+  have eQ : k₂ h Y 1 = ∫ x in (0 : ℝ)..X, T g x := by
+    unfold k₂
+    rw [to_Ioo h0.le, to_Ioo X0.le, ← im, cv measurableSet_Ioo hS one_pos]
+    refine setIntegral_congr_fun measurableSet_Ioo fun x hx => ?_
+    have n : 1 + x ≠ 0 := by linarith [hx.1]
+    have : q h (1 - (1 + x)⁻¹) 1 = P₀ h (1 - (1 + x)⁻¹) / (1 - (1 - (1 + x)⁻¹)) ^ 2 := rfl
+    dsimp only
+    rw [this, cP x hx, show 1 - (1 - (1 + x)⁻¹) = (1 + x)⁻¹ by ring]; field_simp
+  have eLow : lowY h Y = 1 / 2 * ∫ x in (0 : ℝ)..X, T g x ^ 2 := by
+    unfold lowY
+    rw [to_Ioo X0.le, ← im, cv measurableSet_Ioo hS one_pos]
+    congr 1
+    refine setIntegral_congr_fun measurableSet_Ioo fun x hx => ?_
+    have n : 1 + x ≠ 0 := by linarith [hx.1]
+    dsimp only
+    rw [cP x hx, show 1 - (1 - (1 + x)⁻¹) = (1 + x)⁻¹ by ring]; field_simp
+  -- one-dimensional identities for `T`
+  let R : ℝ → ℝ := fun x => ∫ t in x..X, T g t
+  let R2 : ℝ → ℝ := fun x => ∫ t in x..X, T g t ^ 2
+  have dR : ∀ x, HasDerivAt R (-T g x) x := fun x => integral_hasDerivAt_left (ii _ _ cT)
+    cT.stronglyMeasurable.stronglyMeasurableAtFilter cT.continuousAt
+  have cT2 : Continuous fun x => T g x ^ 2 := cT.pow 2
+  have dR2 : ∀ x, HasDerivAt R2 (-T g x ^ 2) x := fun x => integral_hasDerivAt_left (ii _ _ cT2)
+    cT2.stronglyMeasurable.stronglyMeasurableAtFilter cT2.continuousAt
+  have cR : Continuous R := continuous_iff_continuousAt.2 fun x => (dR x).continuousAt
+  have cR2 : Continuous R2 := continuous_iff_continuousAt.2 fun x => (dR2 x).continuousAt
+  have RX : R X = 0 := by simp [R]
+  have R2X : R2 X = 0 := by simp [R2]
+  have s1 : ∫ x in (0 : ℝ)..X, T g x * R x = R 0 ^ 2 / 2 := by
+    rw [integral_eq_sub_of_hasDerivAt (f := fun x => -(R x ^ 2) / 2) (fun x _ =>
+      (((dR x).fun_pow 2).fun_neg.div_const 2).congr_deriv (by push_cast; ring)) (ii _ _ (cT.mul cR)), RX]
+    ring
+  have cxT : Continuous fun x => x * T g x ^ 2 := continuous_id.mul cT2
+  have s2 : ∫ x in (0 : ℝ)..X, R2 x = ∫ x in (0 : ℝ)..X, x * T g x ^ 2 := by
+    have := integral_eq_sub_of_hasDerivAt (a := 0) (b := X) (f := fun x => x * R2 x)
+      (f' := fun x => R2 x - x * T g x ^ 2) (fun x _ => ((hasDerivAt_id' x).fun_mul (dR2 x)).congr_deriv (by ring))
+      ((ii _ _ cR2).sub (ii _ _ cxT))
+    rw [integral_sub (ii _ _ cR2) (ii _ _ cxT), R2X] at this
+    simp only [mul_zero, zero_mul, sub_zero] at this
+    linarith
+  -- `PhiC` on each cone
+  have phi : ∀ x ∈ Ioo 0 X, 0 ≤ Φ₀ x - T g x * R x + 1 / 2 * R2 x - 1 / 2 * (1 + x) * T g x ^ 2 := fun x hx => by
+    have a1 : 1 < 1 + x := by linarith [hx.1]
+    have dx : 0 < X - x := by linarith [hx.2]
+    obtain ⟨-, -, ik, ip⟩ := per_cone_parts D D a1
+    have := PhiC_nonneg (D.lipProfile a1.le) (by linarith) dx ik ip
+    unfold PhiC at this
+    have tl : ∀ t ∈ Ioo 0 (X - x), tail (cone g (1 + x)) t = T g (x + t) := fun t ht => T_tail hA hx.1 ht.1
+    have t1 : ∫ t in (0 : ℝ)..(X - x), tail (cone g (1 + x)) t = R x := by
+      rw [to_Ioo dx.le, setIntegral_congr_fun measurableSet_Ioo tl, ← to_Ioo dx.le,
+        intervalIntegral.integral_comp_add_left (fun t => T g t) x]
+      simp only [R, add_zero, add_sub_cancel]
+    have t2 : ∫ t in (0 : ℝ)..(X - x), tail (cone g (1 + x)) t ^ 2 = R2 x := by
+      rw [to_Ioo dx.le, setIntegral_congr_fun measurableSet_Ioo (fun t ht => by
+        show _ = T g (x + t) ^ 2; rw [tl t ht]), ← to_Ioo dx.le,
+        intervalIntegral.integral_comp_add_left (fun t => T g t ^ 2) x]
+      simp only [R2, add_zero, add_sub_cancel]
+    rw [← hg, t1, t2, cE x hx] at this
+    simp only [Φ₀]; linarith
+  -- integrate
+  have j1 := io (cT.mul cR)
+  have j2 := io (continuous_const.mul cR2 : Continuous fun x => 1 / 2 * R2 x)
+  have j3 := io ((by fun_prop : Continuous fun x : ℝ => 1 / 2 * (1 + x)).mul cT2)
+  have n := setIntegral_nonneg (μ := volume) measurableSet_Ioo phi
+  have k1 := MeasureTheory.integral_sub ((iΦ.sub j1).add j2) j3
+  have k2 := MeasureTheory.integral_add (iΦ.sub j1) j2
+  have k3 := MeasureTheory.integral_sub iΦ j1
+  simp only [Pi.add_apply, Pi.sub_apply, Pi.mul_apply] at k1 k2 k3
+  rw [k1, k2, k3, ← to_Ioo X0.le, ← to_Ioo X0.le, ← to_Ioo X0.le, s1, intervalIntegral.integral_const_mul, s2] at n
+  have k4 : ∫ x in (0 : ℝ)..X, 1 / 2 * (1 + x) * T g x ^ 2
+      = 1 / 2 * (∫ x in (0 : ℝ)..X, T g x ^ 2) + 1 / 2 * ∫ x in (0 : ℝ)..X, x * T g x ^ 2 := by
+    rw [← intervalIntegral.integral_const_mul, ← intervalIntegral.integral_const_mul,
+      ← integral_add ((ii _ _ cT2).const_mul _) ((ii _ _ cxT).const_mul _)]
+    congr 1; ext x; ring
+  rw [k4] at n
+  rw [eΦ, eQ, eLow]
+  have e0 : R 0 = ∫ x in (0 : ℝ)..X, T g x := rfl
+  rw [← e0]; linarith
+
+/-- **SQRTS.md Theorem 1 for solutions**, on the last ray `v = 1` and every cone `0 < Y < 1`:
+`1 − e^{−K(Y,1)} = s² k₂(Y,1) + s⁴ W + O(s⁶)` with `W ≥ ½ ∫₀^Y P₀(u)² (1−u)⁻² du`. -/
+theorem interior_positivity (hh : ContDiff ℝ 1 h) {K H hv r th : ℝ → ℝ → ℝ → ℝ} {ε : ℝ} (hε : 0 < ε)
+    (sol : ∀ s, |s| < ε → BondiSolution (fun v => s * h v) (K s) (H s) (hv s) (r s) (th s))
+    {Y : ℝ} (h0 : 0 < Y) (h1 : Y < 1) :
+    ∃ W, lowY h Y ≤ W ∧
+      (fun s => 1 - Real.exp (-K s Y 1) - (s ^ 2 * k₂ h Y 1 + s ^ 4 * W)) =O[𝓝 0] fun s => s ^ 6 := by
+  obtain ⟨L, D⟩ := Data.of_contDiff hh
+  have D' : ∀ _ : Unit, Data h L := fun _ => D
+  have F := fam_of_solutions (h := fun _ : Unit => h) D.L_nonneg D' hε fun s hs => (sol s hs).system
+  obtain ⟨c, δ, c0, d0, b⟩ := o_rate6 D' F
+  have sub : Ioo (0 : ℝ) Y ⊆ Ioo 0 1 := Ioo_subset_Ioo_right h1.le
+  have iX : IntegrableOn (fun y => kP h h y) (Ioo 0 Y) := (kP_int D D).mono_set sub
+  have iq : IntegrableOn (fun u => q h u 1) (Ioo 0 Y) :=
+    (intervalIntegrable_iff_integrableOn_Ioo_of_le h0.le).1 (q_int1 D D h0.le h1.le le_rfl).1
+  have eq2 : k₂ h Y 1 = ∫ u in Ioo (0 : ℝ) Y, q h u 1 := to_Ioo h0.le
+  refine ⟨(∫ y in Ioo (0 : ℝ) Y, kP h h y) - k₂ h Y 1 ^ 2 / 2, cut_positivity D h0 h1, exp_step (K := fun s => K s Y 1) ?_⟩
+  refine Asymptotics.IsBigO.of_bound c ?_
+  filter_upwards [Metric.ball_mem_nhds (0 : ℝ) (lt_min d0 F.δ0)] with s hs
+  have hs : |s| < min δ (min ε (sMax Unit L)) := by simpa [Real.norm_eq_abs] using mem_ball_zero_iff.1 hs
+  obtain ⟨i, e⟩ := F.kint s (hs.trans_le (min_le_right _ _)) Y 1 h0.le h1.le le_rfl
+  rw [ext_eq _ h1.le le_rfl, to_Ioo h0.le] at e
+  have i' := (intervalIntegrable_iff_integrableOn_Ioo_of_le h0.le).1 i
+  have x1 := MeasureTheory.integral_sub i' ((iq.const_mul (s ^ 2)).add (iX.const_mul (s ^ 4)))
+  have x2 := MeasureTheory.integral_add (iq.const_mul (s ^ 2)) (iX.const_mul (s ^ 4))
+  simp only [Pi.add_apply] at x1
+  rw [x2, MeasureTheory.integral_const_mul, MeasureTheory.integral_const_mul, ← eq2, ← e] at x1
+  rw [← x1]
+  have := norm_setIntegral_le_of_norm_le_const (μ := volume) (s := Ioo (0 : ℝ) Y) (C := c * ‖s ^ 6‖)
+    (f := fun y => AA (ext (K s y) y) (fun _ : Unit => ext (H s y) y) y 1 - (s ^ 2 * q h y 1 + s ^ 4 * kP h h y))
+    (by simp) fun y hy => by
+      have hy1 := hy.2.trans h1
+      have := b s (hs.trans_le (min_le_left _ _)) (y, 1) ⟨hy.1.le, hy1, le_rfl⟩
+      rw [pow_zero, mul_one, X4_sum D' hy.1 hy1] at this
+      rw [Real.norm_eq_abs, norm_pow, Real.norm_eq_abs]
+      refine le_of_eq_of_le ?_ this
+      congr 1
+      simp only [rateK, qT, Finset.univ_unique, Finset.sum_singleton]; ring
+  refine this.trans ?_
+  simp only [measureReal_def, Real.volume_Ioo, sub_zero, ENNReal.toReal_ofReal h0.le]
+  exact mul_le_of_le_one_right (by positivity) h1.le
+
+#print axioms interior_positivity
+
+end Certificates

@@ -1,0 +1,12 @@
+increasing profiles order 2 pairs 40 worst relative coefficient (value, power of b, label), seed ((-1.8735301578755608e-15, 0, 0), 28) pairs with negative < -1e-6: 0
+increasing profiles order 4 pairs 40 worst relative coefficient (value, power of b, label), seed ((-0.00035054338904960046, 1, 85), 60) pairs with negative < -1e-6: 1
+increasing profiles order 6 pairs 40 worst relative coefficient (value, power of b, label), seed ((-9.963302140219374e-05, 1, 89), 60) pairs with negative < -1e-6: 1
+general profiles order 2 pairs 40 worst relative coefficient (value, power of b, label), seed ((-1.0, 1, 0), 61) pairs with negative < -1e-6: 39
+general profiles order 4 pairs 40 worst relative coefficient (value, power of b, label), seed ((-1.0, 1, 15), 43) pairs with negative < -1e-6: 38
+general profiles order 6 pairs 40 worst relative coefficient (value, power of b, label), seed ((-1.0, 1, 14), 43) pairs with negative < -1e-6: 38
+6 steps, all 126 coefficients of degree 4: 0 0.08 -0.008550753557738145 (0, 2, 1, 0, 0, 1) 90 fit residual 2.1e-15 cond 5e+03
+6 steps, all 126 coefficients of degree 4: 1 0.03 -0.048485545433764814 (3, 1, 0, 0, 0, 0) 21 fit residual 2.1e-15 cond 6e+03
+6 steps, all 126 coefficients of degree 4: 2 0.08 -0.0035073836188937034 (0, 3, 0, 0, 0, 1) 91 fit residual 2.9e-15 cond 5e+03
+6 steps, all 126 coefficients of degree 4: 3 0.08 -0.002580576293785021 (0, 3, 0, 0, 0, 1) 89 fit residual 2.0e-15 cond 5e+03
+6 steps, all 126 coefficients of degree 4: 4 0.08 -0.004642718741045758 (1, 2, 0, 0, 0, 1) 87 fit residual 3.9e-15 cond 4e+03
+6 steps, all 126 coefficients of degree 4: 5 0.08 -0.0032894630465013872 (0, 3, 0, 0, 0, 1) 86 fit residual 2.2e-15 cond 4e+03

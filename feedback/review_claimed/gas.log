@@ -1,0 +1,12 @@
+normal 0.04 from above: min 0.1250 max 0.1250 (max increase 0.0e+00) | from below: min -0.0473
+normal 0.02 from above: min 0.0803 max 0.0803 (max increase 0.0e+00) | from below: min -0.1249
+normal 0.01 from above: min 0.1006 max 0.1006 (max increase 0.0e+00) | from below: min -0.0724
+normal 0.005 from above: min 0.1122 max 0.1122 (max increase 0.0e+00) | from below: min -0.0976
+oblique 0.04 from above: min -0.0331 max -0.0238 (max increase 0.0e+00) | from below: min -0.0331
+oblique 0.02 from above: min 0.0025 max 0.0089 (max increase 0.0e+00) | from below: min 0.0025
+oblique 0.01 from above: min 0.0060 max 0.0136 (max increase 4.3e-18) | from below: min 0.0060
+oblique 0.005 from above: min 0.0043 max 0.0068 (max increase 2.6e-18) | from below: min 0.0043
+curved 0.04 from above: min 0.0054 max 0.0118 (max increase 0.0e+00) | from below: min 0.0054
+curved 0.02 from above: min 0.0129 max 0.0219 (max increase 6.9e-18) | from below: min 0.0129
+curved 0.01 from above: min 0.0102 max 0.0145 (max increase 3.5e-18) | from below: min 0.0102
+curved 0.005 from above: min -0.0089 max -0.0055 (max increase 3.5e-18) | from below: min -0.0089

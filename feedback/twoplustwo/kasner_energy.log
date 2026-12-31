@@ -1,0 +1,14 @@
+scalar mode f3 = 27*t**(8/3)*x/32 + x**3
+h1 lin.Ricci zero: True  L_K h / h: {4/3}
+h0 lin.Ricci zero: True  L_K h / h: {2}
+tt x lin.Ricci zero: True  L_K h / h: {10/3}
+tt f3 lin.Ricci zero: True  L_K h / h: {6}
+tx f3 lin.Ricci zero: True  L_K h / h: {6}
+W[h1,L_K h1]= [0, 0, 0, 0]
+cone: pole 0.75 equator 3.0
+twist rates 2/3,0: div=0 scaling residual=0; omega=6301.91314140; boundary/(2-l1-l2)=6301.91314140
+ E[h1+c h0]=(2/3)c*omega = 4201.275427599873 * c (both signs); rescaled energy obeys dE/ds=2E-F with F/E = 1.3333333333333333
+plus polarization, rates -4/3,-4: div=0 scaling residual=0; omega=-11.01786189; boundary/(2-l1-l2)=-11.01786189
+cross polarization: div=0 scaling residual=0; omega=-11.01786189; boundary/(2-l1-l2)=-11.01786189
+ equal for both polarizations: -11.017861893363555 -11.017861893363555
+ mixed pairing + with x: [0, 0, 0, 0]

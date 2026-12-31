@@ -1,0 +1,20 @@
+<repo>/feedback/review_four/d_series.py:17: RuntimeWarning: invalid value encountered in divide
+  if m=='arr': k=wc[1];g=k>.1*k.max();g[:N//12]=False;r=np.where(g[None],wc[2:]/np.maximum(k,1e-300)[None]**e[:,None],1e9)
+<repo>/feedback/review_four/d_series.py:17: RuntimeWarning: invalid value encountered in divide
+  if m=='arr': k=wc[1];g=k>.1*k.max();g[:N//12]=False;r=np.where(g[None],wc[2:]/np.maximum(k,1e-300)[None]**e[:,None],1e9)
+<repo>/feedback/review_four/d_series.py:17: RuntimeWarning: invalid value encountered in divide
+  if m=='arr': k=wc[1];g=k>.1*k.max();g[:N//12]=False;r=np.where(g[None],wc[2:]/np.maximum(k,1e-300)[None]**e[:,None],1e9)
+<repo>/feedback/review_four/d_series.py:17: RuntimeWarning: divide by zero encountered in divide
+  if m=='arr': k=wc[1];g=k>.1*k.max();g[:N//12]=False;r=np.where(g[None],wc[2:]/np.maximum(k,1e-300)[None]**e[:,None],1e9)
+<repo>/feedback/review_four/d_series.py:17: RuntimeWarning: divide by zero encountered in divide
+  if m=='arr': k=wc[1];g=k>.1*k.max();g[:N//12]=False;r=np.where(g[None],wc[2:]/np.maximum(k,1e-300)[None]**e[:,None],1e9)
+<repo>/feedback/review_four/d_series.py:18: RuntimeWarning: invalid value encountered in divide
+  else: k=w[:,1];g=(np.arange(N)[None]>=np.arange(0,N,2)[:,None]+max(3,N//40))&(k>.1*k.max())&(np.arange(N)[None]>=N//12)&(np.arange(0,N,2)[:,None]>0);r=np.where(g[:,None],w[:,2:]/np.maximum(k,1e-300)[:,None]**e[None,:,None],1e9)
+<repo>/feedback/review_four/d_series.py:18: RuntimeWarning: invalid value encountered in divide
+  else: k=w[:,1];g=(np.arange(N)[None]>=np.arange(0,N,2)[:,None]+max(3,N//40))&(k>.1*k.max())&(np.arange(N)[None]>=N//12)&(np.arange(0,N,2)[:,None]>0);r=np.where(g[:,None],w[:,2:]/np.maximum(k,1e-300)[:,None]**e[None,:,None],1e9)
+<repo>/feedback/review_four/d_series.py:18: RuntimeWarning: invalid value encountered in divide
+  else: k=w[:,1];g=(np.arange(N)[None]>=np.arange(0,N,2)[:,None]+max(3,N//40))&(k>.1*k.max())&(np.arange(N)[None]>=N//12)&(np.arange(0,N,2)[:,None]>0);r=np.where(g[:,None],w[:,2:]/np.maximum(k,1e-300)[:,None]**e[None,:,None],1e9)
+<repo>/feedback/review_four/d_series.py:18: RuntimeWarning: divide by zero encountered in divide
+  else: k=w[:,1];g=(np.arange(N)[None]>=np.arange(0,N,2)[:,None]+max(3,N//40))&(k>.1*k.max())&(np.arange(N)[None]>=N//12)&(np.arange(0,N,2)[:,None]>0);r=np.where(g[:,None],w[:,2:]/np.maximum(k,1e-300)[:,None]**e[None,:,None],1e9)
+<repo>/feedback/review_four/d_series.py:18: RuntimeWarning: divide by zero encountered in divide
+  else: k=w[:,1];g=(np.arange(N)[None]>=np.arange(0,N,2)[:,None]+max(3,N//40))&(k>.1*k.max())&(np.arange(N)[None]>=N//12)&(np.arange(0,N,2)[:,None]>0);r=np.where(g[:,None],w[:,2:]/np.maximum(k,1e-300)[:,None]**e[None,:,None],1e9)

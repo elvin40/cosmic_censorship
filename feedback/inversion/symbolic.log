@@ -1,0 +1,7 @@
+trace k: 0
+s = -1 (bg, linear) pairs:  [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+s = -3 (bg, linear) pairs:  [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+s = -2 (bg, linear) pairs:  [0, 0, 0, 0, 0, 0.166, 0, -0.200, 0, 0.0996]
+Kasner eps -1 |A|^2= 0.028944 F^2= 0.025683 residuals 1.6940658945086006781e-21
+Kasner eps 1 |A|^2= -1.1414 F^2= -0.85281 residuals 3.3881317890172013563e-21
+news check: 0

@@ -1,0 +1,9 @@
+eps 1e-06 T-Tinj 0.38  max|lin| 1.462e+00  relative difference nonlinear-linear 2.2e-06  second-order part 1.8e-06  du -9.4e-11
+eps 1e-06 T-Tinj 1.55  max|lin| 5.572e+01  relative difference nonlinear-linear 1.8e-07  second-order part 4.7e-05  du -2.5e-09
+eps 1e-06 T-Tinj 2.52  max|lin| 3.355e+02  relative difference nonlinear-linear 2.2e-06  second-order part 3.4e-04  du -1.7e-08
+eps 5e-07 T-Tinj 0.38  max|lin| 1.462e+00  relative difference nonlinear-linear 2.0e-06  second-order part 6.3e-06  du -4.7e-11
+eps 5e-07 T-Tinj 1.55  max|lin| 5.572e+01  relative difference nonlinear-linear 2.3e-07  second-order part 2.4e-05  du -1.3e-09
+eps 5e-07 T-Tinj 2.52  max|lin| 3.355e+02  relative difference nonlinear-linear 2.2e-06  second-order part 1.7e-04  du -8.5e-09
+eps 1e-07 T-Tinj 0.38  max|lin| 1.462e+00  relative difference nonlinear-linear 1.8e-05  second-order part 2.8e-05  du -9.4e-12
+eps 1e-07 T-Tinj 1.55  max|lin| 5.572e+01  relative difference nonlinear-linear 9.7e-07  second-order part 5.6e-06  du -2.5e-10
+eps 1e-07 T-Tinj 2.52  max|lin| 3.355e+02  relative difference nonlinear-linear 2.3e-06  second-order part 3.1e-05  du -1.7e-09

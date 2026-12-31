@@ -1,0 +1,9 @@
+v K2 0.041666666666666664 0.041666666666666664 | W4 exact 0.0021412037  theorem side 0.0021412027  = E^2/2: 6.944e-04 + K2^2/120: 1.447e-05 + int T: 1.432e-03 | min T>=0: True | W4/K2^2 = 1.2333
+v^2 K2 0.07777777777777757 0.07777777777777778 | W4 exact 0.0055871056  theorem side 0.0055870991  = E^2/2: 1.497e-03 + K2^2/120: 5.041e-05 + int T: 4.040e-03 | min T>=0: True | W4/K2^2 = 0.9236
+v-v^2 K2 0.008333333333333299 0.008333333333333333 | W4 exact 0.0000515016  theorem side 0.0000515014  = E^2/2: 9.063e-06 + K2^2/120: 5.787e-07 + int T: 4.186e-05 | min T>=0: True | W4/K2^2 = 0.7416
+evolution N 801 v (W-s^2W2)/s^4 at s=.8,.4: 0.002231 0.002166  extrapolated s->0: 0.002144  exact W4 0.002141
+evolution N 801 v^2 (W-s^2W2)/s^4 at s=.8,.4: 0.005939 0.005680  extrapolated s->0: 0.005594  exact W4 0.005587
+evolution N 1601 v (W-s^2W2)/s^4 at s=.8,.4: 0.002231 0.002164  extrapolated s->0: 0.002141  exact W4 0.002141
+evolution N 1601 v^2 (W-s^2W2)/s^4 at s=.8,.4: 0.005937 0.005673  extrapolated s->0: 0.005585  exact W4 0.005587
+evolution N 3201 v (W-s^2W2)/s^4 at s=.8,.4: 0.002230 0.002163  extrapolated s->0: 0.002141  exact W4 0.002141
+evolution N 3201 v^2 (W-s^2W2)/s^4 at s=.8,.4: 0.005937 0.005671  extrapolated s->0: 0.005582  exact W4 0.005587

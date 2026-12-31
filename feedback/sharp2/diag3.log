@@ -1,0 +1,4 @@
+n 3 H 5.662459 <a> 0.767681 beta 3.3044 log-period of |p| 1.3155 check: T shift per period 5.662572, K shift 4.346423 (exact 4.346963)
+diagonal p=q: S=|p|dK_c/dp min -1.2651 max 7.4402 mean 3.2989 (beta) share of period with S<0: 0.108
+diagonal: p^2 F''/F max 103.4268 min -19.6499 (concavity needs <=0)
+interior: min S -5.1870 at t/H 0.313 |q|/|p| 0.378 x 0.117;  max S 8.177; share of (p,q) with S<0 0.141

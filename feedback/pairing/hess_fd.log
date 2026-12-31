@@ -1,0 +1,62 @@
+weak form N 500 amp 0.003 relative difference at V=1,2,3: ['-1.80e-02', '-6.06e-03', '-3.32e-03']
+weak form N 500 amp 0.0003 relative difference at V=1,2,3: ['-1.80e-02', '-5.96e-03', '-3.24e-03']
+weak form N 1000 amp 0.003 relative difference at V=1,2,3: ['-6.37e-03', '-1.83e-03', '-1.65e-03']
+weak form N 1000 amp 0.0003 relative difference at V=1,2,3: ['-6.35e-03', '-1.73e-03', '-1.56e-03']
+weak form N 2000 amp 0.003 relative difference at V=1,2,3: ['-4.60e-03', '-1.55e-03', '-8.54e-04']
+weak form N 2000 amp 0.0003 relative difference at V=1,2,3: ['-4.58e-03', '-1.45e-03', '-7.69e-04']
+bulk term of (A) control 0.6 400 positive part 0.02754 negative part -0.01954 | d log Omega^2 range -0.895 0.410
+bulk term of (A) control 0.6 800 positive part 0.02753 negative part -0.01954 | d log Omega^2 range -0.895 0.410
+bulk term of (A) control 0.95 400 positive part 0.69310 negative part -0.33487 | d log Omega^2 range -13.831 4.026
+bulk term of (A) control 0.95 800 positive part 0.69270 negative part -0.33472 | d log Omega^2 range -13.829 4.027
+bulk term of (A) rand1 0.6 400 positive part 0.05394 negative part -0.03204 | d log Omega^2 range -0.904 0.319
+bulk term of (A) rand1 0.6 800 positive part 0.05389 negative part -0.03201 | d log Omega^2 range -0.904 0.319
+bulk term of (A) rand1 0.95 400 positive part 1.07114 negative part -0.52190 | d log Omega^2 range -14.700 2.342
+bulk term of (A) rand1 0.95 800 positive part 1.06973 negative part -0.52123 | d log Omega^2 range -14.699 2.342
+bulk term of (A) rand3 0.6 400 positive part 0.04583 negative part -0.03681 | d log Omega^2 range -0.602 0.852
+bulk term of (A) rand3 0.6 800 positive part 0.04580 negative part -0.03679 | d log Omega^2 range -0.602 0.852
+bulk term of (A) rand3 0.95 400 positive part 1.46378 negative part -1.17917 | d log Omega^2 range -11.176 3.174
+bulk term of (A) rand3 0.95 800 positive part 1.46271 negative part -1.17846 | d log Omega^2 range -11.175 3.176
+control s/s* 0.5 N 600 v* 1.695: min eig 1.0426 (max 2.26) at V 3.000 K 0.0187 | half step: min eig 1.0426 (max 2.26) at V 3.000 K 0.0187
+control s/s* 0.9 N 600 v* 1.695: min eig 1.2529 (max 42.3) at V 3.000 K 0.102 | half step: min eig 1.2529 (max 42.3) at V 3.000 K 0.102
+control s/s* 0.99 N 600 v* 1.695: min eig 1.5568 (max 2.39e+03) at V 3.000 K 0.204 | half step: min eig 1.5569 (max 2.39e+03) at V 3.000 K 0.204
+control s/s* 0.999 N 600 v* 1.695: min eig -5.9601 (max 4.76e+05) at V 2.482 K 0.657 | half step: min eig 1.6257 (max 4.69) at V 1.186 K 0.223
+pair s/s* 0.5 N 600 v* 2.730: min eig 1.0330 (max 2.46) at V 5.200 K 0.0146 | half step: min eig 1.0330 (max 2.46) at V 5.200 K 0.0146
+pair s/s* 0.9 N 600 v* 2.730: min eig 1.1856 (max 68.1) at V 5.200 K 0.0773 | half step: min eig 1.1856 (max 68.1) at V 5.200 K 0.0773
+pair s/s* 0.99 N 600 v* 2.730: min eig -67.6037 (max 1.4e+04) at V 2.919 K 1.03 | half step: min eig 1.4020 (max 6.1e+03) at V 5.200 K 0.155
+pair s/s* 0.999 N 600 v* 2.730: min eig -2022.8977 (max 4.62e+06) at V 3.465 K 1.49 | half step: min eig -34.2497 (max 4.62e+06) at V 3.465 K 1.49
+far s/s* 0.5 N 600 v* 1.527: min eig 1.0103 (max 1.85) at V 6.200 K 0.00464 | half step: min eig 1.0103 (max 1.85) at V 6.200 K 0.00464
+far s/s* 0.9 N 600 v* 1.527: min eig 1.0427 (max 17.5) at V 6.200 K 0.0189 | half step: min eig 1.0427 (max 17.5) at V 6.200 K 0.0189
+far s/s* 0.99 N 600 v* 1.527: min eig -10.1545 (max 9.57e+03) at V 2.005 K 0.688 | half step: min eig 1.0625 (max 411) at V 6.200 K 0.0274
+far s/s* 0.999 N 600 v* 1.527: min eig -26721.9164 (max 1.32e+06) at V 2.005 K 1.23 | half step: min eig -1211.8552 (max 1.32e+06) at V 2.005 K 1.23
+ker s/s* 0.5 N 600 v* 2.749: min eig 1.0739 (max 1.45) at V 1.312 K 0.0326 | half step: min eig 1.0741 (max 1.45) at V 1.312 K 0.0326
+ker s/s* 0.9 N 600 v* 2.749: min eig 1.2986 (max 3.26) at V 1.312 K 0.122 | half step: min eig 1.2987 (max 3.26) at V 1.312 K 0.122
+ker s/s* 0.99 N 600 v* 2.749: min eig 1.3917 (max 4.2) at V 1.312 K 0.155 | half step: min eig 1.3908 (max 4.2) at V 1.312 K 0.155
+ker s/s* 0.999 N 600 v* 2.749: min eig 1.4005 (max 4.32) at V 1.312 K 0.159 | half step: min eig 1.0709 (max 4.32) at V 1.312 K 0.159
+inner s/s* 0.5 N 600 v* 0.613: min eig 1.0487 (max 2.29) at V 2.000 K 0.0212 | half step: min eig 1.0487 (max 2.29) at V 2.000 K 0.0212
+inner s/s* 0.9 N 600 v* 0.613: min eig 1.2429 (max 38.1) at V 2.000 K 0.098 | half step: min eig 1.2429 (max 38.1) at V 2.000 K 0.098
+inner s/s* 0.99 N 600 v* 0.613: min eig -43.5135 (max 8.03e+03) at V 0.740 K 0.815 | half step: min eig 1.3882 (max 832) at V 2.000 K 0.149
+inner s/s* 0.999 N 600 v* 0.613: min eig -39342.2375 (max 1.17e+06) at V 0.740 K 1.42 | half step: min eig -2342.6028 (max 1.17e+06) at V 0.740 K 1.42
+rand0 s/s* 0.5 N 600 v* 2.515: min eig 1.0414 (max 2.15) at V 4.000 K 0.0183 | half step: min eig 1.0414 (max 2.15) at V 4.000 K 0.0183
+rand0 s/s* 0.9 N 600 v* 2.515: min eig 1.2334 (max 39.6) at V 4.000 K 0.0961 | half step: min eig 1.2334 (max 39.6) at V 4.000 K 0.0961
+rand0 s/s* 0.99 N 600 v* 2.515: min eig 1.4959 (max 2.26e+03) at V 4.000 K 0.188 | half step: min eig 1.4959 (max 2.26e+03) at V 4.000 K 0.188
+rand0 s/s* 0.999 N 600 v* 2.515: min eig -494.3284 (max 7.79e+05) at V 2.815 K 1.8 | half step: min eig 1.6672 (max 9.54e+04) at V 4.000 K 0.24
+rand1 s/s* 0.5 N 600 v* 3.165: min eig 1.0193 (max 1.28) at V 1.730 K 0.00786 | half step: min eig 1.0193 (max 1.28) at V 1.730 K 0.00786
+rand1 s/s* 0.9 N 600 v* 3.165: min eig 1.0674 (max 2.22) at V 1.730 K 0.0274 | half step: min eig 1.0674 (max 2.22) at V 1.730 K 0.0274
+rand1 s/s* 0.99 N 600 v* 3.165: min eig -1.1287 (max 9.66e+03) at V 3.475 K 1.31 | half step: min eig 1.0843 (max 2.63) at V 1.730 K 0.034
+rand1 s/s* 0.999 N 600 v* 3.165: min eig -356.6968 (max 2.67e+05) at V 3.475 K 2.12 | half step: min eig 1.0863 (max 2.68) at V 1.730 K 0.0347
+rand2 s/s* 0.5 N 600 v* 3.020: min eig 1.0821 (max 2.68) at V 4.000 K 0.0356 | half step: min eig 1.0821 (max 2.68) at V 4.000 K 0.0356
+rand2 s/s* 0.9 N 600 v* 3.020: min eig 1.6014 (max 80.3) at V 4.000 K 0.218 | half step: min eig 1.6014 (max 80.3) at V 4.000 K 0.218
+rand2 s/s* 0.99 N 600 v* 3.020: min eig -20.8370 (max 1.69e+04) at V 3.430 K 1.1 | half step: min eig 2.1595 (max 16.5) at V 1.716 K 0.36
+rand2 s/s* 0.999 N 600 v* 3.020: min eig -2832.2194 (max 9.43e+05) at V 3.430 K 2.02 | half step: min eig -53.2071 (max 9.43e+05) at V 3.430 K 2.02
+rand3 s/s* 0.5 N 600 v* 1.405: min eig 1.0275 (max 2.98) at V 3.247 K 0.0131 | half step: min eig 1.0276 (max 2.98) at V 3.247 K 0.0131
+rand3 s/s* 0.9 N 600 v* 1.405: min eig 1.1327 (max 74.5) at V 4.000 K 0.0521 | half step: min eig 1.1327 (max 74.5) at V 4.000 K 0.0521
+rand3 s/s* 0.99 N 600 v* 1.405: min eig -12.1261 (max 1.95e+04) at V 2.552 K 0.284 | half step: min eig 1.2471 (max 6.3e+03) at V 4.000 K 0.0922
+rand3 s/s* 0.999 N 600 v* 1.405: min eig -5855.9017 (max 2.38e+06) at V 2.552 K 0.504 | half step: min eig -405.7605 (max 2.38e+06) at V 2.552 K 0.504
+rand4 s/s* 0.5 N 600 v* 2.625: min eig 1.0867 (max 2.81) at V 4.000 K 0.0369 | half step: min eig 1.0867 (max 2.81) at V 4.000 K 0.0369
+rand4 s/s* 0.9 N 600 v* 2.625: min eig 1.4385 (max 11.6) at V 1.665 K 0.158 | half step: min eig 1.4385 (max 11.6) at V 1.665 K 0.158
+rand4 s/s* 0.99 N 600 v* 2.625: min eig 1.6307 (max 21.5) at V 1.665 K 0.213 | half step: min eig 1.6308 (max 21.5) at V 1.665 K 0.213
+rand4 s/s* 0.999 N 600 v* 2.625: min eig 1.6560 (max 23.1) at V 1.665 K 0.22 | half step: min eig -6.3582 (max 88.9) at V 2.225 K 0.544
+rand5 s/s* 0.5 N 600 v* 2.415: min eig 1.0500 (max 2.21) at V 4.000 K 0.0216 | half step: min eig 1.0500 (max 2.21) at V 4.000 K 0.0216
+rand5 s/s* 0.9 N 600 v* 2.415: min eig 1.2834 (max 30.7) at V 4.000 K 0.112 | half step: min eig 1.2834 (max 30.7) at V 4.000 K 0.112
+rand5 s/s* 0.99 N 600 v* 2.415: min eig -62.1464 (max 1.01e+04) at V 2.774 K 0.966 | half step: min eig 1.4737 (max 3.17) at V 1.628 K 0.174
+rand5 s/s* 0.999 N 600 v* 2.415: min eig -17742.4661 (max 1.08e+06) at V 2.774 K 1.78 | half step: min eig -421.0982 (max 1.08e+06) at V 2.774 K 1.78

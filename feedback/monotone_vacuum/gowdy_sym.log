@@ -1,0 +1,4 @@
+Ric on shell: True
+12 H sqrt(h) - (t l_t+3): 0
+d_t(t l_t) - 2t(P_x^2+e^2P Q_x^2) - d_x(t l_x): 0
+d_t(H sqrt h) - (Lap N - R N)sqrt h/3: 0

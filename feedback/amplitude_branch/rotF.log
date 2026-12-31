@@ -1,0 +1,39 @@
+nx 32 it 4 residual 8.1e-14 omega 1.9164988 |h(0)| 1.24292 a_C 0.39694 shift rate 1-a_C 0.60306 | 2m/r on C = 0.28415, constant in time
+  sign 1: defect of F=omega(A p,p)-y.y'+|y|^2: 6.4e-01
+  sign -1: defect of F=omega(A p,p)-y.y'+|y|^2: 8.8e-10
+  max |theta|^2 formula check |y_C| 0.328742 sqrt(kappa)/omega 0.328742 Var_G(2log g) 0.531813  F_1(H) -0.423741 = |y|^2-Var -0.423741
+  eps 0.00 leading rate 0.3541, negative directions 6 lowest -0.5988, F(H) 0.1081
+  eps 0.05 leading rate 0.3562, negative directions 6 lowest -0.6070, F(H) 0.0815
+  eps 0.10 leading rate 0.5509, negative directions 6 lowest -0.6163, F(H) 0.0549
+  eps 0.15 leading rate 0.7596, negative directions 6 lowest -0.6269, F(H) 0.0283
+  eps 0.20 leading rate 0.9437, negative directions 6 lowest -0.6393, F(H) 0.0017
+  eps 0.25 leading rate 1.1095, negative directions 6 lowest -0.6537, F(H) -0.0249
+  eps 0.50 leading rate 1.7665, negative directions 6 lowest -0.7739, F(H) -0.1578
+  eps 1.00 leading rate 2.5807, negative directions 7 lowest -1.2810, F(H) -0.4237
+  min B-x 0.0137
+nx 40 it 4 residual 3.0e-14 omega 1.9151573 |h(0)| 1.24403 a_C 0.39713 shift rate 1-a_C 0.60287 | 2m/r on C = 0.28425, constant in time
+  sign 1: defect of F=omega(A p,p)-y.y'+|y|^2: 6.4e-01
+  sign -1: defect of F=omega(A p,p)-y.y'+|y|^2: 2.0e-11
+  max |theta|^2 formula check |y_C| 0.329049 sqrt(kappa)/omega 0.329049 Var_G(2log g) 0.532145  F_1(H) -0.423872 = |y|^2-Var -0.423872
+  eps 0.00 leading rate -0.0000, negative directions 6 lowest -0.5981, F(H) 0.1083
+  eps 0.05 leading rate 0.3069, negative directions 6 lowest -0.6063, F(H) 0.0817
+  eps 0.10 leading rate 0.5522, negative directions 6 lowest -0.6156, F(H) 0.0551
+  eps 0.15 leading rate 0.7610, negative directions 6 lowest -0.6262, F(H) 0.0285
+  eps 0.20 leading rate 0.9452, negative directions 6 lowest -0.6386, F(H) 0.0018
+  eps 0.25 leading rate 1.1111, negative directions 6 lowest -0.6530, F(H) -0.0248
+  eps 0.50 leading rate 1.7685, negative directions 6 lowest -0.7734, F(H) -0.1578
+  eps 1.00 leading rate 2.5831, negative directions 7 lowest -1.2809, F(H) -0.4239
+  min B-x 0.0153
+nx 56 it 4 residual 1.6e-13 omega 1.9154443 |h(0)| 1.24399 a_C 0.39707 shift rate 1-a_C 0.60293 | 2m/r on C = 0.28422, constant in time
+  sign 1: defect of F=omega(A p,p)-y.y'+|y|^2: 6.4e-01
+  sign -1: defect of F=omega(A p,p)-y.y'+|y|^2: 1.8e-14
+  max |theta|^2 formula check |y_C| 0.328977 sqrt(kappa)/omega 0.328977 Var_G(2log g) 0.532098  F_1(H) -0.423873 = |y|^2-Var -0.423873
+  eps 0.00 leading rate 0.0000, negative directions 6 lowest -0.5983, F(H) 0.1082
+  eps 0.05 leading rate 0.3068, negative directions 6 lowest -0.6064, F(H) 0.0816
+  eps 0.10 leading rate 0.5521, negative directions 6 lowest -0.6157, F(H) 0.0550
+  eps 0.15 leading rate 0.7610, negative directions 6 lowest -0.6264, F(H) 0.0284
+  eps 0.20 leading rate 0.9452, negative directions 6 lowest -0.6387, F(H) 0.0018
+  eps 0.25 leading rate 1.1111, negative directions 6 lowest -0.6531, F(H) -0.0248
+  eps 0.50 leading rate 1.7686, negative directions 6 lowest -0.7735, F(H) -0.1578
+  eps 1.00 leading rate 2.5833, negative directions 7 lowest -1.2810, F(H) -0.4239
+  min B-x 0.0121

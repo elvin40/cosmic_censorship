@@ -1,0 +1,6 @@
+<repo>/feedback/onecone/lev.py:6: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  try: pr.solve(solver=cp.CLARABEL,max_iter=150,time_limit=tl)
+k0 None cap None ('optimal_inaccurate', 0.7045916966012736) 31s
+ y0 {'qR': 0.396, 'qn': -0.198, 'mR': -0.382, 'mn': -0.343, 'eq': -0.054, 'et': -0.895, 'em': -0.614, 'bbR': -0.564, 'bbn': -12.682, 'bbq': -1.567, 'bbm': 0.038, 'bbe': 9.132, 'bbbb': 0.444, 'JbR': 1.409, 'Jbn': 12.607, 'Jbq': 2.031, 'Jbm': 0.104, 'Jbe': -10.275, 'Jbbb': -2.278, 'JJR': -0.525, 'JJn': -2.951, 'JJq': -0.447, 'JJt': -0.705, 'JJm': -0.43, 'JJe': 3.528, 'JJbb': 3.434, 'JJJb': -2.574, 'JJJJ': 1.113}
+ y1 {'tR': 1.264, 'bbR': -2.876, 'bbq': -0.263, 'bbm': 0.207, 'bbe': 0.043, 'bbbb': 3.628, 'JbR': 4.122, 'Jbq': 0.293, 'Jbm': -0.259, 'Jbe': -0.023, 'Jbbb': -9.049, 'JJw': -0.577, 'JJR': -1.968, 'JJq': -0.08, 'JJt': 0.367, 'JJm': 0.078, 'JJe': 1.071, 'JJbb': 6.267, 'JJJb': -1.153, 'JJJJ': 0.555}
+ y2 {'tR': -0.698, 'bbR': -7.086, 'bbq': -0.021, 'bbm': -0.03, 'bbbb': -12.131, 'JbR': 5.643, 'Jbq': 0.02, 'Jbm': 0.03, 'Jbbb': 24.18, 'JJR': -0.697, 'JJbb': -18.101, 'JJJb': 6.046, 'JJJJ': -0.761}

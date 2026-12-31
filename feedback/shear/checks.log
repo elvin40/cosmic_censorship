@@ -1,0 +1,10 @@
+p=0.25: min/max over angles of v-averaged |W|^2: 1%,50% quantile 0.0445 0.115; at one v: median 3.9e-05
+p=0.6: min/max over angles of v-averaged |W|^2: 1%,50% quantile 0.0079 0.027; at one v: median 4.0e-05
+p=0.95: min/max over angles of v-averaged |W|^2: 1%,50% quantile 0.0030 0.010; at one v: median 4.5e-05
+kappa=0.1: sup s, many legs 0.111 (min(1,e)=0.111); one leg 0.090 (k/(1+k)=0.091)
+kappa=0.2: sup s, many legs 0.249 (min(1,e)=0.250); one leg 0.166 (k/(1+k)=0.167)
+kappa=0.386145: sup s, many legs 0.629 (min(1,e)=0.629); one leg 0.278 (k/(1+k)=0.279)
+kappa=0.5: sup s, many legs 0.999 (min(1,e)=1.000); one leg 0.333 (k/(1+k)=0.333)
+kappa=0.661013: sup s, many legs 0.999 (min(1,e)=1.000); one leg 0.397 (k/(1+k)=0.398)
+kappa=0.767682: sup s, many legs 0.999 (min(1,e)=1.000); one leg 0.434 (k/(1+k)=0.434)
+kappa=0.9: sup s, many legs 0.999 (min(1,e)=1.000); one leg 0.473 (k/(1+k)=0.474)

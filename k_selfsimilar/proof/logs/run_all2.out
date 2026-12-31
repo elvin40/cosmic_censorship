@@ -1,0 +1,20 @@
+done certs/k2_1_10_sig_-1_1.json
+done certs/k2_1_10_sig_-17_20.json
+done certs/k2_1_10_sig_-79_100.json
+done certs/k2_1_10_sig_-73_100.json
+done certs/k2_1_10_sig_-789_1000.json
+done certs/k2_1_100_sig_-1_1.json
+done certs/k2_1_100_sig_-197_200.json
+done certs/k2_1_100_sig_-98_100.json
+done certs/k2_1_100_sig_-97_100.json
+done certs/k2_1_100_sig_-979_1000.json
+certs/k2_1_1000_sig_-1_1.json {'colb r': 1.7515634103148135e-36, 'colb th r': 1.75507001959194e-36, 'colb m': 1.6250367150236662e-34, 'colb thW - rho W': 1.208752053800252e-34, 'colb W - cola r': 8.39
+certs/k2_1_1000_sig_-1997_2000.json sign -1 Dhat_normalized [-0.200272 +/- 9.24e-7] lambda0 [0.99771342145307 +/- 4.45e-15] 159s
+certs/k2_1_1000_sig_-9981_10000.json sign -1 Dhat_normalized [-0.027525 +/- 6.03e-7] lambda0 [0.99771342145307 +/- 4.51e-15] 159s
+certs/k2_1_1000_sig_-399_400.json sign 1 Dhat_normalized [0.090536 +/- 2.97e-7] lambda0 [0.99771342145307 +/- 4.61e-15] 158s
+certs/k2_1_1000_sig_-9979_10000.json sign 1 Dhat_normalized [0.022771 +/- 2.66e-7] lambda0 [0.99771342145307 +/- 4.54e-15] 159s
+certs/k2_1_10000_sig_-1_1.json {'colb r': 5.258206153251161e-37, 'colb th r': 5.25925786978759e-37, 'colb m': 4.973068702982504e-35, 'colb thW - rho W': 1.1560247054748034e-34, 'colb W - cola r': 8.97
+certs/k2_1_10000_sig_-19997_20000.json sign -1 Dhat_normalized [-0.20 +/- 5.49e-3] lambda0 [0.99977104611629 +/- 5.98e-15] 155s
+certs/k2_1_10000_sig_-99981_100000.json sign -1 Dhat_normalized [-0.03 +/- 4.88e-3] lambda0 [0.99977104611629 +/- 5.99e-15] 155s
+certs/k2_1_10000_sig_-3999_4000.json sign 1 Dhat_normalized [0.09 +/- 1.63e-3] lambda0 [0.99977104611629 +/- 6.00e-15] 156s
+certs/k2_1_10000_sig_-99979_100000.json sign 1 Dhat_normalized [0.02 +/- 4.56e-3] lambda0 [0.99977104611629 +/- 5.99e-15] 155s

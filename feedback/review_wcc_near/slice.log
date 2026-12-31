@@ -1,0 +1,8 @@
+r~1e+02 t_S/(2M log r)=0.8451 t_S=7.78
+r~1e+03 t_S/(2M log r)=0.8994 t_S=12.43
+r~1e+04 t_S/(2M log r)=0.9247 t_S=17.03
+r~1e+05 t_S/(2M log r)=0.9398 t_S=21.64
+r~1e+06 t_S/(2M log r)=0.9498 t_S=26.24
+r~1e+07 t_S/(2M log r)=0.9570 t_S=30.85
+r~1e+08 t_S/(2M log r)=0.9624 t_S=35.46
+|Hess(2 log r)|^2 r^4 = 12

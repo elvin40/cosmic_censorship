@@ -1,0 +1,9 @@
+pairs 360
+mode 0 train pairs 20 kappa 50.0000 test: worst 1.40e+03, share below -1e-6 0.0295; same with kappa=0: 1.39e+03, 0.0136
+mode 0 train pairs 60 kappa 21.9510 test: worst 1.46e+01, share below -1e-6 0.0121; same with kappa=0: 1.37e+01, 0.0052
+mode 0 train pairs 120 kappa 5.4217 test: worst 1.20e+01, share below -1e-6 0.0039; same with kappa=0: 1.13e+01, 0.0029
+mode 0 train pairs 240 kappa 3.0001 test: worst 3.29e+00, share below -1e-6 0.0041; same with kappa=0: 2.90e+00, 0.0022
+mode 1 train pairs 20 kappa 0.0174 test: worst 1.14e+00, share below -1e-6 0.0149; same with kappa=0: 1.14e+00, 0.0100
+mode 1 train pairs 60 kappa 0.0105 test: worst 1.70e-01, share below -1e-6 0.0077; same with kappa=0: 1.70e-01, 0.0031
+mode 1 train pairs 120 kappa 0.0038 test: worst 3.86e-02, share below -1e-6 0.0024; same with kappa=0: 3.86e-02, 0.0010
+mode 1 train pairs 240 kappa 0.0023 test: worst 4.39e-02, share below -1e-6 0.0014; same with kappa=0: 4.39e-02, 0.0008

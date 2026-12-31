@@ -1,0 +1,22 @@
+== growth slopes, fit 4<=T<=8; columns: Phi(.5) [h=.04,.02,.01] order | at h=.01: Phi(.3) Psi0(.5) p(.5) J(.5)
+l=2 k2=0.0500 data=p +55.43706 +nan +nan ord nan | +nan +nan +nan +nan | Phi(T=8)=+nan | claim 0.9612
+l=2 k2=0.0500 data=J +55.43706 +nan +nan ord nan | +nan +nan +nan +nan | Phi(T=8)=+nan | claim 0.9612
+l=2 k2=0.1000 data=p +55.44105 +nan +nan ord nan | +nan +nan +nan +nan | Phi(T=8)=+nan | claim 0.9195
+l=2 k2=0.1000 data=J +55.44105 +nan +nan ord nan | +nan +nan +nan +nan | Phi(T=8)=+nan | claim 0.9195
+l=2 k2=0.2000 data=p +55.44904 +nan +nan ord nan | +nan +nan +nan +nan | Phi(T=8)=+nan | claim 0.8249
+l=2 k2=0.2000 data=J +55.44904 +nan +nan ord nan | +nan +nan +nan +nan | Phi(T=8)=+nan | claim 0.8249
+l=2 k2=0.3000 data=p +55.45704 +nan +nan ord nan | +nan +nan +nan +nan | Phi(T=8)=+nan | claim 0.7103
+l=2 k2=0.3000 data=J +55.45704 +nan +nan ord nan | +nan +nan +nan +nan | Phi(T=8)=+nan | claim 0.7103
+l=2 k2=0.3333 data=p +55.45970 +nan +nan ord nan | +nan +nan +nan +nan | Phi(T=8)=+nan | claim no growth
+l=2 k2=0.3333 data=J +55.45970 +nan +nan ord nan | +nan +nan +nan +nan | Phi(T=8)=+nan | claim no growth
+l=3 k2=0.0500 data=p +78.18854 +nan +nan ord nan | +nan +nan +nan +nan | Phi(T=8)=+nan | claim 0.9559
+l=3 k2=0.0500 data=J +78.18854 +nan +nan ord nan | +nan +nan +nan +nan | Phi(T=8)=+nan | claim 0.9559
+l=3 k2=0.1000 data=p +78.19269 +nan +nan ord nan | +nan +nan +nan +nan | Phi(T=8)=+nan | claim 0.9097
+l=3 k2=0.1000 data=J +78.19269 +nan +nan ord nan | +nan +nan +nan +nan | Phi(T=8)=+nan | claim 0.9097
+l=3 k2=0.2000 data=p +78.20099 +nan +nan ord nan | +nan +nan +nan +nan | Phi(T=8)=+nan | claim 0.8105
+l=3 k2=0.2000 data=J +78.20099 +nan +nan ord nan | +nan +nan +nan +nan | Phi(T=8)=+nan | claim 0.8105
+l=3 k2=0.3000 data=p +78.20929 +nan +nan ord nan | +nan +nan +nan +nan | Phi(T=8)=+nan | claim 0.7033
+l=3 k2=0.3000 data=J +78.20929 +nan +nan ord nan | +nan +nan +nan +nan | Phi(T=8)=+nan | claim 0.7033
+l=3 k2=0.3333 data=p +78.21206 +nan +nan ord nan | +nan +nan +nan +nan | Phi(T=8)=+nan | claim no growth
+l=3 k2=0.3333 data=J +78.21206 +nan +nan ord nan | +nan +nan +nan +nan | Phi(T=8)=+nan | claim no growth
+smooth interior k2 = 0.5766559340090136

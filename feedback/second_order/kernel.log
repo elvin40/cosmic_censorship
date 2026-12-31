@@ -1,0 +1,4 @@
+self-term |Ric2(p,p)| 3.000000000000001 conj 1.0000000000000002
+cross Ricci/e^2, e= 1e-2 0.022783
+cross Ricci/e^2, e= 1e-3 0.0022683
+cross Ricci/e^2, e= 1e-4 0.00022674

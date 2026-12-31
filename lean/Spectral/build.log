@@ -1,0 +1,37 @@
+⚠ [18477/18532] Replayed Spectral.Gauge
+warning: Spectral/Gauge.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18482/18532] Replayed Interior.Riesz
+warning: Interior/Riesz.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18490/18532] Replayed Interior.Statement
+warning: Interior/Statement.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18496/18532] Replayed Interior.Selection
+warning: Interior/Selection.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18526/18532] Built Spectral.Energy (11s)
+warning: Spectral/Energy.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [18528/18532] Built Spectral.Audit (38s)
+info: Spectral/Audit.lean:20:0: 'Spectral.QCAt.exists_eigenvector' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Spectral/Audit.lean:21:0: 'Spectral.QCAt.finite_genSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Spectral/Audit.lean:22:0: 'Spectral.QCAt.finite_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Spectral/Audit.lean:23:0: 'Spectral.QCAt.isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Spectral/Audit.lean:24:0: 'Spectral.exists_spectral_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Spectral/Audit.lean:25:0: 'Spectral.genSpace_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Spectral/Audit.lean:26:0: 'Spectral.finite_bad_radii' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Spectral/Audit.lean:27:0: 'Spectral.Reduced₀.finite_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Spectral/Audit.lean:28:0: 'Spectral.Reduced₀.existence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Spectral/Audit.lean:29:0: 'Spectral.Reduced₀.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Spectral/Audit.lean:30:0: 'Spectral.lipschitz₁' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Spectral/Audit.lean:31:0: 'Spectral.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Spectral/Audit.lean:32:0: 'Spectral.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Spectral/Audit.lean:33:0: 'Spectral.fields_of_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Spectral/Audit.lean:34:0: 'Spectral.EnergyExample.example_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Spectral/Audit.lean:35:0: 'Spectral.ParamExample.paramHyp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Spectral/Audit.lean:36:0: 'Spectral.exists_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Spectral/Audit.lean:37:0: 'Spectral.slice_hyp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Spectral/Audit.lean:38:0: 'Spectral.track' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Spectral/Audit.lean:39:0: 'Spectral.param_subset_tube' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Spectral/Audit.lean:40:0: 'Spectral.tube_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Spectral/Audit.lean:41:0: 'Spectral.TubeExample.tube_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Spectral/Audit.lean:42:0: 'Spectral.LevelEst.slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Spectral/Audit.lean:43:0: 'Spectral.QCAt.of_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [18530/18532] Built Spectral (5.6s)
+Build completed successfully (18532 jobs).

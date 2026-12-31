@@ -1,0 +1,4 @@
+search seed 0 s/s* 0.3: start 2.325 end 2.0949 | re-evaluated (2.0198, eig 1.0572, K 0.0283) (2.0202, eig 1.0572, K 0.0283)
+search seed 0 s/s* 0.9: start 2.505 end 2.3412 | re-evaluated (2.2332, eig 1.1292, K 0.0579) (2.2353, eig 1.1292, K 0.0578)
+search seed 1 s/s* 0.3: start 2.405 end 2.0896 | re-evaluated (2.0156, eig 1.0571, K 0.0283) (2.0160, eig 1.0571, K 0.0283)
+search seed 1 s/s* 0.9: start 3.687 end 2.3354 | re-evaluated (2.2324, eig 1.1144, K 0.0512) (2.2349, eig 1.1144, K 0.0512)

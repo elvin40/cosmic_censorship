@@ -1,0 +1,39 @@
+3000 {'ok': 2997, 'common horizon unresolved': 3}
+surfaces 5878 max chi 0.916 max P/m 3.98
+
+one puncture: 1154 surfaces, 32 negative at 28
+  i 2435 fut chi 0.291 P/m 0.000 mu2/mu1 0.000 plain 2.1619e-02 | 28: -8.314418e-05 40: 1.196700e-04 52: 1.006653e-04
+  i 1820 fut chi 0.235 P/m 0.000 mu2/mu1 0.000 plain 1.3913e-02 | 28: -8.020807e-05 40: 5.487231e-05 52: 4.123374e-05
+  i 1985 fut chi 0.230 P/m 0.000 mu2/mu1 0.000 plain 1.3271e-02 | 28: -7.571870e-05 40: 4.874591e-05 52: 3.764742e-05
+
+one puncture, chi>.3 or P/m>.3: 908 surfaces, 0 negative at 28
+  i 230 fut chi 0.391 P/m 0.000 mu2/mu1 0.000 plain 3.9787e-02 | 28: 1.260611e-05 40: 3.824337e-04 52: 3.443760e-04
+  i 5 fut chi 0.417 P/m 0.000 mu2/mu1 0.000 plain 4.5539e-02 | 28: 7.778812e-05 40: 5.058433e-04 52: 4.500890e-04
+  i 705 fut chi 0.302 P/m 0.026 mu2/mu1 0.000 plain 2.3439e-02 | 28: 1.215060e-04 40: 1.213600e-04 52: 1.213598e-04
+
+two punctures, common horizon: 761 surfaces, 0 negative at 28
+  i 1697 fut chi 0.013 P/m 0.000 mu2/mu1 0.035 plain 9.2813e-05 | 28: 5.352739e-05 40: 5.352434e-05 52: 5.352392e-05
+  i 1949 fut chi 0.016 P/m 0.000 mu2/mu1 0.072 plain 1.8304e-04 | 28: 1.176534e-04 40: 1.176185e-04 52: 1.176176e-04
+  i 1241 fut chi 0.009 P/m 0.000 mu2/mu1 0.055 plain 1.4096e-04 | 28: 1.184364e-04 40: 1.184105e-04 52: 1.184091e-04
+
+two separate horizons: 3963 surfaces, 0 negative at 28
+  i 1841 fut chi 0.423 P/m 0.000 mu2/mu1 0.043 plain 5.7615e-02 | 28: 1.014709e-02 40: 1.014737e-02 52: 1.014737e-02
+  i 473 fut chi 0.450 P/m 0.000 mu2/mu1 0.046 plain 6.4452e-02 | 28: 1.036318e-02 40: 1.036431e-02 52: 1.036431e-02
+  i 2088 past chi 0.191 P/m 0.106 mu2/mu1 0.041 plain 1.9753e-02 | 28: 1.046889e-02 40: 1.046923e-02 52: 1.046922e-02
+
+two separate horizons, mu2/mu1>.2: 1715 surfaces, 0 negative at 28
+  i 1681 fut chi 0.800 P/m 0.623 mu2/mu1 0.209 plain 2.6599e-01 | 28: 4.793918e-02 40: 4.793918e-02 52: 4.793918e-02
+  i 1614 past chi 0.869 P/m 0.048 mu2/mu1 0.274 plain 3.5812e-01 | 28: 6.380585e-02 40: 6.380593e-02 52: 6.380593e-02
+  i 756 past chi 0.606 P/m 0.322 mu2/mu1 0.235 plain 1.8170e-01 | 28: 6.958227e-02 40: 6.958200e-02 52: 6.958195e-02
+
+two separate, chi>.3: 1726 surfaces, 0 negative at 28
+  i 1841 fut chi 0.423 P/m 0.000 mu2/mu1 0.043 plain 5.7615e-02 | 28: 1.014709e-02 40: 1.014737e-02 52: 1.014737e-02
+  i 473 fut chi 0.450 P/m 0.000 mu2/mu1 0.046 plain 6.4452e-02 | 28: 1.036318e-02 40: 1.036431e-02 52: 1.036431e-02
+  i 308 fut chi 0.570 P/m 0.000 mu2/mu1 0.033 plain 1.0528e-01 | 28: 1.443992e-02 40: 1.443998e-02 52: 1.443999e-02
+
+two punctures, chi>.8: 287 surfaces, 0 negative at 28
+  i 2057 fut chi 0.812 P/m 0.000 mu2/mu1 0.082 plain 2.2656e-01 | 28: 1.366516e-02 40: 1.366510e-02 52: 1.366510e-02
+  i 1856 fut chi 0.807 P/m 0.000 mu2/mu1 0.219 plain 2.2370e-01 | 28: 1.381753e-02 40: 1.381753e-02 52: 1.381753e-02
+  i 113 fut chi 0.828 P/m 0.000 mu2/mu1 0.037 plain 2.3994e-01 | 28: 1.463265e-02 40: 1.463264e-02 52: 1.463264e-02
+
+negative at 28: 16 ; lowest of these at 60: -3.683e-10

@@ -1,0 +1,9 @@
+nt nx 40 48 H 1.72167 background residual 1.0e-05 steps 1408
+kappa 0.38590 <zeta^2> 0.38590 <zeta^2/a> 1.000000 1-kappa 0.61410 rates [ 2.6769  0.6169  0.3367  0.3367  0.     -0.     -0.2226] args/pi [ 0.     0.     0.783 -0.783  0.     1.     0.174]
+mass passed: 1-flux/E(0) = 0.178720, e^-H = 0.178768
+mode rate 2.6769 | A: 2.6769 (zeros of q 0, marginal loss -1.2910, 1+kappa-loss 2.6769) | B: 2.6769, l(h)/mean in [0.74,1.28], l(D)/mean l(h) in [1.33,3.87]
+mode rate 0.6169 | A: 0.6169 (zeros of q 2) | B: 0.6169, l(h)/mean in [-2.79,4.27], l(D)/mean l(h) in [-14.93,11.85]
+Lemma 1(i): misfit with theta^2-zeta^2 4.0e-03, with theta^2-a 6.3e-01; range of theta^2-zeta^2 [-0.657,0.209]
+retained fraction, phase 0.0: 0.50:1.481e-04 0.70:2.021e-04 0.96:4.001e-04 0.98:2.260e-04 0.99:2.893e-04 1.00:1.788e-01 1.01:3.119e-01
+retained fraction, phase 0.5: 0.50:1.404e-05 0.70:3.408e-07 0.96:2.114e-03 0.98:1.034e-02 0.99:6.339e-02 1.00:1.788e-01 1.01:3.004e-01
+rss MB 73

@@ -1,0 +1,20 @@
+24 12.5 A*=0.6472 1/A*^2=2.387 F*=0.2094 
+24 25 A*=0.5009 1/A*^2=3.985 F*=0.1255 slope d(1/A^2)/d(log n) = 2.305
+24 50 A*=0.4278 1/A*^2=5.465 F*=0.0915 slope d(1/A^2)/d(log n) = 2.134
+<repo>/feedback/nodust/beam.py:9: RuntimeWarning: overflow encountered in exp
+  g=np.exp(L)
+<repo>/feedback/.venv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py:54: RuntimeWarning: invalid value encountered in accumulate
+  return bound(*args, **kwds)
+<repo>/feedback/nodust/beam.py:23: RuntimeWarning: invalid value encountered in subtract
+  r=r-.5*du*b2; h=h+du*(g-b2)*(hm-p)/(2*rm)
+24 100 A*=0.3840 1/A*^2=6.781 F*=0.0737 slope d(1/A^2)/d(log n) = 1.899
+24 200 A*=0.3546 1/A*^2=7.951 F*=0.0629 slope d(1/A^2)/d(log n) = 1.689
+24 400 A*=0.3328 1/A*^2=9.031 F*=0.0554 slope d(1/A^2)/d(log n) = 1.558
+24 800 A*=0.3157 1/A*^2=10.035 F*=0.0498 slope d(1/A^2)/d(log n) = 1.449
+48 12.5 A*=0.6247 1/A*^2=2.563 F*=0.1951 
+48 25 A*=0.4955 1/A*^2=4.074 F*=0.1227 slope d(1/A^2)/d(log n) = 2.180
+48 50 A*=0.4257 1/A*^2=5.517 F*=0.0906 slope d(1/A^2)/d(log n) = 2.083
+48 100 A*=0.3833 1/A*^2=6.805 F*=0.0735 slope d(1/A^2)/d(log n) = 1.857
+48 200 A*=0.3540 1/A*^2=7.982 F*=0.0626 slope d(1/A^2)/d(log n) = 1.698
+48 400 A*=0.3328 1/A*^2=9.031 F*=0.0554 slope d(1/A^2)/d(log n) = 1.513
+timeout 550 nice ../../feedback/.venv/bin/python beam.py  17.45s user 0.12s system 70% cpu 24.980 total

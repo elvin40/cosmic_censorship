@@ -1,0 +1,22 @@
+start error 0.0 P0 3.44545 initial residual 1.15e-06
+  K 16 True res 1.23e-08 P 3.4454524022 P-known 2.2e-10 {'P': 3.445452, 'a': 0.3861447, 'amin': 0.2696386, 'amax': 0.5031959, 'mu': 0.5327786, 'swing': 4.369806, 'tail0': 1.01093e-07, 'tail1': 3.21554e-09}
+  K 24 True res 5.75e-10 P 3.4454524022 P-known 2.2e-10 {'P': 3.445452, 'a': 0.3861447, 'amin': 0.2696254, 'amax': 0.5032956, 'mu': 0.5327455, 'swing': 4.373201, 'tail0': 2.272327e-10, 'tail1': 6.5091e-11}
+  K 32 True res 3.94e-10 P 3.4454524022 P-known 2.3e-10 {'P': 3.445452, 'a': 0.3861447, 'amin': 0.2696386, 'amax': 0.5032601, 'mu': 0.5328274, 'swing': 4.373577, 'tail0': 3.332793e-12, 'tail1': 5.937813e-14}
+  K 48 True res 9.73e-11 P 3.4454524022 P-known 2.3e-10 {'P': 3.445452, 'a': 0.3861447, 'amin': 0.2696254, 'amax': 0.5032956, 'mu': 0.5328384, 'swing': 4.373201, 'tail0': 6.157472e-13, 'tail1': 5.57209e-15}
+start error 0.01 P0 3.47991 initial residual 1.38e-01
+  K 16 True res 9.09e-09 P 3.4454524022 P-known 2.2e-10 {'P': 3.445452, 'a': 0.3861447, 'amin': 0.2696482, 'amax': 0.5032108, 'mu': 0.5327909, 'swing': 4.370174, 'tail0': 1.016604e-07, 'tail1': 3.226014e-09}
+  K 24 True res 5.83e-10 P 3.4454524022 P-known 2.3e-10 {'P': 3.445452, 'a': 0.3861447, 'amin': 0.2696189, 'amax': 0.503294, 'mu': 0.5327344, 'swing': 4.373311, 'tail0': 1.470497e-10, 'tail1': 8.976598e-11}
+start error 0.01 P0 3.41100 initial residual 3.41e-01
+  K 16 True res 8.06e-09 P 3.4454524022 P-known 2.4e-10 {'P': 3.445452, 'a': 0.3861447, 'amin': 0.2698432, 'amax': 0.5032958, 'mu': 0.5327102, 'swing': 4.373167, 'tail0': 9.987201e-08, 'tail1': 3.155405e-09}
+  K 24 True res 5.70e-10 P 3.4454524022 P-known 2.3e-10 {'P': 3.445452, 'a': 0.3861447, 'amin': 0.2696278, 'amax': 0.5032959, 'mu': 0.5327676, 'swing': 4.373161, 'tail0': 1.062525e-10, 'tail1': 7.039656e-11}
+start error 0.05 P0 3.61772 initial residual 2.48e-01
+   it  0 res 2.482e-01 lin 1.7e-02 step 3.87e-01 lam 0.5 P 3.61772495 smin 1.6e-02 steps 98
+   it  1 res 1.028e-01 lin 4.3e-03 step 1.20e-01 lam 0.5 P 3.45338692 smin 1.1e-01 steps 98
+   it  2 res 5.500e-02 lin 1.5e-03 step 6.60e-02 lam 1 P 3.43145456 smin 1.2e-01 steps 83
+   it  3 res 2.356e-02 lin 7.1e-05 step 2.25e-02 lam 1 P 3.42714993 smin 1.9e-01 steps 70
+   it  4 res 1.135e-03 lin 6.6e-06 step 2.69e-03 lam 1 P 3.44632502 smin 1.9e-01 steps 70
+   it  5 res 6.580e-05 lin 2.2e-08 step 1.69e-04 lam 1 P 3.44543869 smin 1.9e-01 steps 70
+   it  6 res 1.962e-07 lin 9.3e-09 step 4.39e-07 lam 1 P 3.44545233 smin 1.9e-01 steps 70
+   it  7 res 9.450e-09 lin 9.3e-09 step 4.11e-09 lam 1 P 3.44545240 smin 1.9e-01 steps 70
+  K 16 True res 9.45e-09 P 3.4454524022 P-known 2.4e-10 {'P': 3.445452, 'a': 0.3861447, 'amin': 0.269708, 'amax': 0.5032635, 'mu': 0.5328299, 'swing': 4.373587, 'tail0': 1.052238e-07, 'tail1': 3.350119e-09}
+  K 24 True res 5.84e-10 P 3.4454524022 P-known 2.3e-10 {'P': 3.445452, 'a': 0.3861447, 'amin': 0.269708, 'amax': 0.5032712, 'mu': 0.5327729, 'swing': 4.371849, 'tail0': 3.087378e-10, 'tail1': 7.664244e-11}

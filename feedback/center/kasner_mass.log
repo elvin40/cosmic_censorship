@@ -1,0 +1,15 @@
+N, t=1 cut n=64: 2m/R=0.65350247 R=2.326442 vol=34.006681 theta_out min -1.33276 (alpha=3.117) max 2.33167  pole -1.33276 equator 2.33167
+N, t=1 cut n=128: 2m/R=0.65350247 R=2.326442 vol=34.006681 theta_out min -1.33319 (alpha=0.012) max 2.33292  pole -1.33319 equator 2.33292
+N, t=1 cut n=256: 2m/R=0.65350247 R=2.326442 vol=34.006681 theta_out min -1.33330 (alpha=3.135) max 2.33323  pole -1.33330 equator 2.33323
+cone of q, affine cut 0.05: R=0.05000 2m/R=3.389372e-08  m/(R^5 Q0000/90)=0.82362  min|H|^2 R^2=3.9979
+cone of q, affine cut 0.1: R=0.10000 2m/R=4.515405e-07  m/(R^5 Q0000/90)=0.68578  min|H|^2 R^2=3.9922
+cone of q, affine cut 0.2: R=0.20000 2m/R=5.149616e-06  m/(R^5 Q0000/90)=0.48881  min|H|^2 R^2=3.9721
+cone of q, affine cut 0.5: R=0.49999 2m/R=8.575729e-05  m/(R^5 Q0000/90)=0.20841  min|H|^2 R^2=3.8681
+cone of q, affine cut 1: R=0.99986 2m/R=4.633241e-04  m/(R^5 Q0000/90)=0.07041  min|H|^2 R^2=3.6294
+cone of q, cut t=1.5: R/t=0.35732 2m/R=0.000153
+cone of q, cut t=3: R/t=0.80786 2m/R=0.006153
+cone of q, cut t=10: R/t=1.32606 2m/R=0.063949
+cone of q, cut t=100: R/t=1.86461 2m/R=0.282242
+cone of q, cut t=1000.0: R/t=2.11234 2m/R=0.458954
+cone of q, cut t=10000.0: R/t=2.22711 2m/R=0.558370
+cone of q, cut t=1000000.0: R/t=2.30507 2m/R=0.632214

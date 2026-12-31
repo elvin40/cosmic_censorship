@@ -1,0 +1,11 @@
+flat Matrix([[r**2*a(t)**2 - (r*a(t)*cos(theta) + 1)**2, -1, -r**2*a(t)*sin(theta), 0], [-1, 0, 0, 0], [-r**2*a(t)*sin(theta), 0, r**2, 0], [0, 0, 0, r**2*sin(theta)**2]])
+N Matrix([[1, -r*a(t)*cos(theta) - 1/2 + M(t, r)/r, a(t)*sin(theta), 0]])
+8piT_KK = 0
+8piT_KN = 2*Derivative(M(t, r), r)/r**2
+8piT_NN = 2*(r*a(t)*cos(theta)*Derivative(M(t, r), r) - 3*M(t, r)*a(t)*cos(theta) - Derivative(M(t, r), t))/r**2
+8piT_K2 = 0
+8piT_N2 = 0
+8piT_22 = -Derivative(M(t, r), (r, 2))/r
+8piT_33 = -Derivative(M(t, r), (r, 2))/r
+8piT_23 = 0
+8piT_N3 = 0

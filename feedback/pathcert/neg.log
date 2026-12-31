@@ -1,0 +1,9 @@
+0 reference max residual 6.1e-12 -> {'ok': True, 'margin': np.float64(0.07048659725671579), 'meana': 0.4553128019911134, 'RC': 0.8219163531022449}
+1 h changed by 1e-3 in one panel max residual 6.1e-12 -> {'ok': True, 'margin': np.float64(0.07048659725671579), 'meana': 0.4553128019911134, 'RC': 0.8219163531022449}
+2 K changed by 0.1 % in one panel max residual 3.1e-04 -> error bound does not close
+3 h and phi multiplied by 1.001 (solution of another central field) max residual 4.1e-03 -> error bound does not close
+4 tail started at l0=5 max residual 6.1e-12 -> {'ok': False, 'why': 'no barrier (float search)'}
+5 K at l0 multiplied by 2 max residual 6.1e-12 -> {'ok': False, 'why': 'no barrier (float search)'}
+6 bound of the field multiplied by 2 max residual 6.1e-12 -> {'ok': True, 'margin': np.float64(0.0734310601013663), 'meana': 0.6760563161230888, 'RC': 0.8241763502598544}
+1 h changed by 1e-3 in one panel max residual 2.1e-03 -> {'ok': False, 'why': 'inequality fails at cell 136', 'value': '[+/- 7.74e-3]'}
+7 barrier built with 0.9 of the source: the ball arithmetic check itself must refuse it max residual 6.1e-12 -> {'ok': False, 'why': 'inequality fails at cell 0', 'value': '[+/- 7.59e-4]'}

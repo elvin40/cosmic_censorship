@@ -1,0 +1,64 @@
+name = "kerr_w1s"
+defaultTargets = ["KerrW1s"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+
+[[lean_lib]]
+name = "KerrW1s"
+
+[[lean_lib]]
+name = "KSelfSimilar"
+
+[[lean_lib]]
+name = "Reduction"
+
+[[lean_lib]]
+name = "SinghZheng"
+
+[[lean_lib]]
+name = "Certificates"
+
+[[lean_lib]]
+name = "Interior"
+globs = ["Interior.+"]
+
+[[lean_lib]]
+name = "Countable"
+
+[[lean_lib]]
+name = "Nontrap"
+
+[[lean_lib]]
+name = "Spectral"
+
+[[lean_lib]]
+name = "Prevalence"
+
+[[lean_lib]]
+name = "Sobolev"
+
+[[lean_lib]]
+name = "Assemble"
+
+[[lean_lib]]
+name = "Censorship"
+globs = ["Censorship.+"]
+needs = ["axscan"]
+
+[[lean_exe]]
+name = "axscan"
+root = "AxiomScan"
+
+[[lean_lib]]
+name = "Quasi"
+
+[[lean_lib]]
+name = "Rigidity"
+
+[[lean_lib]]
+name = "Towers"
+
+[[lean_lib]]
+name = "Flrw"

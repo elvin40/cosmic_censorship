@@ -1,0 +1,8 @@
+v 0.5 DK[X]+k at 201,401,801: -6.4e-06 -1.6e-06 -4.0e-07 (k 0.2) | int R ds 0.268025 + tail 9.5e-05, kappa 0.268106, s up to 4.02 min R/(2T) 1.0002, min DK[Z]/(2T) 0.0001
+v 0.95 DK[X]+k at 201,401,801: -1.5e-04 -3.5e-05 -8.6e-06 (k 0.866) | int R ds 10.289095 + tail 8.5e-03, kappa 10.296187, s up to 4.92 min R/(2T) 1.0191, min DK[Z]/(2T) 0.0122
+pulse 0.5 DK[X]+k at 201,401,801: 2.9e-08 1.7e-09 4.3e-11 (k 0.0504) | int R ds 0.098083 + tail 2.0e-08, kappa 0.098083, s up to 3.95 min R/(2T) 1.0000, min DK[Z]/(2T) 0.0000
+pulse 0.95 DK[X]+k at 201,401,801: -5.3e-07 -1.1e-07 -2.7e-08 (k 0.182) | int R ds 3.227471 + tail 7.1e-06, kappa 3.227469, s up to 4.30 min R/(2T) 1.0000, min DK[Z]/(2T) 0.0000
+pair 0.5 DK[X]+k at 201,401,801: 5.4e-08 3.8e-09 2.5e-10 (k 0.0508) | int R ds 0.114908 + tail 2.4e-09, kappa 0.114908, s up to 3.96 min R/(2T) 1.0000, min DK[Z]/(2T) 0.0000
+pair 0.95 DK[X]+k at 201,401,801: -3.3e-07 -1.2e-07 -3.6e-08 (k 0.186) | int R ds 3.784064 + tail 1.1e-05, kappa 3.784097, s up to 4.37 min R/(2T) 1.0000, min DK[Z]/(2T) 0.0000
+osc 0.5 DK[X]+k at 201,401,801: 8.4e-08 5.5e-09 2.9e-10 (k 0.0214) | int R ds 0.058378 + tail 3.1e-08, kappa 0.058378, s up to 3.94 min R/(2T) 1.0000, min DK[Z]/(2T) 0.0000
+osc 0.95 DK[X]+k at 201,401,801: 4.9e-07 4.2e-08 2.8e-09 (k 0.0775) | int R ds 1.312248 + tail 1.2e-08, kappa 1.312235, s up to 4.11 min R/(2T) 1.0000, min DK[Z]/(2T) 0.0000

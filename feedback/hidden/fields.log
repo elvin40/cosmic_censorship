@@ -1,0 +1,7 @@
+eps 0 Ricci True
+eps 1/3 Ricci True
+eps 2 Ricci True
+closed: True
+omega= epsilon*(eta - rho)*(eta + rho)/(epsilon**2*rho**4 + eta**4)  axis omega/lam= epsilon  at u=0: 0
+|E_p|=|E_q|: True
+Ernst guess 1/E: (epsilon*rho**2 - I*eta**2)/(epsilon - I) (epsilon*rho**2 + I*eta**2)/(epsilon + I)

@@ -1,0 +1,5 @@
+author     best worst-case margin +0.0252 at c=0.74; phases with a cone 18 of 18; forced rate over phases 2.21 to 2.64
+x(1-x)     best worst-case margin +0.2940 at c=0.76; phases with a cone 18 of 18; forced rate over phases 2.53 to 2.64
+x^2(1-x)   best worst-case margin +0.0760 at c=0.75; phases with a cone 18 of 18; forced rate over phases 2.29 to 2.64
+1          best worst-case margin -0.0200 at c=0.67; phases with a cone 18 of 18; forced rate over phases 1.94 to 2.53
+x(1-x)^.5  best worst-case margin +0.3151 at c=0.76; phases with a cone 18 of 18; forced rate over phases 2.50 to 2.64

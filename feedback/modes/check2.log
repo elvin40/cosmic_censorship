@@ -1,0 +1,2 @@
+ax3.npz l 4 cell 50 direct -2.4101789695e+05  matrices -2.4101789689e+05  relative difference 2.5e-10
+ax3.npz l 9 cell 77 direct -4.0848504252e+05  matrices -4.0848504258e+05  relative difference 1.4e-10

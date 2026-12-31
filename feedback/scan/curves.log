@@ -1,0 +1,155 @@
+L1 1200 n_coll 20 n_disp 41 s/s* used below
+   mass  up  violated: []
+   u_stop down violated: []
+   max mu(disp) up violated: []
+   u at mu=.9 down violated: []
+L1 2400 n_coll 20 n_disp 41 s/s* used below
+   mass  up  violated: []
+   u_stop down violated: []
+   max mu(disp) up violated: []
+   u at mu=.9 down violated: []
+   mass(s/s*): 1.044:0.09438 1.169:0.1612 1.310:0.2146 1.467:0.2617 1.643:0.3159 1.840:0.372 2.061:0.4304 2.309:0.4895 2.586:0.5468 2.896:0.5993
+L2 1200 n_coll 20 n_disp 41 s/s* used below
+   mass  up  violated: []
+   u_stop down violated: []
+   max mu(disp) up violated: []
+   u at mu=.9 down violated: []
+L2 2400 n_coll 20 n_disp 41 s/s* used below
+   mass  up  violated: []
+   u_stop down violated: []
+   max mu(disp) up violated: []
+   u at mu=.9 down violated: []
+   mass(s/s*): 1.050:0.2907 1.176:0.4893 1.317:0.6505 1.475:0.8065 1.652:0.9883 1.851:1.192 2.073:1.434 2.322:1.668 2.601:1.912 2.913:2.15
+L3 1200 n_coll 20 n_disp 41 s/s* used below
+   mass  up  violated: []
+   u_stop down violated: []
+   max mu(disp) up violated: []
+   u at mu=.9 down violated: []
+L3 2400 n_coll 20 n_disp 41 s/s* used below
+   mass  up  violated: []
+   u_stop down violated: []
+   max mu(disp) up violated: []
+   u at mu=.9 down violated: []
+   mass(s/s*): 1.044:0.08386 1.169:0.1435 1.310:0.1912 1.467:0.2336 1.643:0.2825 1.840:0.333 2.061:0.3856 2.308:0.4388 2.585:1.009 2.896:1.159
+L4 1200 n_coll 21 n_disp 40 s/s* used below
+   mass  up  violated: ['s 1.124-1.189: 0.4297->0.08898']
+   u_stop down violated: []
+   max mu(disp) up violated: []
+   u at mu=.9 down violated: []
+L4 2400 n_coll 21 n_disp 40 s/s* used below
+   mass  up  violated: ['s 1.124-1.189: 0.4294->0.08913']
+   u_stop down violated: []
+   max mu(disp) up violated: []
+   u at mu=.9 down violated: []
+   mass(s/s*): 1.003:0.1047 1.124:0.4294 1.258:0.1202 1.410:0.8414 1.579:1.026 1.768:1.224 1.981:1.434 2.218:1.656 2.485:1.883 2.783:2.106 3.117:2.316
+L5 1200 n_coll 21 n_disp 40 s/s* used below
+   mass  up  violated: []
+   u_stop down violated: []
+   max mu(disp) up violated: []
+   u at mu=.9 down violated: []
+L5 2400 n_coll 21 n_disp 40 s/s* used below
+   mass  up  violated: []
+   u_stop down violated: []
+   max mu(disp) up violated: []
+   u at mu=.9 down violated: []
+   mass(s/s*): 1.019:0.1109 1.142:0.2842 1.279:0.3846 1.432:0.4603 1.604:0.5416 1.797:0.6301 2.012:0.7234 2.254:0.8178 2.525:0.9098 2.828:0.9962 3.167:1.075
+L6 1200 n_coll 20 n_disp 41 s/s* used below
+   mass  up  violated: ['s 1.254-1.327: 0.7443->0.08898']
+   u_stop down violated: []
+   max mu(disp) up violated: []
+   u at mu=.9 down violated: []
+L6 2400 n_coll 20 n_disp 41 s/s* used below
+   mass  up  violated: ['s 1.254-1.327: 0.7444->0.08912']
+   u_stop down violated: []
+   max mu(disp) up violated: []
+   u at mu=.9 down violated: []
+   mass(s/s*): 1.058:0.2586 1.185:0.5431 1.327:0.08912 1.487:1.171 1.665:1.418 1.865:1.687 2.089:1.978 2.339:2.289 2.620:2.612 2.935:2.937
+L7 1200 n_coll 20 n_disp 41 s/s* used below
+   mass  up  violated: []
+   u_stop down violated: []
+   max mu(disp) up violated: []
+   u at mu=.9 down violated: []
+L7 2400 n_coll 20 n_disp 41 s/s* used below
+   mass  up  violated: []
+   u_stop down violated: []
+   max mu(disp) up violated: []
+   u at mu=.9 down violated: []
+   mass(s/s*): 1.028:0.3797 1.152:0.5069 1.290:0.6333 1.445:0.7698 1.618:0.925 1.813:1.106 2.030:1.304 2.274:1.528 2.547:1.769 2.853:2.027
+L8 1200 n_coll 20 n_disp 41 s/s* used below
+   mass  up  violated: ['s 1.111-1.176: 0.3985->0.2545']
+   u_stop down violated: []
+   max mu(disp) up violated: []
+   u at mu=.9 down violated: []
+L8 2400 n_coll 20 n_disp 41 s/s* used below
+   mass  up  violated: ['s 1.111-1.176: 0.3982->0.2549']
+   u_stop down violated: []
+   max mu(disp) up violated: []
+   u at mu=.9 down violated: []
+   mass(s/s*): 1.050:0.2864 1.176:0.2549 1.317:0.3887 1.475:0.4616 1.652:0.5396 1.850:0.5964 2.073:0.6402 2.321:0.6756 2.600:0.7058 2.912:0.733
+L9 1200 n_coll 20 n_disp 41 s/s* used below
+   mass  up  violated: []
+   u_stop down violated: []
+   max mu(disp) up violated: []
+   u at mu=.9 down violated: []
+L9 2400 n_coll 20 n_disp 41 s/s* used below
+   mass  up  violated: []
+   u_stop down violated: []
+   max mu(disp) up violated: []
+   u at mu=.9 down violated: []
+   mass(s/s*): 1.044:0.005739 1.169:0.009418 1.310:0.01212 1.467:0.01397 1.643:0.01542 1.840:0.01664 2.061:0.01773 2.309:0.01875 2.586:0.01975 2.896:0.02073
+L10 1200 n_coll 20 n_disp 41 s/s* used below
+   mass  up  violated: []
+   u_stop down violated: []
+   max mu(disp) up violated: []
+   u at mu=.9 down violated: []
+L10 2400 n_coll 20 n_disp 41 s/s* used below
+   mass  up  violated: []
+   u_stop down violated: []
+   max mu(disp) up violated: []
+   u at mu=.9 down violated: []
+   mass(s/s*): 1.044:0.002032 1.169:0.003679 1.310:0.004841 1.467:0.005931 1.643:0.007064 1.840:0.008329 2.061:0.009797 2.308:0.0115 2.586:0.01343 2.896:0.01557
+L11 1200 n_coll 21 n_disp 40 s/s* used below
+   mass  up  violated: []
+   u_stop down violated: []
+   max mu(disp) up violated: []
+   u at mu=.9 down violated: []
+L11 2400 n_coll 21 n_disp 40 s/s* used below
+   mass  up  violated: []
+   u_stop down violated: []
+   max mu(disp) up violated: []
+   u at mu=.9 down violated: []
+   mass(s/s*): 1.020:0.06834 1.142:0.1947 1.279:0.2649 1.433:0.3341 1.605:0.4098 1.798:0.4962 2.014:0.5947 2.255:0.7051 2.526:0.8251 2.829:0.9508 3.169:1.078
+L12 1200 n_coll 20 n_disp 41 s/s* used below
+   mass  up  violated: []
+   u_stop down violated: []
+   max mu(disp) up violated: []
+   u at mu=.9 down violated: []
+L12 2400 n_coll 20 n_disp 41 s/s* used below
+   mass  up  violated: []
+   u_stop down violated: []
+   max mu(disp) up violated: []
+   u at mu=.9 down violated: []
+   mass(s/s*): 1.030:0.1204 1.154:0.2199 1.292:0.2932 1.448:0.3683 1.621:0.4543 1.816:0.5543 2.034:0.6663 2.278:0.784 2.552:0.9051 2.858:1.028
+L13 1200 n_coll 20 n_disp 41 s/s* used below
+   mass  up  violated: []
+   u_stop down violated: []
+   max mu(disp) up violated: []
+   u at mu=.9 down violated: []
+L13 2400 n_coll 20 n_disp 41 s/s* used below
+   mass  up  violated: []
+   u_stop down violated: []
+   max mu(disp) up violated: []
+   u at mu=.9 down violated: []
+   mass(s/s*): 1.022:0.1041 1.145:0.2131 1.282:0.281 1.436:0.3804 1.609:0.4791 1.802:0.5763 2.018:0.6822 2.260:0.8035 2.532:0.9348 2.836:1.072
+L14 1200 n_coll 21 n_disp 40 s/s* used below
+   mass  up  violated: ['s 1.019-1.078: 0.2146->0.08377']
+   u_stop down violated: []
+   max mu(disp) up violated: []
+   u at mu=.9 down violated: []
+L14 2400 n_coll 21 n_disp 40 s/s* used below
+   mass  up  violated: ['s 1.019-1.078: 0.2148->0.0839']
+   u_stop down violated: []
+   max mu(disp) up violated: []
+   u at mu=.9 down violated: []
+   mass(s/s*): 1.019:0.2148 1.141:0.1163 1.278:0.72 1.432:0.8817 1.603:1.056 1.796:1.248 2.011:1.455 2.253:1.673 2.523:1.895 2.826:2.114 3.166:2.321
+undecided {'L11': (3.5561274496779243, {'0.0'}), 'L12': (2.135055305374796, {'0.0'}), 'L13': (2.3913685008156853, {'0.0'})} total runs 4218

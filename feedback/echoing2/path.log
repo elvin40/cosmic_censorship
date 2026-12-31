@@ -1,0 +1,69 @@
+rough 0 <a> 0.0203 max a 0.023 min(2a-a') 0.0174 0.0173 err 4e-05
+rough 1 <a> 0.0493 max a 0.076 min(2a-a') 0.0337 0.0337 err 6e-05
+rough 2 <a> 0.0785 max a 0.095 min(2a-a') 0.0647 0.0646 err 1e-04
+rough 3 <a> 0.0730 max a 0.084 min(2a-a') 0.0638 0.0638 err 1e-05
+rough 4 <a> 0.1520 max a 0.235 min(2a-a') 0.1006 0.1003 err 2e-03
+rough 5 <a> 0.1813 max a 0.355 min(2a-a') 0.0904 0.0904 err 7e-04
+rough 6 <a> 0.1272 max a 0.158 min(2a-a') 0.0898 0.0898 err 3e-04
+rough 7 <a> 0.1953 max a 0.233 min(2a-a') 0.1347 0.1344 err 2e-03
+rough 8 <a> 0.3644 max a 0.445 min(2a-a') 0.2281 0.2277 err 2e-03
+rough 9 <a> 0.1545 max a 0.189 min(2a-a') 0.1141 0.1139 err 3e-04
+rough 10 <a> 0.3575 max a 0.478 min(2a-a') 0.2381 0.2380 err 8e-04
+rough 11 <a> 0.4827 max a 0.907 min(2a-a') 0.1490 0.1491 err 9e-03
+rough 12 <a> 0.0201 max a 0.025 min(2a-a') 0.0160 0.0160 err 3e-05
+rough 13 <a> 0.0459 max a 0.055 min(2a-a') 0.0347 0.0347 err 1e-05
+rough 14 <a> 0.0719 max a 0.125 min(2a-a') 0.0318 0.0318 err 5e-05
+rough 15 <a> 0.0735 max a 0.089 min(2a-a') 0.0667 0.0667 err 7e-05
+rough 16 <a> 0.1673 max a 0.277 min(2a-a') 0.0835 0.0834 err 2e-03
+rough 17 <a> 0.2076 max a 0.321 min(2a-a') 0.1046 0.1045 err 9e-04
+rough 18 <a> 0.1265 max a 0.159 min(2a-a') 0.1141 0.1140 err 4e-04
+rough 19 <a> 0.2734 max a 0.375 min(2a-a') 0.1607 0.1607 err 1e-03
+rough 20 <a> 0.3592 max a 0.746 min(2a-a') 0.1102 0.1103 err 5e-03
+rough 21 <a> 0.1682 max a 0.209 min(2a-a') 0.1274 0.1274 err 5e-04
+rough 22 <a> 0.3525 max a 0.511 min(2a-a') 0.2272 0.2271 err 2e-03
+rough 23 <a> 0.3167 max a 0.455 min(2a-a') 0.1713 0.1710 err 4e-03
+rough 24 <a> 0.0200 max a 0.023 min(2a-a') 0.0177 0.0177 err 6e-06
+rough 25 <a> 0.0521 max a 0.068 min(2a-a') 0.0418 0.0418 err 7e-05
+rough 26 <a> 0.0495 max a 0.089 min(2a-a') 0.0274 0.0274 err 2e-05
+rough 27 <a> 0.0723 max a 0.080 min(2a-a') 0.0691 0.0690 err 4e-05
+rough 28 <a> 0.1647 max a 0.221 min(2a-a') 0.0956 0.0956 err 2e-04
+rough 29 <a> 0.1895 max a 0.404 min(2a-a') 0.1179 0.1179 err 8e-04
+rough 30 <a> 0.1261 max a 0.146 min(2a-a') 0.1005 0.1004 err 1e-04
+rough 31 <a> 0.2245 max a 0.292 min(2a-a') 0.1547 0.1546 err 2e-03
+rough 32 <a> 0.3641 max a 0.666 min(2a-a') 0.1608 0.1606 err 5e-03
+rough 33 <a> 0.1610 max a 0.179 min(2a-a') 0.1331 0.1331 err 6e-04
+rough 34 <a> 0.2950 max a 0.442 min(2a-a') 0.1566 0.1566 err 3e-03
+rough 35 <a> 0.5274 max a 0.916 min(2a-a') 0.2491 0.2492 err 8e-03
+0.1 0.04 <a> 0.0132 max a 0.018 min(2a-a') 0.0127 (from identity 0.0127, identity error 1e-06) rates per t [ 0.026+0.j -0.082+0.j] earlier [ 0.027+0.j -0.175+0.j]
+0.1 0.02 <a> 0.0132 max a 0.018 min(2a-a') 0.0127 (from identity 0.0127, identity error 1e-06) rates per t [ 0.027+0.j -0.015+0.j] earlier [ 0.027+0.j -1.468+0.j]
+0.2 0.04 <a> 0.0517 max a 0.071 min(2a-a') 0.0477 (from identity 0.0477, identity error 1e-05) rates per t [ 0.109+0.j -0.055+0.j] earlier [ 0.109+0.j -0.074+0.j]
+0.2 0.02 <a> 0.0517 max a 0.071 min(2a-a') 0.0477 (from identity 0.0477, identity error 1e-05) rates per t [ 0.109+0.j -0.043+0.j] earlier [ 0.109+0.j -0.154+0.j]
+0.3 0.04 <a> 0.1117 max a 0.156 min(2a-a') 0.0962 (from identity 0.0962, identity error 2e-05) rates per t [ 0.251+0.j -0.054+0.j] earlier [ 0.251+0.j -0.075+0.j]
+0.3 0.02 <a> 0.1117 max a 0.156 min(2a-a') 0.0962 (from identity 0.0962, identity error 2e-05) rates per t [ 0.251+0.j -0.028+0.j] earlier [ 0.251+0.j -0.083+0.j]
+0.4 0.04 <a> 0.1861 max a 0.262 min(2a-a') 0.1461 (from identity 0.1461, identity error 2e-04) rates per t [ 0.458+0.j -0.056+0.j] earlier [ 0.458+0.j -0.083+0.j]
+0.4 0.02 <a> 0.1861 max a 0.262 min(2a-a') 0.1461 (from identity 0.1461, identity error 2e-04) rates per t [ 0.458+0.j -0.033+0.j] earlier [ 0.458+0.j -0.216+0.j]
+0.5 0.04 <a> 0.2639 max a 0.375 min(2a-a') 0.1863 (from identity 0.1863, identity error 3e-04) rates per t [ 0.729+0.j -0.061+0.j] earlier [ 0.729+0.j -0.129+0.j]
+0.5 0.02 <a> 0.2639 max a 0.375 min(2a-a') 0.1863 (from identity 0.1863, identity error 3e-04) rates per t [ 0.729+0.j -0.123+0.j] earlier [ 0.729+0.j -0.395+0.j]
+0.6 0.04 <a> 0.3311 max a 0.470 min(2a-a') 0.2111 (from identity 0.2112, identity error 7e-04) rates per t [ 1.056+0.j -0.141+0.j] earlier [ 1.056+0.j -0.154+0.j]
+0.6 0.02 <a> 0.3311 max a 0.470 min(2a-a') 0.2111 (from identity 0.2112, identity error 7e-04) rates per t [ 1.056+0.j -0.256+0.j] earlier [ 1.056+0.j -0.27 +0.j]
+0.7 0.04 <a> 0.3754 max a 0.525 min(2a-a') 0.2227 (from identity 0.2229, identity error 1e-03) rates per t [ 1.426+0.j -0.306+0.j] earlier [ 1.426+0.j -0.542+0.j]
+0.7 0.02 <a> 0.3754 max a 0.525 min(2a-a') 0.2227 (from identity 0.2229, identity error 1e-03) rates per t [ 1.426+0.j -0.303+0.j] earlier [ 1.426+0.j -0.53 +0.j]
+0.8 0.04 <a> 0.3940 max a 0.536 min(2a-a') 0.2260 (from identity 0.2265, identity error 2e-03) rates per t [ 1.825+0.j -0.623+0.j] earlier [ 1.825+0.j    -0.483+1.824j]
+0.8 0.02 <a> 0.3940 max a 0.536 min(2a-a') 0.2260 (from identity 0.2265, identity error 2e-03) rates per t [ 1.826+0.j -0.655+0.j] earlier [ 1.826+0.j    -0.437+1.824j]
+0.85 0.04 <a> 0.3956 max a 0.531 min(2a-a') 0.2268 (from identity 0.2268, identity error 2e-03) rates per t [2.031+0.j 0.318+0.j] earlier [ 2.031+0.j -0.49 +0.j]
+0.85 0.02 <a> 0.3956 max a 0.531 min(2a-a') 0.2268 (from identity 0.2268, identity error 2e-03) rates per t [2.033+0.j 0.299+0.j] earlier [ 2.033+0.j -0.535+0.j]
+0.9 0.04 <a> 0.3940 max a 0.522 min(2a-a') 0.2265 (from identity 0.2268, identity error 2e-03) rates per t [ 2.24 +0.j -0.665+0.j] earlier [2.24 +0.j 0.237+0.j]
+0.9 0.02 <a> 0.3940 max a 0.522 min(2a-a') 0.2265 (from identity 0.2268, identity error 2e-03) rates per t [ 2.244+0.j -1.137+0.j] earlier [2.244+0.j 0.205+0.j]
+0.95 0.04 <a> 0.3905 max a 0.512 min(2a-a') 0.2265 (from identity 0.2267, identity error 1e-03) rates per t [ 2.452+0.j -0.873+0.j] earlier [2.452+0.j 0.014+0.j]
+0.95 0.02 <a> 0.3905 max a 0.512 min(2a-a') 0.2265 (from identity 0.2267, identity error 1e-03) rates per t [2.457+0.j 0.716+0.j] earlier [ 2.457+0.j -0.465+0.j]
+0.98 0.04 <a> 0.3879 max a 0.507 min(2a-a') 0.2263 (from identity 0.2267, identity error 1e-03) rates per t [2.581+0.j 0.499+0.j] earlier [2.581+0.j 0.492+0.j]
+0.98 0.02 <a> 0.3879 max a 0.507 min(2a-a') 0.2263 (from identity 0.2267, identity error 1e-03) rates per t [2.586+0.j 0.472+0.j] earlier [2.586+0.j 0.462+0.j]
+1.0 0.04 <a> 0.3861 max a 0.503 min(2a-a') 0.2266 (from identity 0.2267, identity error 1e-03) rates per t [2.67 +0.j 0.631+0.j] earlier [2.67 +0.j 0.628+0.j]
+1.0 0.02 <a> 0.3861 max a 0.503 min(2a-a') 0.2266 (from identity 0.2267, identity error 1e-03) rates per t [2.673+0.j 0.616+0.j] earlier [2.673+0.j 0.612+0.j]
+1.02 0.04 <a> 0.3844 max a 0.500 min(2a-a') 0.2264 (from identity 0.2267, identity error 1e-03) rates per t [2.761+0.j 0.739+0.j] earlier [2.761+0.j 0.738+0.j]
+1.02 0.02 <a> 0.3844 max a 0.500 min(2a-a') 0.2264 (from identity 0.2267, identity error 1e-03) rates per t [2.759+0.j 0.732+0.j] earlier [2.759+0.j 0.73 +0.j]
+1.05 0.04 <a> 0.3818 max a 0.497 min(2a-a') 0.2264 (from identity 0.2268, identity error 1e-03) rates per t [2.904+0.j 0.879+0.j] earlier [2.904+0.j 0.879+0.j]
+1.05 0.02 <a> 0.3818 max a 0.497 min(2a-a') 0.2264 (from identity 0.2268, identity error 1e-03) rates per t [2.889+0.j 0.883+0.j] earlier [2.889+0.j 0.882+0.j]
+1.1 0.04 <a> 0.3780 max a 0.493 min(2a-a') 0.2267 (from identity 0.2270, identity error 9e-04) rates per t [3.163+0.j 1.07 +0.j] earlier [3.163+0.j 1.07 +0.j]
+1.1 0.02 <a> 0.3780 max a 0.493 min(2a-a') 0.2267 (from identity 0.2270, identity error 9e-04) rates per t [3.107+0.j 1.106+0.j] earlier [3.107+0.j 1.106+0.j]
+../.venv/bin/python path.py  264.16s user 3.62s system 446% cpu 59.971 total

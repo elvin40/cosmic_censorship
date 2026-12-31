@@ -1,0 +1,18 @@
+a/M  kappa_minus  kappa_plus  Omega_minus-Omega_plus
+0.1 99.2494 0.2494 9.9499
+0.5 3.2321 0.2321 1.7321
+0.9 0.3864 0.1518 0.4843
+0.99 0.0821 0.0618 0.1425
+
+p (tail)  q=2p-1  Luk-Sbierski needs metric rate m>=p-1  Gurriaran needs m>p/2
+4 7 3 2.0
+5 9 4 2.5
+6 11 5 3.0
+7 13 6 3.5
+
+I(V) V^{2p} e^{-kV}: [0.764, 0.344, 0.536, 0.723]
+
+log10 of bad proportion, K=1e6, pulse a_n v^-N = exp(-(log v)^2):
+100 -9.2
+200 -27.9
+400 -68.0

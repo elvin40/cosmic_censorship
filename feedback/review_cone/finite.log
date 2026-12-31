@@ -1,0 +1,7 @@
+degree<6: |P0-Pi P0 Pi| = 46.04; resolvent margin of the finite matrix at |z|=50: 23.62; eigenvalues outside 50: [98.99+0.j]
+degree<8: |P0-Pi P0 Pi| = 15.43; resolvent margin of the finite matrix at |z|=50: 21.83; eigenvalues outside 50: [100.13+0.j]
+degree<10: |P0-Pi P0 Pi| = 9.03; resolvent margin of the finite matrix at |z|=50: 21.42; eigenvalues outside 50: [99.76+0.j]
+degree<12: |P0-Pi P0 Pi| = 6.53; resolvent margin of the finite matrix at |z|=50: 21.46; eigenvalues outside 50: [99.92+0.j]
+degree<16: |P0-Pi P0 Pi| = 5.10; resolvent margin of the finite matrix at |z|=50: 21.49; eigenvalues outside 50: [100.02+0.j]
+degree<24: |P0-Pi P0 Pi| = 5.07; resolvent margin of the finite matrix at |z|=50: 21.49; eigenvalues outside 50: [100.03+0.j]
+degree<40: |P0-Pi P0 Pi| = 5.07; resolvent margin of the finite matrix at |z|=50: 21.49; eigenvalues outside 50: [100.03+0.j]

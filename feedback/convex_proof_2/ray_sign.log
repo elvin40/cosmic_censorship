@@ -1,0 +1,19 @@
+check int R ds 0.21606, kappa 0.21640
+control R/(2 int theta^2), r-chart/label chart at s/s*=.3,.6,.9,.99: 1.050/1.065 1.257/1.335 2.411/2.768 9.998/11.829
+pair R/(2 int theta^2), r-chart/label chart at s/s*=.3,.6,.9,.99: 1.053/1.082 1.277/1.422 2.625/3.360 13.262/17.961
+rand1 R/(2 int theta^2), r-chart/label chart at s/s*=.3,.6,.9,.99: 1.069/1.094 1.365/1.500 3.272/4.060 25.301/32.910
+rand3 R/(2 int theta^2), r-chart/label chart at s/s*=.3,.6,.9,.99: 1.082/1.186 1.419/2.061 3.389/7.983 21.953/62.290
+v2 R/(2 int theta^2), r-chart/label chart at s/s*=.3,.6,.9,.99: 1.127/1.139 1.713/1.791 6.192/6.878 67.513/76.822
+cos5 R/(2 int theta^2), r-chart/label chart at s/s*=.3,.6,.9,.99: 1.172/1.225 2.002/2.408 9.194/14.294 103.266/178.136
+v R/(2 int theta^2), r-chart/label chart at s/s*=.3,.6,.9,.99: 1.155/1.194 1.884/2.165 7.474/10.440 74.221/112.321
+v6 R/(2 int theta^2), r-chart/label chart at s/s*=.3,.6,.9,.99: 1.096/1.098 1.540/1.549 5.026/5.095 101.956/103.594
+sqrt R/(2 int theta^2), r-chart/label chart at s/s*=.3,.6,.9,.99: 1.181/1.279 2.041/2.851 8.624/19.287 83.378/226.073
+e6 R/(2 int theta^2), r-chart/label chart at s/s*=.3,.6,.9,.99: 1.099/1.102 1.560/1.571 5.187/5.275 109.505/111.703
+tanh.5 R/(2 int theta^2), r-chart/label chart at s/s*=.3,.6,.9,.99: 1.114/1.139 1.615/1.773 4.932/6.187 38.744/51.377
+tanh.2 R/(2 int theta^2), r-chart/label chart at s/s*=.3,.6,.9,.99: 1.093/1.174 1.458/1.960 3.110/6.267 10.203/24.180
+tanh.8 R/(2 int theta^2), r-chart/label chart at s/s*=.3,.6,.9,.99: 1.088/1.091 1.482/1.499 4.361/4.473 36.746/37.914
+2steps R/(2 int theta^2), r-chart/label chart at s/s*=.3,.6,.9,.99: 1.150/1.200 1.848/2.206 7.242/11.038 70.449/118.534
+1-e-(v/.15)2 R/(2 int theta^2), r-chart/label chart at s/s*=.3,.6,.9,.99: 1.116/1.270 1.565/2.678 3.744/13.289 15.939/75.517
+random data, s/s*=0.5, n=53: min R r-chart 1.220 (negative 0), label chart 1.262 (negative 0)
+random data, s/s*=0.8, n=50: min R r-chart 1.761 (negative 0), label chart 1.942 (negative 0)
+random data, s/s*=0.95, n=47: min R r-chart 3.218 (negative 0), label chart 3.799 (negative 0)

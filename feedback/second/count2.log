@@ -1,0 +1,9 @@
+sol/thr_two.npz K 10 rates 0.1 0.45 winding -1.0000 largest unexplained phase 0.42 points 64
+  pole circle at (0.3861+1.8236j) winding -1.0000 largest step 0.08
+  number of modes = -0.0000
+sol/second_K48.npz K 12 rates 0.08 0.72 winding -1.0000 largest unexplained phase 0.50 points 93
+  pole circle at (0.661+0.8165j) winding -1.0000 largest step 0.08
+  pole circle at (0.322+0.8165j) winding -1.0000 largest step 0.08
+  number of modes = 1.0000
+runcount2.sh: line 2: 31405 Terminated: 15          ../.venv/bin/python count2.py $a
+DONE

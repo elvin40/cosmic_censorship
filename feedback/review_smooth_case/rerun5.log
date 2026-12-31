@@ -1,0 +1,9 @@
+gauss 1.01 N 96 CF 6.0 outcome 1 k_eff at |y|=1e2..1e6: [0.72295, 0.58709, 0.57801, 0.57738, 0.57736] final 0.57734
+gauss 1.01 N 128 CF 6.0 outcome 1 k_eff at |y|=1e2..1e6: [0.72289, 0.58708, 0.578, 0.5774, 0.57735] final 0.57737
+gauss 1.01 N 96 CF 3.0 outcome 1 k_eff at |y|=1e2..1e6: [0.72297, 0.58709, 0.57801, 0.57738, 0.57736] final 0.57735
+gauss 1.5 N 96 CF 6.0 outcome 1 k_eff at |y|=1e2..1e6: [0.60336, 0.57919, 0.57746, 0.57735, 0.57736] final 0.57736
+gauss 1.5 N 128 CF 6.0 outcome 1 k_eff at |y|=1e2..1e6: [0.60343, 0.57918, 0.57745, 0.57735, 0.57733] final 0.57738
+gauss 1.5 N 96 CF 3.0 outcome 1 k_eff at |y|=1e2..1e6: [0.60341, 0.57919, 0.57747, 0.57736, 0.57735] final 0.57734
+new: two shells N 96 CF 6.0 outcome 1 k_eff at |y|=1e2..1e6: [0.58698, 0.57809, 0.5774, 0.57736, 0.57735] final 0.57736
+new: two shells N 128 CF 6.0 outcome 1 k_eff at |y|=1e2..1e6: [0.58696, 0.57807, 0.57737, 0.57738, 0.57733] final 0.57734
+new: two shells N 96 CF 3.0 outcome 1 k_eff at |y|=1e2..1e6: [0.58697, 0.57809, 0.5774, 0.57734, 0.57736] final 0.57736
