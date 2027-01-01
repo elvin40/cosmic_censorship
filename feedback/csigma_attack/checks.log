@@ -1,0 +1,26 @@
+1. kernel of h -> p^h^p on symmetric tensors (expected 4, gauge): 4
+   dim algebraic curvature tensors: 20 | p^W=0: 6 | and p.W=0: 3 | and trace 0 (expected 2): 2
+   temporal gauge remainder proportional to W(u,.,u,.): error 9.9e-16, factor/w^2 = -1.000
+2. Kasner, parallel transport along a null geodesic toward t=0, orthonormal frame
+ u=1.000 p3=0.6667 kappa(window)=0.6619 | |W|/w^2: 5.656854 (expected 5.656854) | growth rate of gauge-type component: 1.3238, 2kappa=1.3238
+ u=1.000 p3=0.6667 kappa(window)=0.6667 | |W|/w^2: 5.656854 (expected 5.656854) | growth rate of gauge-type component: 1.3333, 2kappa=1.3333
+ u=1.618 p3=0.8090 kappa(window)=0.7871 | |W|/w^2: 5.656854 (expected 5.656854) | growth rate of gauge-type component: 1.5741, 2kappa=1.5741
+ u=3.000 p3=0.9231 kappa(window)=0.9011 | |W|/w^2: 5.656854 (expected 5.656854) | growth rate of gauge-type component: 1.8022, 2kappa=1.8022
+3. Orders: necessary and now sufficient k_c=1/2+1/(1-kappa), earlier sufficient k*
+  Kasner u=1, g_eps  kappa=0.6667 sigma_c=1.500 k_c=3.500 k*=7.500
+  Kasner golden      kappa=0.8090 sigma_c=3.736 k_c=5.736 k*=14.208
+  Kasner u=3         kappa=0.9231 sigma_c=11.500 k_c=13.500 k*=37.500
+  Kasner u=10        kappa=0.9910 sigma_c=109.500 k_c=111.500 k*=331.500
+  F(1,0.3)           kappa=0.6800 sigma_c=1.625 k_c=3.625 k*=7.875
+  F(2), c/c*=0.6     kappa=0.7019 sigma_c=1.855 k_c=3.855 k*=8.564
+  F(1), c/c*=0.9     kappa=0.7824 sigma_c=3.096 k_c=5.096 k*=12.287
+  F(1), c/c*=0.999   kappa=0.9673 sigma_c=29.081 k_c=31.081 k*=90.243
+  echoing 1          kappa=0.3860 sigma_c=0.129 k_c=2.129 k*=3.386
+  echoing 2          kappa=0.6610 sigma_c=1.450 k_c=3.450 k*=7.350
+  echoing 3          kappa=0.7680 sigma_c=2.810 k_c=4.810 k*=11.431
+  echoing 4          kappa=0.8250 sigma_c=4.214 k_c=6.214 k*=15.643
+  echoing 5          kappa=0.8590 sigma_c=5.592 k_c=7.592 k*=19.777
+4. Plane waves beta=(eps/nu) sin(nu u): mean flux of beta_u^2 = eps^2/2, curvature ~ eps*nu
+   nu=10 eps=0.316 flux=5.00e-02 curvature=3.16e+00
+   nu=1000 eps=0.0316 flux=5.00e-04 curvature=3.16e+01
+   nu=100000 eps=0.00316 flux=5.00e-06 curvature=3.16e+02
