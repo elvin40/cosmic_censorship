@@ -1,0 +1,7 @@
+corrugation metric error, lambda=50,200: 0.0037674130312379556 0.0008874297440595452 ratio 4.245308495074702
+Q radial [-0.02242867 -0.02242867 -0.02242867]  Q stretched [-0.00732763 -0.03650626 -0.03650626]
+j=0.00 slope -0.482  bound j-1/2=-0.500
+j=0.25 slope -0.243  bound j-1/2=-0.250
+j=0.40 slope -0.096  bound j-1/2=-0.100
+j_c for kappa_*=1.05e-3: 952.8809523809524
+all checks pass
