@@ -1,0 +1,12 @@
+3 tau -3.97: d/dt by differences 3.931315e-01, double sum 3.931118e-01; b(p) conserved to 2.2e-16 | cos^2(b, x L) 0.000, cos^2(v, R theta) 0.865, cos^2(v,b) 0.968
+3 tau -2.55: d/dt by differences 3.671574e-01, double sum 3.671269e-01; b(p) conserved to 1.1e-16 | cos^2(b, x L) 0.000, cos^2(v, R theta) 0.982, cos^2(v,b) 0.914
+3 tau -2.02: d/dt by differences 3.692150e-01, double sum 3.691729e-01; b(p) conserved to 0.0e+00 | cos^2(b, x L) 0.000, cos^2(v, R theta) 0.988, cos^2(v,b) 0.857
+3 tau -1.02: d/dt by differences 4.782962e-01, double sum 4.780856e-01; b(p) conserved to 4.4e-16 | cos^2(b, x L) 0.000, cos^2(v, R theta) 0.943, cos^2(v,b) 0.694
+5 tau -6.55: d/dt by differences 4.331553e-01, double sum 4.331371e-01; b(p) conserved to 2.2e-16 | cos^2(b, x L) 0.003, cos^2(v, R theta) 0.854, cos^2(v,b) 0.970
+5 tau -4.21: d/dt by differences 4.189814e-01, double sum 4.189536e-01; b(p) conserved to 3.3e-16 | cos^2(b, x L) 0.001, cos^2(v, R theta) 0.951, cos^2(v,b) 0.943
+5 tau -1.97: d/dt by differences 4.928888e-01, double sum 4.927922e-01; b(p) conserved to 1.1e-16 | cos^2(b, x L) 0.000, cos^2(v, R theta) 0.990, cos^2(v,b) 0.792
+5 tau -1.00: d/dt by differences 9.284708e-01, double sum 9.271884e-01; b(p) conserved to 1.1e-16 | cos^2(b, x L) 0.000, cos^2(v, R theta) 0.943, cos^2(v,b) 0.568
+7 tau -9.14: d/dt by differences 4.561852e-01, double sum 4.561674e-01; b(p) conserved to 1.1e-16 | cos^2(b, x L) 0.016, cos^2(v, R theta) 0.823, cos^2(v,b) 0.965
+7 tau -5.89: d/dt by differences 4.462116e-01, double sum 4.461853e-01; b(p) conserved to 1.1e-16 | cos^2(b, x L) 0.010, cos^2(v, R theta) 0.888, cos^2(v,b) 0.950
+7 tau -1.96: d/dt by differences 8.050433e-01, double sum 8.046490e-01; b(p) conserved to 8.8e-14 | cos^2(b, x L) 0.000, cos^2(v, R theta) 0.987, cos^2(v,b) 0.770
+7 tau -1.01: d/dt by differences 1.131595e+00, double sum 1.128803e+00; b(p) conserved to 6.7e-16 | cos^2(b, x L) 0.000, cos^2(v, R theta) 0.897, cos^2(v,b) 0.470

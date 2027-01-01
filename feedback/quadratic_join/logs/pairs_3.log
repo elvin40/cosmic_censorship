@@ -1,0 +1,13 @@
+3 H 5.66
+  tau  -4.79 zero/rc   0.08 | share of negative J: all 0.005, outside 0.024 (outside carries 1.5e-02 of |J|) | negative b z: all 0.000, outside 0.004 | C(E2) 0.0000, C(v) 0.999
+  tau  -3.97 zero/rc   0.00 | share of negative J: all 0.013, outside 0.046 (outside carries 2.9e-02 of |J|) | negative b z: all 0.001, outside 0.012 | C(E2) 0.0000, C(v) 0.998
+  tau  -3.14 zero/rc   0.00 | share of negative J: all 0.015, outside 0.119 (outside carries 2.3e-02 of |J|) | negative b z: all 0.002, outside 0.031 | C(E2) 0.0000, C(v) 0.995
+  tau  -3.02 zero/rc   0.00 | share of negative J: all 0.015, outside 0.128 (outside carries 2.5e-02 of |J|) | negative b z: all 0.003, outside 0.035 | C(E2) 0.0000, C(v) 0.994
+  tau  -2.49 zero/rc   0.00 | share of negative J: all 0.020, outside 0.278 (outside carries 1.7e-02 of |J|) | negative b z: all 0.006, outside 0.088 | C(E2) 0.0000, C(v) 0.989
+  tau  -2.26 zero/rc   0.00 | share of negative J: all 0.022, outside 0.370 (outside carries 1.5e-02 of |J|) | negative b z: all 0.007, outside 0.132 | C(E2) 0.0000, C(v) 0.985
+  tau  -2.02 zero/rc   0.00 | share of negative J: all 0.025, outside 0.533 (outside carries 1.2e-02 of |J|) | negative b z: all 0.010, outside 0.224 | C(E2) 0.0001, C(v) 0.980
+  tau  -1.49 zero/rc   5.95 | share of negative J: all 0.034, outside 0.868 (outside carries 9.5e-03 of |J|) | negative b z: all 0.018, outside 0.623 | C(E2) 0.0003, C(v) 0.965
+  tau  -1.02 zero/rc   4.16 | share of negative J: all 0.041, outside 0.877 (outside carries 7.7e-03 of |J|) | negative b z: all 0.027, outside 0.934 | C(E2) 0.0012, C(v) 0.945
+  tau  -0.49 zero/rc   2.42 | share of negative J: all 0.042, outside 0.973 (outside carries 5.6e-03 of |J|) | negative b z: all 0.024, outside 0.000 | C(E2) 0.0099, C(v) 0.953
+  tau  -0.02 zero/rc   1.03 | share of negative J: all 0.169, outside 0.007 (outside carries 4.3e-03 of |J|) | negative b z: all 0.000, outside 0.000 | C(E2) 0.0566, C(v) 1.000
+  tau  +0.51 zero/rc   0.36 | share of negative J: all 0.140, outside 0.012 (outside carries 1.3e-02 of |J|) | negative b z: all 0.011, outside 0.000 | C(E2) 0.0892, C(v) 0.977
