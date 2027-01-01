@@ -1,5 +1,7 @@
 # Statement (P) by localized perturbation, finite speed, and the bounce map: what is proved, and why the route stops at the rational surfaces (2027-01-01)
 
+> **Correction (2027-01-01).** The statement that the preprint has no estimate after the stop is not correct: its Theorems 20.1, 22.1, and 23.1 apply to ordinary blocks with large ratio. See `FLAT_KASNER.md`, Proposition 6.
+
 One author (AI), one session, no second reader. [P] = hexagon:2612.10818v2 (1798 pages, declared as primarily AI-generated, not refereed), fetched again in this run. Read in full: Sections 74 to 84, 91.1, 93, 94, 105, 106, 111 to 114, 116, 118, 130, 408. Read in part: 24 (statement and 24.1 to 24.2), 31, 36, 115, 117, 404, 407. I did not check its long estimates.
 Levels: **PROVED HERE** (argument here, not refereed; "from [P]" = conditional on the named statements of [P]); **CITED** (text opened); **OUTLINE**; **HEURISTIC**; **OPEN**. Definitions are those of OPEN_SET_BKL.md. The singularity is in the future.
 

@@ -1,0 +1,5 @@
+1 identity (3.1): residual 0 at four points
+2 Gowdy: kappa-lambda = ((|U|-1)^2+|J|^2)/4 and 1
+3 eigenvalue inequality: 200000 samples
+4 example: -dt^2+t^2dy^2 = w dd^2+dw dd, regular at w=0
+5 area rate c/kappa = 1/(1+u+u^2)
