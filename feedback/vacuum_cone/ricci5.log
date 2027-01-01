@@ -1,0 +1,8 @@
+R_rr 0
+R_ur 0
+R_thth 0
+R_psps 0
+ratio of R_uu and the law (must not contain derivatives of A): 3*H(u, r)**2/(4*r**2)
+theta law 0
+h law 0
+(log rho)" -144*exp(6*b)/((2*exp(3*b) - 1)**2*(2*exp(3*b) + 1)**2)  zero of rho at B = -log(4)/6 -0.23104906018664845

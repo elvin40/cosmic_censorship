@@ -1,0 +1,16 @@
+maxima of max mu at u= [3.300975 4.558988 5.352644 5.851412 6.164633 6.360948 6.483774 6.56092
+ 6.609368 6.639811 6.658687] values [0.4535 0.4557 0.4558 0.4558 0.4558 0.4557 0.4558 0.4557 0.456  0.455
+ 0.447 ]
+u*=6.690778867 Delta=0.4663 rms 0.0012 maxima used 0..10  (published Delta 0.46717)
+state range used T=-0.75..3.44
+over r on all stored cones: min B -0.193 max B 0.358 max mu 0.456 min a -0.400
+q=0.05: log R_q+T in [-2.65,-1.98]; d log R_q/dT min -3.68 max 7.42
+q=0.1: log R_q+T in [-2.36,-1.88]; d log R_q/dT min -3.17 max 5.49
+q=0.15: log R_q+T in [-2.17,-1.81]; d log R_q/dT min -2.95 max 4.28
+q=0.3: log R_q+T in [-1.89,-1.58]; d log R_q/dT min -2.94 max 2.74
+C, period -1: kappa=<2a>=0.094 <zeta^2>=0.095  2a in [0.08,0.11] B in [-0.023,0.023] mu in [0.042,0.052]
+C, period -2: kappa=<2a>=0.094 <zeta^2>=0.093  2a in [0.08,0.10] B in [-0.023,0.023] mu in [0.041,0.052]
+C, period -3: kappa=<2a>=0.093 <zeta^2>=0.093  2a in [0.08,0.10] B in [-0.023,0.023] mu in [0.041,0.051]
+dp 1e-08 outcome 1 T in [-0.87,0.24] = 2.4 periods growth rate of sup|dh|: 6.07 | q=0.05: d log g(r_q)/|dh| in [0.014,0.064]; q=0.1: d log g(r_q)/|dh| in [0.026,0.139]; q=0.15: d log g(r_q)/|dh| in [0.052,0.215]; q=0.3: d log g(r_q)/|dh| in [0.149,0.473]
+dp -1e-08 outcome -1 T in [-0.87,0.24] = 2.4 periods growth rate of sup|dh|: 6.06 | q=0.05: d log g(r_q)/|dh| in [0.014,0.066]; q=0.1: d log g(r_q)/|dh| in [0.026,0.140]; q=0.15: d log g(r_q)/|dh| in [0.052,0.215]; q=0.3: d log g(r_q)/|dh| in [0.148,0.470]
+dp 1e-09 outcome 1 T in [-0.45,0.56] = 2.2 periods growth rate of sup|dh|: 5.83 | q=0.05: d log g(r_q)/|dh| in [0.014,0.068]; q=0.1: d log g(r_q)/|dh| in [0.026,0.139]; q=0.15: d log g(r_q)/|dh| in [0.052,0.217]; q=0.3: d log g(r_q)/|dh| in [0.146,0.472]
