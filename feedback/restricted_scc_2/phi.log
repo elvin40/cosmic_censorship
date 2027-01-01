@@ -1,0 +1,15 @@
+tau=   0  limit w'=2.0000  min m=0.0000  Phi/mu0=1.0000  Phi*sqrt(tau)=0.0000
+tau=   2  limit w'=1.5695  min m=0.0992  Phi/mu0=0.8637  Phi*sqrt(tau)=1.2214
+tau=   5  limit w'=1.5306  min m=0.1232  Phi/mu0=0.7577  Phi*sqrt(tau)=1.6942
+tau=  10  limit w'=1.5304  min m=0.1235  Phi/mu0=0.6193  Phi*sqrt(tau)=1.9584
+tau=  20  limit w'=1.5304  min m=0.1235  Phi/mu0=0.4563  Phi*sqrt(tau)=2.0408
+tau=  50  limit w'=1.5304  min m=0.1235  Phi/mu0=0.2698  Phi*sqrt(tau)=1.9074
+tau= 100  limit w'=1.5304  min m=0.1235  Phi/mu0=0.1804  Phi*sqrt(tau)=1.8041
+tau= 200  limit w'=1.5304  min m=0.1235  Phi/mu0=0.1245  Phi*sqrt(tau)=1.7604
+tau= 400  limit w'=1.5304  min m=0.1235  Phi/mu0=0.0871  Phi*sqrt(tau)=1.7411
+axis p=1, p''!=0: Kretschmann = 12 K_G^2 ; K/ln^2 t: ['1.3287', '1.46441', '1.53473', '1.55854']
+control p==1 (Schwarzschild horizon end): K: ['0.750113', '0.75', '0.75']
+t=1e-1: min over theta of P = 0.025212,  /(t^2 |ln t|) = 1.0949
+t=1e-2: min over theta of P = 0.00067362,  /(t^2 |ln t|) = 1.4628
+t=1e-3: min over theta of P = 1.0882e-5,  /(t^2 |ln t|) = 1.5753
+t=1e-4: min over theta of P = 1.5026e-7,  /(t^2 |ln t|) = 1.6315
