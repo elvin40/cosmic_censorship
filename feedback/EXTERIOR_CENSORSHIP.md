@@ -130,6 +130,8 @@ No expansion of Bondi type is needed. The Lipschitz bound for Ω and bounded Chr
 - It extends [W] Proposition 3.2 (strict, bounding surfaces, up to u₁ < u_last) to weakly trapped and nonbounding surfaces.
 
 ### 2.5 Comparison, and what is new
+
+**Correction note (2027-01-01, from `NOVELTY_HORIZON.md`).** Statement 1 is known: Landsman, arXiv:2205.01680, Theorem 8, states it with a sketched proof, and for strictly trapped surfaces Chruściel–Delay–Galloway–Howard, gr-qc/0001003, Proposition 4.10 and Remark 4.5, give it without Lemma 2.1. The text below overstates what is added. The part of Statement 2 on singular ends follows from Galloway–Woolgar, gr-qc/9609007, Lemmas 4 and 5.
 Theorem 2.3 follows from Chruściel–Galloway Theorem 2.1 and Lemma 2.1 when ḡ and 𝓘⁺ are smooth. What is added: (a) Lemma 2.1; (b) low regularity of ḡ, which [VI] needs, since its conformal metrics are C^{1,1/2}; (c) steps 4 and 5, which do not use a smooth cut of 𝓘⁺. I found no earlier statement of Lemma 2.1 for null 𝓘⁺ in two web searches and one arXiv query. This is weak coverage. **No novelty claim.**
 
 ### 2.6 What is not covered
