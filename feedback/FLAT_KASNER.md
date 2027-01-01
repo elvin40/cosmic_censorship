@@ -1,5 +1,7 @@
 # Dynamics near the flat Kasner state (P1) and local silence (L): an entry result, a flux criterion, and what remains (2027-01-01)
 
+> **Review (2027-01-01).** See `REVIEW_FLAT_KASNER.md`. Theorems 1 and 2, Corollary 3, and Example 5 hold with corrections: Theorem 2 needs finite flux mu_0 (the control "flat FLRW excluded" is false without it; de Sitter in the flat slicing is a counterexample); the integrand is N(tr K - K(v,v)) with |v| < 1; the criterion cannot decide weak null singularities, where extensions with locally integrable connection exist; Corollary 3 is independent of the preprint (input: Ringstrom, Ann. Math. 2009), and its C^2 version is arXiv:2308.00080v4, Theorem 2.1; in Example 5 read "fraction of the harmonic label measure". Proposition 6 stays conditional.
+
 **Link to WCC/SCC:** strong cosmic censorship for generic vacuum data without symmetry, 3+1 dimensions, continuous extensions, toward a spacelike singularity. Conditional on one preprint, the campaign has "most observers cannot be continued through the singularity" for an open set of data. "All observers" needs two open statements: (P1), dynamics near the flat Kasner state, and (L), local silence. A proof of both gives the first statement of SCC type for all observers on a generic subset of an open set of data without symmetry.
 
 **Result:** does not close (P1). Does not close (L).

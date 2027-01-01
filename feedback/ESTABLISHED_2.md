@@ -414,3 +414,11 @@ Each line: statement asserted by an earlier version of this ledger, by a project
 - **Limits:** no genericity statement in C^infinity or C^k. No open dense, codimension, or measure statement. No value of beta_0. No consequence for vacuum.
 - **Prior work:** not found in the literature in a search over several channels; an announced paper by other authors could overlap; the scheme follows Cicortas, arXiv:2605.19143. No "first" or "new" claim.
 - **Link to WCC/SCC:** weak censorship in a symmetric model with matter. No assumed statement of the vacuum chains is removed.
+
+## Addition 2027-01-01: flux criterion for extensions with integrable connection [B]
+
+- **Statement** (`FLAT_KASNER.md` Theorem 2 with the corrections of `REVIEW_FLAT_KASNER.md`): let a globally hyperbolic spacetime have a harmonic time function t whose level sets are compact spacelike Cauchy surfaces, with lapse N, second fundamental form K (contraction positive), and finite flux. If in each boundary chart at the end of t there is a set of vertical curves of positive measure along which the integral of N(tr K - K(v,v)) dt diverges, v the velocity of the curve relative to the level sets, then there is no extension through this end with continuous metric and locally integrable connection; in particular none with locally square-integrable connection. No field equation is used.
+- **Corollary** (Corollary 3, independent of any preprint; input Ringstrom, Ann. Math. 2009): for every smooth vacuum T3 Gowdy solution in the standard areal form, without a genericity condition, an extension through t = 0 with continuous metric and locally integrable connection forces asymptotic velocity identically 1 on a nonempty open interval of angles. The C^2 version is arXiv:2308.00080v4, Theorem 2.1.
+- **Controls:** agrees with nonflat and flat Kasner, Schwarzschild in both directions, Taub-NUT, Reissner-Nordstrom, and polarized Gowdy with velocity 1 on an interval.
+- **Limits:** the divergence is a hypothesis; it is not proved for generic vacuum data without symmetry. The criterion does not apply to weak null singularities. One report, one review.
+- **Link to WCC/SCC:** strong censorship in Christodoulou's formulation, toward a spacelike singularity. No assumed statement is removed.

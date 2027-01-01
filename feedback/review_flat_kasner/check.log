@@ -1,0 +1,21 @@
+1 acceleration cancels in d ln(EN)/ds
+2 Gowdy: box tau = 0, dmu = dtheta dsigma ddelta, k eigenvalues (1+-|U|)/2 and (lambda_tau-1)/4
+3 cone suprema: sup A+ + sup A- is nonincreasing
+4a Kasner ratio u: lower bound of the integrand for EVERY curve = 1-p_max: {1: 0.3333, 1.5: 0.2105, 3: 0.0769, 10: 0.009} -> I >= (1-p_max) t -> infinity
+   v (0, 0, 0) rate 1.0
+   v (0.999, 0, 0) rate 1.3327
+   v (0, 0.999, 0) rate 0.3347
+   v (0, 0.7, 0.7) rate 0.3467
+   flat Kasner, Minkowski line x0=0.5: I(t=5,10,20)= [0.805, 0.805, 0.805]
+   flat Kasner, Minkowski line x0=0.1: I(t=5,10,20)= [2.305, 2.308, 2.308]
+   flat Kasner, Minkowski line x0=0.01: I(t=5,10,20)= [4.418, 4.605, 4.605]
+   flat Kasner, Minkowski line x0=0: I(t=5,10,20)= [5.0, 10.0, 20.0]
+   Misner-type chart: EN = 1/2 on each line, I <= 2 c w0 (finite)
+   Milne n=3: EN=|T0| T^2 -> 0 and I -> infinity although Minkowski space is an extension (mu_0 = infinity)
+   4b Schwarzschild, toward r=0 (contraction to smaller r): k1= -M  k2=k3= 2*M - r
+   limits k/kappa: r->0 [-1/3, 2/3]  r->2M [1, 0]
+   4c Reissner-Nordstrom interior: k1= -M + q**2/r  k2=k3= -(-2*M*r + q**2 + r**2)/r
+   simple zero of F (horizon, Taub-NUT with R^2=r^2+l^2, exact RN Cauchy horizon): integrand*dt/dr bounded, I finite
+5 EPD residual -9.020562075079397e-17 ; v=1 gives P=-ln t; P+v ln t at t=1e-4: -7.836954196704937e-09
+6 flux density of grad t through an achronal graph >= 1/(2EN)
+7 min of (kappa-lambda_max)/(R/kappa) over samples: -0.498 (>= -1/2)
