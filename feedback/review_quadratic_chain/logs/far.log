@@ -1,0 +1,11 @@
+2 tau_e -2.0 a 10 1/rc 5.1: threshold 0.315 | narrow data: f^2/|P ue|^2 3.82e-02 at x_e 0.9898 (x at exit 0.9689), lower bound of the threshold 0.0249 | data in x>1/2 on the grid: |P|^2/|P ue|^2 2.13e-01
+3 tau_e -2.0 a 10 1/rc 7.5: threshold 0.247 | narrow data: f^2/|P ue|^2 6.62e-03 at x_e 0.9999 (x at exit 0.9997), lower bound of the threshold 0.0044 | data in x>1/2 on the grid: |P|^2/|P ue|^2 4.09e-02
+4 tau_e -2.0 a 10 1/rc 11.4: threshold 0.187 | narrow data: f^2/|P ue|^2 1.36e-03 at x_e 0.9999 (x at exit 0.9998), lower bound of the threshold 0.0009 | data in x>1/2 on the grid: |P|^2/|P ue|^2 6.10e-03
+5 tau_e -2.0 a 10 1/rc 18.1: threshold 0.159 | narrow data: f^2/|P ue|^2 5.37e-04 at x_e 0.9999 (x at exit 0.9998), lower bound of the threshold 0.0004 | data in x>1/2 on the grid: |P|^2/|P ue|^2 1.76e-03
+6 tau_e -2.0 a 10 1/rc 29.7: threshold 0.138 | narrow data: f^2/|P ue|^2 4.77e-04 at x_e 0.9999 (x at exit 0.9998), lower bound of the threshold 0.0003 | data in x>1/2 on the grid: |P|^2/|P ue|^2 1.15e-03
+7 tau_e -2.0 a 10 1/rc 51.4: threshold 0.124 | narrow data: f^2/|P ue|^2 1.64e-03 at x_e 0.9999 (x at exit 0.9999), lower bound of the threshold 0.0011 | data in x>1/2 on the grid: |P|^2/|P ue|^2 3.07e-03
+3 tau_e -1.0 a 10 1/rc 7.3: threshold 0.615 | narrow data: f^2/|P ue|^2 1.07e+00 at x_e 0.9999 (x at exit 0.9999), lower bound of the threshold 0.4165 | data in x>1/2 on the grid: |P|^2/|P ue|^2 1.87e+00
+4 tau_e -1.0 a 10 1/rc 14.2: threshold 0.900 | narrow data: f^2/|P ue|^2 9.17e+00 at x_e 0.9999 (x at exit 0.9999), lower bound of the threshold 0.8594 | data in x>1/2 on the grid: |P|^2/|P ue|^2 1.13e+01
+5 tau_e -1.0 a 10 1/rc 32.5: threshold 9.000 | narrow data: f^2/|P ue|^2 1.09e+03 at x_e 0.9999 (x at exit 0.9999), lower bound of the threshold 0.9986 | data in x>1/2 on the grid: |P|^2/|P ue|^2 1.30e+03
+6 tau_e -1.0 a 10 1/rc 87.7: threshold 9.000 | narrow data: f^2/|P ue|^2 1.66e+06 at x_e 0.9999 (x at exit 0.9999), lower bound of the threshold 1.0000 | data in x>1/2 on the grid: |P|^2/|P ue|^2 2.22e+06
+7 tau_e -1.0 a 10 1/rc 242.1: threshold 9.000 | narrow data: f^2/|P ue|^2 5.69e+09 at x_e 0.9999 (x at exit 0.9999), lower bound of the threshold 1.0000 | data in x>1/2 on the grid: |P|^2/|P ue|^2 6.13e+09

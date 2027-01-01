@@ -1,0 +1,18 @@
+J2_threshold | limit for H to infinity: 3-6, 1/H^1: 0.025 (max dev 0.004); 3-6, 1/H^2: 0.104 (max dev 0.003); 4-6, 1/H^1: 0.039 (max dev 0.001); 4-6, 1/H^2: 0.100 (max dev 0.002); 3-7, 1/H^1: 0.028 (max dev 0.004); 3-7, 1/H^2: 0.100 (max dev 0.004); 4-7, 1/H^1: 0.038 (max dev 0.001); 4-7, 1/H^2: 0.095 (max dev 0.003)
+J2_rank_one_bound | limit for H to infinity: 3-6, 1/H^1: 0.005 (max dev 0.004); 3-6, 1/H^2: 0.058 (max dev 0.001); 4-6, 1/H^1: 0.021 (max dev 0.000); 4-6, 1/H^2: 0.059 (max dev 0.001); 3-7, 1/H^1: 0.011 (max dev 0.005); 3-7, 1/H^2: 0.058 (max dev 0.001); 4-7, 1/H^1: 0.024 (max dev 0.001); 4-7, 1/H^2: 0.058 (max dev 0.001)
+J2_threshold_with_tail_0p003 | limit for H to infinity: 3-6, 1/H^1: 0.032 (max dev 0.002); 3-6, 1/H^2: 0.101 (max dev 0.001); 3-7, 1/H^1: 0.036 (max dev 0.003); 3-7, 1/H^2: 0.100 (max dev 0.002); 4-7, 1/H^1: 0.053 (max dev 0.001); 4-7, 1/H^2: 0.094 (max dev 0.000)
+P1_margin | limit for H to infinity: 3-6, 1/H^1: 0.638 (max dev 0.003); 3-6, 1/H^2: 0.685 (max dev 0.001); 4-6, 1/H^1: 0.650 (max dev 0.002); 4-6, 1/H^2: 0.685 (max dev 0.001); 3-7, 1/H^1: 0.654 (max dev 0.009); 3-7, 1/H^2: 0.691 (max dev 0.007); 4-7, 1/H^1: 0.673 (max dev 0.006); 4-7, 1/H^2: 0.695 (max dev 0.005)
+P1_threshold | limit for H to infinity: 3-6, 1/H^1: 0.054 (max dev 0.000); 3-6, 1/H^2: 0.047 (max dev 0.000); 4-6, 1/H^1: 0.053 (max dev 0.000); 4-6, 1/H^2: 0.047 (max dev 0.000); 3-7, 1/H^1: 0.052 (max dev 0.001); 3-7, 1/H^2: 0.046 (max dev 0.001); 4-7, 1/H^1: 0.049 (max dev 0.001); 4-7, 1/H^2: 0.046 (max dev 0.001)
+P1_delivered | limit for H to infinity: 3-6, 1/H^1: -0.030 (max dev 0.002); 3-6, 1/H^2: 0.108 (max dev 0.012); 4-6, 1/H^1: -0.040 (max dev 0.001); 4-6, 1/H^2: 0.084 (max dev 0.004); 3-7, 1/H^1: -0.025 (max dev 0.004); 3-7, 1/H^2: 0.101 (max dev 0.013); 4-7, 1/H^1: -0.026 (max dev 0.004); 4-7, 1/H^2: 0.083 (max dev 0.004)
+J3_after_passage | limit for H to infinity: 3-6, 1/H^1: 0.820 (max dev 0.003); 3-6, 1/H^2: 0.839 (max dev 0.004); 4-6, 1/H^1: 0.810 (max dev 0.000); 4-6, 1/H^2: 0.831 (max dev 0.001); 3-7, 1/H^1: 0.808 (max dev 0.007); 3-7, 1/H^2: 0.830 (max dev 0.010); 4-7, 1/H^1: 0.793 (max dev 0.004); 4-7, 1/H^2: 0.820 (max dev 0.005)
+J3_at_entry | limit for H to infinity: 3-6, 1/H^1: 0.724 (max dev 0.025); 3-6, 1/H^2: 0.706 (max dev 0.023); 4-6, 1/H^1: 0.637 (max dev 0.003); 4-6, 1/H^2: 0.665 (max dev 0.002); 3-7, 1/H^1: 0.674 (max dev 0.030); 3-7, 1/H^2: 0.679 (max dev 0.031); 4-7, 1/H^1: 0.588 (max dev 0.014); 4-7, 1/H^2: 0.636 (max dev 0.015)
+axis at H 5.7, log 1/rho_c 2.01, slope 2.86: threshold on the passage of solution 6: 0.134, rank-one bound 0.098
+axis at H 7.5, log 1/rho_c 2.43, slope 3.51: threshold on the passage of solution 6: 0.126, rank-one bound 0.083
+axis at H 9.3, log 1/rho_c 2.89, slope 3.98: threshold on the passage of solution 6: 0.129, rank-one bound 0.079
+axis at H 11.2, log 1/rho_c 3.39, slope 4.34: threshold on the passage of solution 6: 0.138, rank-one bound 0.082
+axis at H 13.0, log 1/rho_c 3.94, slope 4.56: threshold on the passage of solution 6: 0.148, rank-one bound 0.088
+axis at H 14.8, log 1/rho_c 4.53, slope 4.70: threshold on the passage of solution 6: 0.156, rank-one bound 0.093
+axis at H 16.7, log 1/rho_c 5.17, slope 4.82: threshold on the passage of solution 6: 0.164, rank-one bound 0.099
+axis at H 18.5, log 1/rho_c 5.85, slope 4.85: threshold on the passage of solution 6: 0.167, rank-one bound 0.102
+axis at H 25.9, log 1/rho_c 9.00, slope 4.79: threshold on the passage of solution 6: 0.168, rank-one bound 0.103
+axis at H 40.0, log 1/rho_c 15.00, slope 4.76: threshold on the passage of solution 6: 0.171, rank-one bound 0.106

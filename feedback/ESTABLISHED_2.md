@@ -380,3 +380,11 @@ Each line: statement asserted by an earlier version of this ledger, by a project
 - **Controls (numerical):** the exact linearized operator on backgrounds that satisfy the laws on the past cone but not the interior equation has no rate above 1.
 - **Related work:** Blumenthal-Morris arXiv:1512.07602; Lian-Wang arXiv:1507.00427; Smania arXiv:1508.07388. No novelty claim.
 - **Link to WCC/SCC:** stability statement in a symmetric model, general limit sets. No assumed statement of either chain is removed.
+
+## Addition 2027-01-01: quadratic cones for the linearized flow [B, with limits]
+
+- **Statements** (`QUADRATIC_CONES.md`, `QUADRATIC_PASSAGE.md`, `QUADRATIC_JOIN.md`; reviews `REVIEW_QUADRATIC_CONES.md`, `REVIEW_QUADRATIC_CHAIN.md`): (1) for a quadratic cone with axis h_x in a weighted L^2 norm, invariance at each instant is equivalent to an explicit inequality on the background; it holds numerically for echoing solutions 1, 2, and the drift solution (2,1), and is open or fails for solutions 3 to 5. (2) Neither the sign of the half-period multiplier nor the winding of the kernel obstructs quadratic cones. (3) For solutions 3 to 6 (solution 6 converged), the passage of the zero of theta through the core maps a prescribed entry cone into a prescribed exit cone with a margin that levels off, and a step-by-step chain through the rest of the half period closes with moderate loss; the chain uses computed flow solutions.
+- **Limits:** half-period invariance of a quadratic cone for one orbit is only an overlap statement between the axis and the leading mode and its left vector. No statement uniform in the period follows. Closing of the chain is not evidence for a mechanism of the field equation. All numbers are double precision without error bounds.
+- **Withdrawn:** `POSITIVE_SPLIT.md` Proposition 1 and the plateau sentence of `COMPLEX_CONES.md` 3.3; the value 34 degrees in `FAMILY_STRUCTURE.md` 6.5.
+- **Refuted routes to the cone field (same day):** comparison with exact solutions, sign-change counts, splitting into two positive operators, determinant and trace formulas, the monotone singular time as a source of growth, complex cones and complex time paths, Hopf and homoclinic descriptions of the family, KAM theory.
+- **Link to WCC/SCC:** stability statement in a symmetric model. No assumed statement of either chain is removed.

@@ -1,0 +1,12 @@
+splines 50
+5 H 9.34 w id | theta_C=0.9 at -4.21, 0 at -2.36 | log(angle) change: plateau -1.95, front outside the core -0.67 (to zero at C -0.58), total -2.62, largest partial sum -0.14 | min cos2(b,v) 0.828, at tau_e 0.828
+    axis b: exit cone 0.80, converted 0.561, min 0.561, at tau_e 0.686 ; 0.56 0.65 0.70 0.77 0.81 0.84 0.86 0.87 0.87 0.87 0.87 0.86 0.85 0.83 0.81 0.78 0.74 0.69 | passage: threshold 0.0983, exit gamma 0.887 (needed > 0.80) | cycle in the moving cone: 0.40 -> 0.674 at tau_e -> 0.758 after the passage
+splines 70
+5 H 9.34 w id | theta_C=0.9 at -4.21, 0 at -2.36 | log(angle) change: plateau -1.94, front outside the core -0.67 (to zero at C -0.58), total -2.61, largest partial sum -0.14 | min cos2(b,v) 0.828, at tau_e 0.828
+    axis b: exit cone 0.80, converted 0.559, min 0.559, at tau_e 0.686 ; 0.56 0.65 0.69 0.76 0.81 0.84 0.86 0.87 0.87 0.87 0.87 0.86 0.85 0.83 0.81 0.78 0.74 0.69 | passage: threshold 0.0983, exit gamma 0.887 (needed > 0.80) | cycle in the moving cone: 0.40 -> 0.674 at tau_e -> 0.758 after the passage
+splines 50
+5f H 9.34 w id | theta_C=0.9 at -4.21, 0 at -2.36 | log(angle) change: plateau -1.94, front outside the core -0.67 (to zero at C -0.58), total -2.61, largest partial sum -0.22 | min cos2(b,v) 0.828, at tau_e 0.828
+    axis b: exit cone 0.80, converted 0.587, min 0.579, at tau_e 0.684 ; 0.59 0.58 0.62 0.71 0.77 0.81 0.83 0.85 0.86 0.87 0.86 0.86 0.84 0.83 0.81 0.77 0.74 0.68 | passage: threshold 0.0990, exit gamma 0.886 (needed > 0.80) | cycle in the moving cone: 0.40 -> 0.670 at tau_e -> 0.811 after the passage
+splines 70
+5f H 9.34 w id | theta_C=0.9 at -4.21, 0 at -2.36 | log(angle) change: plateau -1.94, front outside the core -0.67 (to zero at C -0.58), total -2.61, largest partial sum -0.22 | min cos2(b,v) 0.828, at tau_e 0.828
+    axis b: exit cone 0.80, converted 0.583, min 0.575, at tau_e 0.684 ; 0.58 0.57 0.62 0.70 0.76 0.80 0.83 0.85 0.86 0.86 0.86 0.86 0.84 0.83 0.80 0.77 0.73 0.68 | passage: threshold 0.0990, exit gamma 0.886 (needed > 0.80) | cycle in the moving cone: 0.40 -> 0.670 at tau_e -> 0.811 after the passage

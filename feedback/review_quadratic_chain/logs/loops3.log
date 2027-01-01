@@ -1,0 +1,62 @@
+quotient True
+1f H 1.72 w id | theta_C=0.9 at -0.97, 0 at -0.58 | log(angle) change: plateau 0.00, front outside the core -0.78 (to zero at C -0.78), total -0.78, largest partial sum -0.04 | min cos2(b,v) 0.936, at tau_e 0.936
+    axis b: exit cone 0.80, converted 0.000, min 0.000, at tau_e lost at tau -0.60 ; 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 | passage: threshold 0.0031, exit gamma 0.019 (needed > 0.80)
+2 H 3.85 w id | theta_C=0.9 at -2.86, 0 at -1.37 | log(angle) change: plateau -0.09, front outside the core -0.22 (to zero at C -0.80), total -0.31, largest partial sum 0.07 | min cos2(b,v) 0.864, at tau_e 0.907
+    axis b: exit cone 0.80, converted 0.044, min 0.000, at tau_e lost at tau -0.61 ; 0.04 0.01 0.01 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 | passage: threshold 0.0053, exit gamma 0.024 (needed > 0.80)
+loop3 H 1.72 w id | theta_C=0.9 at -0.97, 0 at -0.54 | log(angle) change: plateau 0.00, front outside the core 15.39 (to zero at C 15.39), total 15.39, largest partial sum 15.39 | min cos2(b,v) 0.000, at tau_e 0.000
+    axis b: exit cone 0.80, converted 0.038, min 0.000, at tau_e lost at tau -0.95 ; 0.04 0.00
+loopb H 1.72 w id | theta_C=0.9 at -0.97, 0 at -0.38 | log(angle) change: plateau 0.00, front outside the core 10.86 (to zero at C 10.86), total 10.86, largest partial sum 10.86 | min cos2(b,v) 0.000, at tau_e 0.000
+    axis b: exit cone 0.80, converted 0.000, min 0.000, at tau_e lost at tau -0.95 ; 0.00 0.00
+amp0.8 H 1.72 w id | theta_C=0.9 at -0.97, 0 at -0.29 | log(angle) change: plateau 0.00, front outside the core 4.00 (to zero at C 4.00), total 4.00, largest partial sum 4.00 | min cos2(b,v) 0.000, at tau_e 0.000
+    axis b: exit cone 0.80, converted 0.000, min 0.000, at tau_e lost at tau -0.95 ; 0.00 0.00
+Traceback (most recent call last):
+  File "feedback/review_quadratic_chain/loops3.py", line 10, in <module>
+    sys.argv=['moving.py','96','2',A[0],A[1]]+A[2:]; print('quotient',not os.environ.get('NQ')); exec(open(D+'/../quadratic_join/moving.py').read())
+                                                                                                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 28, in <module>
+  File "feedback/review_quadratic_chain/../quadratic_join/join.py", line 24, in weight_e
+    d=dens(b,f,B); z=us[kind[1]]; q=b.Q*pw(4.); z=z-(q@(z*f['Vx']))/(q@f['Vx']**2)*f['Vx']; cs=X**2/(1+X**2)*c; g=sm(b,f,d/np.maximum(X**2/(1+X**2)*np.maximum(c,.03),1e-300)*(b.x>0),SG)/np.maximum(sm(b,f,z,SG),1e-300); g=cs*np.where(X<.1,np.interp(.1,X,g),np.where(b.x>.97,np.interp(.97,b.x,g),g)); i1=np.argmin(abs(X-1)); return g/g[i1]+FL*pw(4.)/pw(4.)[i1]
+  File "feedback/review_quadratic_chain/../quadratic_join/join.py", line 20, in dens
+    T=splines(b,m,f['rc']); ds=b.Q/np.sqrt(f['rc']**2+b.x**2); return T@np.linalg.solve(T.T@(ds[:,None]*T),T.T@B)/np.sqrt(f['rc']**2+b.x**2)
+                                                                        ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "feedback/.venv/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 463, in solve
+    r = gufunc(a, b, signature=signature)
+  File "feedback/.venv/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 144, in _raise_linalgerror_singular
+    raise LinAlgError("Singular matrix")
+numpy.linalg.LinAlgError: Singular matrix
+quotient True
+2 H 3.85 w id | theta_C=0.9 at -2.86, 0 at -1.37 | log(angle) change: plateau 0.08, front outside the core -0.59 (to zero at C -0.59), total -0.51, largest partial sum 0.21 | min cos2(b,v) 0.936, at tau_e 0.936
+    axis b: exit cone 0.80, converted 0.044, min 0.001, at tau_e lost at tau -2.02 ; 0.04 0.06 0.02 0.01 0.01 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 | passage: threshold 0.0003, exit gamma 0.919 (needed > 0.80)
+3 H 5.66 w id | theta_C=0.9 at -3.61, 0 at -1.73 | log(angle) change: plateau -0.77, front outside the core -0.68 (to zero at C -0.68), total -1.46, largest partial sum -0.01 | min cos2(b,v) 0.880, at tau_e 0.880
+    axis b: exit cone 0.80, converted 0.636, min 0.632, at tau_e 0.729 ; 0.64 0.63 0.71 0.76 0.79 0.80 0.81 0.82 0.81 0.80 0.79 0.77 0.74 | passage: threshold 0.0906, exit gamma 0.907 (needed > 0.80) | cycle in the moving cone: 0.40 -> 0.660 at tau_e -> 0.854 after the passage
+quotient False
+1f H 1.72 w id | theta_C=0.9 at -0.97, 0 at -0.58 | log(angle) change: plateau 0.00, front outside the core -0.65 (to zero at C -0.65), total -0.65, largest partial sum -0.03 | min cos2(b,v) 0.798, at tau_e 0.798
+    axis b: exit cone 0.80, converted 0.000, min 0.000, at tau_e lost at tau -0.60 ; 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 | passage: threshold 0.0134, exit gamma 0.015 (needed > 0.80)
+2 H 3.85 w id | theta_C=0.9 at -2.86, 0 at -1.37 | log(angle) change: plateau -0.08, front outside the core -0.30 (to zero at C -0.85), total -0.38, largest partial sum 0.07 | min cos2(b,v) 0.706, at tau_e 0.724
+    axis b: exit cone 0.80, converted 0.045, min 0.000, at tau_e lost at tau -0.61 ; 0.04 0.01 0.01 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 | passage: threshold 0.0048, exit gamma 0.016 (needed > 0.80)
+loop3 H 1.72 w id | theta_C=0.9 at -0.97, 0 at -0.54 | log(angle) change: plateau 0.00, front outside the core 8.00 (to zero at C 8.00), total 8.00, largest partial sum 8.00 | min cos2(b,v) 0.309, at tau_e 0.447
+    axis b: exit cone 0.80, converted 0.038, min 0.000, at tau_e lost at tau -0.92 ; 0.04 0.00 0.00
+loopb H 1.72 w id | theta_C=0.9 at -0.97, 0 at -0.38 | log(angle) change: plateau 0.00, front outside the core 5.08 (to zero at C 5.08), total 5.08, largest partial sum 5.08 | min cos2(b,v) 0.000, at tau_e 0.000
+    axis b: exit cone 0.80, converted 0.000, min 0.000, at tau_e lost at tau -0.95 ; 0.00 0.00
+amp0.8 H 1.72 w id | theta_C=0.9 at -0.97, 0 at -0.29 | log(angle) change: plateau 0.00, front outside the core 2.85 (to zero at C 2.85), total 2.85, largest partial sum 2.85 | min cos2(b,v) 0.000, at tau_e 0.000
+    axis b: exit cone 0.80, converted 0.000, min 0.000, at tau_e 0.000 ; 0.00 0.00 | cycle in the moving cone: 0.40 -> 0.002 at tau_e -> 0.000 after the passage
+Traceback (most recent call last):
+  File "feedback/review_quadratic_chain/loops3.py", line 10, in <module>
+    sys.argv=['moving.py','96','2',A[0],A[1]]+A[2:]; print('quotient',not os.environ.get('NQ')); exec(open(D+'/../quadratic_join/moving.py').read())
+                                                                                                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 28, in <module>
+  File "feedback/review_quadratic_chain/../quadratic_join/join.py", line 24, in weight_e
+    d=dens(b,f,B); z=us[kind[1]]; q=b.Q*pw(4.); z=z-(q@(z*f['Vx']))/(q@f['Vx']**2)*f['Vx']; cs=X**2/(1+X**2)*c; g=sm(b,f,d/np.maximum(X**2/(1+X**2)*np.maximum(c,.03),1e-300)*(b.x>0),SG)/np.maximum(sm(b,f,z,SG),1e-300); g=cs*np.where(X<.1,np.interp(.1,X,g),np.where(b.x>.97,np.interp(.97,b.x,g),g)); i1=np.argmin(abs(X-1)); return g/g[i1]+FL*pw(4.)/pw(4.)[i1]
+  File "feedback/review_quadratic_chain/../quadratic_join/join.py", line 20, in dens
+    T=splines(b,m,f['rc']); ds=b.Q/np.sqrt(f['rc']**2+b.x**2); return T@np.linalg.solve(T.T@(ds[:,None]*T),T.T@B)/np.sqrt(f['rc']**2+b.x**2)
+                                                                        ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "feedback/.venv/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 463, in solve
+    r = gufunc(a, b, signature=signature)
+  File "feedback/.venv/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 144, in _raise_linalgerror_singular
+    raise LinAlgError("Singular matrix")
+numpy.linalg.LinAlgError: Singular matrix
+quotient False
+2 H 3.85 w id | theta_C=0.9 at -2.86, 0 at -1.37 | log(angle) change: plateau 0.09, front outside the core -0.61 (to zero at C -0.61), total -0.52, largest partial sum 0.21 | min cos2(b,v) 0.902, at tau_e 0.902
+    axis b: exit cone 0.80, converted 0.045, min 0.001, at tau_e lost at tau -2.02 ; 0.04 0.06 0.02 0.01 0.01 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 | passage: threshold 0.0003, exit gamma 0.855 (needed > 0.80)
+3 H 5.66 w id | theta_C=0.9 at -3.61, 0 at -1.73 | log(angle) change: plateau -0.81, front outside the core -0.73 (to zero at C -0.73), total -1.54, largest partial sum -0.01 | min cos2(b,v) 0.722, at tau_e 0.722
+    axis b: exit cone 0.80, converted 0.601, min 0.544, at tau_e 0.544 ; 0.60 0.60 0.68 0.71 0.71 0.71 0.70 0.68 0.66 0.64 0.62 0.59 0.56 | passage: threshold 0.1645, exit gamma 0.847 (needed > 0.80) | cycle in the moving cone: 0.40 -> 0.514 at tau_e -> 0.838 after the passage

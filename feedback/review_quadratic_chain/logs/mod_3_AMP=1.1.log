@@ -1,0 +1,3 @@
+3 N 300 change 1.1_None_0 quotient True H 5.662 | rates [1.586 1.512 1.433], largest 1-cos of V_x over a step 7.5e-01 | 0.40 -> 0.083 at tau_e -> 0.000 after the passage | smallest on the way 0.000 | cos2(b,v) min 0.592, at tau_e 0.864 | log contraction 1.33
+3 N 300 change 1.1_None_0 quotient False H 5.662 | rates [1.586 1.512 1.433], largest 1-cos of V_x over a step 7.5e-01 | 0.40 -> 0.577 at tau_e -> 0.012 after the passage | smallest on the way 0.012 | cos2(b,v) min 0.833, at tau_e 0.833 | log contraction -1.06
+3 1.1_None_0 relative defect of the field equation: median 0.37 max 0.47 | P1 1.500<0.004, margin at 0.15: -9.000 | P1 without quotient 1.156<0.000, margin at 0.15: -6.708 | J2 9.000<0.204 | J2 without quotient 9.000<0.101

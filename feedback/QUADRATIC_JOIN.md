@@ -1,5 +1,7 @@
 # The join between the plateau cone and the passage of the zero of θ (2027-01-01)
 
+> **Review (2027-01-01).** See `REVIEW_QUADRATIC_CHAIN.md`. The proofs hold, with added hypotheses in two theorems; the numbers are reproduced, also on the converged solution 6. The evidence for long periods is weaker than stated here: the passage is nearly of rank one; the closed cycle with the adjoint-solution axis is an overlap statement; the entry weight X^-10 is expected to fail for longer periods unless a small tail is added; a time-deformed background that does not solve the field equation also passes, so closing is not evidence for a mechanism of the field equation. No uniform statement follows.
+
 **Link to WCC/SCC.** Both conjectures need a stability statement: at every collapse whose tip is not enclosed by trapped surfaces, a smooth growing physical mode exists. In the spherically symmetric Einstein-scalar model, for long zero-drift periods the proof of a growing mode is reduced to three parts of one half period: the plateau (contraction proved for the limit operator), the passage of the zero of θ through the core (one operator whose margin levels off numerically), and the join between them through the front, which failed in the trend. This run attacks the join.
 
 **Result. The failure of the join was an effect of the weight, and not a divergence of directions. With a steeper entry weight the join closes numerically for solutions 3 to 7, with a margin that does not decay. No uniform statement is proved.**

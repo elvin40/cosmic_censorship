@@ -1,0 +1,2 @@
+3 N 440 change none quotient True H 5.662 | rates [3.093 2.191 1.679], largest 1-cos of V_x over a step 6.0e-06 | 0.40 -> 0.657 at tau_e -> 0.869 after the passage | smallest on the way 0.400 | cos2(b,v) min 0.873, at tau_e 0.873 | log contraction -1.46
+3 N 440 change none quotient False H 5.662 | rates [3.093 2.191 1.679], largest 1-cos of V_x over a step 6.0e-06 | 0.40 -> 0.640 at tau_e -> 0.862 after the passage | smallest on the way 0.400 | cos2(b,v) min 0.846, at tau_e 0.846 | log contraction -1.49
