@@ -1,0 +1,6 @@
+3 largest relative error of lam 0.0187 | theta_C: lam measured / exact transition: 0.90: 1.012/1.010 0.49: 1.069/1.065 0.01: 1.175/1.178 -0.50: 1.459/1.482 -0.79: 1.988/2.025 -0.79: 1.988/2.025
+4 largest relative error of lam 0.0244 | theta_C: lam measured / exact transition: 0.90: 1.010/1.010 0.50: 1.066/1.064 -0.02: 1.192/1.191 -0.50: 1.480/1.485 -0.89: 2.477/2.509 -0.96: 3.010/3.084
+5C largest relative error of lam 0.0174 | theta_C: lam measured / exact transition: 0.90: 1.010/1.010 0.48: 1.068/1.067 -0.03: 1.197/1.194 -0.54: 1.528/1.527 -0.89: 2.512/2.524 -0.98: 3.346/3.387
+6 largest relative error of lam 0.0235 | theta_C: lam measured / exact transition: 0.90: 1.010/1.010 0.47: 1.069/1.069 0.03: 1.173/1.172 -0.48: 1.462/1.460 -0.91: 2.623/2.625 -0.98: 3.371/3.389
+6A largest relative error of lam 0.0234 | theta_C: lam measured / exact transition: 0.90: 1.010/1.010 0.47: 1.069/1.069 0.03: 1.173/1.172 -0.48: 1.462/1.460 -0.91: 2.622/2.624 -0.98: 3.370/3.388
+7b largest relative error of lam 0.0143 | theta_C: lam measured / exact transition: 0.91: 1.010/1.010 0.52: 1.060/1.060 0.03: 1.172/1.172 -0.55: 1.547/1.547 -0.88: 2.475/2.473 -0.98: 3.381/3.384

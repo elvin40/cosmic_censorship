@@ -1,0 +1,15 @@
+g 0.160 k 1.38 edge 2.0656 1/delta -0.0932 eigenvalues above the edge: []
+g 0.155 k 1.37 edge 2.0538 1/delta -0.0529 eigenvalues above the edge: []
+g 0.150 k 1.35 edge 2.0416 1/delta -0.0054 eigenvalues above the edge: []
+g 0.145 k 1.34 edge 2.0291 1/delta +0.0507 eigenvalues above the edge: [2.0292]
+g 0.140 k 1.33 edge 2.0161 1/delta +0.1166 eigenvalues above the edge: [2.0165]
+g 0.130 k 1.30 edge 1.9890 1/delta +0.2840 eigenvalues above the edge: [1.9908]
+g 0.120 k 1.27 edge 1.9600 1/delta +0.5104 eigenvalues above the edge: [1.9646]
+g 0.100 k 1.22 edge 1.8954 1/delta +1.1945 eigenvalues above the edge: [1.9113]
+g 0.080 k 1.17 edge 1.8198 1/delta +2.2252 eigenvalues above the edge: [1.8577]
+solution 3            D: Dirichlet 1.898 Neumann -1.239 a=1.15 -0.927
+solution 4            D: Dirichlet 2.156 Neumann -1.291 a=1.15 -0.948
+solution 5C           D: Dirichlet 2.353 Neumann -1.354 a=1.15 -0.986
+solution 6            D: Dirichlet 2.484 Neumann -1.454 a=1.15 -1.062
+solution 7 (approx.)  D: Dirichlet 2.542 Neumann -1.601 a=1.15 -1.189
+limit H->infinity 1+cL = 3.7393

@@ -1,0 +1,13 @@
+3 H 5.662 ta -3.778 te -0.827 mu 17.511 E: edge 8.563 Dirichlet 6.563 Robin 7.584 local 7.814 local+amplitude 8.426 | mu-E [ 8.948 10.948  9.927  9.698  9.085]
+4 H 7.506 ta -5.632 te -0.705 mu 24.114 E: edge 15.151 Dirichlet 12.196 Robin 13.707 local 14.010 local+amplitude 14.876 | mu-E [ 8.963 11.918 10.406 10.104  9.237]
+5C H 9.344 ta -7.473 te -0.685 mu 30.722 E: edge 21.828 Dirichlet 18.174 Robin 20.050 local 20.368 local+amplitude 21.394 | mu-E [ 8.894 12.548 10.672 10.354  9.328]
+6 H 11.196 ta -9.322 te -0.692 mu 37.371 E: edge 28.573 Dirichlet 24.372 Robin 26.540 local 26.935 local+amplitude 28.019 | mu-E [ 8.798 12.999 10.831 10.436  9.351]
+6A H 11.196 ta -9.322 te -0.691 mu 37.366 E: edge 28.568 Dirichlet 24.369 Robin 26.536 local 26.933 local+amplitude 28.015 | mu-E [ 8.798 12.997 10.83  10.433  9.351]
+7b H 13.040 ta -11.168 te -0.705 mu 43.960 E: edge 35.248 Dirichlet 30.534 Robin 32.986 local 33.332 local+amplitude 34.569 | mu-E [ 8.712 13.426 10.974 10.627  9.391]
+constant C from solution 5C: [ 8.894 12.548 10.672 10.354  9.328]
+3 computed 3.0925 | predicted with C of 5C: edge 3.0829 Dirichlet 3.3751 Robin 3.2241 local 3.2084 local+amplitude 3.1354
+4 computed 3.2127 | predicted with C of 5C: edge 3.2035 Dirichlet 3.2967 Robin 3.2482 local 3.2460 local+amplitude 3.2248
+5C computed 3.2879 | predicted with C of 5C: edge 3.2879 Dirichlet 3.2879 Robin 3.2879 local 3.2879 local+amplitude 3.2879
+6 computed 3.3378 | predicted with C of 5C: edge 3.3464 Dirichlet 3.2975 Robin 3.3236 local 3.3305 local+amplitude 3.3357
+6A computed 3.3375 | predicted with C of 5C: edge 3.3461 Dirichlet 3.2974 Robin 3.3234 local 3.3304 local+amplitude 3.3354
+7b computed 3.3711 | predicted with C of 5C: edge 3.3851 Dirichlet 3.3038 Robin 3.3480 local 3.3502 local+amplitude 3.3663

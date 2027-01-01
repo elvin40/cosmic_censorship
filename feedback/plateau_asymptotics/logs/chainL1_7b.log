@@ -1,0 +1,2 @@
+7b axis L1 weight F  stride  2 (34 steps, tau -11.20..-1.97): first 0.179 min 0.179 at tau_e 0.687, threshold 0.106, exit 0.887 | cycle .40>0.722>0.887 (min 0.400) | 0.18 0.24 0.30 0.39 0.48 0.57 0.65 0.71 0.74 0.76 0.75 0.71
+7b axis R  weight F  stride  2 (34 steps, tau -11.20..-1.97): first 0.228 min 0.228 at tau_e 0.928, threshold 0.304, exit 0.890 | cycle .40>0.958>0.955 (min 0.400) | 0.23 0.28 0.34 0.44 0.54 0.64 0.72 0.79 0.84 0.88 0.90 0.92

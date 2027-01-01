@@ -1,0 +1,1 @@
+5C N 400 axis R1 weight L2/R1 floor 0.001: 28 steps tau -7.43..-1.98 | 0.40 -> 0.869 at the last node (min 0.400) -> 0.971 in the first cone | threshold of the window for the first cone 0.40: 0.187 | 0.40 0.45 0.49 0.53 0.58 0.63 0.68 0.75 0.81 0.86

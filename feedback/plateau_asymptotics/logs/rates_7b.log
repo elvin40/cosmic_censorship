@@ -1,0 +1,7 @@
+g 0.50 gp -0.040 kappa 0.783 a_Robin 1.1559: lam_e 2.4495 Dirichlet 2.1569 Robin 2.3048
+g 0.40 gp -0.040 kappa 0.979 a_Robin 1.1749: lam_e 2.3909 Dirichlet 2.0638 Robin 2.2265
+g 0.40 gp -0.010 kappa 0.617 a_Robin 1.2551: lam_e 2.3909 Dirichlet 2.2611 Robin 2.3212
+g 0.30 gp -0.040 kappa 1.305 a_Robin 1.1836: lam_e 2.2974 Dirichlet 1.9196 Robin 2.1062
+g 0.20 gp -0.030 kappa 1.778 a_Robin 1.1474: lam_e 2.1492 Dirichlet 1.7673 Robin 1.9618
+7b H 13.040 lambda_1 3.3711 mu 43.960 | plateau part tau -11.20..-1.97 (front at X=20.5): flow 23.450 ; edge 24.043, Dirichlet 20.835, Robin 22.436, local operator 22.840, with first-order amplitude term 23.577 | remaining window factor 20.510
+7b H 13.040 lambda_1 3.3711 mu 43.960 | plateau part tau -11.20..-0.74 (front at X=3.7): flow 34.108 ; edge 34.945, Dirichlet 30.269, Robin 32.695, local operator 33.054, with first-order amplitude term 34.274 | remaining window factor 9.851

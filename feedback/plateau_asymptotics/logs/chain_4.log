@@ -1,0 +1,12 @@
+4 axis L  weight F  stride  2 (23 steps, tau -5.58..-1.99): first 0.460 min 0.460 at tau_e 0.693, threshold 0.085, exit 0.892 | cycle .40>0.670>0.927 (min 0.400) | 0.46 0.51 0.56 0.62 0.66 0.70 0.72 0.74 0.75 0.74 0.73 0.71
+4 axis L  weight F  stride  4 (12 steps, tau -5.58..-1.99): first 0.460 min 0.460 at tau_e 0.696, threshold 0.085, exit 0.892 | cycle .40>0.673>0.927 (min 0.400) | 0.46 0.51 0.56 0.62 0.66 0.70 0.73 0.74 0.75 0.75 0.73 0.71 0.70
+4 axis L  weight F  stride  8 ( 6 steps, tau -5.58..-1.99): first 0.460 min 0.460 at tau_e 0.705, threshold 0.085, exit 0.892 | cycle .40>0.682>0.927 (min 0.400) | 0.46 0.56 0.66 0.73 0.75 0.74 0.70
+4 axis L  weight F  stride 16 ( 3 steps, tau -5.58..-1.99): first 0.460 min 0.460 at tau_e 0.725, threshold 0.085, exit 0.894 | cycle .40>0.701>0.927 (min 0.400) | 0.46 0.67 0.76 0.73
+4 axis R  weight F  stride  2 (23 steps, tau -5.58..-1.99): first 0.555 min 0.555 at tau_e 0.941, threshold 0.196, exit 0.901 | cycle .40>0.898>0.973 (min 0.400) | 0.56 0.61 0.66 0.71 0.76 0.80 0.84 0.87 0.89 0.91 0.92 0.94
+4 axis R  weight F  stride  4 (12 steps, tau -5.58..-1.99): first 0.555 min 0.555 at tau_e 0.943, threshold 0.196, exit 0.901 | cycle .40>0.901>0.973 (min 0.400) | 0.56 0.61 0.66 0.72 0.77 0.81 0.84 0.87 0.89 0.91 0.93 0.94 0.94
+4 axis R  weight F  stride  8 ( 6 steps, tau -5.58..-1.99): first 0.555 min 0.555 at tau_e 0.945, threshold 0.196, exit 0.902 | cycle .40>0.905>0.973 (min 0.400) | 0.56 0.66 0.77 0.84 0.90 0.93 0.94
+4 axis R  weight F  stride 16 ( 3 steps, tau -5.58..-1.99): first 0.555 min 0.555 at tau_e 0.948, threshold 0.196, exit 0.902 | cycle .40>0.912>0.973 (min 0.400) | 0.56 0.77 0.90 0.95
+4 axis L  weight E  stride  2 (23 steps, tau -5.58..-1.99): first 0.392 min 0.357 at tau_e 0.590, threshold 0.185, exit 0.860 | cycle .40>0.592>0.742 (min 0.364) | 0.39 0.36 0.37 0.37 0.37 0.38 0.39 0.40 0.42 0.47 0.55 0.63
+4 axis L  weight E  stride  4 (12 steps, tau -5.58..-1.99): first 0.392 min 0.365 at tau_e 0.613, threshold 0.185, exit 0.864 | cycle .40>0.615>0.744 (min 0.372) | 0.39 0.36 0.38 0.39 0.40 0.40 0.41 0.43 0.46 0.50 0.58 0.66 0.61
+4 axis L  weight E  stride  8 ( 6 steps, tau -5.58..-1.99): first 0.392 min 0.389 at tau_e 0.634, threshold 0.185, exit 0.866 | cycle .40>0.636>0.745 (min 0.396) | 0.39 0.39 0.41 0.43 0.48 0.61 0.63
+4 axis L  weight E  stride 16 ( 3 steps, tau -5.58..-1.99): first 0.392 min 0.392 at tau_e 0.732, threshold 0.185, exit 0.877 | cycle .40>0.733>0.752 (min 0.400) | 0.39 0.42 0.49 0.73

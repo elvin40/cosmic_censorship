@@ -1,0 +1,1 @@
+4 N 360 axis L2 weight L2/R1 floor 0.001: 22 steps tau -5.50..-2.06 | 0.40 -> 0.427 at the last node (min 0.400) -> 0.955 in the first cone | threshold of the window for the first cone 0.40: 0.060 | 0.40 0.41 0.43 0.44 0.44 0.44 0.44 0.43
