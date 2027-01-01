@@ -1,0 +1,13 @@
+1. data bump that has relative size 1 and relative width 1 at r_C = e^{-t}:
+   width h = e^{-(1-k)t}, amplitude e^{-kt} = h^e, C^j size h^{e-j}
+   self-similar 1/3  kappa=0.333 e=0.500  C^j sizes -> 0 for j = 0..0   exponents j=0..4: +0.50 -0.50 -1.50 -2.50 -3.50
+   echoing 1         kappa=0.386 e=0.629  C^j sizes -> 0 for j = 0..0   exponents j=0..4: +0.63 -0.37 -1.37 -2.37 -3.37
+   echoing 2         kappa=0.661 e=1.950  C^j sizes -> 0 for j = 0..1   exponents j=0..4: +1.95 +0.95 -0.05 -1.05 -2.05
+   echoing 3         kappa=0.768 e=3.310  C^j sizes -> 0 for j = 0..3   exponents j=0..4: +3.31 +2.31 +1.31 +0.31 -0.69
+   echoing 4         kappa=0.825 e=4.714  C^j sizes -> 0 for j = 0..4   exponents j=0..4: +4.71 +3.71 +2.71 +1.71 +0.71
+   echoing 5         kappa=0.859 e=6.092  C^j sizes -> 0 for j = 0..6   exponents j=0..4: +6.09 +5.09 +4.09 +3.09 +2.09
+2. longest stay near the fixed point over a one-parameter family
+   N=1: longest stays [25, 3, 21, 22, 20, 21]
+   N=2: longest stays [2, 6, 3, 4, 3, 2]
+   N=3: longest stays [4, 4, 2, 1, 3, 2]
+   N=1: most families come as close as the grid of 2e6 parameters allows; N>=2: none does. OK
