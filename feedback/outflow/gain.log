@@ -1,0 +1,12 @@
+k13      nx 261 H 3.0000 kappa 0.3333 | q_h 0.569..0.569 | gain g_h mean 0.2616 (range 0.26..0.26) 1-kappa 0.6667  excess -0.4051 0s
+s1A      nx 133 H 1.7227 kappa 0.3861 | q_h 0.349..0.623 | gain g_h mean 2.6090 (range 0.14..5.04) 1-kappa 0.6139  excess +1.9952 0s
+s2A      nx 265 H 3.8482 kappa 0.6610 | q_h 0.395..0.979 | gain g_h mean 3.2292 (range -0.01..4.75) 1-kappa 0.3390  excess +2.8902 2s
+s2B      nx 443 H 3.8482 kappa 0.6610 | q_h 0.395..0.979 | gain g_h mean 3.2292 (range -0.01..4.75) 1-kappa 0.3390  excess +2.8902 6s
+s3A      nx 309 H 5.6625 kappa 0.7677 | q_h 0.377..1.010 | gain g_h mean 3.5293 (range -0.18..5.23) 1-kappa 0.2323  excess +3.2970 3s
+s4A      nx 375 H 7.5080 kappa 0.8246 | q_h 0.373..1.010 | gain g_h mean 3.6686 (range -0.30..5.42) 1-kappa 0.1754  excess +3.4932 5s
+d21A     nx 265 H 3.9405 kappa 0.5497 | q_h 0.295..0.954 | gain g_h mean 2.3204 (range 0.05..3.81) 1-kappa 0.4503  excess +1.8701 2s
+d31A     nx 265 H 4.5800 kappa 0.6814 | q_h 0.320..1.036 | gain g_h mean 2.2637 (range -0.02..3.69) 1-kappa 0.3186  excess +1.9451 2s
+d41A     nx 265 H 5.1484 kappa 0.7571 | q_h 0.359..1.095 | gain g_h mean 2.2883 (range -0.07..3.72) 1-kappa 0.2429  excess +2.0455 2s
+d51A     nx 265 H 5.6447 kappa 0.8048 | q_h 0.397..1.123 | gain g_h mean 2.3275 (range -0.10..3.75) 1-kappa 0.1952  excess +2.1324 2s
+d61A     nx 265 H 6.1875 kappa 0.8446 | q_h 0.442..1.140 | gain g_h mean 2.3771 (range -0.12..3.78) 1-kappa 0.1554  excess +2.2217 2s
+d32A     nx 265 H 9.2295 kappa 0.7305 | q_h 0.387..1.017 | gain g_h mean 2.9504 (range -0.01..5.11) 1-kappa 0.2695  excess +2.6808 3s

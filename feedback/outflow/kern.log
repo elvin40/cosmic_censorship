@@ -1,0 +1,36 @@
+k13      nx 261 H 3.0000 kappa 0.3333 | q_h 0.569..0.569 | gain g_h mean 0.2616 (range 0.26..0.26) 1-kappa 0.6667  excess -0.4051 0s
+   step 0.008 H (0.03): certificate ok 8/8, rate of the bound 0.262..0.262 | true response positive 8/8, rate 0.6666 | mean log G /tau 0.262 | share K<0 0.00
+   step 0.042 H (0.12): certificate ok 8/8, rate of the bound 0.273..0.273 | true response positive 8/8, rate 0.6666 | mean log G /tau 0.273 | share K<0 0.00
+   step 0.083 H (0.25): certificate ok 12/12, rate of the bound 0.288..0.288 | true response positive 12/12, rate 0.6666 | mean log G /tau 0.288 | share K<0 0.00
+   step 0.167 H (0.50): certificate ok 6/6, rate of the bound 0.317..0.317 | true response positive 6/6, rate 0.6666 | mean log G /tau 0.317 | share K<0 0.00
+   step 0.250 H (0.75): certificate ok 4/4, rate of the bound 0.345..0.345 | true response positive 4/4, rate 0.6666 | mean log G /tau 0.345 | share K<0 0.00
+   step 0.500 H (1.50): certificate ok 2/2, rate of the bound 0.420..0.420 | true response positive 2/2, rate 0.6666 | mean log G /tau 0.420 | share K<0 0.00
+   step 1.000 H (3.00): certificate ok 1/1, rate of the bound 0.518..0.518 | true response positive 1/1, rate 0.6666 | mean log G /tau 0.518 | share K<0 0.00
+   0s
+s1A      nx 133 H 1.7227 kappa 0.3861 | q_h 0.349..0.623 | gain g_h mean 2.6090 (range 0.14..5.04) 1-kappa 0.6139  excess +1.9952 0s
+   step 0.008 H (0.01): certificate ok 0/8, rate of the bound nan..nan | true response positive 8/8, rate 2.6742 | mean log G /tau 2.609 | share K<0 0.60
+   step 0.042 H (0.07): certificate ok 0/8, rate of the bound nan..nan | true response positive 8/8, rate 2.6742 | mean log G /tau 2.571 | share K<0 0.63
+   step 0.083 H (0.14): certificate ok 0/12, rate of the bound nan..nan | true response positive 12/12, rate 2.6742 | mean log G /tau 2.530 | share K<0 0.68
+   step 0.167 H (0.29): certificate ok 0/6, rate of the bound nan..nan | true response positive 6/6, rate 2.6742 | mean log G /tau 2.469 | share K<0 0.59
+   step 0.250 H (0.43): certificate ok 0/4, rate of the bound nan..nan | true response positive 4/4, rate 2.6742 | mean log G /tau 2.436 | share K<0 0.53
+   step 0.500 H (0.86): certificate ok 0/2, rate of the bound nan..nan | true response positive 2/2, rate 2.6742 | mean log G /tau 2.401 | share K<0 0.57
+   step 1.000 H (1.72): certificate ok 1/1, rate of the bound 2.569..2.569 | true response positive 1/1, rate 2.6743 | mean log G /tau 2.885 | share K<0 0.67
+   1s
+s2A      nx 265 H 3.8482 kappa 0.6610 | q_h 0.395..0.979 | gain g_h mean 3.2292 (range -0.01..4.75) 1-kappa 0.3390  excess +2.8902 2s
+   step 0.008 H (0.03): certificate ok 0/8, rate of the bound nan..nan | true response positive 8/8, rate 2.8774 | mean log G /tau 3.229 | share K<0 0.55
+   step 0.042 H (0.16): certificate ok 0/8, rate of the bound nan..nan | true response positive 8/8, rate 2.8774 | mean log G /tau 3.140 | share K<0 0.54
+   step 0.083 H (0.32): certificate ok 0/12, rate of the bound nan..nan | true response positive 12/12, rate 2.8774 | mean log G /tau 3.062 | share K<0 0.53
+   step 0.167 H (0.64): certificate ok 0/6, rate of the bound nan..nan | true response positive 6/6, rate 2.8774 | mean log G /tau 3.011 | share K<0 0.55
+   step 0.250 H (0.96): certificate ok 0/4, rate of the bound nan..nan | true response positive 4/4, rate 2.8774 | mean log G /tau 3.021 | share K<0 0.53
+   step 0.500 H (1.92): certificate ok 0/2, rate of the bound nan..nan | true response positive 2/2, rate 2.8774 | mean log G /tau 2.831 | share K<0 0.57
+   step 1.000 H (3.85): certificate ok 0/1, rate of the bound nan..nan | true response positive 1/1, rate 2.8774 | mean log G /tau 3.132 | share K<0 0.67
+   3s
+s3A      nx 309 H 5.6625 kappa 0.7677 | q_h 0.377..1.010 | gain g_h mean 3.5293 (range -0.18..5.23) 1-kappa 0.2323  excess +3.2970 4s
+   step 0.008 H (0.05): certificate ok 0/8, rate of the bound nan..nan | true response positive 8/8, rate 3.0925 | mean log G /tau 3.529 | share K<0 0.53
+   step 0.042 H (0.24): certificate ok 0/8, rate of the bound nan..nan | true response positive 8/8, rate 3.0925 | mean log G /tau 3.430 | share K<0 0.50
+   step 0.083 H (0.47): certificate ok 0/12, rate of the bound nan..nan | true response positive 12/12, rate 3.0925 | mean log G /tau 3.359 | share K<0 0.43
+   step 0.167 H (0.94): certificate ok 0/6, rate of the bound nan..nan | true response positive 6/6, rate 3.0925 | mean log G /tau 3.311 | share K<0 0.51
+   step 0.250 H (1.42): certificate ok 0/4, rate of the bound nan..nan | true response positive 4/4, rate 3.0925 | mean log G /tau 3.419 | share K<0 0.50
+   step 0.500 H (2.83): certificate ok 0/2, rate of the bound nan..nan | true response positive 2/2, rate 3.0925 | mean log G /tau 3.363 | share K<0 0.57
+   step 1.000 H (5.66): certificate ok 0/1, rate of the bound nan..nan | true response positive 1/1, rate 3.0925 | mean log G /tau 3.371 | share K<0 0.67
+   4s

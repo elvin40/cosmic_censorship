@@ -1,0 +1,7 @@
+K 0.200000 a_C 0.200351 zeta^2 0.200062 theta_C 2.19227 q_h 0.363225 dzeta_h/zeta 0.956326 | loss 1.053476 against 2K 0.400000 | gain 0.146875, excess over 1-K -0.653125
+K 0.300000 a_C 0.300026 zeta^2 0.300006 theta_C 1.82466 q_h 0.519792 dzeta_h/zeta 0.927944 | loss 1.071155 against 2K 0.600000 | gain 0.228871, excess over 1-K -0.471129
+K 0.333333 a_C 0.333333 zeta^2 0.333333 theta_C 1.73205 q_h 0.568997 dzeta_h/zeta 0.917169 | loss 1.074602 against 2K 0.666667 | gain 0.258731, excess over 1-K -0.407936
+K 0.360000 a_C 0.359991 zeta^2 0.359997 theta_C 1.66683 q_h 0.607310 dzeta_h/zeta 0.907991 | loss 1.076466 against 2K 0.720000 | gain 0.283525, excess over 1-K -0.356475
+K 0.450000 a_C 0.449994 zeta^2 0.449998 theta_C 1.49075 q_h 0.729835 dzeta_h/zeta 0.872638 | loss 1.076093 against 2K 0.900000 | gain 0.373901, excess over 1-K -0.176099
+K 0.576132 a_C 0.576132 zeta^2 0.576132 theta_C 1.31747 q_h 0.884063 dzeta_h/zeta 0.807370 | loss 1.052304 against 2K 1.152264 | gain 0.523828, excess over 1-K +0.099959
+K 0.696885 a_C 0.696884 zeta^2 0.696884 theta_C 1.19790 q_h 1.011077 dzeta_h/zeta 0.715761 | loss 0.986677 against 2K 1.393770 | gain 0.710207, excess over 1-K +0.407092
