@@ -1,5 +1,7 @@
 # Cones defined by an indefinite quadratic form (2027-01-01)
 
+> **Review (2027-01-01).** See `REVIEW_QUADRATIC_CONES.md`. The theorems stand, with one repair in Theorem 3. The half-period table contains only an overlap statement between the axis and the leading mode and its left vector; it is not support for (H1) on long periods. The inequality (3.3) closes for solutions 1, 2, and (2,1); for solution 3 the sign is undecided. "New obstruction" in item 4 is the spectral gap and holds for every cone. The sentence "kappa < 1" for the essential rate is false for the weights of solutions 3 and 4.
+
 **Link to WCC/SCC.** Both conjectures need a stability statement: at every collapse whose tip is not enclosed by trapped surfaces, a smooth growing physical mode exists. In the spherically symmetric Einstein-scalar model, everything is reduced to one step, (H1): a strictly invariant cone field for the linearized flow through the passage of the zero of θ. Eight routes with cones defined by signs or linear bounds failed there. The obstruction is a rotation: the diagonal of the kernel winds by −2π, and the leading half-period multiplier is negative for zero drift. This run tests cones defined by an indefinite quadratic form, which tolerate rotation.
 
 **Result. A formula for Q works numerically over one half period, with one set of constants, on all solutions tested. No growing mode is proved, and the invariance is computed, not derived.**

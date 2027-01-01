@@ -1,0 +1,4 @@
+3 N 140 nt 480 weight (2.006, -1.513, 0.765, 3.217) check d log|Z|/dt = A_uu-<S,u>/|Z|: max defect 2.1e-03 of 2.7 | max top eigenvalue of A 10.86
+  2nd order: delta -0.0200 closes True after 7 half periods, c2 in [0.137,0.561], mean s 2.750
+  2nd order: delta +0.0100 closes False after 4 half periods, c2 in [0.002,0.223], mean s 3.368
+  2nd order: delta -0.0050 closes False after 6 half periods, c2 in [0.000,0.513], mean s 2.478

@@ -1,5 +1,7 @@
 # Complex cones and a path in complex time around the zero of theta (2027-01-01)
 
+> **Correction (2027-01-01).** The plateau sentence in 3.3 is withdrawn; it rested on a withdrawn proposition of `POSITIVE_SPLIT.md`. See `REVIEW_QUADRATIC_CONES.md`, Section 5.
+
 **Link to WCC/SCC.** Both conjectures need a stability statement: at every collapse whose tip is not enclosed by trapped surfaces, a smooth growing physical mode exists. In the spherically symmetric Einstein-scalar model, everything is reduced to one step: an invariant cone for the linearized half-period map through the passage of the zero of θ (the front). Real positivity fails there for structural reasons. This run tests complex cones and a path in complex time that goes around the zero.
 
 **Result: the method fails, at a named step, for structural reasons.** No growing mode is proved.

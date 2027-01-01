@@ -1,0 +1,3 @@
+#!/bin/bash
+# usage: run_flow.sh LOG "NAME N" ...
+l=$1; shift; for a in "$@"; do ../.venv/bin/python flow.py $a >> logs/$l.log 2>&1; ../.venv/bin/python angles.py $a > logs/angles_${a/ /_}.log 2>&1; done

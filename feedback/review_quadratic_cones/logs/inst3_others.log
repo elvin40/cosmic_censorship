@@ -1,0 +1,4 @@
+1 N 200 nt 480 (1.602, 1.361, 1.1, 2.346) fast against dense 9e-11 | largest delta in (0.2188,0.2219) at the lower value c2 in [0.157,0.529], mean s 2.065
+2 N 160 nt 200 (1.97, -1.15, 0.71, 1.84) fast against dense 9e-11 | largest delta in (0.1102,0.1125) at the lower value c2 in [0.134,0.540], mean s 2.448
+2 N 220 nt 400 (1.97, -1.15, 0.71, 1.84) fast against dense 9e-11 | largest delta in (0.1102,0.1125) at the lower value c2 in [0.135,0.541], mean s 2.449
+21 N 140 nt 240 (1.97, -1.15, 0.71, 1.84) fast against dense 9e-11 | largest delta in (0.0625,0.0656) at the lower value c2 in [0.152,0.506], mean s 2.048

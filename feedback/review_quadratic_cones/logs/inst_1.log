@@ -1,0 +1,7 @@
+1 N 140 nt 120 weight (1.6, 1.4, 1.1, 2.3) check d log|Z|/dt = A_uu-<S,u>/|Z|: max defect 9.4e-04 of 0.9 | max top eigenvalue of A 5.82
+  delta 0.00: CLOSES, half periods 3, c2 in [0.319,0.582], mean s 2.085, H*mean s 3.59
+  delta 0.20: CLOSES, half periods 5, c2 in [0.208,0.544], mean s 2.079, H*mean s 3.58
+  delta 0.30: does not close, half periods 4, c2 in [0.001,0.262], mean s 1.607, H*mean s 2.77
+  delta 0.50: does not close, half periods 2, c2 in [0.003,0.299], mean s 1.682, H*mean s 2.90
+1 N 200 nt 240 weight (1.6, 1.4, 1.1, 2.3) check d log|Z|/dt = A_uu-<S,u>/|Z|: max defect 3.3e-04 of 0.9 | max top eigenvalue of A 5.82
+  delta 0.20: open, half periods 5, c2 in [0.198,0.541], mean s 2.074, H*mean s 3.57

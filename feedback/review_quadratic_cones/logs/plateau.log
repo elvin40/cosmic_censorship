@@ -1,0 +1,7 @@
+exact plateau: h=log x: theta = 1 , sigma = 1 , x d_x log(1+a)-(theta^2-a)=0 for a=1; V=(B/x)(sigma+a theta) = 2 (constant); k~ = 3 ; with sigma=0 (wrong):  8*w/x - 5 | h_t-(B-x)h_x-(aB/x)theta for h=t+log x: 0
+solution 5, tau 0.75: plateau x in [0.0305,1.000] (log-length 3.49), theta +1.000; sigma/theta in [0.992,1.043]; |V_x|x/|V| <= 0.013; k~(x_outer,w), w on the plateau: 1.990 to 2.993; 8w/x-5 there: -4.756 to 2.198
+solution 5, tau 1.50: plateau x in [0.0434,1.000] (log-length 3.14), theta +0.999; sigma/theta in [0.992,1.046]; |V_x|x/|V| <= 0.026; k~(x_outer,w), w on the plateau: 0.771 to 2.979; 8w/x-5 there: -4.653 to 2.186
+solution 5, tau 2.50: plateau x in [0.0687,1.000] (log-length 2.68), theta +0.995; sigma/theta in [0.973,1.049]; |V_x|x/|V| <= 0.114; k~(x_outer,w), w on the plateau: -2.913 to 2.909; 8w/x-5 there: -4.450 to 2.187
+solution 1 source S of the amplitude equation in units of |h_x|: mean of the part along h_x 3.05 (range 1.32 to 4.26), part orthogonal to h_x: mean 2.63, max 3.61
+solution 3 source S of the amplitude equation in units of |h_x|: mean of the part along h_x 3.36 (range 1.56 to 7.42), part orthogonal to h_x: mean 2.23, max 5.96
+solution 5 source S of the amplitude equation in units of |h_x|: mean of the part along h_x 3.49 (range 1.60 to 8.24), part orthogonal to h_x: mean 1.99, max 8.66

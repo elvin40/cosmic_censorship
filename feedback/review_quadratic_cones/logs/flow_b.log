@@ -1,0 +1,4 @@
+5 N 440 H 9.342107 rho_c min 0.00367 at sigma 0.7150; residual of the field equation on my grid 2.2e-07 of 1.5e+00 1-x at the last nodes [2.70765450e-05 1.77899310e-05 8.76690839e-06 0.00000000e+00]
+5 steps 1499 time 53 s
+5 N 600 H 9.342107 rho_c min 0.00367 at sigma 0.7150; residual of the field equation on my grid 1.4e-07 of 1.5e+00 1-x at the last nodes [1.96136279e-05 1.29373046e-05 6.40039850e-06 0.00000000e+00]
+5 steps 1914 time 127 s

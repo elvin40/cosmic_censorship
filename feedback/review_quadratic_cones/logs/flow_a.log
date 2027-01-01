@@ -1,0 +1,10 @@
+1 N 300 H 1.722726 rho_c min 0.32034 at sigma 0.8217; residual of the field equation on my grid 6.4e-06 of 2.9e+00 1-x at the last nodes [3.31958478e-05 2.17414179e-05 1.06806422e-05 0.00000000e+00]
+1 steps 265 time 6 s
+2 N 300 H 3.848154 rho_c min 0.11491 at sigma 0.5885; residual of the field equation on my grid 2.4e-05 of 3.3e+00 1-x at the last nodes [3.49497544e-05 2.28695188e-05 1.12248320e-05 0.00000000e+00]
+2 steps 548 time 12 s
+2 N 420 H 3.848154 rho_c min 0.11491 at sigma 0.5885; residual of the field equation on my grid 4.7e-06 of 3.3e+00 1-x at the last nodes [2.45438391e-05 1.61472613e-05 7.96785277e-06 0.00000000e+00]
+2 steps 717 time 25 s
+3 N 340 H 5.662485 rho_c min 0.03721 at sigma 0.4767; residual of the field equation on my grid 1.5e-04 of 6.4e+00 1-x at the last nodes [3.30357324e-05 2.16383365e-05 1.06308698e-05 0.00000000e+00]
+3 steps 827 time 27 s
+3 N 480 H 5.662485 rho_c min 0.03721 at sigma 0.4767; residual of the field equation on my grid 2.4e-05 of 6.4e+00 1-x at the last nodes [2.30208601e-05 1.51574274e-05 7.48535877e-06 0.00000000e+00]
+3 steps 1081 time 51 s

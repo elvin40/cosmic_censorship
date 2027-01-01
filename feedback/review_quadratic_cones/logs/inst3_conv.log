@@ -1,0 +1,8 @@
+3 N 140 nt 240 (2.006, -1.513, 0.765, 3.217) fast against dense 8e-11 | largest delta in (-0.0138,-0.0125) at the lower value c2 in [0.129,0.554], mean s 2.744
+3 N 140 nt 240 (1.95, -1.4, 0.7408, 3.15) fast against dense 9e-11 | largest delta in (-0.0188,-0.0175) at the lower value c2 in [0.125,0.549], mean s 2.733
+3 N 140 nt 480 (2.006, -1.513, 0.765, 3.217) fast against dense 9e-11 | largest delta in (-0.0138,-0.0125) at the lower value c2 in [0.130,0.555], mean s 2.745
+3 N 140 nt 480 (1.95, -1.4, 0.7408, 3.15) fast against dense 9e-11 | largest delta in (-0.0175,-0.0163) at the lower value c2 in [0.123,0.548], mean s 2.732
+3 N 200 nt 240 (2.006, -1.513, 0.765, 3.217) fast against dense 9e-11 | largest delta in (-0.0112,-0.0100) at the lower value c2 in [0.129,0.556], mean s 2.745
+3 N 200 nt 240 (1.95, -1.4, 0.7408, 3.15) fast against dense 9e-11 | largest delta in (-0.0150,-0.0138) at the lower value c2 in [0.123,0.548], mean s 2.732
+3 N 260 nt 240 (2.006, -1.513, 0.765, 3.217) fast against dense 9e-11 | largest delta in (-0.0100,-0.0088) at the lower value c2 in [0.128,0.554], mean s 2.744
+3 N 260 nt 240 (1.95, -1.4, 0.7408, 3.15) fast against dense 9e-11 | largest delta in (-0.0150,-0.0138) at the lower value c2 in [0.124,0.550], mean s 2.733

@@ -1,0 +1,3 @@
+3 N 160 nt 960 weight (2.006, -1.513, 0.765, 3.217) check d log|Z|/dt = A_uu-<S,u>/|Z|: max defect 9.2e-04 of 2.7 | max top eigenvalue of A 10.85
+  delta 0.00: does not close, half periods 8, c2 in [0.000,0.149], mean s 3.354, H*mean s 18.99
+  delta 0.02: does not close, half periods 4, c2 in [0.000,0.043], mean s 1.719, H*mean s 9.74
