@@ -1,0 +1,11 @@
+s1_48x64  one sign True  mean loss: direct -1.2880, from law -1.2879; median |difference| 1.6e-03, max 1.8e-02; <zeta^2>-kappa -8.6e-06; min|q|/max|q| (per unit sup|tau|) 0.071
+s2B       one sign True  mean loss: direct -1.2164, from law -1.2164; median |difference| 4.7e-05, max 1.8e-03; <zeta^2>-kappa -2.5e-06; min|q|/max|q| (per unit sup|tau|) 0.026
+s3B       one sign True  mean loss: direct -1.3248, from law -1.3248; median |difference| 2.5e-05, max 2.2e-03; <zeta^2>-kappa -1.6e-06; min|q|/max|q| (per unit sup|tau|) 0.021
+s4C       one sign True  mean loss: direct -1.3881, from law -1.3881; median |difference| 2.3e-05, max 1.8e-03; <zeta^2>-kappa -1.3e-06; min|q|/max|q| (per unit sup|tau|) 0.017
+s5B       one sign True  mean loss: direct -1.4304, from law -1.4304; median |difference| 9.6e-06, max 1.3e-03; <zeta^2>-kappa -4.7e-07; min|q|/max|q| (per unit sup|tau|) 0.013
+d21B      one sign True  mean loss: direct -1.0146, from law -1.0145; median |difference| 1.5e-04, max 5.5e-03; <zeta^2>-kappa -4.7e-06; min|q|/max|q| (per unit sup|tau|) 0.022
+d31B      one sign True  mean loss: direct -0.7696, from law -0.7695; median |difference| 1.5e-04, max 1.5e-02; <zeta^2>-kappa -7.5e-06; min|q|/max|q| (per unit sup|tau|) 0.013
+d41B      one sign True  mean loss: direct -0.6140, from law -0.6139; median |difference| 1.4e-04, max 1.9e-02; <zeta^2>-kappa -9.0e-06; min|q|/max|q| (per unit sup|tau|) 0.013
+d32B      one sign True  mean loss: direct -0.8271, from law -0.8271; median |difference| 8.0e-05, max 1.2e-02; <zeta^2>-kappa -5.7e-06; min|q|/max|q| (per unit sup|tau|) 0.015
+d51B      one sign True  mean loss: direct -0.5099, from law -0.5099; median |difference| 1.0e-04, max 1.5e-02; <zeta^2>-kappa -9.9e-06; min|q|/max|q| (per unit sup|tau|) 0.018
+d61B      one sign True  mean loss: direct -0.4362, from law -0.4361; median |difference| 9.1e-05, max 1.1e-02; <zeta^2>-kappa -1.1e-05; min|q|/max|q| (per unit sup|tau|) 0.022

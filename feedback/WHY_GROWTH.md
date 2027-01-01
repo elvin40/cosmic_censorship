@@ -1,5 +1,7 @@
 # What the stability statement needs: the mass response on the past cone (2027-01-01)
 
+> **Review (2027-01-01).** See `REVIEW_WHY_GROWTH.md`, Section 8, for nine corrections. Theorems 1 and 2 hold. In Theorem 1, M is the response at the fixed ray; the theorem needs a positive lower limit of r^(-s) M, not only "does not tend to 0"; hypothesis (c) can be removed by averaging over unit windows of t. Hypothesis (b), bounded variation of the singular label, is an independent open step, so more than one scalar inequality is left. (MR) and the cone hypothesis are not comparable; "weaker than a cone field" must not be said.
+
 **Link to WCC/SCC.** Both conjectures need a stability statement: at every collapse whose tip is not enclosed by trapped surfaces, some nearby smooth data leave a neighborhood of the limit set, or become enclosed. In the spherically symmetric Einstein-scalar model, reviewed criteria reduce it to a strictly invariant cone field for the linearized flow. What is missing is the reason: an argument that uses the field equation of the background and "untrapped" to force growth. That argument, and not the numerics, could transfer to vacuum.
 
 **Result.** The stability statement is not proved. A new sufficient condition is proved. It needs bounded variation of one number along a line of data, and it needs no cone field, no echoing, and no rate.

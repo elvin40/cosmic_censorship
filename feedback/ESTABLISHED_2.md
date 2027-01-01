@@ -388,3 +388,12 @@ Each line: statement asserted by an earlier version of this ledger, by a project
 - **Withdrawn:** `POSITIVE_SPLIT.md` Proposition 1 and the plateau sentence of `COMPLEX_CONES.md` 3.3; the value 34 degrees in `FAMILY_STRUCTURE.md` 6.5.
 - **Refuted routes to the cone field (same day):** comparison with exact solutions, sign-change counts, splitting into two positive operators, determinant and trace formulas, the monotone singular time as a source of growth, complex cones and complex time paths, Hopf and homoclinic descriptions of the family, KAM theory.
 - **Link to WCC/SCC:** stability statement in a symmetric model. No assumed statement of either chain is removed.
+
+## Addition 2027-01-01: mass-response criterion without a cone field [B]
+
+- **Statement** (`WHY_GROWTH.md`, Theorem 1, with the corrections of `REVIEW_WHY_GROWTH.md`, Section 8): in the spherically symmetric Einstein-scalar model, an interval of untrapped singular smooth data along which the label V of the singular ray is continuous and of bounded variation cannot have a Hawking-mass response M on the past cone, at the fixed ray, with one sign and a positive lower limit of r^(-s) M for s below the mean blueshift rate. Theorem 2 (nonlinear, exact): on one ray the excess mass equals the weighted excess outflow unless the ray meets a marginal sphere or an earlier singular ray occurs.
+- **Exact law:** M' = zeta^2 M - r(1 - mu) zeta delta zeta. A change of the singular ray has mean relative extra outflow 2 kappa (as a principal value when f has zeros). The enclosed solution K = 1/3 has M ~ r^(1/3).
+- **Review:** one AI referee; no counterexample among the self-similar family, symmetry families, a closed-form nonlinear family, and model systems.
+- **Limits:** bounded variation of V is an independent open hypothesis. The mass-response inequality is open for every explicit perturbation. The version quantified over open sets restates M4'. No limit set, cone field, or compactness is needed.
+- **Related work:** Junbin Li arXiv:2508.07655 uses Fatou's lemma for a different purpose. No novelty claim.
+- **Link to WCC/SCC:** stability statement in a symmetric model. No assumed statement of either chain is removed.
