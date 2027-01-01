@@ -2,6 +2,8 @@
 
 **Link to WCC/SCC:** the external papers give the boundary between visible and hidden singularities. `DISPERSAL_THRESHOLD.md` [DT] gives the existence of the boundary of dispersal. This report studies how these boundaries meet, how small a visible collapse can be in the scale-critical norm, and what a threshold solution looks like. All three are questions on weak cosmic censorship (WCC). There is no consequence for SCC.
 
+**Correction note (2027-01-02, from `LEAN_PHASES.md`).** Corollary 2.1 is false as stated: a point of K always lies in the closure of the dispersal phase, so the covering hypothesis does not exclude the second case of Theorem 2 (b). Repair: assume that the closures of the preimages of the visible and the hidden phase cover K. No other statement depends on it. Theorems 1 and 2 build in Lean in abstract form (`lean/Phases`).
+
 **Result:** does not close adjacency, and does not close the critical order. It closes the following parts (proved here, not reviewed, conditional on the external papers where marked).
 1. *Adjacency.* Exactly one of two cases holds in the smooth topology (Theorem 1). Either the closures of dispersal and of the visible phase meet. Or there is a nonempty open third set, in which incomplete data are dense, and every path between the two phases crosses it. If the common points lie in countably many submanifolds of codimension ≥ 2, the third set exists in any case, and generic paths cross it.
 2. *Two parameters.* In a square family the boundary of dispersal contains a continuum that joins opposite sides. If it borders both other phases, and no fourth kind of point occurs, a triple point exists (Theorem 2). In H^s, 1 ≤ s < 3/2, the phases do touch: the flat datum is a common limit of all three (Proposition 2.3).
