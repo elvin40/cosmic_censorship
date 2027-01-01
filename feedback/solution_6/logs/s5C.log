@@ -1,0 +1,10 @@
+elements end at x = [0.000e+00 8.700e-04 1.650e-03 2.490e-03 3.490e-03 4.830e-03 6.740e-03
+ 9.590e-03 1.411e-02 2.146e-02 3.387e-02 5.700e-02 7.500e-02 1.000e-01
+ 1.370e-01 1.900e-01 2.850e-01 4.250e-01 6.500e-01 1.000e+00] nx 400
+  it 0 eq.res 9.41e-09 step rms 3.62e-03 max 7.26e-03 dH 1.96e-03 | P 18.684214282114 71s rss 2054
+  it 1 eq.res 1.35e-05 step rms 3.85e-04 max 1.83e-03 dH 1.05e-05 | P 18.688143429041 145s rss 2054
+  it 2 eq.res 5.97e-07 step rms 1.68e-06 max 4.47e-06 dH 9.85e-07 | P 18.688164431402 215s rss 2054
+  it 3 eq.res 4.63e-12 step rms 2.55e-10 max 8.69e-10 dH 5.31e-11 | P 18.688166401190 296s rss 2054
+  it 4 eq.res 1.44e-19 step rms 8.47e-17 max 2.93e-16 dH 2.51e-17 | P 18.688166401296 376s rss 2054
+converged True
+s5C nx 400 (ne 19 k 22 eps 0.0015) N 95 q 9 | P 18.688166401 <a> 0.859056049 P(1-<a>) 2.633984001 | residual between time nodes 8.6e-08, on finer x grid 3.0e-07, flux relation 1.7e-08 | last x coefficient 1.4e-10

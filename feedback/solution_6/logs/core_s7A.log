@@ -1,0 +1,4 @@
+shift after min rho_c      0.00    0.50    1.00
+s7A H 13.0559 min rho_c 0.000370 | max |k_c| 4.7292 at shift 1.055
+   |k_c|   2.932   0.820   4.703
+   rho_c/min   1.000   1.199   1.631

@@ -1,0 +1,4 @@
+  it 0 eq.res 2.07e-06 step rms 1.02e+01 max 9.60e+00 dH -6.42e+00 | P 22.352000000000 154s rss 2957
+  it 1 eq.res 6.21e-03 step rms 3.10e+01 max 3.53e+01 dH 1.98e+01 | P 22.084515265894 327s rss 3060
+  it 2 eq.res 1.40e-02 step rms 9.33e+00 max 8.61e+00 dH -5.78e+00 | P 22.308807068748 470s rss 3078
+  it 3 eq.res 2.15e-02 step rms 6.79e+00 max 9.65e+00 dH -4.24e+00 | P 22.040178146300 607s rss 3096

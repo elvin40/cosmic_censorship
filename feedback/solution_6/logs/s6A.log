@@ -1,0 +1,16 @@
+elements end at x = [0.000e+00 2.800e-04 5.200e-04 7.800e-04 1.090e-03 1.480e-03 2.020e-03
+ 2.770e-03 3.890e-03 5.530e-03 8.040e-03 1.206e-02 1.871e-02 3.007e-02
+ 5.700e-02 7.500e-02 1.000e-01 1.370e-01 1.900e-01 2.850e-01 4.250e-01
+ 6.500e-01 1.000e+00] nx 463
+  it 0 eq.res 4.67e-09 step rms 5.83e-03 max 2.62e-02 dH -2.71e-05 | P 22.350211382991 217s rss 2894
+  it 1 eq.res 4.53e-04 step rms 3.49e-02 max 5.29e-02 dH 2.18e-02 | P 22.350157273627 371s rss 2957
+  it 2 eq.res 5.16e-04 step rms 1.96e-03 max 5.32e-03 dH -9.41e-04 | P 22.393671260181 523s rss 2957
+  it 3 eq.res 3.53e-06 step rms 1.41e-04 max 6.62e-04 dH -1.06e-05 | P 22.391789236591 611s rss 3046
+  it 4 eq.res 9.10e-08 step rms 8.76e-06 max 2.03e-05 dH 4.41e-06 | P 22.391768101459 702s rss 3063
+  it 5 eq.res 6.50e-11 step rms 6.17e-08 max 1.44e-07 dH 3.11e-08 | P 22.391776921338 788s rss 3063
+  it 6 eq.res 3.13e-15 step rms 9.94e-11 max 2.09e-10 dH -5.36e-11 | P 22.391776983534 871s rss 3063
+  it 7 eq.res 6.30e-21 step rms 4.89e-14 max 1.23e-13 dH 2.08e-14 | P 22.391776983427 953s rss 3063
+  it 8 eq.res 4.79e-27 step rms 7.32e-14 max 1.75e-13 dH -3.31e-14 | P 22.391776983427 1041s rss 3063
+  it 9 eq.res 6.78e-27 step rms 8.92e-15 max 2.82e-14 dH 2.70e-15 | P 22.391776983427 1145s rss 3063
+converged True
+s6A nx 463 (ne 22 k 22 eps 0.0005) N 110 q 9 | P 22.391776983 <a> 0.882371895 P(1-<a>) 2.633902303 | residual between time nodes 9.3e-08, on finer x grid 3.2e-07, flux relation 1.6e-08 | last x coefficient 3.9e-10

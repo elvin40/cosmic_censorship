@@ -1,0 +1,16 @@
+P 22.352 amplitudes [8.3839 1.3289 0.5754 0.3213 0.1994 0.1409] last 6.7e-08
+march 177s, 25906 lines used
+center field of the start against the input, coefficients: 3.7e-10
+start saved, residual of the equation 3.6e-04
+      220.32 real       225.75 user         1.72 sys
+          9927245824  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              644517  page reclaims
+            19347201  instructions retired
+            10772395  cycles elapsed
+             1687888  peak memory footprint
+z6 P 22.352 nx 341 N 120 q 7 eps 0.0005 ds: min 1.8e-03 max 2.4e-02
+ per time element (groups of 5): 7e-07 7e-07 8e-07 4e-06 8e-06 2e-05 4e-05 8e-05 1e-04 1e-04 2e-04 1e-04 1e-04 2e-04 1e-04 2e-04 1e-04 6e-05 2e-05 7e-06 6e-07 5e-08 4e-07 5e-07
+ per x element: 1e-06 8e-06 3e-05 7e-05 1e-04 2e-04 2e-04 1e-04 2e-04 2e-04 1e-04 1e-04 8e-05 5e-05 2e-05 8e-06 1e-06 9e-08 7e-08 3e-08

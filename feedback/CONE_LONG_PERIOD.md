@@ -1,5 +1,7 @@
 # The cone for longer periods: a converged solution 5, and the lower core bound (2027-01-01)
 
+> **Corrections (2027-01-01).** See `SOLUTION_6.md`. Solution 5 has P = 18.68817 (the values 18.6850 and 18.6842 here are off by 3e-3 and 4e-3). Solution 6 is converged there on two grids with P = 22.392; the range 22.2 to 22.35 given here was wrong. A residual limit does not show convergence, and the smoothness check at the past cone used here is weak.
+
 **Link to WCC/SCC.** Weak and strong cosmic censorship both need a stability statement: at every collapse whose tip is not enclosed by trapped surfaces, a smooth growing physical mode exists. It is open even in the spherically symmetric Einstein-scalar model. An invariant cone for the linearized half-period map is the one candidate method. This file proves no case of either conjecture.
 
 **Result.**

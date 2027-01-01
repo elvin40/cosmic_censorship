@@ -1,0 +1,4 @@
+c6 P 22.352000 p 7.486 | max y 0.371: max|r| 1.15e-10, max |r|/y^p 1.71e-05, last term of the series 4.5e-17
+c6 P 22.352000 p 7.486 | max y 0.350: max|r| 1.01e-10, max |r|/y^p 2.33e-05, last term of the series 2.8e-18
+c6 P 22.352000 p 7.486 | max y 0.328: max|r| 1.02e-10, max |r|/y^p 3.11e-05, last term of the series 1.0e-19
+c6 P 22.352000 p 7.486 | max y 0.288: max|r| 1.03e-10, max |r|/y^p 5.22e-05, last term of the series 4.0e-22

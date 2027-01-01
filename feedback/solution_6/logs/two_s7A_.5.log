@@ -1,0 +1,9 @@
+s7A:.5  lam 1 t_s-t_f -0.58 | m^*>0 True, min 0.060 | maxima K_chi,rho 0.873 at -0.56, K_chi,eta 0.264, K_eta,rho 0.805, K_0 (t>t0+.5) 0.759 | change of representative: |b| 0.012
+    delta 0.00 w0 1e-06  (K3) 291.1650 [defect 290.9436] (K2) 1071.1705 [1071.1160] growth of the width 1.96 (factor at t_s 2.26) rate 3.370 int|theta|w 1.1e-06 FAILS
+    delta 0.00 w0 0.1    unbounded at t-t_f=-10.71 [defects 0.0029 0.0107]
+    delta 0.00 w0 0.3    unbounded at t-t_f=-11.86 [defects 0.0010 0.0036]
+    delta 0.00 w0 0.4    unbounded at t-t_f=-11.92 [defects 0.0007 0.0027]
+    delta 0.50 w0 1e-06  (K3) 1857.5561 [defect 1857.4255] (K2) 22929.7137 [22929.6374] growth of the width 2.03 (factor at t_s 2.26) rate 3.370 int|theta|w 7.5e-08 FAILS
+    delta 0.50 w0 0.1    (K3) 0.1597 [defect 0.0186] (K2) 0.3111 [0.2293] growth of the width 2.17 (factor at t_s 2.26) rate 3.328 int|theta|w 8.3e-03 closes
+    delta 0.50 w0 0.3    (K3) 0.1755 [defect 0.0062] (K2) 0.1728 [0.0764] growth of the width 2.54 (factor at t_s 2.24) rate 3.085 int|theta|w 3.2e-02 closes
+    delta 0.50 w0 0.4    unbounded at t-t_f=-11.30 [defects 0.0046 0.0573]

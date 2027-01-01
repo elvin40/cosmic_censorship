@@ -1,0 +1,9 @@
+  it 0 eq.res 5.28e-09 step rms 8.58e-03 max 3.38e-02 dH 1.82e-04 | P 22.352000000000 78s rss 3803
+  it 1 eq.res 6.08e-04 step rms 5.38e-03 max 2.29e-02 dH -1.21e-03 | P 22.352364922885 156s rss 3872
+  it 2 eq.res 1.50e-04 step rms 9.52e-03 max 3.56e-02 dH -6.92e-04 | P 22.349951729464 235s rss 3872
+  it 3 eq.res 1.08e-03 step rms 8.14e-03 max 3.24e-02 dH -1.48e-04 | P 22.348568199263 314s rss 3872
+  it 0 eq.res 8.99e-04 step rms 3.07e-03 max 4.34e-03 dH -1.52e-03 | P 22.348272287535 103s rss 1857
+  it 1 eq.res 1.17e-05 step rms 2.87e-03 max 1.46e-02 dH -2.36e-04 | P 22.345240261106 210s rss 1857
+  it 2 eq.res 8.09e-05 step rms 6.26e-03 max 2.37e-02 dH 1.42e-03 | P 22.344767329794 358s rss 1857
+  it 3 eq.res 1.55e-04 step rms 5.69e-03 max 3.01e-02 dH -1.30e-04 | P 22.347601816765 554s rss 1857
+  it 4 eq.res 3.22e-04 step rms 1.39e-02 max 2.77e-02 dH 7.71e-03 | P 22.347341081986 817s rss 1857

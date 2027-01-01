@@ -1,0 +1,7 @@
+elements end at x = [0.      0.00625 0.0121  0.01812 0.02491 0.03313 0.04345 0.057   0.075
+ 0.1     0.137   0.19    0.285   0.425   0.65    1.     ] nx 286
+  it 0 eq.res 3.70e-06 step rms 1.59e-06 max 2.73e-06 dH 9.93e-07 | P 11.324970358794 29s rss 984
+  it 1 eq.res 5.67e-12 step rms 1.76e-11 max 4.38e-11 dH 9.15e-12 | P 11.324972344820 60s rss 984
+  it 2 eq.res 1.69e-21 step rms 2.03e-21 max 9.76e-21 dH 1.00e-21 | P 11.324972344838 86s rss 984
+converged True
+s3D nx 286 (ne 15 k 20 eps 0.01) N 70 q 8 | P 11.324972345 <a> 0.767682187 P(1-<a>) 2.630992810 | residual between time nodes 1.0e-08, on finer x grid 1.1e-08, flux relation 8.0e-10 | last x coefficient 4.0e-11

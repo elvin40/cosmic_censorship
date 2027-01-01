@@ -1,0 +1,7 @@
+    it 0 eq.res 9.6e-05 step rms 3.2e-03 max 1.8e-02 dbeta -1.1e-04 beta -1.143409e-04 136s rss 2794
+    it 1 eq.res 1.3e-04 step rms 3.6e-03 max 1.6e-02 dbeta -2.4e-04 beta -3.543650e-04 277s rss 2868
+    it 2 eq.res 1.5e-04 step rms 3.7e-03 max 1.1e-02 dbeta 5.5e-04 beta 1.945326e-04 418s rss 2868
+    it 3 eq.res 1.6e-05 step rms 1.5e-02 max 5.3e-02 dbeta -2.0e-03 beta -1.813112e-03 549s rss 2868
+    it 4 eq.res 4.9e-04 step rms 2.3e-03 max 8.5e-03 dbeta -3.0e-04 beta -2.108652e-03 706s rss 2868
+    it 5 eq.res 1.9e-05 step rms 2.6e-02 max 8.7e-02 dbeta 3.6e-03 beta 1.486632e-03 875s rss 2868
+    it 6 eq.res 1.3e-03 step rms 5.3e-04 max 5.5e-03 dbeta -5.1e-05 beta 1.435588e-03 1050s rss 2868

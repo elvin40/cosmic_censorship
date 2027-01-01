@@ -1,0 +1,1 @@
+s3D  shift 1.00 factor 1.70 steps 1 H 5.662 x0 0.09930 | Delta 0.1613 (upper bound over the sample 0.1848) tanh(Delta/4) 0.0403 at (type,x;type,x) [1.     0.0995 0.     1.    ] | |z2/z1| 0.00605, rates +3.0925(-) +2.1906(-) +1.6793(-)

@@ -1,0 +1,1 @@
+s3D:.5 d 0.50: exact flow, w0->0: outer 0.0046 (x=0.991), core 0.0127; one ray 0.0001, one jump outer 0.0027 core 0.0062 | exact ratio of the worst data at w0=0.1: 0.0049, m>0 at the end: True

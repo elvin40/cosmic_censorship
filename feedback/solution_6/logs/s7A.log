@@ -1,0 +1,22 @@
+elements end at x = [0.000e+00 1.000e-04 1.800e-04 2.700e-04 3.800e-04 5.300e-04 7.400e-04
+ 1.030e-03 1.460e-03 2.050e-03 2.940e-03 4.320e-03 6.540e-03 1.022e-02
+ 1.664e-02 2.892e-02 5.700e-02 7.500e-02 1.000e-01 1.370e-01 1.900e-01
+ 2.850e-01 4.250e-01 6.500e-01 1.000e+00] nx 505
+  it 0 eq.res 5.94e-08 step rms 2.77e-02 max 1.13e-01 dH -2.12e-05 | P 26.080000000000 248s rss 2742
+  it 1 eq.res 1.23e-02 step rms 2.97e-02 max 1.00e-01 dH 1.04e-03 | P 26.079957655849 532s rss 2742
+  it 2 eq.res 1.02e-02 step rms 7.32e-02 max 5.60e-02 dH -4.79e-02 | P 26.082035763135 839s rss 2742
+  it 3 eq.res 6.28e-04 step rms 5.86e-04 max 2.07e-03 dH -2.21e-04 | P 25.986280855975 1106s rss 2742
+  it 4 eq.res 3.76e-06 step rms 8.75e-02 max 1.11e-01 dH 5.56e-02 | P 25.985838008202 1292s rss 2742
+  it 5 eq.res 2.73e-03 step rms 5.47e-03 max 1.40e-02 dH 3.24e-03 | P 26.097073420696 1491s rss 2742
+  it 6 eq.res 5.36e-05 step rms 1.46e-03 max 1.91e-03 dH 1.01e-03 | P 26.103546707338 1693s rss 2742
+  it 7 eq.res 2.41e-06 step rms 1.31e-02 max 1.78e-02 dH 8.22e-03 | P 26.105560230889 1893s rss 2742
+  it 8 eq.res 6.69e-05 step rms 1.35e-03 max 1.47e-03 dH 8.74e-04 | P 26.121994391648 2083s rss 2742
+  it 9 eq.res 3.64e-07 step rms 3.57e-03 max 1.57e-02 dH 4.47e-04 | P 26.123742491378 2316s rss 2742
+  it 10 eq.res 5.64e-05 step rms 3.84e-03 max 4.47e-03 dH 2.49e-03 | P 26.124637337804 2495s rss 2742
+  it 11 eq.res 3.64e-06 step rms 9.51e-03 max 9.67e-03 dH -6.28e-03 | P 26.129612754465 2645s rss 2742
+  it 12 eq.res 1.65e-05 step rms 1.27e-03 max 1.65e-03 dH 8.11e-04 | P 26.117056460590 2785s rss 2796
+  it 13 eq.res 5.26e-07 step rms 5.02e-03 max 5.56e-03 dH -3.26e-03 | P 26.118678106969 2922s rss 2796
+  it 14 eq.res 5.76e-06 step rms 4.06e-03 max 5.35e-03 dH 2.55e-03 | P 26.112148743916 3077s rss 2866
+  it 15 eq.res 5.88e-06 step rms 4.45e-03 max 6.69e-03 dH -2.71e-03 | P 26.117256157692 3235s rss 2866
+converged False
+s7A nx 505 (ne 24 k 22 eps 0.00016) N 116 q 9 | P 26.111840315 <a> 0.899129802 P(1-<a>) 2.633906503 | residual between time nodes 3.2e-04, on finer x grid 3.2e-04, flux relation 5.4e-08 | last x coefficient 1.2e-09
