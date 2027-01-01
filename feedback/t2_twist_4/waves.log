@@ -1,0 +1,7 @@
+k=32 tau=1 |YdZ+|/(eps G+) 5,50,95%:[0.982 0.994 1.057] same for -:[0.979 1.    1.066] window max|F|/pred:[17.579 21.139 32.179] min 17.42; background max|F|/pred median 18.34; I+,I- min 0.46 0.48; sup|dstate| 0.0125
+k=32 tau=2 |YdZ+|/(eps G+) 5,50,95%:[0.787 0.992 1.169] same for -:[0.797 0.994 1.167] window max|F|/pred:[390.011 531.261 682.721] min 368.83; background max|F|/pred median 395.15; I+,I- min 3.48 3.40; sup|dstate| 0.0338
+k=32 tau=3 |YdZ+|/(eps G+) 5,50,95%:[0.443 1.007 1.481] same for -:[0.491 1.044 1.517] window max|F|/pred:[ 2310.437  6576.802 11299.86 ] min 1116.06; background max|F|/pred median 3725.46; I+,I- min 8.40 8.29; sup|dstate| 0.0241
+k=128 tau=1 |YdZ+|/(eps G+) 5,50,95%:[0.987 0.999 1.007] same for -:[0.988 0.999 1.009] window max|F|/pred:[19.66  20.682 28.783] min 19.55; background max|F|/pred median 18.34; I+,I- min 0.46 0.48; sup|dstate| 0.0032
+k=128 tau=2 |YdZ+|/(eps G+) 5,50,95%:[0.946 1.    1.046] same for -:[0.956 1.005 1.057] window max|F|/pred:[392.037 444.189 534.235] min 372.77; background max|F|/pred median 395.15; I+,I- min 3.48 3.40; sup|dstate| 0.0082
+k=128 tau=3 |YdZ+|/(eps G+) 5,50,95%:[0.859 0.988 1.106] same for -:[0.881 1.01  1.139] window max|F|/pred:[1580.522 4339.104 9979.602] min 376.70; background max|F|/pred median 3726.06; I+,I- min 8.40 8.29; sup|dstate| 0.0052
+(A third run with k=512, 32768 points, was stopped before its end because of the time limit.)

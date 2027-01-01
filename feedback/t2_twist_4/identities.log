@@ -1,0 +1,20 @@
+(1) D+Z+ = (w-1)/2 Z+ + Z-/2 + i Im Z-(Z+ -1): True
+(1) D-Z- = (w-1)/2 Z- + Z+/2 + i Im Z+(Z- -1): True
+(2) D W - (w-3/2+i Im Z)W contains no Y-derivative: 1 True
+(2) D W - (w-3/2+i Im Z)W contains no Y-derivative: -1 True
+(3) -2(a+ib)-P+ and 2(a-ib)-conj P- algebraic: True
+(3) tr Q^2 = 2(a+ib)(a-ib)+3/2 Qtt^2+2(Qtx^2+Qty^2): True
+(3) F = 8 Re tr Q^2: True
+(4) w-3/2-2 D ln N = (|x-+J|^2+w)/2, sign 1: True
+(4) D ln w = 2+w/2-|z-+J|^2/2, sign 1: True
+(4) w-3/2-2 D ln N = (|x-+J|^2+w)/2, sign -1: True
+(4) D ln w = 2+w/2-|z-+J|^2/2, sign -1: True
+(5) constant state: time derivatives [0, 0, 0, 0, 0] z.J 0 Q [[-3/2, -sqrt(3)*I/2, 0], [-sqrt(3)*I/2, -3/2, -sqrt(6)*I], [0, -sqrt(6)*I, 3]] trQ2 0 trQ3 0 Q^2=0? False Q^3=0? True
+(6) V_t + flux_X = V with om_X = j p: True
+(6) linearization zP True
+(6) linearization JP True
+(6) linearization zQ True
+(6) linearization JQ True
+(6) linearization ln w True
+(6) constraint True
+(7) metric r^2/x^3(dx^2+dy^2)-2du dr+(3/2)x du^2: Ricci=0 True  R^2= 3*r**2/(2*x**2)  |dR|^2= -3/(4*x)  z_P= 0  J_P^2= 6

@@ -1,0 +1,13 @@
+k=1000 tau=1 max|F|/(4 eps^2 Gamma+Gamma-)=1.030 max|K|=2.713e+00 predicted 4eps^2 e^tau=2.718e+00 background |K|=2.18e-04
+k=1000 tau=2 max|F|/(4 eps^2 Gamma+Gamma-)=1.053 max|K|=7.338e+00 predicted 4eps^2 e^tau=7.389e+00 background |K|=1.19e-02
+k=1000 tau=3 max|F|/(4 eps^2 Gamma+Gamma-)=1.225 max|K|=1.945e+01 predicted 4eps^2 e^tau=2.009e+01 background |K|=6.48e-01
+k=1000 tau=4 max|F|/(4 eps^2 Gamma+Gamma-)=2.246 max|K|=8.742e+01 predicted 4eps^2 e^tau=5.460e+01 background |K|=3.51e+01
+k=1000 tau=5 max|F|/(4 eps^2 Gamma+Gamma-)=15.338 max|K|=1.797e+03 predicted 4eps^2 e^tau=1.484e+02 background |K|=1.89e+03
+k=1000 tau=6 max|F|/(4 eps^2 Gamma+Gamma-)=307.288 max|K|=1.063e+05 predicted 4eps^2 e^tau=4.034e+02 background |K|=1.06e+05
+k=10000 tau=1 max|F|/(4 eps^2 Gamma+Gamma-)=1.032 max|K|=2.715e+00 predicted 4eps^2 e^tau=2.718e+00 background |K|=2.18e-04
+k=10000 tau=2 max|F|/(4 eps^2 Gamma+Gamma-)=1.027 max|K|=7.375e+00 predicted 4eps^2 e^tau=7.389e+00 background |K|=1.19e-02
+k=10000 tau=3 max|F|/(4 eps^2 Gamma+Gamma-)=1.054 max|K|=2.070e+01 predicted 4eps^2 e^tau=2.009e+01 background |K|=6.51e-01
+k=10000 tau=4 max|F|/(4 eps^2 Gamma+Gamma-)=1.669 max|K|=8.927e+01 predicted 4eps^2 e^tau=5.460e+01 background |K|=3.55e+01
+k=10000 tau=5 max|F|/(4 eps^2 Gamma+Gamma-)=14.118 max|K|=2.049e+03 predicted 4eps^2 e^tau=1.484e+02 background |K|=1.94e+03
+k=10000 tau=6 max|F|/(4 eps^2 Gamma+Gamma-)=264.061 max|K|=1.054e+05 predicted 4eps^2 e^tau=4.034e+02 background |K|=1.06e+05
+(A third run with k=100000 was stopped before its first output because of the time limit.)
