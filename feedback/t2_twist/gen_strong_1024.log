@@ -1,0 +1,9 @@
+gen_strong 1024 t 7.0 steps 5945
+ H0,Hend, H-balance defect 43.07801225326054 3.316802829938931 -0.008140507840892042  K0,Kend,defect 33.0249157617732 2.8411213223271394 -0.007749984940204513 max constraint defect 11.96573035334772
+ tau=1 |zP|<1.9:0.692 |zP-2|<.1:0.031 med zP:0.66 med|zQ|:1.8e+00 med J:1.4e+00 med w:5.3e+00 max w:3.0e+01 maxlnalpha:5.69 med:2.68 intP min/med:0.087/0.294 max int|g|:1.01
+ tau=2 |zP|<1.9:0.465 |zP-2|<.1:0.146 med zP:1.92 med|zQ|:2.0e+00 med J:1.5e+00 med w:7.0e-06 max w:9.8e-01 maxlnalpha:6.68 med:3.59 intP min/med:1.051/1.127 max int|g|:12.93
+ tau=3 |zP|<1.9:0.941 |zP-2|<.1:0.027 med zP:0.24 med|zQ|:9.1e-01 med J:1.3e+00 med w:1.4e-06 max w:1.1e+00 maxlnalpha:6.68 med:3.59 intP min/med:1.739/1.900 max int|g|:17.31
+ tau=4 |zP|<1.9:0.983 |zP-2|<.1:0.006 med zP:0.14 med|zQ|:5.1e-01 med J:5.5e-01 med w:6.2e-06 max w:3.7e+00 maxlnalpha:6.68 med:4.70 intP min/med:1.911/2.205 max int|g|:18.93
+ tau=5 |zP|<1.9:0.942 |zP-2|<.1:0.002 med zP:0.15 med|zQ|:2.0e-01 med J:3.2e-01 med w:4.1e-05 max w:5.3e-01 maxlnalpha:6.68 med:5.24 intP min/med:1.917/2.247 max int|g|:19.52
+ tau=6 |zP|<1.9:0.964 |zP-2|<.1:0.008 med zP:0.19 med|zQ|:7.3e-02 med J:2.9e-01 med w:2.9e-04 max w:6.2e+00 maxlnalpha:6.68 med:5.33 intP min/med:1.932/2.275 max int|g|:19.74
+ tau=7 |zP|<1.9:0.983 |zP-2|<.1:0.002 med zP:0.23 med|zQ|:2.9e-02 med J:2.5e-01 med w:1.8e-03 max w:7.5e+00 maxlnalpha:9.14 med:5.95 intP min/med:1.949/2.295 max int|g|:19.82

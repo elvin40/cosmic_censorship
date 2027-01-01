@@ -1,0 +1,16 @@
+N_c 0
+w_tau 0
+Y ln w = z.J 0
+z_P 0
+J_P 0
+z_Q 0
+J_Q 0
+H 0
+K 0
+N_2 0
+constraint 0
+sum p=1, sum p^2=1: 0
+k1k2k3 = -c**2*(c - 2)**2/16
+C 0
+I0 0
+ALL PASS
