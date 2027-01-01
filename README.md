@@ -26,6 +26,14 @@ Assumed statements (vacuum, generic smooth data, no symmetry), from `feedback/TO
 
 The implication from the three statements to weak censorship is machine-checked in abstract form (`lean/Towers`). The three statements together imply more than the conjecture, so their number is not a measure of distance to a proof. The stability statement has no method; its form in the spherically symmetric scalar-field model is also open and is written up in `feedback/OPEN_PROBLEM.md`.
 
+State of the stability statement in the spherically symmetric scalar-field model (2027-01-01; entries in `feedback/ESTABLISHED_2.md`):
+
+- Two criteria for a given limit set, each with one AI review: `feedback/TOPOLOGICAL_TOOLS.md` (Theorem A) and `feedback/DOMINATION.md` (Theorem 1). If a strictly invariant cone field for the linearized flow exists over the limit set, with one further condition, the smooth data that approach the set are meagre. The limit set need not be periodic. The existence of the cone field is open.
+- For single echoing solutions the cone field has been checked numerically, without error bounds, by cones with two-sided bounds (`feedback/CONE_THEOREM.md`) and by quadratic cones computed from the background only (`feedback/PLATEAU_ASYMPTOTICS.md`, reviewed in `feedback/REVIEW_PLATEAU_ASYMPTOTICS.md`), on the echoing solutions 3 to 6. No growing mode is proved for any exact solution other than by the cited literature for the first one.
+- No argument covers all long periods. Existence of the long-period solutions is open (`feedback/LONG_PERIOD_EXISTENCE.md`).
+- Routes that were tested and do not give the cone field are listed in the ledger entry of that date.
+
+
 Cases that can be stated as theorems today, with scope:
 
 | case | support |
