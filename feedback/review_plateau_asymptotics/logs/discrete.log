@@ -1,0 +1,19 @@
+g 0.160 k 1.38 edge 2.0656 leading 2.0650 difference -0.0006 second -0.0032 1/delta -0.093
+g 0.150 k 1.35 edge 2.0416 leading 2.0413 difference -0.0003 second -0.0026 1/delta -0.005
+g 0.140 k 1.33 edge 2.0161 leading 2.0165 difference +0.0003 second -0.0019 1/delta 0.117
+g 0.130 k 1.30 edge 1.9890 leading 1.9908 difference +0.0018 second -0.0014 1/delta 0.284
+g 0.120 k 1.27 edge 1.9600 leading 1.9646 difference +0.0046 second -0.0011 1/delta 0.510
+g 0.110 k 1.25 edge 1.9289 leading 1.9380 difference +0.0091 second -0.0009 1/delta 0.810
+g 0.100 k 1.22 edge 1.8954 leading 1.9113 difference +0.0158 second -0.0007 1/delta 1.194
+g 0.090 k 1.20 edge 1.8592 leading 1.8845 difference +0.0252 second -0.0006 1/delta 1.667
+g 0.080 k 1.17 edge 1.8198 leading 1.8577 difference +0.0379 second -0.0005 1/delta 2.225
+g 0.070 k 1.15 edge 1.7765 leading 1.8310 difference +0.0545 second -0.0004 1/delta 2.883
+g 0.060 k 1.13 edge 1.7285 leading 1.8045 difference +0.0760 second -0.0003 1/delta 3.820
+g 0.050 k 1.11 edge 1.6746 leading 1.7782 difference +0.1036 second -0.0002 1/delta 5.996
+g 0.040 k 1.08 edge 1.6128 leading 1.7522 difference +0.1394 second -0.0002 1/delta 3.185
+end of the curve at g=0.14: change of the limit of the rate <= 0.0000 (in units of intrinsic time over H)
+end of the curve at g=0.12: change of the limit of the rate <= 0.0003 (in units of intrinsic time over H)
+end of the curve at g=0.11: change of the limit of the rate <= 0.0008 (in units of intrinsic time over H)
+end of the curve at g=0.10: change of the limit of the rate <= 0.0019 (in units of intrinsic time over H)
+end of the curve at g=0.08: change of the limit of the rate <= 0.0079 (in units of intrinsic time over H)
+end of the curve at g=0.05: change of the limit of the rate <= 0.0478 (in units of intrinsic time over H)

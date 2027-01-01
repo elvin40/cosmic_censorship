@@ -1,0 +1,17 @@
+largest log X 7.613705623650129
+g 0.100 delta 0.837
+g 0.145 delta 19.721
+g 0.170 delta -6.426
+g 0.200 delta -4.013
+g 0.250 delta -3.727
+g 0.300 delta -4.182
+g 0.400 delta -5.914
+g 0.500 delta -8.508
+g 0.600 delta -11.915
+g 0.50 gp -0.040 eigenvalue 2.3462 (coarse grid 2.3462) | (1.7) Robin 2.3048 Dirichlet 2.1569 | effective a 0.825, Robin a 1.156, kappa 0.78
+g 0.40 gp -0.040 eigenvalue 2.2635 (coarse grid 2.2635) | (1.7) Robin 2.2265 Dirichlet 2.0638 | effective a 0.911, Robin a 1.175, kappa 0.98
+g 0.30 gp -0.040 eigenvalue 2.1339 (coarse grid 2.1339) | (1.7) Robin 2.1062 Dirichlet 1.9196 | effective a 1.012, Robin a 1.184, kappa 1.30
+g 0.25 gp -0.050 eigenvalue 2.0108 (coarse grid 2.0108) | (1.7) Robin 1.9931 Dirichlet 1.7519 | effective a 1.078, Robin a 1.163, kappa 1.69
+g 0.20 gp -0.060 eigenvalue 1.8445 (coarse grid 1.8445) | (1.7) Robin 1.8582 Dirichlet 1.5430 | effective a 1.175, Robin a 1.122, kappa 2.24
+g 0.40 gp -0.020 eigenvalue 2.3066 (coarse grid 2.3066) | (1.7) Robin 2.2841 Dirichlet 2.1848 | effective a 0.956, Robin a 1.211, kappa 0.78
+g 0.40 gp -0.010 eigenvalue 2.3342 (coarse grid 2.3342) | (1.7) Robin 2.3212 Dirichlet 2.2611 | effective a 1.021, Robin a 1.255, kappa 0.62

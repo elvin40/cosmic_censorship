@@ -1,0 +1,25 @@
+3 clock law (4.1): largest relative error 0.021
+   tau -3.73 step ds 0.119: 0.40 -> model 0.030, true flow 0.418 | largest mu -0.4585, eta 1.476, needed eta <= -0.2809
+   tau -3.26 step ds 0.121: 0.40 -> model 0.007, true flow 0.418 | largest mu -0.5479, eta 1.634, needed eta <= -0.3356
+   tau -2.67 step ds 0.124: 0.40 -> model 0.000, true flow 0.413 | largest mu -0.6325, eta 3.000, needed eta <= -0.3874
+   tau -2.08 step ds 0.132: 0.40 -> model 0.000, true flow 0.406 | largest mu -0.6325, eta 2.214, needed eta <= -0.3874
+4 clock law (4.1): largest relative error 0.025
+   tau -5.50 step ds 0.156: 0.40 -> model 0.422, true flow 0.423 | largest mu 0.0174, eta 0.195, needed eta <= 0.0107
+   tau -4.57 step ds 0.157: 0.40 -> model 0.194, true flow 0.425 | largest mu -0.1920, eta 0.733, needed eta <= -0.1176
+   tau -3.32 step ds 0.162: 0.40 -> model 0.101, true flow 0.415 | largest mu -0.3142, eta 1.105, needed eta <= -0.1924
+   tau -2.22 step ds 0.183: 0.40 -> model 0.081, true flow 0.404 | largest mu -0.3483, eta 1.107, needed eta <= -0.2134
+5C clock law (4.1): largest relative error 0.023
+   tau -7.23 step ds 0.195: 0.40 -> model 0.434, true flow 0.433 | largest mu 0.0266, eta 0.075, needed eta <= 0.0163
+   tau -5.67 step ds 0.195: 0.40 -> model 0.419, true flow 0.426 | largest mu 0.0145, eta 0.177, needed eta <= 0.0089
+   tau -3.92 step ds 0.199: 0.40 -> model 0.383, true flow 0.417 | largest mu -0.0138, eta 0.311, needed eta <= -0.0084
+   tau -2.17 step ds 0.257: 0.40 -> model 0.039, true flow 0.402 | largest mu -0.4353, eta 1.198, needed eta <= -0.2667
+6A clock law (4.1): largest relative error 0.024
+   tau -9.05 step ds 0.233: 0.40 -> model 0.438, true flow 0.437 | largest mu 0.0290, eta 0.054, needed eta <= 0.0178
+   tau -6.95 step ds 0.233: 0.40 -> model 0.427, true flow 0.427 | largest mu 0.0211, eta 0.075, needed eta <= 0.0129
+   tau -4.61 step ds 0.236: 0.40 -> model 0.420, true flow 0.420 | largest mu 0.0155, eta 0.171, needed eta <= 0.0095
+   tau -2.28 step ds 0.342: 0.40 -> model 0.020, true flow 0.403 | largest mu -0.4922, eta 1.274, needed eta <= -0.3015
+7b clock law (4.1): largest relative error 0.022
+   tau -10.93 step ds 0.272: 0.40 -> model 0.443, true flow 0.443 | largest mu 0.0329, eta 0.029, needed eta <= 0.0202
+   tau -8.21 step ds 0.272: 0.40 -> model 0.431, true flow 0.430 | largest mu 0.0242, eta 0.049, needed eta <= 0.0148
+   tau -5.23 step ds 0.274: 0.40 -> model 0.423, true flow 0.421 | largest mu 0.0176, eta 0.122, needed eta <= 0.0108
+   tau -2.24 step ds 0.521: 0.40 -> model 0.242, true flow 0.402 | largest mu -0.1409, eta 0.979, needed eta <= -0.0863

@@ -1,0 +1,15 @@
+4 360 H 7.5057 plateau tau -6.52..-0.66 length 0.950 H, background defect 0.433, segments 1 s
+leading rate 3.2127
+  frac 0.12 tau -5.66 g 0.531 | sin(R0,leading direct) 0.166 sin(L0,leading adjoint) 0.184 (nodal 0.184) | sin(L0,R0) 0.057 sin(true L,true R) 0.189 sin(R0, true L) 0.151
+  frac 0.19 tau -5.19 g 0.477 | sin(R0,leading direct) 0.131 sin(L0,leading adjoint) 0.190 (nodal 0.190) | sin(L0,R0) 0.078 sin(true L,true R) 0.150 sin(R0, true L) 0.160
+  frac 0.25 tau -4.72 g 0.443 | sin(R0,leading direct) 0.109 sin(L0,leading adjoint) 0.207 (nodal 0.207) | sin(L0,R0) 0.112 sin(true L,true R) 0.153 sin(R0, true L) 0.194
+  frac 0.32 tau -4.25 g 0.418 | sin(R0,leading direct) 0.082 sin(L0,leading adjoint) 0.228 (nodal 0.228) | sin(L0,R0) 0.124 sin(true L,true R) 0.182 sin(R0, true L) 0.225
+  frac 0.38 tau -3.78 g 0.393 | sin(R0,leading direct) 0.061 sin(L0,leading adjoint) 0.244 (nodal 0.244) | sin(L0,R0) 0.130 sin(true L,true R) 0.221 sin(R0, true L) 0.255
+  frac 0.45 tau -3.32 g 0.362 | sin(R0,leading direct) 0.046 sin(L0,leading adjoint) 0.252 (nodal 0.252) | sin(L0,R0) 0.141 sin(true L,true R) 0.267 sin(R0, true L) 0.287
+  frac 0.52 tau -2.85 g 0.328 | sin(R0,leading direct) 0.040 sin(L0,leading adjoint) 0.252 (nodal 0.252) | sin(L0,R0) 0.167 sin(true L,true R) 0.316 sin(R0, true L) 0.322
+  frac 0.59 tau -2.38 g 0.293 | sin(R0,leading direct) 0.043 sin(L0,leading adjoint) 0.245 (nodal 0.245) | sin(L0,R0) 0.206 sin(true L,true R) 0.369 sin(R0, true L) 0.361
+4 axis L0: 23 steps, tau -5.66..-2.06: 0.40 -> 0.717 (min 0.400) -> 0.953; threshold of the window 0.061 | 0.40 0.49 0.60 0.68 0.72 0.73
+4 axis R0: 23 steps, tau -5.66..-2.06: 0.40 -> 0.905 (min 0.400) -> 0.970; threshold of the window 0.160 | 0.40 0.51 0.64 0.74 0.82 0.88
+4 axis true adjoint: 23 steps, tau -5.66..-2.06: 0.40 -> 0.638 (min 0.400) -> 0.958; threshold of the window 0.000 | 0.40 0.49 0.57 0.62 0.64 0.65
+4 axis true direct: 23 steps, tau -5.66..-2.06: 0.40 -> 0.904 (min 0.400) -> 1.000; threshold of the window 0.178 | 0.40 0.46 0.57 0.68 0.78 0.86
+time 15 s

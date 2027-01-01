@@ -1,0 +1,11 @@
+5C 1-x of the last nodes of the element grid [0.0605  0.03654 0.0171  0.00441 0.     ]
+width 0.01: norm on the grid / true norm of the last 6 splines:  [1.2657 0.092  1.1511 1.5654 0.1167 0.    ]
+width 0.002: norm on the grid / true norm of the last 6 splines:  [1.9724e+00 1.0218e+00 5.0000e-04 0.0000e+00 0.0000e+00 0.0000e+00]
+5C splines near C (width 0.01) whose grid norm is correct within 0.5: 13 of 18 | 0.40 -> 0.000 (min 0.000)
+5C splines near C (width 0.01) whose grid norm is correct within 0.2: 10 of 18 | 0.40 -> 0.000 (min 0.000)
+5C splines near C (width 0.01) whose grid norm is correct within 0.05: 8 of 18 | 0.40 -> 0.393 (min 0.393)
+5C splines near C (width 0.01) whose grid norm is correct within any factor: 18 of 18 | 0.40 -> 0.000 (min 0.000)
+5C splines near C (width 0.002) whose grid norm is correct within 0.5: 10 of 18 | 0.40 -> 0.000 (min 0.000)
+5C splines near C (width 0.002) whose grid norm is correct within 0.2: 9 of 18 | 0.40 -> 0.000 (min 0.000)
+5C splines near C (width 0.002) whose grid norm is correct within 0.05: 6 of 18 | 0.40 -> 0.000 (min 0.000)
+5C splines near C (width 0.002) whose grid norm is correct within any factor: 18 of 18 | 0.40 -> 0.000 (min 0.000)

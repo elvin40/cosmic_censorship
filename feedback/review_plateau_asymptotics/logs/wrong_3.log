@@ -1,0 +1,18 @@
+3 exact g axis L0: 0.40 -> 0.612 (min 0.400) -> 0.962 threshold 0.059 | 0.40 0.47 0.54 0.59 0.61 | sin(axis, true leading vector) at the nodes: 0.22 0.23 0.24 largest 0.24
+3 exact g axis R0: 0.40 -> 0.797 (min 0.400) -> 0.977 threshold 0.120 | 0.40 0.50 0.62 0.71 0.80 | sin(axis, true leading vector) at the nodes: 0.14 0.09 0.07 largest 0.14
+3 g+0.05 axis L0: 0.40 -> 0.621 (min 0.400) -> 0.963 threshold 0.076 | 0.40 0.47 0.54 0.59 0.62 | sin(axis, true leading vector) at the nodes: 0.25 0.26 0.27 largest 0.27
+3 g+0.05 axis R0: 0.40 -> 0.775 (min 0.400) -> 0.984 threshold 0.114 | 0.40 0.50 0.60 0.70 0.78 | sin(axis, true leading vector) at the nodes: 0.12 0.05 0.07 largest 0.12
+3 g+0.1 axis L0: 0.40 -> 0.613 (min 0.400) -> 0.961 threshold 0.092 | 0.40 0.47 0.53 0.58 0.61 | sin(axis, true leading vector) at the nodes: 0.28 0.29 0.30 largest 0.30
+3 g+0.1 axis R0: 0.40 -> 0.737 (min 0.400) -> 0.985 threshold 0.107 | 0.40 0.49 0.58 0.66 0.74 | sin(axis, true leading vector) at the nodes: 0.12 0.10 0.12 largest 0.14
+3 g-0.05 axis L0: 0.40 -> 0.583 (min 0.400) -> 0.959 threshold 0.045 | 0.40 0.47 0.53 0.57 0.58 | sin(axis, true leading vector) at the nodes: 0.18 0.19 0.20 largest 0.20
+3 g-0.05 axis R0: 0.40 -> 0.767 (min 0.400) -> 0.960 threshold 0.121 | 0.40 0.50 0.59 0.69 0.77 | sin(axis, true leading vector) at the nodes: 0.19 0.15 0.12 largest 0.19
+3 g-0.1 axis L0: 0.40 -> 0.524 (min 0.400) -> 0.956 threshold 0.043 | 0.40 0.46 0.51 0.54 0.52 | sin(axis, true leading vector) at the nodes: 0.15 0.16 0.19 largest 0.20
+3 g-0.1 axis R0: 0.40 -> 0.719 (min 0.400) -> 0.933 threshold 0.115 | 0.40 0.48 0.56 0.64 0.72 | sin(axis, true leading vector) at the nodes: 0.24 0.20 0.15 largest 0.24
+3 constant g=0.35, dg/ds=-0.5/H axis L0: 0.40 -> 0.490 (min 0.393) -> 0.948 threshold 0.088 | 0.40 0.39 0.42 0.46 0.49 | sin(axis, true leading vector) at the nodes: 0.16 0.20 0.26 largest 0.29
+3 constant g=0.35, dg/ds=-0.5/H axis R0: 0.40 -> 0.541 (min 0.396) -> 0.873 threshold 0.129 | 0.40 0.40 0.43 0.48 0.54 | sin(axis, true leading vector) at the nodes: 0.34 0.21 0.09 largest 0.34
+3 linear g .6 to .15 axis L0: 0.40 -> 0.581 (min 0.400) -> 0.932 threshold 0.087 | 0.40 0.47 0.52 0.56 0.58 | sin(axis, true leading vector) at the nodes: 0.30 0.32 0.31 largest 0.32
+3 linear g .6 to .15 axis R0: 0.40 -> 0.762 (min 0.400) -> 0.972 threshold 0.145 | 0.40 0.49 0.59 0.68 0.76 | sin(axis, true leading vector) at the nodes: 0.16 0.08 0.07 largest 0.16
+3 dg/ds times 3 axis L0: 0.40 -> 0.569 (min 0.400) -> 0.990 threshold 0.025 | 0.40 0.45 0.51 0.55 0.57 | sin(axis, true leading vector) at the nodes: 0.12 0.13 0.14 largest 0.15
+3 dg/ds times 3 axis R0: 0.40 -> 0.708 (min 0.400) -> 0.984 threshold 0.057 | 0.40 0.46 0.55 0.64 0.71 | sin(axis, true leading vector) at the nodes: 0.12 0.17 0.19 largest 0.20
+3 dg/ds = -0.15/H axis L0: 0.40 -> 0.509 (min 0.400) -> 0.794 threshold 0.119 | 0.40 0.43 0.47 0.49 0.51 | sin(axis, true leading vector) at the nodes: 0.42 0.37 0.36 largest 0.42
+3 dg/ds = -0.15/H axis R0: 0.40 -> 0.702 (min 0.400) -> 0.885 threshold 0.199 | 0.40 0.48 0.56 0.63 0.70 | sin(axis, true leading vector) at the nodes: 0.33 0.30 0.26 largest 0.33

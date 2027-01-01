@@ -1,0 +1,6 @@
+3 L0: threshold 0.059, overlap 0.055; returned 0.962, overlap 0.969 | R0: threshold 0.120, overlap 0.111; returned 0.977, overlap 0.980 | second/first singular value of the window 0.027
+4 L0: threshold 0.061, overlap 0.056; returned 0.953, overlap 0.960 | R0: threshold 0.160, overlap 0.151; returned 0.970, overlap 0.973 | second/first singular value of the window 0.023
+5C L0: threshold 0.048, overlap 0.043; returned 0.950, overlap 0.958 | R0: threshold 0.177, overlap 0.168; returned 0.966, overlap 0.968 | second/first singular value of the window 0.023
+6A L0: threshold 0.048, overlap 0.044; returned 0.936, overlap 0.944 | R0: threshold 0.200, overlap 0.191; returned 0.956, overlap 0.958 | second/first singular value of the window 0.020
+6B L0: threshold 0.048, overlap 0.044; returned 0.936, overlap 0.944 | R0: threshold 0.200, overlap 0.191; returned 0.956, overlap 0.958 | second/first singular value of the window 0.020
+7b L0: threshold 0.043, overlap 0.039; returned 0.934, overlap 0.943 | R0: threshold 0.228, overlap 0.218; returned 0.958, overlap 0.960 | second/first singular value of the window 0.020

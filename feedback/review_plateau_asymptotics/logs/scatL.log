@@ -1,0 +1,4 @@
+g 0.20 edge-eigenvalue 0.00073 wavenumber 0.119 | delta from the ODE -4.013, direct -3.957 (fit error 1.1e-03), adjoint -3.467 (9.5e-04) | adjoint-direct 0.490, 2 sqrt(g/3)=0.516
+g 0.30 edge-eigenvalue 0.00132 wavenumber 0.118 | delta from the ODE -4.182, direct -4.152 (fit error 1.4e-03), adjoint -3.553 (1.1e-03) | adjoint-direct 0.599, 2 sqrt(g/3)=0.632
+g 0.40 edge-eigenvalue 0.00183 wavenumber 0.112 | delta from the ODE -5.914, direct -5.631 (fit error 1.7e-03), adjoint -4.947 (1.4e-03) | adjoint-direct 0.684, 2 sqrt(g/3)=0.730
+g 0.50 edge-eigenvalue 0.00224 wavenumber 0.105 | delta from the ODE -8.508, direct -7.570 (fit error 1.8e-03), adjoint -6.822 (1.5e-03) | adjoint-direct 0.748, 2 sqrt(g/3)=0.816

@@ -1,0 +1,4 @@
+4 tau -5.19: earlier routine 0.4063, inertia test 0.4271; at g=0.4219 dense smallest eigenvalue: max 5.27e-03, positive for log mu in [-0.079,-0.045] (length 0.034)
+4 tau -3.78: earlier routine 0.4014, inertia test 0.4189; at g=0.4146 dense smallest eigenvalue: max 4.41e-03, positive for log mu in [-0.079,-0.045] (length 0.034)
+6A tau -8.58: earlier routine 0.4122, inertia test 0.4349; at g=0.4292 dense smallest eigenvalue: max 4.91e-03, positive for log mu in [-0.079,-0.056] (length 0.023)
+6A tau -5.55: earlier routine 0.4102, inertia test 0.4228; at g=0.4196 dense smallest eigenvalue: max 3.08e-03, positive for log mu in [-0.090,-0.056] (length 0.034)

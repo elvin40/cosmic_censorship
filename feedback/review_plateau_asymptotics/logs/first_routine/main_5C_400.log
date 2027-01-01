@@ -1,0 +1,17 @@
+5C 400 H 9.3441 plateau tau -8.35..-0.66 length 1.036 H, background defect 0.390, segments 1 s
+leading rate 3.2879
+  frac 0.10 tau -7.43 g 0.545 | sin(R0,leading direct) 0.178 sin(L0,leading adjoint) 0.150 (nodal 0.150) | sin(L0,R0) 0.042 sin(true L,true R) 0.197 sin(R0, true L) 0.123
+  frac 0.16 tau -6.84 g 0.503 | sin(R0,leading direct) 0.149 sin(L0,leading adjoint) 0.163 (nodal 0.163) | sin(L0,R0) 0.086 sin(true L,true R) 0.148 sin(R0, true L) 0.148
+  frac 0.22 tau -6.26 g 0.475 | sin(R0,leading direct) 0.117 sin(L0,leading adjoint) 0.181 (nodal 0.181) | sin(L0,R0) 0.110 sin(true L,true R) 0.138 sin(R0, true L) 0.177
+  frac 0.28 tau -5.67 g 0.449 | sin(R0,leading direct) 0.090 sin(L0,leading adjoint) 0.200 (nodal 0.200) | sin(L0,R0) 0.113 sin(true L,true R) 0.152 sin(R0, true L) 0.200
+  frac 0.34 tau -5.09 g 0.419 | sin(R0,leading direct) 0.067 sin(L0,leading adjoint) 0.213 (nodal 0.213) | sin(L0,R0) 0.116 sin(true L,true R) 0.183 sin(R0, true L) 0.224
+  frac 0.40 tau -4.51 g 0.385 | sin(R0,leading direct) 0.049 sin(L0,leading adjoint) 0.220 (nodal 0.220) | sin(L0,R0) 0.136 sin(true L,true R) 0.224 sin(R0, true L) 0.252
+  frac 0.46 tau -3.92 g 0.350 | sin(R0,leading direct) 0.038 sin(L0,leading adjoint) 0.222 (nodal 0.222) | sin(L0,R0) 0.163 sin(true L,true R) 0.268 sin(R0, true L) 0.281
+  frac 0.52 tau -3.34 g 0.316 | sin(R0,leading direct) 0.035 sin(L0,leading adjoint) 0.223 (nodal 0.223) | sin(L0,R0) 0.194 sin(true L,true R) 0.315 sin(R0, true L) 0.314
+  frac 0.59 tau -2.75 g 0.286 | sin(R0,leading direct) 0.038 sin(L0,leading adjoint) 0.221 (nodal 0.221) | sin(L0,R0) 0.230 sin(true L,true R) 0.366 sin(R0, true L) 0.351
+  frac 0.66 tau -2.17 g 0.256 | sin(R0,leading direct) 0.047 sin(L0,leading adjoint) 0.213 (nodal 0.213) | sin(L0,R0) 0.278 sin(true L,true R) 0.423 sin(R0, true L) 0.394
+5C axis L0: 28 steps, tau -7.43..-1.98: 0.40 -> 0.578 (min 0.400) -> 0.947; threshold of the window 0.048 | 0.40 0.45 0.49 0.53 0.56 0.59 0.59 0.58
+5C axis R0: 28 steps, tau -7.43..-1.98: 0.40 -> 0.865 (min 0.400) -> 0.965; threshold of the window 0.177 | 0.40 0.46 0.51 0.56 0.63 0.71 0.80 0.87
+5C axis true adjoint: 28 steps, tau -7.43..-1.98: 0.40 -> 0.499 (min 0.400) -> 0.951; threshold of the window 0.001 | 0.40 0.45 0.48 0.50 0.51 0.52 0.51 0.50
+5C axis true direct: 28 steps, tau -7.43..-1.98: 0.40 -> 0.857 (min 0.400) -> 0.999; threshold of the window 0.211 | 0.40 0.43 0.47 0.52 0.58 0.67 0.78 0.86
+time 195 s

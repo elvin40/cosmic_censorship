@@ -1,0 +1,4 @@
+feedback/review_plateau_asymptotics/myforms.py:9: RuntimeWarning: invalid value encountered in power
+  le=lambda g:1-2*g+2*np.sqrt(3*g); ze=lambda g:np.sqrt(3/g)-1; dze=lambda g:-.5*np.sqrt(3)*g**-1.5; l2=lambda g:6*(g/3)**1.5
+5C background 1.03_None_0 plateau tau -8.50..-0.66 length 1.00 H, largest plateau defect 0.279, g [ 0.454  0.435  0.302  0.171 -0.008]
+no cones: LinAlgError Array must not contain infs or NaNs

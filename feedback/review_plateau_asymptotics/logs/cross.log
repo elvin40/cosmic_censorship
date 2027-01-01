@@ -1,0 +1,2 @@
+3 inertia test [0.4    0.4746 0.541  0.5844 0.6101] trust-region [0.4    0.4749 0.5421 0.5859 0.6117] largest difference 1.6e-03
+5C inertia test [0.4    0.5189 0.61   0.6693 0.7039 0.7168 0.7069 0.6724] trust-region [0.4    0.5192 0.6106 0.6701 0.7048 0.7175 0.7075 0.6729] largest difference 8.5e-04

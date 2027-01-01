@@ -1,0 +1,19 @@
+7b 480 H 13.0400 plateau tau -12.02..-0.68 length 1.145 H, background defect 0.387, segments 2 s
+leading rate 3.3711
+  frac 0.05 tau -11.20 g 0.577 | sin(R0,leading direct) 0.200 sin(L0,leading adjoint) 0.099 (nodal 0.099) | sin(L0,R0) 0.057 sin(true L,true R) 0.236 sin(R0, true L) 0.095
+  frac 0.11 tau -10.39 g 0.531 | sin(R0,leading direct) 0.158 sin(L0,leading adjoint) 0.114 (nodal 0.114) | sin(L0,R0) 0.096 sin(true L,true R) 0.157 sin(R0, true L) 0.126
+  frac 0.16 tau -9.57 g 0.525 | sin(R0,leading direct) 0.086 sin(L0,leading adjoint) 0.153 (nodal 0.153) | sin(L0,R0) 0.105 sin(true L,true R) 0.134 sin(R0, true L) 0.154
+  frac 0.22 tau -8.76 g 0.491 | sin(R0,leading direct) 0.068 sin(L0,leading adjoint) 0.167 (nodal 0.167) | sin(L0,R0) 0.084 sin(true L,true R) 0.134 sin(R0, true L) 0.163
+  frac 0.27 tau -7.94 g 0.453 | sin(R0,leading direct) 0.054 sin(L0,leading adjoint) 0.178 (nodal 0.178) | sin(L0,R0) 0.103 sin(true L,true R) 0.164 sin(R0, true L) 0.190
+  frac 0.33 tau -7.13 g 0.426 | sin(R0,leading direct) 0.039 sin(L0,leading adjoint) 0.195 (nodal 0.195) | sin(L0,R0) 0.127 sin(true L,true R) 0.206 sin(R0, true L) 0.222
+  frac 0.38 tau -6.31 g 0.397 | sin(R0,leading direct) 0.032 sin(L0,leading adjoint) 0.210 (nodal 0.210) | sin(L0,R0) 0.141 sin(true L,true R) 0.245 sin(R0, true L) 0.251
+  frac 0.44 tau -5.50 g 0.363 | sin(R0,leading direct) 0.033 sin(L0,leading adjoint) 0.220 (nodal 0.220) | sin(L0,R0) 0.158 sin(true L,true R) 0.285 sin(R0, true L) 0.281
+  frac 0.49 tau -4.68 g 0.328 | sin(R0,leading direct) 0.040 sin(L0,leading adjoint) 0.224 (nodal 0.224) | sin(L0,R0) 0.184 sin(true L,true R) 0.329 sin(R0, true L) 0.314
+  frac 0.55 tau -3.87 g 0.293 | sin(R0,leading direct) 0.051 sin(L0,leading adjoint) 0.224 (nodal 0.224) | sin(L0,R0) 0.217 sin(true L,true R) 0.377 sin(R0, true L) 0.350
+  frac 0.61 tau -3.05 g 0.260 | sin(R0,leading direct) 0.064 sin(L0,leading adjoint) 0.219 (nodal 0.219) | sin(L0,R0) 0.259 sin(true L,true R) 0.430 sin(R0, true L) 0.390
+  frac 0.68 tau -2.24 g 0.223 | sin(R0,leading direct) 0.080 sin(L0,leading adjoint) 0.206 (nodal 0.206) | sin(L0,R0) 0.323 sin(true L,true R) 0.499 sin(R0, true L) 0.442
+7b axis L0: 34 steps, tau -11.20..-1.97: 0.40 -> 0.725 (min 0.400) -> 0.934; threshold of the window 0.043 | 0.40 0.52 0.65 0.75 0.81 0.85 0.85 0.83 0.78
+7b axis R0: 34 steps, tau -11.20..-1.97: 0.40 -> 0.972 (min 0.400) -> 0.958; threshold of the window 0.228 | 0.40 0.52 0.65 0.77 0.85 0.91 0.94 0.96 0.97
+7b axis true adjoint: 34 steps, tau -11.20..-1.97: 0.40 -> 0.632 (min 0.400) -> 0.935; threshold of the window 0.000 | 0.40 0.50 0.59 0.68 0.72 0.75 0.75 0.73 0.68
+7b axis true direct: 34 steps, tau -11.20..-1.97: 0.40 -> 0.992 (min 0.396) -> 1.000; threshold of the window 0.296 | 0.40 0.45 0.55 0.69 0.81 0.89 0.94 0.97 0.99
+time 27 s

@@ -1,0 +1,46 @@
+3   base                               L0 0.612 -> 0.962 (min 0.400) threshold 0.059 closes | R0 0.797 -> 0.977 (min 0.400) threshold 0.120 closes
+3   g0=0.1                             L0 0.161 -> 0.949 (min 0.100) threshold 0.056 closes | R0 0.329 -> 0.972 (min 0.100) threshold 0.114 closes
+3   g0=0.2                             L0 0.376 -> 0.957 (min 0.200) threshold 0.057 closes | R0 0.577 -> 0.975 (min 0.200) threshold 0.116 closes
+3   g0=0.3                             L0 0.515 -> 0.960 (min 0.300) threshold 0.058 closes | R0 0.710 -> 0.976 (min 0.300) threshold 0.118 closes
+3   g0=0.5                             L0 0.685 -> 0.963 (min 0.500) threshold 0.060 closes | R0 0.855 -> 0.978 (min 0.500) threshold 0.122 closes
+3   g0=0.6                             L0 0.741 -> 0.963 (min 0.600) threshold 0.062 closes | R0 0.898 -> 0.978 (min 0.600) threshold 0.124 closes
+3   g0=0.7                             L0 0.788 -> 0.964 (min 0.700) threshold 0.063 closes | R0 0.930 -> 0.978 (min 0.700) threshold 0.128 closes
+3   step=2                             L0 0.615 -> 0.962 (min 0.400) threshold 0.059 closes | R0 0.802 -> 0.977 (min 0.400) threshold 0.120 closes
+3   step=4                             L0 0.618 -> 0.962 (min 0.400) threshold 0.059 closes | R0 0.808 -> 0.977 (min 0.400) threshold 0.120 closes
+3   step=8                             L0 0.626 -> 0.962 (min 0.400) threshold 0.059 closes | R0 0.812 -> 0.977 (min 0.400) threshold 0.120 closes
+3   tail=2                             L0 0.612 -> 0.962 (min 0.400) threshold 0.059 closes | R0 0.797 -> 0.977 (min 0.400) threshold 0.120 closes
+3   tail=3                             L0 0.612 -> 0.962 (min 0.400) threshold 0.059 closes | R0 0.797 -> 0.977 (min 0.400) threshold 0.120 closes
+3   tail=6                             L0 0.612 -> 0.961 (min 0.400) threshold 0.059 closes | R0 0.797 -> 0.977 (min 0.400) threshold 0.120 closes
+3   tail=8                             L0 0.613 -> 0.961 (min 0.400) threshold 0.059 closes | R0 0.797 -> 0.977 (min 0.400) threshold 0.120 closes
+3   floor=0.0001                       L0 0.613 -> 0.962 (min 0.400) threshold 0.059 closes | R0 0.797 -> 0.977 (min 0.400) threshold 0.120 closes
+3   floor=0.01                         L0 0.608 -> 0.961 (min 0.400) threshold 0.058 closes | R0 0.796 -> 0.977 (min 0.400) threshold 0.121 closes
+3   mem=0                              L0 0.649 -> 0.983 (min 0.400) threshold 0.068 closes | R0 0.679 -> 0.985 (min 0.400) threshold 0.139 closes
+3   mem=0.5                            L0 0.629 -> 0.967 (min 0.400) threshold 0.061 closes | R0 0.790 -> 0.978 (min 0.400) threshold 0.124 closes
+3   mem=2                              L0 0.603 -> 0.959 (min 0.400) threshold 0.058 closes | R0 0.793 -> 0.976 (min 0.400) threshold 0.118 closes
+3   mem=4                              L0 0.598 -> 0.957 (min 0.400) threshold 0.058 closes | R0 0.790 -> 0.976 (min 0.400) threshold 0.117 closes
+3   off=0                              L0 0.627 -> 0.943 (min 0.400) threshold 0.160 closes | R0 0.767 -> 0.975 (min 0.400) threshold 0.200 closes
+3   off=0.5                            L0 0.601 -> 0.963 (min 0.400) threshold 0.053 closes | R0 0.800 -> 0.977 (min 0.400) threshold 0.107 closes
+3   off=2                              L0 0.626 -> 0.958 (min 0.400) threshold 0.077 closes | R0 0.792 -> 0.977 (min 0.400) threshold 0.141 closes
+3   off=3                              L0 0.632 -> 0.955 (min 0.400) threshold 0.094 closes | R0 0.787 -> 0.976 (min 0.400) threshold 0.156 closes
+3   S0=0.4                             L0 0.611 -> 0.901 (min 0.386) threshold 0.060 closes | R0 0.808 -> 0.922 (min 0.392) threshold 0.122 closes
+3   S0=1.2                             L0 0.551 -> 0.985 (min 0.400) threshold 0.058 closes | R0 0.719 -> 0.988 (min 0.400) threshold 0.117 closes
+3   S0=1.8                             L0 0.472 -> 0.988 (min 0.400) threshold 0.057 closes | R0 0.590 -> 0.992 (min 0.400) threshold 0.115 closes
+3   S0=2.5                             L0 0.413 -> 0.974 (min 0.400) threshold 0.057 closes | R0 0.452 -> 0.994 (min 0.400) threshold 0.114 closes
+3   width=0.08                         L0 0.753 -> 0.953 (min 0.400) threshold 0.090 closes | R0 0.814 -> 0.974 (min 0.400) threshold 0.080 closes
+3   width=0.3                          L0 0.343 -> 0.967 (min 0.343) threshold 0.014 closes | R0 0.711 -> 0.976 (min 0.400) threshold 0.335 closes
+3   te=-1.3                            L0 0.590 -> 0.947 (min 0.400) threshold 0.050 closes | R0 0.886 -> 0.974 (min 0.400) threshold 0.189 closes
+3   te=-1.6                            L0 0.607 -> 0.957 (min 0.400) threshold 0.053 closes | R0 0.848 -> 0.976 (min 0.400) threshold 0.151 closes
+3   te=-2.5                            L0 0.590 -> 0.964 (min 0.400) threshold 0.061 closes | R0 0.715 -> 0.977 (min 0.400) threshold 0.086 closes
+3   poly=6                             L0 0.627 -> 0.956 (min 0.400) threshold 0.086 closes | R0 0.787 -> 0.976 (min 0.400) threshold 0.149 closes
+3   smooth=0.0005                      L0 0.626 -> 0.964 (min 0.400) threshold 0.066 closes | R0 0.798 -> 0.979 (min 0.400) threshold 0.129 closes
+3   smooth=0.008                       L0 0.617 -> 0.950 (min 0.400) threshold 0.083 closes | R0 0.789 -> 0.973 (min 0.400) threshold 0.150 closes
+3   random 0 0.2,3,0.001,2,2,1.2,0.15,-1.6 L0 0.325 -> 0.977 (min 0.200) threshold 0.066 closes | R0 0.544 -> 0.985 (min 0.200) threshold 0.169 closes
+3   random 1 0.3,3,0.01,1,2,0.6,0.3,-1.6 L0 0.266 -> 0.945 (min 0.266) threshold 0.017 closes | R0 0.626 -> 0.969 (min 0.296) threshold 0.419 closes
+3   random 2 0.4,4,0.001,2,1,1.2,0.08,-2.3 L0 0.605 -> 0.975 (min 0.400) threshold 0.080 closes | R0 0.649 -> 0.988 (min 0.400) threshold 0.063 closes
+3   random 3 0.3,6,0.001,0.5,1,0.6,0.3,-2 L0 0.283 -> 0.953 (min 0.283) threshold 0.014 closes | R0 0.581 -> 0.971 (min 0.294) threshold 0.345 closes
+3   random 4 0.2,4,0.01,2,1,0.8,0.15,-2.3 L0 0.338 -> 0.957 (min 0.200) threshold 0.058 closes | R0 0.493 -> 0.975 (min 0.200) threshold 0.091 closes
+3   random 5 0.4,4,0.0001,0.5,0.5,1.2,0.15,-2.3 L0 0.539 -> 0.988 (min 0.400) threshold 0.054 closes | R0 0.647 -> 0.989 (min 0.400) threshold 0.084 closes
+3   random 6 0.4,6,0.001,2,1,0.6,0.3,-2 L0 0.328 -> 0.948 (min 0.328) threshold 0.014 closes | R0 0.713 -> 0.970 (min 0.400) threshold 0.331 closes
+3   random 7 0.4,4,0.001,0.5,1,1.2,0.15,-1.6 L0 0.563 -> 0.984 (min 0.400) threshold 0.054 closes | R0 0.785 -> 0.988 (min 0.400) threshold 0.153 closes
+3   random 8 0.2,3,0.001,1,0.5,1.2,0.08,-1.6 L0 0.435 -> 0.967 (min 0.200) threshold 0.096 closes | R0 0.582 -> 0.983 (min 0.200) threshold 0.091 closes
+3   random 9 0.4,4,0.0001,0.5,2,0.8,0.15,-1.6 L0 0.644 -> 0.961 (min 0.400) threshold 0.072 closes | R0 0.834 -> 0.977 (min 0.400) threshold 0.185 closes
