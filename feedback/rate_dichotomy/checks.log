@@ -1,0 +1,25 @@
+kb=0.3333 kappa=0.6667 j_c=2.000 nu=3.0000  rate at j=3/2: +0.333  j=2: +0.000
+kb=0.3860 kappa=0.6140 j_c=2.129 nu=2.8860  rate at j=3/2: +0.386  j=2: +0.079
+kb=0.6667 kappa=0.3333 j_c=3.500 nu=2.4000  rate at j=3/2: +0.667  j=2: +0.500
+kb=0.9231 kappa=0.0769 j_c=13.504 nu=2.0800  rate at j=3/2: +0.923  j=2: +0.885
+kb=0.9990 kappa=0.0010 j_c=1000.500 nu=2.0010  rate at j=3/2: +0.999  j=2: +0.998
+J=2000: kappa=6.252e-04 kb=0.9993748 j_c=1600.0 rate(J)=-0.2501 rate(2)=+0.99906
+J=10000: kappa=1.250e-04 kb=0.9998750 j_c=8000.0 rate(J)=-0.2500 rate(2)=+0.99981
+J=1000000: kappa=1.250e-06 kb=0.9999987 j_c=800000.0 rate(J)=-0.2500 rate(2)=+1.00000
+I: rate at j=1.12S: -0.12
+constant shear: sum m(1-m) over the two components, area rate (bound 3-2sqrt2 = 0.1716)
+  a=0.05: m=(0.9472,1.0477) area rate=+0.0025
+  a=0.15: m=(0.8162,1.1325) area rate=+0.0263
+  a=0.2: m=(0.7236,1.1708) area rate=+0.0557
+  a=0.25: m=(0.5000,1.2071) area rate=+0.1716
+oscillating shear k = b W cos(Wt), W = 200: m = 1/2+sqrt(1/4-b^2/2) in both components
+  b=0.3: m=(0.9528,0.9528) averaged 0.9528  area rate=0.0496  kappa=2-1/m=0.9504
+  b=0.5: m=(0.8536,0.8536) averaged 0.8536  area rate=0.1716  kappa=2-1/m=0.8284
+  b=0.65: m=(0.6969,0.6969) averaged 0.6969  area rate=0.4350  kappa=2-1/m=0.5650
+  b=0.7: m=(0.5707,0.5707) averaged 0.5707  area rate=0.7522  kappa=2-1/m=0.2478
+transport model kappa=0.4 j=1: rate +0.8000
+transport model kappa=0.4 j=2: rate +0.4000
+transport model kappa=0.4 j=3: rate -0.0000
+transport model kappa=0.4 j=4: rate -0.4000
+largest angle to the shift after 60 steps: 0.0
+all checks passed
