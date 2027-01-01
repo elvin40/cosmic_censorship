@@ -1,0 +1,10 @@
+Kretschmann: 4*(39*t**4 - 14*t**2*x**2 - 14*t**2*y**2 - 14*t**2*z**2 + 7*x**4 + 14*x**2*y**2 + 14*x**2*z**2 + 7*y**4 + 14*y**2*z**2 + 7*z**4)/(t**2 + x**2 + y**2 + z**2)**2
+scale invariant: ok
+Ric(k,k), k=(1,1,0,0): 2*(t**2 - 2*t*x + x**2 + 2*y**2 + 2*z**2)/(t**2 + x**2 + y**2 + z**2)**2
+on the cone t=x: 0
+conformal factor times radius on cone: sqrt(2)/2
+dilation is a Killing field: ok
+r-=0.100 r+=0.3 rc=1  kappa_-,kappa_+,kappa_c = 8.8235 0.8642 0.4941
+r-=0.250 r+=0.3 rc=1  kappa_-,kappa_+,kappa_c = 0.3038 0.2024 0.3766
+r-=0.290 r+=0.3 rc=1  kappa_-,kappa_+,kappa_c = 0.0429 0.0397 0.3477
+r-=0.299 r+=0.3 rc=1  kappa_-,kappa_+,kappa_c = 0.0040 0.0040 0.3413
