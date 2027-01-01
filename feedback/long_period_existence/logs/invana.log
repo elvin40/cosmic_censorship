@@ -1,0 +1,54 @@
+solution 2 H 3.848 | norm 5.239e+03 | best weight (time and place): 1133.991 | weight depending on the place only: 2.056e+03
+   response to a residual in band 0 (core) ... 6 (past cone): 6.8e-01 2.9e+00 8.5e+00 3.8e+01 2.5e+02 1.6e+03 3.4e+03
+   change of H per unit residual in the band: 2.7e-02 1.1e-01 5.2e-01 9.5e-01 1.3e+01 1.3e+02 4.6e+02
+   best weight d, rows = time windows after the minimum of rho_c:
+     4.0e-01 9.4e-01 8.1e-01 2.3e-01 2.3e-01 2.2e-01 2.0e-01
+     3.2e-01 3.6e-01 3.8e-01 1.8e-01 1.8e-01 1.8e-01 1.5e-01
+     2.6e-01 3.6e-01 4.5e-01 1.5e-01 1.4e-01 1.5e-01 1.5e-01
+     2.6e-01 3.1e-01 4.9e-01 2.3e-01 1.4e-01 2.3e-01 2.1e-01
+     2.6e-01 3.7e-01 5.9e-01 3.5e-01 3.1e-01 2.9e-01 2.2e-01
+     3.0e-01 9.6e-01 1.0e+00 4.8e-01 3.1e-01 2.8e-01 2.3e-01
+solution 3D H 5.662 | norm 2.481e+05 | best weight (time and place): 39796.949 | weight depending on the place only: 6.652e+04
+   response to a residual in band 0 (core) ... 6 (past cone): 1.0e+00 5.1e+00 3.1e+01 4.4e+02 2.6e+04 7.8e+04 1.4e+05
+   change of H per unit residual in the band: 4.4e-02 3.9e-01 7.7e-01 8.6e+00 6.0e+03 1.3e+04 1.3e+04
+   best weight d, rows = time windows after the minimum of rho_c:
+     5.8e-01 1.0e+00 2.4e-01 1.5e-01 1.5e-01 1.4e-01 1.4e-01
+     3.5e-01 3.3e-01 1.6e-01 1.2e-01 1.1e-01 1.0e-01 1.0e-01
+     3.0e-01 3.8e-01 3.4e-01 9.2e-02 8.3e-02 8.6e-02 9.4e-02
+     2.8e-01 3.9e-01 3.9e-01 8.6e-02 9.2e-02 1.1e-01 1.3e-01
+     2.3e-01 4.2e-01 4.7e-01 1.3e-01 1.9e-01 1.9e-01 1.6e-01
+     3.5e-01 9.8e-01 6.8e-01 2.6e-01 2.3e-01 1.9e-01 1.7e-01
+solution 4D H 7.506 | norm 2.694e+06 | best weight (time and place): 507359.229 | weight depending on the place only: 9.000e+05
+   response to a residual in band 0 (core) ... 6 (past cone): 1.5e+00 1.3e+01 1.2e+02 3.6e+03 6.0e+04 7.7e+05 1.9e+06
+   change of H per unit residual in the band: 4.0e-02 5.8e-01 7.7e+00 6.3e+01 7.7e+03 4.6e+05 6.9e+04
+   best weight d, rows = time windows after the minimum of rho_c:
+     8.2e-01 1.0e+00 2.4e-01 1.9e-01 1.8e-01 1.7e-01 1.7e-01
+     4.0e-01 4.5e-01 1.4e-01 1.4e-01 1.3e-01 1.3e-01 1.3e-01
+     3.4e-01 4.3e-01 9.9e-02 9.9e-02 9.8e-02 9.3e-02 9.3e-02
+     3.2e-01 3.6e-01 2.5e-01 1.1e-01 1.1e-01 1.3e-01 1.6e-01
+     3.0e-01 4.2e-01 4.0e-01 1.7e-01 2.3e-01 2.3e-01 2.1e-01
+     5.3e-01 9.2e-01 5.2e-01 3.6e-01 2.9e-01 2.2e-01 2.0e-01
+solution 5 H 9.344 | norm 4.764e+07 | best weight (time and place): 15517615.090 | weight depending on the place only: 2.152e+07
+   response to a residual in band 0 (core) ... 6 (past cone): 2.1e+00 3.2e+01 4.4e+02 4.6e+04 2.4e+06 2.0e+07 2.5e+07
+   change of H per unit residual in the band: 8.5e-02 9.4e-01 9.9e+01 2.2e+03 1.9e+05 1.1e+07 1.1e+07
+   best weight d, rows = time windows after the minimum of rho_c:
+     9.7e-01 1.0e+00 3.1e-01 2.7e-01 2.7e-01 2.7e-01 2.7e-01
+     5.2e-01 5.3e-01 1.9e-01 1.8e-01 1.8e-01 1.8e-01 1.8e-01
+     4.2e-01 4.3e-01 1.0e-01 9.6e-02 9.0e-02 9.1e-02 9.6e-02
+     3.7e-01 3.2e-01 2.3e-01 1.2e-01 1.2e-01 1.5e-01 2.1e-01
+     4.6e-01 3.7e-01 3.0e-01 1.8e-01 2.4e-01 3.3e-01 3.3e-01
+     6.6e-01 8.7e-01 4.7e-01 4.1e-01 3.9e-01 3.6e-01 3.3e-01
+solution 6A H 11.196 | norm 1.760e+09 | best weight (time and place): 175538507.360 | weight depending on the place only: 3.927e+08
+   response to a residual in band 0 (core) ... 6 (past cone): 3.8e+00 8.7e+01 2.4e+03 9.2e+05 4.4e+08 8.8e+08 4.4e+08
+   change of H per unit residual in the band: 2.4e-02 7.6e-01 1.8e+02 1.9e+03 4.4e+07 8.8e+07 4.4e+07
+   best weight d, rows = time windows after the minimum of rho_c:
+     8.8e-01 1.0e+00 1.4e-01 2.6e-02 2.6e-02 2.6e-02 2.6e-02
+     5.9e-01 3.3e-01 5.7e-02 4.8e-02 4.4e-02 4.4e-02 4.4e-02
+     3.3e-01 4.3e-01 7.0e-02 6.8e-02 6.2e-02 6.2e-02 6.2e-02
+     3.6e-01 4.2e-01 8.8e-02 8.8e-02 8.3e-02 8.3e-02 8.2e-02
+     2.4e-01 4.0e-01 1.3e-01 1.3e-01 1.3e-01 1.2e-01 8.6e-02
+     6.3e-01 9.9e-01 3.8e-01 2.8e-01 1.8e-01 1.2e-01 5.6e-02
+H 3.85 -> 5.66: growth exponent of the norm per unit H 2.13 ; of dH/d(residual at the cone) 1.86 ; of the best weighted norm 1.961
+H 5.66 -> 7.51: growth exponent of the norm per unit H 1.29 ; of dH/d(residual at the cone) 0.89 ; of the best weighted norm 1.381
+H 7.51 -> 9.34: growth exponent of the norm per unit H 1.56 ; of dH/d(residual at the cone) 2.77 ; of the best weighted norm 1.861
+H 9.34 -> 11.20: growth exponent of the norm per unit H 1.95 ; of dH/d(residual at the cone) 0.74 ; of the best weighted norm 1.310

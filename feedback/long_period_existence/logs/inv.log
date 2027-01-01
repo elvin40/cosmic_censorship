@@ -1,0 +1,5 @@
+2 H 3.8482 step from the stored state rms 2.8e-28 dH -4.0e-28; sup norm of the inverse >= 5.24e+03; 27s rss 600
+3 H 5.6625 step from the stored state rms 6.4e-26 dH 5.1e-26; sup norm of the inverse >= 2.12e+05; 35s rss 767
+4 H 7.5057 step from the stored state rms 3.1e-22 dH -1.0e-22; sup norm of the inverse >= 4.91e+07; 52s rss 967
+5 H 9.3441 step from the stored state rms 2.5e-16 dH 1.7e-17; sup norm of the inverse >= 4.76e+07; 262s rss 2571
+6A stopped at rss 3.26 GB (limit 3 GB); repeated by svdinv.py with 2 threads

@@ -1,0 +1,10 @@
+2 self step 8.7e-28 dH -4.0e-28 rss 543
+2 H 3.848 singular values (rms response per unit residual): 3.8e+02 1.4e+02 4.2e+01 2.6e+01 1.3e+01 7.3e+00 2.6e+00 2.0e+00 1.2e+00 8.3e-01 2.5e-01 2.3e-01 1.7e-01 1.5e-01 | number above 10, 100, 1000: 5 2 0 | dH carried by the first direction: cos 0.890
+3D self step 5.4e-24 dH 2.0e-24 rss 1143
+3D H 5.662 singular values (rms response per unit residual): 1.5e+04 9.0e+03 1.5e+03 3.8e+02 2.4e+02 1.0e+02 6.6e+01 3.5e+01 1.8e+01 1.6e+01 7.1e+00 4.0e+00 3.1e+00 1.6e+00 | number above 10, 100, 1000: 10 6 3 | dH carried by the first direction: cos 0.117
+4D self step 1.2e-20 dH 3.6e-21 rss 1962
+4D H 7.506 singular values (rms response per unit residual): 1.8e+05 1.5e+05 9.8e+03 7.8e+03 3.1e+03 1.5e+03 8.6e+02 7.7e+02 3.8e+02 2.2e+02 1.0e+02 8.4e+01 4.8e+01 3.7e+01 | number above 10, 100, 1000: 17 11 6 | dH carried by the first direction: cos 0.127
+5 self step 1.3e-15 dH 1.7e-17 rss 2663
+5 H 9.344 singular values (rms response per unit residual): 5.2e+06 2.2e+06 2.4e+05 1.2e+05 3.5e+04 2.1e+04 1.3e+04 9.4e+03 6.2e+03 3.0e+03 2.5e+03 1.6e+03 8.6e+02 8.0e+02 | number above 10, 100, 1000: 22 17 12 | dH carried by the first direction: cos 0.994
+6A self step 2.0e-14 dH 1.2e-14 rss 2145
+6A H 11.196 singular values (rms response per unit residual): 1.6e+08 8.4e+06 6.3e+06 1.8e+06 8.7e+05 4.2e+05 2.8e+05 8.7e+04 6.9e+04 5.4e+04 3.4e+04 1.8e+04 1.1e+04 7.8e+03 | number above 10, 100, 1000: 26 22 17 | dH carried by the first direction: cos 0.994

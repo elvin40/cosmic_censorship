@@ -1,0 +1,7 @@
+elements end at x = [0.      0.00269 0.00498 0.0074  0.01029 0.01403 0.0192  0.02677 0.03836
+ 0.057   0.075   0.1     0.137   0.19    0.285   0.425   0.65    1.     ] nx 358
+  it 0 eq.res 3.06e-09 step rms 1.05e-04 max 1.70e-04 dH 6.18e-05 | P 15.011395549698 59s rss 1339
+  it 1 eq.res 5.78e-09 step rms 4.80e-08 max 5.61e-08 dH -3.25e-08 | P 15.011519115904 118s rss 1339
+  it 2 eq.res 4.22e-16 step rms 8.94e-15 max 2.72e-14 dH 3.18e-15 | P 15.011519050832 178s rss 1339
+converged True
+s4D nx 358 (ne 17 k 22 eps 0.004) N 80 q 9 | P 15.011519051 <a> 0.824505697 P(1-<a>) 2.634436075 | residual between time nodes 6.8e-08, on finer x grid 2.4e-07, flux relation 1.6e-08 | last x coefficient 3.4e-11

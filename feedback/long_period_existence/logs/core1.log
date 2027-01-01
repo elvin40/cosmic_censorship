@@ -1,0 +1,65 @@
+response of the frozen core (units of g'); tail fit |theta1| ~ X^{-z} y^m, z=(1+g)/(2g)
+  g 0.08 k 1.17 min(W-1+g) 0.0777 = 0.971 g | max|theta1| 0.758 max|a1| 0.562 max|W1| 0.123 | |theta1| X^z/y^2 at y=3,5,7,9,12,16: 4159.58 - 124574902608.99 - - -
+  g 0.10 k 1.22 min(W-1+g) 0.0932 = 0.932 g | max|theta1| 0.731 max|a1| 0.573 max|W1| 0.130 | |theta1| X^z/y^2 at y=3,5,7,9,12,16: 1304.41 1926.13 - - - -
+  g 0.15 k 1.35 min(W-1+g) 0.1305 = 0.870 g | max|theta1| 0.708 max|a1| 0.601 max|W1| 0.150 | |theta1| X^z/y^2 at y=3,5,7,9,12,16: 53.38 120.65 137.74 - - -
+  g 0.20 k 1.50 min(W-1+g) 0.1679 = 0.840 g | max|theta1| 0.693 max|a1| 0.629 max|W1| 0.171 | |theta1| X^z/y^2 at y=3,5,7,9,12,16: 6.96 11.81 17.68 - - -
+  g 0.25 k 1.67 min(W-1+g) 0.2060 = 0.824 g | max|theta1| 0.684 max|a1| 0.659 max|W1| 0.192 | |theta1| X^z/y^2 at y=3,5,7,9,12,16: 3.31 5.25 6.33 7.08 - -
+  g 0.30 k 1.86 min(W-1+g) 0.2450 = 0.817 g | max|theta1| 0.680 max|a1| 0.692 max|W1| 0.216 | |theta1| X^z/y^2 at y=3,5,7,9,12,16: 1.75 3.15 3.34 2.84 - -
+  g 0.40 k 2.33 min(W-1+g) 0.3253 = 0.813 g | max|theta1| 0.689 max|a1| 0.768 max|W1| 0.269 | |theta1| X^z/y^2 at y=3,5,7,9,12,16: 0.23 0.42 0.79 1.03 0.47 -
+  g 0.50 k 3.00 min(W-1+g) 0.4086 = 0.817 g | max|theta1| 0.727 max|a1| 0.872 max|W1| 0.336 | |theta1| X^z/y^2 at y=3,5,7,9,12,16: 0.07 0.13 0.23 0.25 0.23 -
+  g 0.60 k 4.00 min(W-1+g) 0.4942 = 0.824 g | max|theta1| 0.805 max|a1| 1.028 max|W1| 0.430 | |theta1| X^z/y^2 at y=3,5,7,9,12,16: 0.13 0.03 0.04 0.10 0.15 0.14
+  g 0.70 k 5.67 min(W-1+g) 0.5820 = 0.831 g | max|theta1| 0.960 max|a1| 1.288 max|W1| 0.580 | |theta1| X^z/y^2 at y=3,5,7,9,12,16: 0.16 0.09 0.03 0.01 0.02 0.06
+  g 0.80 k 9.00 min(W-1+g) 0.6715 = 0.839 g | max|theta1| 1.296 max|a1| 1.815 max|W1| 0.872 | |theta1| X^z/y^2 at y=3,5,7,9,12,16: 0.20 0.13 0.08 0.03 0.01 0.00
+solution 4 H 7.5057
+  g 0.550 lam 1.000 g' -0.1414 H g' -1.061 H^2 g'' +1.93 | largest error of (theta,a) on X<4: frozen 0.0877, with the first order term 0.0454, ratio 0.52 ; x H 0.66 ; x H^2 2.56 | g' from least squares on the field -0.0915
+  g 0.500 lam 1.001 g' -0.1075 H g' -0.807 H^2 g'' +5.66 | largest error of (theta,a) on X<4: frozen 0.0589, with the first order term 0.0349, ratio 0.59 ; x H 0.44 ; x H^2 1.97 | g' from least squares on the field -0.0681
+  g 0.450 lam 1.002 g' -0.0609 H g' -0.457 H^2 g'' +2.32 | largest error of (theta,a) on X<4: frozen 0.0418, with the first order term 0.0096, ratio 0.23 ; x H 0.31 ; x H^2 0.54 | g' from least squares on the field -0.0518
+  g 0.400 lam 1.012 g' -0.0587 H g' -0.440 H^2 g'' -0.89 | largest error of (theta,a) on X<4: frozen 0.0481, with the first order term 0.0067, ratio 0.14 ; x H 0.36 ; x H^2 0.38 | g' from least squares on the field -0.0615
+  g 0.350 lam 1.037 g' -0.0697 H g' -0.524 H^2 g'' +1.91 | largest error of (theta,a) on X<4: frozen 0.0477, with the first order term 0.0067, ratio 0.14 ; x H 0.36 ; x H^2 0.38 | g' from least squares on the field -0.0638
+  g 0.300 lam 1.103 g' -0.0647 H g' -0.486 H^2 g'' +0.59 | largest error of (theta,a) on X<4: frozen 0.0400, with the first order term 0.0085, ratio 0.21 ; x H 0.30 ; x H^2 0.48 | g' from least squares on the field -0.0560
+  g 0.270 lam 1.196 g' -0.0601 H g' -0.451 H^2 g'' +0.68 | largest error of (theta,a) on X<4: frozen 0.0338, with the first order term 0.0108, ratio 0.32 ; x H 0.25 ; x H^2 0.61 | g' from least squares on the field -0.0485
+  g 0.250 lam 1.307 g' -0.0564 H g' -0.423 H^2 g'' +0.57 | largest error of (theta,a) on X<4: frozen 0.0298, with the first order term 0.0289, ratio 0.97 ; x H 0.22 ; x H^2 1.63 | g' from least squares on the field -0.0419
+solution 5 H 9.3441
+  g 0.550 lam 1.000 g' -0.1094 H g' -1.022 H^2 g'' +8.32 | largest error of (theta,a) on X<4: frozen 0.0620, with the first order term 0.0414, ratio 0.67 ; x H 0.58 ; x H^2 3.61 | g' from least squares on the field -0.0650
+  g 0.500 lam 1.000 g' -0.0520 H g' -0.486 H^2 g'' +5.26 | largest error of (theta,a) on X<4: frozen 0.0337, with the first order term 0.0123, ratio 0.36 ; x H 0.31 ; x H^2 1.07 | g' from least squares on the field -0.0394
+  g 0.450 lam 1.001 g' -0.0501 H g' -0.468 H^2 g'' -2.72 | largest error of (theta,a) on X<4: frozen 0.0440, with the first order term 0.0058, ratio 0.13 ; x H 0.41 ; x H^2 0.51 | g' from least squares on the field -0.0534
+  g 0.400 lam 1.005 g' -0.0623 H g' -0.582 H^2 g'' +0.36 | largest error of (theta,a) on X<4: frozen 0.0415, with the first order term 0.0066, ratio 0.16 ; x H 0.39 ; x H^2 0.58 | g' from least squares on the field -0.0541
+  g 0.350 lam 1.017 g' -0.0541 H g' -0.505 H^2 g'' +0.67 | largest error of (theta,a) on X<4: frozen 0.0352, with the first order term 0.0045, ratio 0.13 ; x H 0.33 ; x H^2 0.39 | g' from least squares on the field -0.0480
+  g 0.300 lam 1.074 g' -0.0478 H g' -0.447 H^2 g'' +0.26 | largest error of (theta,a) on X<4: frozen 0.0319, with the first order term 0.0034, ratio 0.11 ; x H 0.30 ; x H^2 0.29 | g' from least squares on the field -0.0445
+  g 0.270 lam 1.182 g' -0.0456 H g' -0.426 H^2 g'' -0.02 | largest error of (theta,a) on X<4: frozen 0.0299, with the first order term 0.0042, ratio 0.14 ; x H 0.28 ; x H^2 0.36 | g' from least squares on the field -0.0422
+  g 0.250 lam 1.325 g' -0.0451 H g' -0.422 H^2 g'' -0.14 | largest error of (theta,a) on X<4: frozen 0.0281, with the first order term 0.0052, ratio 0.18 ; x H 0.26 ; x H^2 0.45 | g' from least squares on the field -0.0396
+  g 0.230 lam 1.564 g' -0.0435 H g' -0.406 H^2 g'' +0.38 | largest error of (theta,a) on X<4: frozen 0.0255, with the first order term 0.0094, ratio 0.37 ; x H 0.24 ; x H^2 0.82 | g' from least squares on the field -0.0354
+  g 0.200 lam 2.151 g' -0.0406 H g' -0.380 H^2 g'' +0.39 | largest error of (theta,a) on X<4: frozen 0.0650, with the first order term 0.0663, ratio 1.02 ; x H 0.61 ; x H^2 5.79 | g' from least squares on the field -0.0235
+solution 6A H 11.1959
+  g 0.550 lam 1.000 g' -0.0806 H g' -0.903 H^2 g'' +13.26 | largest error of (theta,a) on X<4: frozen 0.0415, with the first order term 0.0353, ratio 0.85 ; x H 0.46 ; x H^2 4.43 | g' from least squares on the field -0.0438
+  g 0.500 lam 1.000 g' -0.0273 H g' -0.306 H^2 g'' -2.98 | largest error of (theta,a) on X<4: frozen 0.0332, with the first order term 0.0108, ratio 0.32 ; x H 0.37 ; x H^2 1.35 | g' from least squares on the field -0.0371
+  g 0.450 lam 1.001 g' -0.0525 H g' -0.587 H^2 g'' +0.18 | largest error of (theta,a) on X<4: frozen 0.0380, with the first order term 0.0051, ratio 0.13 ; x H 0.43 ; x H^2 0.64 | g' from least squares on the field -0.0467
+  g 0.400 lam 1.002 g' -0.0470 H g' -0.526 H^2 g'' +0.42 | largest error of (theta,a) on X<4: frozen 0.0332, with the first order term 0.0036, ratio 0.11 ; x H 0.37 ; x H^2 0.45 | g' from least squares on the field -0.0432
+  g 0.350 lam 1.010 g' -0.0455 H g' -0.509 H^2 g'' +0.04 | largest error of (theta,a) on X<4: frozen 0.0309, with the first order term 0.0026, ratio 0.08 ; x H 0.35 ; x H^2 0.32 | g' from least squares on the field -0.0425
+  g 0.300 lam 1.054 g' -0.0430 H g' -0.482 H^2 g'' +0.54 | largest error of (theta,a) on X<4: frozen 0.0274, with the first order term 0.0026, ratio 0.09 ; x H 0.31 ; x H^2 0.32 | g' from least squares on the field -0.0394
+  g 0.270 lam 1.151 g' -0.0400 H g' -0.448 H^2 g'' +0.88 | largest error of (theta,a) on X<4: frozen 0.0255, with the first order term 0.0027, ratio 0.10 ; x H 0.29 ; x H^2 0.34 | g' from least squares on the field -0.0368
+  g 0.250 lam 1.303 g' -0.0377 H g' -0.422 H^2 g'' +0.60 | largest error of (theta,a) on X<4: frozen 0.0245, with the first order term 0.0028, ratio 0.11 ; x H 0.27 ; x H^2 0.35 | g' from least squares on the field -0.0350
+  g 0.230 lam 1.587 g' -0.0359 H g' -0.402 H^2 g'' +0.35 | largest error of (theta,a) on X<4: frozen 0.0232, with the first order term 0.0033, ratio 0.14 ; x H 0.26 ; x H^2 0.42 | g' from least squares on the field -0.0331
+  g 0.200 lam 2.335 g' -0.0337 H g' -0.377 H^2 g'' +0.38 | largest error of (theta,a) on X<4: frozen 0.0201, with the first order term 0.0100, ratio 0.50 ; x H 0.23 ; x H^2 1.25 | g' from least squares on the field -0.0285
+solution 6B H 11.1963
+  g 0.550 lam 1.000 g' -0.0806 H g' -0.903 H^2 g'' +13.26 | largest error of (theta,a) on X<4: frozen 0.0415, with the first order term 0.0353, ratio 0.85 ; x H 0.46 ; x H^2 4.43 | g' from least squares on the field -0.0439
+  g 0.500 lam 1.000 g' -0.0274 H g' -0.307 H^2 g'' -3.03 | largest error of (theta,a) on X<4: frozen 0.0333, with the first order term 0.0108, ratio 0.32 ; x H 0.37 ; x H^2 1.35 | g' from least squares on the field -0.0371
+  g 0.450 lam 1.001 g' -0.0525 H g' -0.587 H^2 g'' +0.19 | largest error of (theta,a) on X<4: frozen 0.0380, with the first order term 0.0051, ratio 0.13 ; x H 0.43 ; x H^2 0.64 | g' from least squares on the field -0.0467
+  g 0.400 lam 1.002 g' -0.0470 H g' -0.526 H^2 g'' +0.41 | largest error of (theta,a) on X<4: frozen 0.0332, with the first order term 0.0036, ratio 0.11 ; x H 0.37 ; x H^2 0.45 | g' from least squares on the field -0.0431
+  g 0.350 lam 1.010 g' -0.0454 H g' -0.509 H^2 g'' +0.06 | largest error of (theta,a) on X<4: frozen 0.0309, with the first order term 0.0026, ratio 0.08 ; x H 0.35 ; x H^2 0.33 | g' from least squares on the field -0.0424
+  g 0.300 lam 1.054 g' -0.0431 H g' -0.482 H^2 g'' +0.34 | largest error of (theta,a) on X<4: frozen 0.0275, with the first order term 0.0026, ratio 0.09 ; x H 0.31 ; x H^2 0.32 | g' from least squares on the field -0.0394
+  g 0.270 lam 1.151 g' -0.0401 H g' -0.449 H^2 g'' +1.01 | largest error of (theta,a) on X<4: frozen 0.0255, with the first order term 0.0027, ratio 0.11 ; x H 0.29 ; x H^2 0.34 | g' from least squares on the field -0.0368
+  g 0.250 lam 1.303 g' -0.0376 H g' -0.421 H^2 g'' +0.84 | largest error of (theta,a) on X<4: frozen 0.0244, with the first order term 0.0028, ratio 0.11 ; x H 0.27 ; x H^2 0.35 | g' from least squares on the field -0.0349
+  g 0.230 lam 1.593 g' -0.0357 H g' -0.400 H^2 g'' +0.16 | largest error of (theta,a) on X<4: frozen 0.0232, with the first order term 0.0033, ratio 0.14 ; x H 0.26 ; x H^2 0.41 | g' from least squares on the field -0.0328
+  g 0.200 lam 2.347 g' -0.0337 H g' -0.377 H^2 g'' +0.37 | largest error of (theta,a) on X<4: frozen 0.0201, with the first order term 0.0100, ratio 0.50 ; x H 0.23 ; x H^2 1.25 | g' from least squares on the field -0.0285
+solution 7 H 13.0400
+  g 0.550 lam 1.000 g' -0.0616 H g' -0.803 H^2 g'' +18.51 | largest error of (theta,a) on X<4: frozen 0.0261, with the first order term 0.0338, ratio 1.30 ; x H 0.34 ; x H^2 5.75 | g' from least squares on the field -0.0272
+  g 0.500 lam 1.000 g' -0.0486 H g' -0.634 H^2 g'' -6.66 | largest error of (theta,a) on X<4: frozen 0.0430, with the first order term 0.0028, ratio 0.07 ; x H 0.56 ; x H^2 0.48 | g' from least squares on the field -0.0483
+  g 0.450 lam 1.000 g' -0.0450 H g' -0.587 H^2 g'' +5.67 | largest error of (theta,a) on X<4: frozen 0.0264, with the first order term 0.0103, ratio 0.39 ; x H 0.34 ; x H^2 1.75 | g' from least squares on the field -0.0333
+  g 0.400 lam 1.001 g' -0.0348 H g' -0.453 H^2 g'' -2.52 | largest error of (theta,a) on X<4: frozen 0.0297, with the first order term 0.0045, ratio 0.15 ; x H 0.39 ; x H^2 0.76 | g' from least squares on the field -0.0382
+  g 0.350 lam 1.007 g' -0.0456 H g' -0.594 H^2 g'' -0.16 | largest error of (theta,a) on X<4: frozen 0.0308, with the first order term 0.0026, ratio 0.09 ; x H 0.40 ; x H^2 0.45 | g' from least squares on the field -0.0421
+  g 0.300 lam 1.037 g' -0.0413 H g' -0.538 H^2 g'' +1.12 | largest error of (theta,a) on X<4: frozen 0.0253, with the first order term 0.0033, ratio 0.13 ; x H 0.33 ; x H^2 0.56 | g' from least squares on the field -0.0366
+  g 0.270 lam 1.111 g' -0.0361 H g' -0.471 H^2 g'' +1.34 | largest error of (theta,a) on X<4: frozen 0.0222, with the first order term 0.0025, ratio 0.11 ; x H 0.29 ; x H^2 0.42 | g' from least squares on the field -0.0325
+  g 0.250 lam 1.246 g' -0.0327 H g' -0.426 H^2 g'' +1.55 | largest error of (theta,a) on X<4: frozen 0.0206, with the first order term 0.0019, ratio 0.09 ; x H 0.27 ; x H^2 0.33 | g' from least squares on the field -0.0302
+  g 0.230 lam 1.554 g' -0.0299 H g' -0.390 H^2 g'' +0.91 | largest error of (theta,a) on X<4: frozen 0.0195, with the first order term 0.0018, ratio 0.09 ; x H 0.25 ; x H^2 0.31 | g' from least squares on the field -0.0284
+  g 0.200 lam 2.492 g' -0.0275 H g' -0.358 H^2 g'' +0.03 | largest error of (theta,a) on X<4: frozen 0.0180, with the first order term 0.0023, ratio 0.13 ; x H 0.23 ; x H^2 0.39 | g' from least squares on the field -0.0259
