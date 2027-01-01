@@ -1,0 +1,9 @@
+r 1e+00  d_c m 2.500000e-01  formula 2.500000e-01
+r 1e-02  d_c m 5.386087e-02  formula 5.386087e-02
+r 1e-04  d_c m 1.160397e-02  formula 1.160397e-02
+r 1e-06  d_c m 2.500000e-03  formula 2.500000e-03
+balance: excess mass 0.028678371  excess loss 0.028678371
+extra mass 1e-02: mu=1 at r=5.557e-02 (bound 2.0e-02)
+extra mass 1e-04: mu=1 at r=1.558e-03 (bound 2.0e-04)
+extra mass 1e-06: mu=1 at r=4.374e-05 (bound 2.0e-06)
+cubic +: 1.0050887822102414 -1.0050887822102414  cubic -: 0.012499959385724017  quadratic: 1.0000889709639327 -0.0003311203264533182
