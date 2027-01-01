@@ -1,5 +1,7 @@
 # Cosmic censorship: working repository
 
+> **Note of 2027-01-01.** On 2026-12-31 the public repository `openai/math` released six preprints, "Vacuum gravitational collapse I–VI", with a Lean theorem `cosmicCensorship`. They claim a nonempty open set of smooth vacuum data on ℝ³ on which weak and strong cosmic censorship both fail. Our readings of the papers and of the formal statement are in `feedback/CHECK_OPENAI_COLLAPSE.md` and `feedback/CHECK_OPENAI_LEAN.md` (one AI reader each; nothing was built here; a third party reports a kernel check). If that result holds, the conclusions of the two conditional chains in this repository are false for vacuum, and at least one of their assumed statements is false. The chains remain valid as implications. The results on symmetric models, on the scalar-field model, and the Lean theorems on inextendibility do not depend on the conjectures.
+>
 > **Work in progress.** This repository changes daily. Statements, proofs, and file contents may be revised or withdrawn. Most reports have one AI author and no review; the level of support of each result is stated where it is listed. Neither conjecture is proved here.
 
 **Status: working repository of an open research effort; no result here has been checked by a human expert unless stated; see Section 0 for what is machine-checked.** Everything here was written by AI systems

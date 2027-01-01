@@ -422,3 +422,11 @@ Each line: statement asserted by an earlier version of this ledger, by a project
 - **Controls:** agrees with nonflat and flat Kasner, Schwarzschild in both directions, Taub-NUT, Reissner-Nordstrom, and polarized Gowdy with velocity 1 on an interval.
 - **Limits:** the divergence is a hypothesis; it is not proved for generic vacuum data without symmetry. The criterion does not apply to weak null singularities. One report, one review.
 - **Link to WCC/SCC:** strong censorship in Christodoulou's formulation, toward a spacelike singularity. No assumed statement is removed.
+
+## Addition 2027-01-01: external claim that both conjectures fail in vacuum [external, not a result of this repository]
+
+- **Source:** `openai/math`, commit a2bbc6fd79 (2026-12-31), family 390, six preprints and a Lean theorem `cosmicCensorship`.
+- **Claim:** a nonempty open set of smooth vacuum data on R^3, in a weighted topology of finite order that is weaker than the standard one, on which the maximal development has no black hole and no trapped surface, a visible singular end, a finite last Bondi time in every direction, and smooth vacuum extensions through a Cauchy horizon.
+- **Our readings** (`CHECK_OPENAI_COLLAPSE.md`, `CHECK_OPENAI_LEAN.md`; one AI reader each; nothing built): the formal statement is concrete, imports only Mathlib, and has no hypotheses; a text scan of its imports found no sorry and no axiom; a third party reports acceptance by two kernels. The formal headline negates strong censorship for smooth extensions and weak censorship in the per-ray form (Definition W'). The failure of Christodoulou's 1999 criterion with a free domain (Definition W, used by the chain here) is claimed in the text of Paper VI only and is not formalized. The decisive analytic step (a stable collapsing interior with no growing mode) was not verified by us.
+- **Consequence if it holds:** the conclusions of Theorems T-W and T-S in `TOP_DOWN_4.md` are false for vacuum; (C_sigma) and M4' cannot both hold; entry 6.1 (a) ("no example with smooth vacuum data is known") is superseded.
+- **Consistency:** the essential growth rate in the papers equals the reviewed rate of this ledger in other notation.
