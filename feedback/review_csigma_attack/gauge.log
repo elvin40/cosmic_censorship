@@ -1,0 +1,12 @@
+Kasner u=1    (0, 0, 1)        pol 0 | synchronous gauge: 2.236 -> 3.634 | modulo gauge: min 2.2360 max 2.2361 | gauge data satisfy constraints to 1e-16
+Kasner u=1    (0, 0, 1)        pol 1 | synchronous gauge: 2.236 -> 5.819 | modulo gauge: min 2.2360 max 2.2361 | gauge data satisfy constraints to 1e-16
+Kasner u=1    (0.02, 0.3, 0.95) pol 0 | synchronous gauge: 2.236 -> 2.485 | modulo gauge: min 2.2360 max 2.2361 | gauge data satisfy constraints to 2e-16
+Kasner u=1    (0.02, 0.3, 0.95) pol 1 | synchronous gauge: 2.236 -> 6.118 | modulo gauge: min 2.2360 max 2.2361 | gauge data satisfy constraints to 2e-16
+Kasner golden (0, 0, 1)        pol 0 | synchronous gauge: 2.236 -> 6.825 | modulo gauge: min 2.2360 max 2.2361 | gauge data satisfy constraints to 2e-16
+Kasner golden (0, 0, 1)        pol 1 | synchronous gauge: 2.236 -> 12.296 | modulo gauge: min 2.2360 max 2.2361 | gauge data satisfy constraints to 2e-16
+Kasner golden (0.02, 0.3, 0.95) pol 0 | synchronous gauge: 2.236 -> 3.181 | modulo gauge: min 2.2360 max 2.2361 | gauge data satisfy constraints to 2e-16
+Kasner golden (0.02, 0.3, 0.95) pol 1 | synchronous gauge: 2.236 -> 12.364 | modulo gauge: min 2.2360 max 2.2361 | gauge data satisfy constraints to 2e-16
+Kasner u=3    (0, 0, 1)        pol 0 | synchronous gauge: 2.236 -> 10.590 | modulo gauge: min 2.2361 max 2.2361 | gauge data satisfy constraints to 1e-16
+Kasner u=3    (0, 0, 1)        pol 1 | synchronous gauge: 2.236 -> 19.537 | modulo gauge: min 2.2361 max 2.2361 | gauge data satisfy constraints to 1e-16
+Kasner u=3    (0.02, 0.3, 0.95) pol 0 | synchronous gauge: 2.236 -> 4.286 | modulo gauge: min 2.2360 max 2.2361 | gauge data satisfy constraints to 3e-16
+Kasner u=3    (0.02, 0.3, 0.95) pol 1 | synchronous gauge: 2.236 -> 20.646 | modulo gauge: min 2.2361 max 2.2361 | gauge data satisfy constraints to 3e-16

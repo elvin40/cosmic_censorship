@@ -1,0 +1,21 @@
+1. rank of Bianchi+divergence+trace symbol on the 20-dim space, both roots: {18} (18 = kernel dimension 2); least relative nonzero singular value 8.7e-03; d_tau spacelike in 258 cases; min |l+ - l-| = 0.37
+   on N (d_tau null) the roots are (np.float64(-0.0), np.float64(2.0)) ; ranks [np.int64(18), np.int64(18)]
+2. thresholds, exact
+   omega(2+sigma_c) = 0 | d omega/d sigma = kappa - 1
+   Kasner: sigma_c - (u+u^2-1/2) = 0
+   Kasner u=1  sigma_c=3/2; omega at sigma_c-1/2, sigma_c, sigma_c+1/2: [1/6, 0, -1/6]
+   Kasner u=2  sigma_c=11/2; omega at sigma_c-1/2, sigma_c, sigma_c+1/2: [1/14, 0, -1/14]
+   Kasner u=3  sigma_c=23/2; omega at sigma_c-1/2, sigma_c, sigma_c+1/2: [1/26, 0, -1/26]
+   Kasner u=1: omega(3)=1/6 (sigma=1), omega(4)=-1/6 (sigma=2)
+   F(1,0.3000): min Re mu=0.96141 kappa=0.68005 sigma_c=1.6255
+   F(1,0.3000): min Re mu=0.96141 kappa=0.68005 sigma_c=1.6255
+   F(1,0.6364): min Re mu=0.74235 kappa=0.78236 sigma_c=3.0947
+   F(1,0.6364): min Re mu=0.74235 kappa=0.78236 sigma_c=3.0947
+   F(2,0.5367): min Re mu=0.90439 kappa=0.70190 sigma_c=1.8546
+   F(2,0.5367): min Re mu=0.90439 kappa=0.70190 sigma_c=1.8546
+3. waves that depend on (t,x3) only: psi_TT+psi_T/T=psi_zz, |psi|~T^{-1/2}; norm in zeta=z/T
+   k=0.8: rate in log(1/s), 1-kappa=1/3: +0.0667; -(k-1)/3 = +0.0667; general packets 1-(k-1/2)/3 = +0.9000
+   k=1.0: rate in log(1/s), 1-kappa=1/3: -0.0000; -(k-1)/3 = -0.0000; general packets 1-(k-1/2)/3 = +0.8333
+   k=1.2: rate in log(1/s), 1-kappa=1/3: -0.0667; -(k-1)/3 = -0.0667; general packets 1-(k-1/2)/3 = +0.7667
+   k=3.0: rate in log(1/s), 1-kappa=1/3: -0.6667; -(k-1)/3 = -0.6667; general packets 1-(k-1/2)/3 = +0.1667
+   k=4.0: rate in log(1/s), 1-kappa=1/3: -1.0000; -(k-1)/3 = -1.0000; general packets 1-(k-1/2)/3 = -0.1667

@@ -1,5 +1,7 @@
 # An attack on (C_σ): exact logical form, the sharp linear threshold, and a wave equation in which the analog is false (2027-01-01)
 
+> **Review (2027-01-01).** See `REVIEW_CSIGMA_ATTACK.md`. Theorem 2 holds, for the linear equation on a fixed vertex only; it coincides with Theorem S2 of `REVIEW_VACUUM_BRIDGE.md`. The claim "no weaker statement can replace (C_sigma)" fails as worded: for WCC it suffices to require (C_sigma) on open sets where the lifetime of null infinity is bounded (Proposition R of the review, one reader). The remark "Exact consistency" is not a check of sigma_c. The nonlinear order 6 is an outline only.
+
 **Link to WCC/SCC:** the chain for WCC (Christodoulou's 1999 definition) assumes three statements: M1′ (null infinity), (C_σ) (a critical estimate along nested slices, σ ≥ 1, restricted to "near" ends), and M4′ (stability statement). The SCC chain also uses (C_σ). This run attacks (C_σ): a proof removes one assumed statement from both chains.
 
 **Result: does not close (C_σ).** No assumed statement is removed.

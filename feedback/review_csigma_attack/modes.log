@@ -1,0 +1,26 @@
+1. normalized curvature norm in H^{k-2}, measured log growth rate | formula; wave vector N*(direction)
+  Kasner u=1    dir (0, 0, 1)        pol 0 kappa(T)=0.6667 | k=3.0 +0.1667|+0.1667; k=3.4 +0.0334|+0.0333; k=3.6 -0.0333|-0.0333; k=4.0 -0.1666|-0.1667 | E/(w^2 h) in [0.286,0.500] | constraints 1e-09
+  Kasner u=1    dir (0, 0, 1)        pol 1 kappa(T)=0.6667 | k=3.0 +0.1667|+0.1667; k=3.4 +0.0334|+0.0333; k=3.6 -0.0333|-0.0333; k=4.0 -0.1666|-0.1667 | E/(w^2 h) in [0.174,0.500] | constraints 1e-09
+  Kasner u=1    dir (0, 0.6, 0.8)    pol 0 kappa(T)=0.6667 | k=3.0 +0.1667|+0.1667; k=3.4 +0.0333|+0.0333; k=3.6 -0.0333|-0.0333; k=4.0 -0.1667|-0.1667 | E/(w^2 h) in [0.213,0.500] | constraints 2e-09
+  Kasner u=1    dir (0, 0.6, 0.8)    pol 1 kappa(T)=0.6667 | k=3.0 +0.1667|+0.1667; k=3.4 +0.0333|+0.0333; k=3.6 -0.0333|-0.0333; k=4.0 -0.1667|-0.1667 | E/(w^2 h) in [0.301,0.500] | constraints 2e-09
+  Kasner u=1    dir (0.02, 0.3, 0.95) pol 0 kappa(T)=0.6666 | k=3.0 +0.1665|+0.1665; k=3.4 +0.0332|+0.0332; k=3.6 -0.0335|-0.0335; k=4.0 -0.1669|-0.1668 | E/(w^2 h) in [0.440,0.500] | constraints 1e-09
+  Kasner u=1    dir (0.02, 0.3, 0.95) pol 1 kappa(T)=0.6666 | k=3.0 +0.1665|+0.1665; k=3.4 +0.0332|+0.0332; k=3.6 -0.0335|-0.0335; k=4.0 -0.1668|-0.1668 | E/(w^2 h) in [0.166,0.500] | constraints 1e-09
+  Kasner u=1    dir (1, 0, 0)        pol 0 kappa(T)=-0.3333 | k=3.0 -2.3315|-2.3333; k=3.4 -2.8649|-2.8667; k=3.6 -3.1315|-3.1333; k=4.0 -3.6649|-3.6667 | E/(w^2 h) in [0.500,0.506] | constraints 0e+00
+  Kasner u=1    dir (1, 0, 0)        pol 1 kappa(T)=-0.3333 | k=3.0 -2.3315|-2.3333; k=3.4 -2.8649|-2.8667; k=3.6 -3.1315|-3.1333; k=4.0 -3.6649|-3.6667 | E/(w^2 h) in [0.500,0.506] | constraints 0e+00
+  Kasner golden dir (0, 0, 1)        pol 0 kappa(T)=0.8090 | k=3.0 +0.5226|+0.5225; k=3.4 +0.4462|+0.4461; k=3.6 +0.4080|+0.4080; k=4.0 +0.3316|+0.3316 | E/(w^2 h) in [0.148,0.500] | constraints 6e-10
+  Kasner golden dir (0, 0, 1)        pol 1 kappa(T)=0.8090 | k=3.0 +0.5226|+0.5225; k=3.4 +0.4462|+0.4461; k=3.6 +0.4080|+0.4080; k=4.0 +0.3316|+0.3316 | E/(w^2 h) in [0.082,0.500] | constraints 6e-10
+  Kasner golden dir (0.02, 0.1, 0.99) pol 0 kappa(T)=0.8078 | k=3.0 +0.5195|+0.5195; k=3.4 +0.4426|+0.4426; k=3.6 +0.4042|+0.4042; k=4.0 +0.3273|+0.3273 | E/(w^2 h) in [0.185,0.500] | constraints 4e-10
+  Kasner golden dir (0.02, 0.1, 0.99) pol 1 kappa(T)=0.8078 | k=3.0 +0.5195|+0.5195; k=3.4 +0.4426|+0.4426; k=3.6 +0.4042|+0.4042; k=4.0 +0.3273|+0.3273 | E/(w^2 h) in [0.078,0.500] | constraints 5e-10
+  Kasner u=3    dir (0, 0, 1)        pol 0 kappa(T)=0.9231 | k=3.0 +0.8077|+0.8077; k=3.4 +0.7769|+0.7769; k=3.6 +0.7615|+0.7615; k=4.0 +0.7308|+0.7308 | E/(w^2 h) in [0.095,0.500] | constraints 4e-10
+  Kasner u=3    dir (0, 0, 1)        pol 1 kappa(T)=0.9231 | k=3.0 +0.8077|+0.8077; k=3.4 +0.7769|+0.7769; k=3.6 +0.7615|+0.7615; k=4.0 +0.7308|+0.7308 | E/(w^2 h) in [0.051,0.500] | constraints 4e-10
+  flat, p=0     dir (0, 0, 1)        pol 0 kappa(T)=0.0000 | k=1.4 +0.1000|+0.1000; k=1.6 -0.1000|-0.1000; k=2.0 -0.5000|-0.5000; k=3.0 -1.5000|-1.5000 | E/(w^2 h) in [0.500,0.500] | constraints 0e+00
+  flat, p=0     dir (0, 0, 1)        pol 1 kappa(T)=0.0000 | k=1.4 +0.1000|+0.1000; k=1.6 -0.1000|-0.1000; k=2.0 -0.5000|-0.5000; k=3.0 -1.5000|-1.5000 | E/(w^2 h) in [0.500,0.500] | constraints 0e+00
+  flat, p=0     dir (0.3, 0.5, 0.8)  pol 0 kappa(T)=0.0000 | k=1.4 +0.1000|+0.1000; k=1.6 -0.1000|-0.1000; k=2.0 -0.5000|-0.5000; k=3.0 -1.5000|-1.5000 | E/(w^2 h) in [0.500,0.500] | constraints 2e-14
+  flat, p=0     dir (0.3, 0.5, 0.8)  pol 1 kappa(T)=0.0000 | k=1.4 +0.1000|+0.1000; k=1.6 -0.1000|-0.1000; k=2.0 -0.5000|-0.5000; k=3.0 -1.5000|-1.5000 | E/(w^2 h) in [0.500,0.500] | constraints 3e-14
+   (.5*sum(1-p)+.5*sum(p)-.5*kappa-k(1-kappa) = 1-(k-1/2)(1-kappa) in both cases; flat: 3/2-k)
+2. localized packets at Kasner (-1,2,2)/3, unit norm in H^k at t=1, centre on the ray of N, width N^{-1/2}:
+   sup over stages of the normalized norm inside the box |y_i|<=4 (D); sup grows with N iff no uniform bound
+   sigma=1.0  log10 sup:  0.292 0.542 0.792 1.042 1.292 1.542 | slope in log10 N: 0.0625 | predicted (3/8)*max(rate,0) = 0.0625
+   sigma=1.4  log10 sup:  0.056 0.106 0.156 0.206 0.256 0.306 | slope in log10 N: 0.0125 | predicted (3/8)*max(rate,0) = 0.0125
+   sigma=1.6  log10 sup:  0.000 0.000 0.000 0.000 0.000 0.000 | slope in log10 N: 0.0000 | predicted (3/8)*max(rate,0) = 0.0000
+   sigma=2.0  log10 sup:  0.000 0.000 0.000 0.000 0.000 0.000 | slope in log10 N: 0.0000 | predicted (3/8)*max(rate,0) = 0.0000

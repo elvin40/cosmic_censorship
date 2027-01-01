@@ -397,3 +397,12 @@ Each line: statement asserted by an earlier version of this ledger, by a project
 - **Limits:** bounded variation of V is an independent open hypothesis. The mass-response inequality is open for every explicit perturbation. The version quantified over open sets restates M4'. No limit set, cone field, or compactness is needed.
 - **Related work:** Junbin Li arXiv:2508.07655 uses Fatou's lemma for a different purpose. No novelty claim.
 - **Link to WCC/SCC:** stability statement in a symmetric model. No assumed statement of either chain is removed.
+
+## Addition 2027-01-01: update of entry 5.9 (a), linear threshold at vacuum vertices [B]
+
+- **Statement** (`VACUUM_BRIDGE.md` 1; `REVIEW_VACUUM_BRIDGE.md` S2; `CSIGMA_ATTACK.md` Theorem 2; `REVIEW_CSIGMA_ATTACK.md` Section 4; failure part: `REVIEW_CLAIMED.md` 2.4): let g be a nonflat homothetic vacuum vertex with regular center, smooth across the past cone, with (H1) and (H2). For the linearized vacuum equations on this fixed background, each solution with data in H^(2+sigma) x H^(1+sigma), sigma >= 0, sigma > sigma_c = kappa-bar/(1 - kappa-bar) - 1/2, is gauge plus a finite sum of smooth modes plus a part that decays in the rescaled norm. For sigma < sigma_c the bound fails modulo gauge on every closed subspace of finite codimension. sigma = sigma_c is undecided. sigma_c = 3/2 at Kasner (-1,2,2)/3.
+- **This replaces** the sentence of entry 5.9 (a) that orders between sigma_c and the order of the proof are undecided.
+- **Limits:** linear, fixed background. It proves (C_sigma) for no new end. The nonlinear order stays 8.
+- **Also recorded at level [C]** (one reader): for WCC a formally weaker form of (C_sigma) suffices, restricted to open sets where the lifetime of null infinity is bounded.
+- **Control:** for critical corotational wave maps an open set of data blows up faster than the self-similar rate (Raphael-Rodnianski, arXiv:0911.0692), so the analog of (C_sigma) is false there.
+- **Link to WCC/SCC:** (C_sigma) is an assumed statement of both chains. It is not removed.
