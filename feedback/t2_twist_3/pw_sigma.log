@@ -1,0 +1,5 @@
+s*sigma = -4*omega*(2*eta*omega - I)/(4*eta*omega**2 + 1)
+s u = -8*eta*omega**2/(4*eta*omega**2 + 1)   s v = 4*omega/(4*eta*omega**2 + 1)   s^2 = -16*omega**2*(4*eta**2*omega**2 + 1)/((4*eta*omega**2 - 1)*(4*eta*omega**2 + 1))
+|sigma|^2 = -(4*eta*omega**2 - 1)/(4*eta*omega**2 + 1)   g = 0
+v^2 = -(4*eta*omega**2 - 1)/((4*eta*omega**2 + 1)*(4*eta**2*omega**2 + 1))  u^2= -4*eta**2*omega**2*(4*eta*omega**2 - 1)/((4*eta*omega**2 + 1)*(4*eta**2*omega**2 + 1))
+(s v)^2 = 16*omega**2/(4*eta*omega**2 + 1)**2

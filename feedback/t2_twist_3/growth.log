@@ -1,0 +1,16 @@
+omega=0.05 q=0.95917 predicted mu: 0.02042 +- 0.40000 i
+  perturbation of w, size 0.0001: fitted mu [0.02041+0.40002j 0.02041-0.40002j]; F/delta at tau=0,3,6,9: [ 0.1552  0.0124 -0.1659 -0.1418]
+  perturbation of zP, size 0.0001: fitted mu [0.02043+0.40001j 0.02043-0.40001j]; F/delta at tau=0,3,6,9: [-0.1612 -0.5532 -0.1703  0.4944]
+  perturbation of JP, size 0.0001: fitted mu [0.02047+0.40009j 0.02047-0.40009j]; F/delta at tau=0,3,6,9: [ 0.1616  0.1709  0.0328 -0.1679]
+omega=0.1 q=0.82462 predicted mu: 0.08769 +- 0.80000 i
+  perturbation of w, size 0.0001: fitted mu [0.08772+0.79999j 0.08772-0.79999j]; F/delta at tau=0,3,6,9: [ 0.5632 -0.8692  0.719   0.0917]
+  perturbation of zP, size 0.0001: fitted mu [0.0877+0.80001j 0.0877-0.80001j]; F/delta at tau=0,3,6,9: [-0.6653  0.104   1.2328 -2.5348]
+  perturbation of JP, size 0.0001: fitted mu [0.08758+0.79988j 0.08758-0.79988j]; F/delta at tau=0,3,6,9: [ 0.6416 -0.1265 -0.3011  0.7883]
+omega=0.14 q=0.61057 predicted mu: 0.19471 +- 1.12000 i
+  perturbation of w, size 0.0001: fitted mu [0.19464+1.12011j 0.19464-1.12011j]; F/delta at tau=0,3,6,9: [ 0.9594 -1.2435  1.3579 -0.7538]
+  perturbation of zP, size 0.0001: fitted mu [0.19453+1.11975j 0.19453-1.11975j]; F/delta at tau=0,3,6,9: [-1.3525  2.8748 -5.3776  9.6549]
+  perturbation of JP, size 0.0001: fitted mu [0.19443+1.1201j 0.19443-1.1201j]; F/delta at tau=0,3,6,9: [ 1.256  -0.9944  1.7191 -2.8837]
+omega=0.16 q=0.42521 predicted mu: 0.28740 +- 1.28000 i
+  perturbation of w, size 0.0001: fitted mu [0.28706+1.2798j 0.28706-1.2798j]; F/delta at tau=0,3,6,9: [ 1.1351  0.2354 -6.6776 22.8904]
+  perturbation of zP, size 0.0001: fitted mu [0.28712+1.27937j 0.28712-1.27937j]; F/delta at tau=0,3,6,9: [-1.806   4.2123 -6.057  -1.0852]
+  perturbation of JP, size 0.0001: fitted mu [0.2863+1.28071j 0.2863-1.28071j]; F/delta at tau=0,3,6,9: [ 1.64   -1.1335  0.6487  3.6006]
