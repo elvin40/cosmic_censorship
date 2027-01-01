@@ -1,0 +1,7 @@
+2 nodes 113, times 60: smallest slack +0.2131 at phase 0.500, mean slack +0.259, mean s 2.346; exponent at C 2.42, essential rate kappa+(b-1)(1-kappa)/2 = 0.901
+2 nodes 241, times 240: smallest slack +0.0477 at phase 0.042, mean slack +0.248, mean s 2.357; exponent at C 2.42, essential rate kappa+(b-1)(1-kappa)/2 = 0.901
+3 nodes 145, times 90: smallest slack +0.0924 at phase 0.422, mean slack +0.141, mean s 2.684; exponent at C 2.22, essential rate kappa+(b-1)(1-kappa)/2 = 0.910
+3 nodes 301, times 360: smallest slack +0.0247 at phase 0.581, mean slack +0.136, mean s 2.687; exponent at C 2.22, essential rate kappa+(b-1)(1-kappa)/2 = 0.910
+4 nodes 271, times 260: smallest slack -0.0832 at phase 0.612, mean slack +0.001, mean s 2.895; exponent at C 2.20, essential rate kappa+(b-1)(1-kappa)/2 = 0.930
+3 nodes 301, times 720: smallest slack +0.0246 at phase 0.581, mean slack +0.136, mean s 2.687; exponent at C 2.22, essential rate kappa+(b-1)(1-kappa)/2 = 0.910
+5 nodes 325, times 320: smallest slack -0.1246 at phase 0.659, mean slack -0.079, mean s 3.029; exponent at C 2.27, essential rate kappa+(b-1)(1-kappa)/2 = 0.948

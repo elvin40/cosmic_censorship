@@ -1,0 +1,4 @@
+3 nodes 145 steps 90 H 5.662 rates [3.092 2.19  1.679 1.126] from beta 3.0921
+  rho 3 it 80: mean top 2.4310 | lambda_1 3.0921 lambda_2 2.1904 | margin per unit time +0.6611, over H +3.743 | b,a0,a1 [ 1.89  1.76 -0.38]
+  rho 10 it 80: mean top 2.3884 | lambda_1 3.0921 lambda_2 2.1904 | margin per unit time +0.7037, over H +3.985 | b,a0,a1 [ 2.08  2.03 -1.53]
+  rho 30 it 61: mean top 2.3871 | lambda_1 3.0921 lambda_2 2.1904 | margin per unit time +0.7050, over H +3.992 | b,a0,a1 [ 2.28  2.04 -1.68]

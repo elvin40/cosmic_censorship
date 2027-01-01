@@ -1,0 +1,9 @@
+H   5.66 Z  11.77 rates 2.769 2.059 | contraction of the angle over one half period: 2.955 (n 300), 2.955 (n 600); upper bound (lambda_1-lambda_2)H = 4.015 | contraction/H^(1/3) 1.658, bound/H^(1/3) 2.253
+H   7.51 Z  15.62 rates 2.934 2.343 | contraction of the angle over one half period: 3.464 (n 300), 3.464 (n 600); upper bound (lambda_1-lambda_2)H = 4.441 | contraction/H^(1/3) 1.769, bound/H^(1/3) 2.268
+H   9.34 Z  19.43 rates 3.042 2.528 | contraction of the angle over one half period: 3.880 (n 300), 3.880 (n 600); upper bound (lambda_1-lambda_2)H = 4.796 | contraction/H^(1/3) 1.843, bound/H^(1/3) 2.277
+H  11.20 Z  23.30 rates 3.121 2.665 | contraction of the angle over one half period: 4.244 (n 300), 4.244 (n 600); upper bound (lambda_1-lambda_2)H = 5.110 | contraction/H^(1/3) 1.897, bound/H^(1/3) 2.284
+H  13.00 Z  27.04 rates 3.179 2.765 | contraction of the angle over one half period: 4.554 (n 300), 4.554 (n 600); upper bound (lambda_1-lambda_2)H = 5.382 | contraction/H^(1/3) 1.937, bound/H^(1/3) 2.289
+H  20.00 Z  41.60 rates 3.318 3.006 | contraction of the angle over one half period: 5.521 (n 300), 5.521 (n 600); upper bound (lambda_1-lambda_2)H = 6.245 | contraction/H^(1/3) 2.034, bound/H^(1/3) 2.301
+H  40.00 Z  83.20 rates 3.473 3.276 | contraction of the angle over one half period: 7.331 (n 300), 7.331 (n 600); upper bound (lambda_1-lambda_2)H = 7.912 | contraction/H^(1/3) 2.144, bound/H^(1/3) 2.314
+H  80.00 Z 166.40 rates 3.572 3.447 | contraction of the angle over one half period: 9.537 (n 300), 9.538 (n 600); upper bound (lambda_1-lambda_2)H = 10.003 | contraction/H^(1/3) 2.214, bound/H^(1/3) 2.322
+H 160.00 Z 332.80 rates 3.634 3.555 | contraction of the angle over one half period: 12.249 (n 300), 12.259 (n 600); upper bound (lambda_1-lambda_2)H = 12.630 | contraction/H^(1/3) 2.258, bound/H^(1/3) 2.326

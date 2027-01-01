@@ -1,0 +1,4 @@
+3 H 5.662 entry -1.02 exit 0.74, passage 28 of 90 steps, Z 11.78 mu 7.61; rates [3.092 2.19  1.679] | budget with beta: rest 7.908 + passage 8.558 = 16.466, lambda_1 H 17.509, lambda_2 H 12.403: margin +1.043
+4 H 7.506 entry -0.97 exit 0.76, passage 30 of 130 steps, Z 15.61 mu 11.02; rates [3.212 2.442 2.014] | budget with beta: rest 12.245 + passage 8.626 = 20.871, lambda_1 H 24.111, lambda_2 H 18.330: margin +3.240
+5 H 9.342 entry -1.01 exit 0.74, passage 30 of 160 steps, Z 19.43 mu 14.49; rates [3.289 2.61  2.236] | budget with beta: rest 16.925 + passage 9.292 = 26.216, lambda_1 H 30.727, lambda_2 H 24.381: margin +4.511
+6 H 11.196 entry -0.98 exit 0.76, passage 31 of 200 steps, Z 23.29 mu 18.03; rates [3.338 2.726 2.394] | budget with beta: rest 23.342 + passage 9.521 = 32.864, lambda_1 H 37.368, lambda_2 H 30.525: margin +4.504

@@ -1,0 +1,18 @@
+3 H 5.662 entry -1.52 exit 0.74, passage 36 of 90 steps, Z 11.78 mu 7.61; rates [3.092 2.19  1.679] | budget with beta: rest 6.341 + passage 10.281 = 16.623, lambda_1 H 17.509, lambda_2 H 12.403: margin +0.886
+   join at 0.25 of the rest (tau +1.56, zeros of theta False): cos^2(h_x, transported axis) 0.355 | gain -99.00 
+   join at 0.40 of the rest (tau +2.06, zeros of theta False): cos^2(h_x, transported axis) 0.430 | gain -99.00 
+   join at 0.55 of the rest (tau +2.57, zeros of theta False): cos^2(h_x, transported axis) 0.495 | gain -99.00 
+   join at 0.70 of the rest (tau +3.07, zeros of theta False): cos^2(h_x, transported axis) 0.550 | gain -99.00 
+   join at 0.85 of the rest (tau +3.57, zeros of theta False): cos^2(h_x, transported axis) 0.595 | gain -99.00 
+4 H 7.506 entry -1.49 exit 0.76, passage 39 of 130 steps, Z 15.61 mu 11.02; rates [3.212 2.442 2.014] | budget with beta: rest 9.643 + passage 11.349 = 20.993, lambda_1 H 24.111, lambda_2 H 18.330: margin +3.118
+   join at 0.25 of the rest (tau +2.03, zeros of theta False): cos^2(h_x, transported axis) 0.372 | gain -95.78 | gamma: start 0.040, entry 0.018, exit 0.001, before join 0.023, after 0.000, rate>= nan
+   join at 0.40 of the rest (tau +2.84, zeros of theta False): cos^2(h_x, transported axis) 0.465 | gain -96.47 | gamma: start 0.080, entry 0.020, exit 0.000, before join 0.005, after 0.000, rate>= nan
+   join at 0.55 of the rest (tau +3.65, zeros of theta False): cos^2(h_x, transported axis) 0.540 | gain -96.70 | gamma: start 0.100, entry 0.023, exit 0.000, before join 0.071, after 0.000, rate>= nan
+   join at 0.70 of the rest (tau +4.40, zeros of theta False): cos^2(h_x, transported axis) 0.593 | gain -96.47 | gamma: start 0.080, entry 0.024, exit 0.000, before join 0.152, after 0.000, rate>= nan
+   join at 0.85 of the rest (tau +5.21, zeros of theta False): cos^2(h_x, transported axis) 0.626 | gain -96.19 | gamma: start 0.060, entry 0.027, exit 0.002, before join 0.247, after 0.000, rate>= nan
+5 H 9.342 entry -1.48 exit 0.74, passage 38 of 160 steps, Z 19.43 mu 14.49; rates [3.289 2.61  2.236] | budget with beta: rest 13.260 + passage 12.601 = 25.861, lambda_1 H 30.727, lambda_2 H 24.381: margin +4.867
+   join at 0.25 of the rest (tau +2.49, zeros of theta False): cos^2(h_x, transported axis) 0.390 | gain -94.39 | gamma: start 0.010, entry 0.013, exit 0.131, before join 0.543, after 0.000, rate>= nan
+   join at 0.40 of the rest (tau +3.54, zeros of theta False): cos^2(h_x, transported axis) 0.494 | gain -8.39 | gamma: start 0.020, entry 0.014, exit 0.099, before join 0.508, after 0.000, rate>= 2.81
+   join at 0.55 of the rest (tau +4.65, zeros of theta False): cos^2(h_x, transported axis) 0.582 | gain -2.32 | gamma: start 0.010, entry 0.010, exit 0.079, before join 0.449, after 0.001, rate>= 3.09
+   join at 0.70 of the rest (tau +5.70, zeros of theta False): cos^2(h_x, transported axis) 0.640 | gain -2.82 | gamma: start 0.010, entry 0.008, exit 0.070, before join 0.384, after 0.001, rate>= 3.07
+   join at 0.85 of the rest (tau +6.75, zeros of theta False): cos^2(h_x, transported axis) 0.664 | gain -94.39 | gamma: start 0.010, entry 0.007, exit 0.065, before join 0.318, after 0.000, rate>= nan

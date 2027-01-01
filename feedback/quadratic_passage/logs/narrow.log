@@ -1,0 +1,4 @@
+3f: carried peak, rest: largest factor*tan/|v| = 7.8e-03; passage: largest log factor 3.99 | attack with 180 peaks of the largest admitted size: smallest cos^2 at the end 0.919 (needed > 0.40)
+4: carried peak, rest: largest factor*tan/|v| = 6.2e-04; passage: largest log factor 4.75 | attack with 180 peaks of the largest admitted size: smallest cos^2 at the end 0.908 (needed > 0.40)
+5f: carried peak, rest: largest factor*tan/|v| = 4.4e-05; passage: largest log factor 5.21 | attack with 180 peaks of the largest admitted size: smallest cos^2 at the end 0.902 (needed > 0.40)
+6: carried peak, rest: largest factor*tan/|v| = 2.6e-06; passage: largest log factor 5.31 | attack with 180 peaks of the largest admitted size: smallest cos^2 at the end 0.898 (needed > 0.40)

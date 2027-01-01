@@ -1,0 +1,14 @@
+gamma_x .25: k13 at -1,0.75; others (half period 1.72) at -0.5,0.5
+k13 H 2.00 entry -1.00 a1 exit -2 entry -90: q 3.52e+00, |P||v|/|Pv| 5.95, product 20.936 | angle(h_x,Pv) 12.6 + 90.0 deg < limit: False (cos^2 of the sum 0.048) | min l on the cone 0.550 | rate>= -345.84 (lambda 1.00, -1.02)
+1f H 1.72 entry -0.50 a1 exit -2 entry -90: q 6.33e+08, |P||v|/|Pv| 1.25, product 792395810.906 | angle(h_x,Pv) 30.1 + 90.0 deg < limit: False (cos^2 of the sum 0.251) | min l on the cone -0.065 | rate>= nan (lambda 2.67, 1.00)
+amp0.5 H 1.72 entry -0.50 a1 exit -2 entry -90: q 1.31e+10, |P||v|/|Pv| 17.80, product 232881061841.014 | angle(h_x,Pv) 55.4 + 90.0 deg < limit: False (cos^2 of the sum 0.678) | min l on the cone -8.682 | rate>= nan (lambda -0.94, -2.01)
+amp0.8 H 1.72 entry -0.50 a1 exit -2 entry -90: q 2.60e+09, |P||v|/|Pv| 23.54, product 61243815077.869 | angle(h_x,Pv) 30.1 + 90.0 deg < limit: False (cos^2 of the sum 0.251) | min l on the cone -3.842 | rate>= nan (lambda 0.32, 0.32)
+loop3 H 1.72 entry -0.50 a1 exit -2 entry -90: q 1.27e+09, |P||v|/|Pv| 18.72, product 23818890626.115 | angle(h_x,Pv) 48.2 + 90.0 deg < limit: False (cos^2 of the sum 0.556) | min l on the cone -0.149 | rate>= nan (lambda 2.58, 1.26)
+loopb H 1.72 entry -0.50 a1 exit -2 entry -90: q 1.12e+09, |P||v|/|Pv| 34.36, product 38643180122.190 | angle(h_x,Pv) 46.7 + 90.0 deg < limit: False (cos^2 of the sum 0.529) | min l on the cone -0.920 | rate>= nan (lambda 0.93, 0.93)
+gamma_x .4: k13 at -1,0.75; others (half period 1.72) at -0.5,0.5
+k13 H 2.00 entry -1.00 a1 exit -2 entry -90: q 2.01e+00, |P||v|/|Pv| 5.95, product 11.945 | angle(h_x,Pv) 12.6 + 90.0 deg < limit: False (cos^2 of the sum 0.048) | min l on the cone 0.682 | rate>= -345.74 (lambda 1.00, -1.02)
+1f H 1.72 entry -0.50 a1 exit -2 entry -90: q 1.81e+00, |P||v|/|Pv| 1.25, product 2.268 | angle(h_x,Pv) 30.1 + 90.0 deg < limit: False (cos^2 of the sum 0.251) | min l on the cone 0.247 | rate>= -400.75 (lambda 2.67, 1.00)
+amp0.5 H 1.72 entry -0.50 a1 exit -2 entry -90: q 9.25e+09, |P||v|/|Pv| 17.80, product 164671778037.705 | angle(h_x,Pv) 55.4 + 90.0 deg < limit: False (cos^2 of the sum 0.678) | min l on the cone -5.847 | rate>= nan (lambda -0.94, -2.01)
+amp0.8 H 1.72 entry -0.50 a1 exit -2 entry -90: q 1.84e+09, |P||v|/|Pv| 23.54, product 43305916947.296 | angle(h_x,Pv) 30.1 + 90.0 deg < limit: False (cos^2 of the sum 0.251) | min l on the cone -2.424 | rate>= nan (lambda 0.32, 0.32)
+loop3 H 1.72 entry -0.50 a1 exit -2 entry -90: q 4.79e+00, |P||v|/|Pv| 18.72, product 89.710 | angle(h_x,Pv) 48.2 + 90.0 deg < limit: False (cos^2 of the sum 0.556) | min l on the cone 0.188 | rate>= -400.84 (lambda 2.58, 1.26)
+loopb H 1.72 entry -0.50 a1 exit -2 entry -90: q 7.95e+08, |P||v|/|Pv| 34.36, product 27324854711.014 | angle(h_x,Pv) 46.7 + 90.0 deg < limit: False (cos^2 of the sum 0.529) | min l on the cone -0.358 | rate>= nan (lambda 0.93, 0.93)

@@ -1,0 +1,7 @@
+3 H 5.66 threshold 0.025 ceiling 0.419 | smallest eigenvalue/(mu gamma_e), gamma_x 0.4: gamma_e 0.10: 0.661, log-width of mu 3.18; gamma_e 0.15: 0.774, log-width of mu 3.65; gamma_e 0.20: 0.831, log-width of mu 4.12
+4 H 7.51 threshold 0.033 ceiling 0.296 | smallest eigenvalue/(mu gamma_e), gamma_x 0.4: gamma_e 0.10: 0.605, log-width of mu 3.41; gamma_e 0.15: 0.737, log-width of mu 3.88; gamma_e 0.20: 0.802, log-width of mu 4.35
+5 H 9.34 threshold 0.037 ceiling 0.221 | smallest eigenvalue/(mu gamma_e), gamma_x 0.4: gamma_e 0.10: 0.576, log-width of mu 3.53; gamma_e 0.15: 0.717, log-width of mu 4.12; gamma_e 0.20: 0.788, log-width of mu 4.59
+6 H 11.20 threshold 0.038 ceiling 0.172 | smallest eigenvalue/(mu gamma_e), gamma_x 0.4: gamma_e 0.10: 0.563, log-width of mu 3.65; gamma_e 0.15: 0.709, log-width of mu 4.24; gamma_e 0.20: 0.781, log-width of mu 4.71
+6C H 11.20 threshold 0.038 ceiling 0.172 | smallest eigenvalue/(mu gamma_e), gamma_x 0.4: gamma_e 0.10: 0.563, log-width of mu 3.65; gamma_e 0.15: 0.709, log-width of mu 4.24; gamma_e 0.20: 0.781, log-width of mu 4.71
+7 H 13.00 threshold 0.037 ceiling 0.149 | smallest eigenvalue/(mu gamma_e), gamma_x 0.4: gamma_e 0.10: 0.572, log-width of mu 3.65; gamma_e 0.15: 0.715, log-width of mu 4.24; gamma_e 0.20: 0.786, log-width of mu 4.71
+2 H 3.85 threshold 0.015 ceiling 0.628 | smallest eigenvalue/(mu gamma_e), gamma_x 0.4: gamma_e 0.10: 0.709, log-width of mu 2.59; gamma_e 0.15: 0.806, log-width of mu 3.18; gamma_e 0.20: 0.854, log-width of mu 3.41

@@ -1,0 +1,3 @@
+5 rho 20 it 250: smallest slack -0.1780 (per unit time; closes if >0), over H -1.662 | gamma in [0.070,0.542] mean s 3.021 lambda_1 3.289 | b,a0,a1 [ 2.26  2.06 -2.29]
+5 rho 60 it 250: smallest slack -0.1362 (per unit time; closes if >0), over H -1.273 | gamma in [0.068,0.541] mean s 3.026 lambda_1 3.289 | b,a0,a1 [ 2.26  2.11 -2.32]
+5 rho 150 it 228: smallest slack -0.1202 (per unit time; closes if >0), over H -1.123 | gamma in [0.068,0.541] mean s 3.029 lambda_1 3.289 | b,a0,a1 [ 2.27  2.11 -2.32]

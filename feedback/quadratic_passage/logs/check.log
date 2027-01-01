@@ -1,0 +1,6 @@
+R: relative defect 4.3e-09
+L: relative defect 2.7e+01 l(zeta_c)/max l 1.7e-13
+identity: left -7.88388631e-01 right -7.88388631e-01
+conservation: 9.2e-14
+3 nodes 235 steps 180 mean top 2.3853, lambda_1 3.0925: margin +0.7072
+5 nodes 325 steps 300 mean top 2.8147, lambda_1 3.2895: margin +0.4747

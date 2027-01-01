@@ -1,0 +1,5 @@
+2 rho 1 it 80: smallest slack -0.5699 (per unit time; closes if >0), over H -2.193 | gamma in [0.113,0.541] mean s 2.280 lambda_1 2.877 | b,a0,a1 [ 2.42  1.83 -1.86]
+2 rho 3 it 80: smallest slack -0.1034 (per unit time; closes if >0), over H -0.398 | gamma in [0.124,0.528] mean s 2.310 lambda_1 2.877 | b,a0,a1 [ 2.43  1.87 -1.99]
+2 rho 10 it 80: smallest slack +0.0965 (per unit time; closes if >0), over H +0.371 | gamma in [0.120,0.528] mean s 2.338 lambda_1 2.877 | b,a0,a1 [ 2.41  1.91 -2.08]
+2 rho 30 it 80: smallest slack +0.1844 (per unit time; closes if >0), over H +0.709 | gamma in [0.115,0.528] mean s 2.351 lambda_1 2.877 | b,a0,a1 [ 2.36  1.93 -2.15]
+2 rho 60 it 80: smallest slack +0.2131 (per unit time; closes if >0), over H +0.820 | gamma in [0.111,0.529] mean s 2.346 lambda_1 2.877 | b,a0,a1 [ 2.42  1.95 -2.1 ]
