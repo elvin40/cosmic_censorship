@@ -1,5 +1,7 @@
 # Weak censorship for generic smooth data in the spherically symmetric scalar model: one proof attempt from end to end (2027-01-01)
 
+> **Review (2027-01-01).** See `REVIEW_SCALAR_WCC.md`. The finite-regularity theorem holds in a corrected statement: the quantity is d_r(r phi) in the closure of smooth functions in C^{0,beta}, together with the AC norm; "phi in C^{1,beta}" is false at the center; "generic" means residual; the statement that density is equivalent to a blueshift bound (K_beta) is too strong. Liu-Li is arXiv:1710.02922. `BLUESHIFT_BOUND.md` refutes the codimension argument proposed for higher regularity.
+
 **Link to WCC/SCC.** Weak cosmic censorship for generic SMOOTH data in the spherically symmetric Einstein-scalar model is open in the literature. Christodoulou proved it for data of bounded variation, where the generic perturbation is rough. It is the model case of the stability statement that blocks both conjectures in vacuum. A complete proof in this model would be the template for vacuum. This report assembles the campaign's results into one proof attempt and attacks the weakest link.
 
 **Result.** The smooth statement is **not proved**. The chain now has two open links in place of a classification of all limit sets.

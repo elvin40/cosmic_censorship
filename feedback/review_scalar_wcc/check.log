@@ -1,0 +1,17 @@
+transport identities: ok
+Lambda bound 0.1538 (< 1/4 needed), A0 = 34.198 (< 35)
+K=1/3   K=0.333 e=0.500 largest integer k<e for f: 0
+echo 1  K=0.386 e=0.629 largest integer k<e for f: 0
+echo 2  K=0.661 e=1.950 largest integer k<e for f: 1
+echo 3  K=0.768 e=3.310 largest integer k<e for f: 3
+echo 4  K=0.825 e=4.714 largest integer k<e for f: 4
+echo 5  K=0.859 e=6.092 largest integer k<e for f: 6
+growth iff n < K/(1-K): ok
+k-family orders fill (0, 0.499); class and mechanism have the same range
+m=0.333: p0=0.03125, m/(1-m)=0.50000
+m=0.100: p0=0.01667, m/(1-m)=0.11111
+m=0.010: p0=0.00238, m/(1-m)=0.01010
+K=1/3 state: a_C = 1/3
+phi = r**b/(b + 1)  phi_r = b*r**(b - 1)/(b + 1)
+T=100  T^2*T^-4*log T = 4.6e-04
+T=10000  T^2*T^-4*log T = 9.2e-08

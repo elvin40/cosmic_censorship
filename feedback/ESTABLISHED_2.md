@@ -406,3 +406,11 @@ Each line: statement asserted by an earlier version of this ledger, by a project
 - **Also recorded at level [C]** (one reader): for WCC a formally weaker form of (C_sigma) suffices, restricted to open sets where the lifetime of null infinity is bounded.
 - **Control:** for critical corotational wave maps an open set of data blows up faster than the self-similar rate (Raphael-Rodnianski, arXiv:0911.0692), so the analog of (C_sigma) is false there.
 - **Link to WCC/SCC:** (C_sigma) is an assumed statement of both chains. It is not removed.
+
+## Addition 2027-01-01: second review of the Hoelder-class theorem in the scalar model [B, two AI referees]
+
+- **Statement** (`GROWTH_A.md` Theorems 1 to 3 with `REVIEW_GROWTH_A.md`; `SCALAR_WCC.md` Theorem 3; `REVIEW_SCALAR_WCC.md`, corrected statement and Section 6): spherically symmetric Einstein-massless scalar field, 3+1 dimensions, characteristic data. There is a universal beta_0 > 0, not computed. For 0 < beta < beta_0, in the space of absolutely continuous data for which d_r(r phi) is locally in the closure of smooth functions in C^{0,beta}, with the AC norm and the Hoelder norms, the data with complete future null infinity form a residual, hence dense, set.
+- **Inputs from the literature:** Christodoulou 1991, 1993, 1999 (statements read; proofs not re-checked). `TRANSFER_2P1.md` Theorem A is correct and not needed.
+- **Limits:** no genericity statement in C^infinity or C^k. No open dense, codimension, or measure statement. No value of beta_0. No consequence for vacuum.
+- **Prior work:** not found in the literature in a search over several channels; an announced paper by other authors could overlap; the scheme follows Cicortas, arXiv:2605.19143. No "first" or "new" claim.
+- **Link to WCC/SCC:** weak censorship in a symmetric model with matter. No assumed statement of the vacuum chains is removed.
