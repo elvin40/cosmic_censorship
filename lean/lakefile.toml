@@ -62,3 +62,6 @@ name = "Towers"
 
 [[lean_lib]]
 name = "Flrw"
+
+[[lean_lib]]
+name = "Horizon"
