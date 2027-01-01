@@ -1,0 +1,17 @@
+g^yy 1  g^{y rho} -4*omega**2*y  g^{rho rho}+c^2 rho = 16*omega**4*y**2  box y,rho,y^2: 0 -c**2 - 4*omega**2 2
+zP = 2*(c**2 + 16*eta**2*omega**4)/((c - 4*eta*omega**2)*(c + 4*eta*omega**2)*(4*eta**2*omega**2 + 1))
+zQ = -4*eta*omega*(c - 2*omega)*(c + 2*omega)/((c - 4*eta*omega**2)*(c + 4*eta*omega**2)*(4*eta**2*omega**2 + 1))
+JP = 16*c*eta*omega**2/((c - 4*eta*omega**2)*(c + 4*eta*omega**2)*(4*eta**2*omega**2 + 1))
+JQ = -4*c*omega*(2*eta*omega - 1)*(2*eta*omega + 1)/((c - 4*eta*omega**2)*(c + 4*eta*omega**2)*(4*eta**2*omega**2 + 1))
+w = 16*omega**2*(4*eta**2*omega**2 + 1)/((c - 4*eta*omega**2)*(c + 4*eta*omega**2))
+Lemma 1 residuals (numerical point): [3.469446951953614e-17, 2.7755575615628914e-17, -1.6653345369377348e-16, 1.1102230246251565e-16, 2.636779683484747e-16, 1.6783449630075609e-16]
+center:  {'zP': 2, 'zQ': 0, 'JP': 0, 'JQ': 4*omega/c, 'w': 16*omega**2/c**2}
+null invariant curves: zeros of (c*eta - 4*eta**2*omega**2 - 2)*(c*eta + 4*eta**2*omega**2 + 2)/c**2 [(-c - sqrt(c**2 - 32*omega**2))/(8*omega**2), (-c + sqrt(c**2 - 32*omega**2))/(8*omega**2), (c - sqrt(c**2 - 32*omega**2))/(8*omega**2), (c + sqrt(c**2 - 32*omega**2))/(8*omega**2)]
+omega 0.05 null eta [-97.9583152331272, -2.0416847668728044, 2.0416847668728044, 97.9583152331272] timelike bound 99.99999999999999 w0 0.04000000000000001 min/max of kappa-lmax-w/2 -0.0008258903128695143 1.3877787807814457e-17 max w 0.041667954384909243
+omega 0.1 null eta [-22.80776406404415, -2.1922359359558485, 2.1922359359558485, 22.80776406404415] timelike bound 24.999999999999996 w0 0.16000000000000003 min/max of kappa-lmax-w/2 -0.01539844081371769 5.551115123125783e-17 max w 0.19191191581512596
+omega 0.2 no invariant null curve
+omega 0.24 no invariant null curve
+omega 0.25 no invariant null curve
+omega 0.3 no invariant null curve
+omega 0.5 no invariant null curve
+s=rho+B y^2: [{B: -c*sqrt(c**2 - 32*omega**2)/8 - (c - 4*omega)*(c + 4*omega)/8, m: -c**2}, {B: c*sqrt(c**2 - 32*omega**2)/8 - (c - 4*omega)*(c + 4*omega)/8, m: -c**2}]  box s= [c*(-5*c - sqrt(c**2 - 32*omega**2))/4, c*(-5*c + sqrt(c**2 - 32*omega**2))/4]

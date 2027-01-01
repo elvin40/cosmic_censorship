@@ -1,0 +1,7 @@
+Ric Matrix([[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, -p - s, 0], [0, 0, 0, 0]])
+traceless q: Ric Matrix([[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]])
+Kretschmann 0  nonzero Riemann: {(2, 0, 2, 0): -p, (2, 0, 2, 1): -r, (2, 1, 2, 0): -r, (2, 1, 2, 1): p}
+Killing eqs {-c*e1 + 2*omega**2 + 2*p, -c*e2 + 2*r, -e1, -c*e0, -e2 - omega} 
+sol [{e0: 0, e1: 0, e2: -omega, p: -omega**2, r: -c*omega/2}]
+|Y|^2 1  S.Y 2*omega*y  R^2= -T*c - c*omega*x*y - 2*omega**2*y**2  |grad R^2|^2= T*c**3 + c**3*omega*x*y + 2*c**2*omega**2*y**2 + 16*omega**4*y**2
+det -1  twist constants c_S,c_Y = 0 2*omega

@@ -1,0 +1,12 @@
+scalar+|J|^2/2 : 0  asym: Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])
+1 1 momentum: [0, 0, 0]
+1 -1 momentum: [JQ*zQ, 0, 0]
+-1 1 momentum: [0, 0, 0]
+-1 -1 momentum: [JQ*zQ, 0, 0]
+trE 0 trB 0 B asym Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])
+E Matrix([[-(JP**2 + JQ**2 - zP**2 + 2*zP - zQ**2)/4, sw*zQ/4, -sw*zP/4], [sw*zQ/4, (3*JP**2*zP - 2*JP**2 + 2*JP*JQ*zQ + JQ**2*zP + 4*JQ**2 - 4*YJP + sw**2*zP + zP**3 - 4*zP**2 + zP*zQ**2 + 4*zP - 2*zQ**2)/8, (JP**2*zQ + 2*JP*JQ*zP - 6*JP*JQ + 3*JQ**2*zQ - 4*YJQ + sw**2*zQ + zP**2*zQ - 2*zP*zQ + zQ**3)/8], [-sw*zP/4, (JP**2*zQ + 2*JP*JQ*zP - 6*JP*JQ + 3*JQ**2*zQ - 4*YJQ + sw**2*zQ + zP**2*zQ - 2*zP*zQ + zQ**3)/8, -(3*JP**2*zP - 4*JP**2 + 2*JP*JQ*zQ + JQ**2*zP + 2*JQ**2 - 4*YJP + sw**2*zP + zP**3 - 2*zP**2 + zP*zQ**2)/8]])
+B Matrix([[-(JP*zQ - JQ*zP + JQ)/2, -JP*sw/4, -JQ*sw/4], [-JP*sw/4, (JP**2*JQ + 2*JP*zP*zQ + JQ**3 + JQ*sw**2 + JQ*zP**2 - 8*JQ*zP + 3*JQ*zQ**2 + 4*JQ - 4*YzQ)/8, -(JP**3 + JP*JQ**2 + JP*sw**2 + 3*JP*zP**2 - 6*JP*zP + JP*zQ**2 + 2*JQ*zP*zQ + 2*JQ*zQ - 4*YzP)/8], [-JQ*sw/4, -(JP**3 + JP*JQ**2 + JP*sw**2 + 3*JP*zP**2 - 6*JP*zP + JP*zQ**2 + 2*JQ*zP*zQ + 2*JQ*zQ - 4*YzP)/8, -(JP**2*JQ + 2*JP*zP*zQ - 4*JP*zQ + JQ**3 + JQ*sw**2 + JQ*zP**2 - 4*JQ*zP + 3*JQ*zQ**2 - 4*YzQ)/8]])
+homog F zP**2*(sw**2 + zP**2 - 4*zP + 4)*(sw**2 + zP**2 - 2*zP + 4)/4
+pol E Matrix([[-(JP**2 - zP**2 + 2*zP)/4, 0, -sw*zP/4], [0, (3*JP**2*zP - 2*JP**2 - 4*YJP + sw**2*zP + zP**3 - 4*zP**2 + 4*zP)/8, 0], [-sw*zP/4, 0, -(3*JP**2*zP - 4*JP**2 - 4*YJP + sw**2*zP + zP**3 - 2*zP**2)/8]])
+pol B Matrix([[0, -JP*sw/4, 0], [-JP*sw/4, 0, -(JP**3 + JP*sw**2 + 3*JP*zP**2 - 6*JP*zP - 4*YzP)/8], [0, -(JP**3 + JP*sw**2 + 3*JP*zP**2 - 6*JP*zP - 4*YzP)/8, 0]])
+center F order 1,2: [0, 0, -b**2 + 4*sw**2 + 4*zeta**2, -zeta*(5*b**2 - 12*sw**2 - 12*zeta**2)/2]
