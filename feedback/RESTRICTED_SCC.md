@@ -12,6 +12,8 @@
 
 **Verdict: good** for the choice of the target and for the reduction; **bad** for SCC in neighborhoods at low order and near Milne; **neutral** for the proof of (R), since (D-loc) is open.
 
+**Review note (2027-01-01).** `RESTRICTED_SCC_2.md` is a referee report on this file. Theorem 2 (a) had a gap (the transferred curve need not be timelike), repaired there. Part (d), Corollary 2, and Theorem 3 (iii), (iv) need corrected hypotheses on the lapse. Use the statements of that report.
+
 One author (AI), one session, no second reader. Marks: **[PROVED]** proved here, not reviewed, so "claimed"; **[CITED]** source opened and compared with the use; **[READ]** read in the external papers; **[PROJECT]** statement of a campaign file; **[INFERENCE]**; **[OPEN]**.
 [I], [V], [VI] = papers of family 390, `openai/math`, commit a2bbc6fd79, `build/main.tex`. Script: `restricted_scc/check.py` (floating point, no error bounds).
 
